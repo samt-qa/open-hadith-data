@@ -1,6 +1,6 @@
 PY ?= python
 
-.PHONY: test release pilot fetch-a check-a inventory shamela-core shamela-sunnah bukhari muslim abudawud tirmidhi nasai ibnmajah malik darimi ahmad additions tabarani tayalisi humaydi ibnjarud adabmufrad tahawi nasaikubra ibnabishaybah hakim daraqutni ibnkhuzaymah ibnhibban abdurrazzaq bayhaqi abuyala bazzar
+.PHONY: test test-vowels vowels-check vowels-stats release pilot fetch-a check-a inventory shamela-core shamela-sunnah bukhari muslim abudawud tirmidhi nasai ibnmajah malik darimi ahmad additions tabarani tayalisi humaydi ibnjarud adabmufrad tahawi nasaikubra ibnabishaybah hakim daraqutni ibnkhuzaymah ibnhibban abdurrazzaq bayhaqi abuyala bazzar
 
 # أبو داود: ت محيي الدين عبد الحميد (1726)، ومعه حكم الألباني في حقل grades
 abudawud:
@@ -151,9 +151,21 @@ shamela-core:
 shamela-sunnah:
 	$(PY) scripts/fetch_turath.py cat 6
 
-# فحص الانحدار: يعيد استخراج كل الكتب ويطابق بصمات المخرجات (tests/expected.sha256)
-test:
+# اختبارات التشكيل (لا تحتاج بيانات) ثم فحص الانحدار: يعيد استخراج كل الكتب ويطابق بصمات المخرجات (tests/expected.sha256)
+test: test-vowels
 	bash tests/regression.sh
+
+# ===== التشكيل: المرحلة 1 من Docs/tashkeel-plan.md =====
+test-vowels:
+	$(PY) -I -m unittest discover -s tests -p 'test_*.py'
+
+# فحص الأساس على text في كل كتب الإصدار (يحتاج build/release/)
+vowels-check:
+	$(PY) -I scripts/vowels_check.py --all
+
+# reports/vowels-stats.md (يحتاج build/release/)
+vowels-stats:
+	$(PY) -I scripts/vowels_stats.py
 
 # إصدار البيانات العام (build/release/): النص بلا حركات افتراضيًّا؛ نسخة مشكولة بـ --keep-vowels
 release:
