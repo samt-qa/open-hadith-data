@@ -1,10 +1,11 @@
-"""يربط رواة صحيح البخاري (معرّفات narrators في الإصدار) بتراجمهم في «تقريب التهذيب».
+"""يربط رواة كتاب (معرّفات narrators في الإصدار) بتراجمهم في «تقريب التهذيب».
 
-الاستعمال: python -I scripts/names_link.py      ->  work/names/links.jsonl و work/names/taqrib.jsonl
+الاستعمال: python -I scripts/names_link.py [bukhari|muslim]   ->  links.jsonl و taqrib.jsonl في work/names (وفي work/names/<الكتاب> لغير البخاري)
 
-المدخل: build/release/jsonl/bukhari.jsonl.gz، وكتب الضبط/8609/8609.json (مرجع محلي لا يُنشر).
+المدخل: build/release/jsonl/<الكتاب>.jsonl.gz، وكتب الضبط/8609/8609.json (مرجع محلي لا يُنشر).
 الطريقة: ترتيب المعرّفات هجائي كترتيب التقريب. فتُثبَّت أولًا الأسماء التي لا تطابق إلا ترجمة واحدة
-من رواة البخاري، ثم يُستعمل موضعها لحصر المرشحين لما بينها. وما لم يتعين يبقى بمرشحيه للمراجعة.
+من رواة الكتاب، ثم يُستعمل موضعها لحصر المرشحين لما بينها. وما لم يتعين يبقى بمرشحيه للمراجعة.
+وفي غير البخاري يؤخذ ربط من سبق في vowels/names/bukhari.jsonl كما هو، ويُثبَّت به الترتيب.
 """
 import bisect
 import collections
@@ -15,6 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "work" / "names"
+BOOK_SYMS = {"bukhari": {"خ", "ع", "خت"}, "muslim": {"م", "ع", "مق"}}
 SYMS = {"خ", "خت", "بخ", "عخ", "ز", "ر", "م", "مق", "د", "مد", "قد", "خد", "ف", "فد", "ل", "كد", "كن", "صد",
         "ت", "تم", "س", "عس", "سي", "ص", "ق", "فق", "ع", "٤", "4", "تمييز"}
 MARKS = re.compile("[\u064b-\u0652\u0670\u0640]")
@@ -52,10 +54,10 @@ def taqrib():
     return out
 
 
-def narrators():
+def narrators(col):
     n, ex = collections.defaultdict(collections.Counter), collections.defaultdict(list)
     nb = collections.defaultdict(collections.Counter)
-    for line in gzip.open(ROOT / "build/release/jsonl/bukhari.jsonl.gz", "rt", encoding="utf-8"):
+    for line in gzip.open(ROOT / f"build/release/jsonl/{col}.jsonl.gz", "rt", encoding="utf-8"):
         r = json.loads(line)
         ns = r.get("narrators") or []
         for k, x in enumerate(ns):
@@ -69,14 +71,15 @@ def narrators():
     return n, ex, nb
 
 
-def main():
-    OUT.mkdir(parents=True, exist_ok=True)
+def main(col="bukhari"):
+    out = OUT if col == "bukhari" else OUT / col
+    out.mkdir(parents=True, exist_ok=True)
     T = taqrib()
     for t in T:
-        t["bukhari"] = bool({"خ", "ع", "خت"} & set(t["sym"]))
+        t[col] = bool(BOOK_SYMS[col] & set(t["sym"]))
         t["n"] = norm(t["text"])[:28]
-    B = [t for t in T if t["bukhari"]]
-    N, ex, nb = narrators()
+    B = [t for t in T if t[col]]
+    N, ex, nb = narrators(col)
     ids = sorted(N)
 
     KUN = {"ابي", "ابا", "ابو"}
@@ -133,8 +136,15 @@ def main():
         return out
 
     MEN = [t for t in B if t["no"] < 7900]
-    first = {}
+    known = {}
+    if col != "bukhari":
+        for r in map(json.loads, open(ROOT / "vowels/names/bukhari.jsonl", encoding="utf-8")):
+            if r["id"] in N:
+                known[r["id"]] = r["taqrib_no"]
+    first = {i: n for i, n in known.items() if n and n < 7900}
     for i in ids:
+        if i in known:
+            continue
         c = [x for x in best(i, MEN)]
         if c and c[0][0] >= 4 and (len(c) == 1 or c[0][0] > c[1][0]):
             first[i] = c[0][1]
@@ -145,7 +155,7 @@ def main():
         ak, add = sorted(anchor), {}
         used = set(anchor.values())
         for i in ids:
-            if i in anchor:
+            if i in anchor or i in known:
                 continue
             j = bisect.bisect_left(ak, i)
             if j == 0 or j == len(ak):
@@ -166,7 +176,9 @@ def main():
         j = bisect.bisect_left(ak, i)
         lo = anchor[ak[j - 1]] if j else 0
         hi = anchor[ak[j]] if j < len(ak) else 7900
-        if i in anchor:
+        if i in known:
+            st, c = "known", [byno[known[i]]] if known[i] else []
+        elif i in anchor:
             st, c = "linked", [byno[anchor[i]]]
         else:
             st, used = "candidates", set(anchor.values())
@@ -179,12 +191,12 @@ def main():
                      "near": [f for f, _ in nb[i].most_common(6)], "examples": ex[i]})
     print(dict(stat))
     for name, data in (("links.jsonl", rows), ("taqrib.jsonl", [{k: v for k, v in t.items() if k != "n"} for t in T])):
-        (OUT / name).write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in data), encoding="utf-8", newline="\n")
+        (out / name).write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in data), encoding="utf-8", newline="\n")
     nos = [t["no"] for t in T]
-    print("تراجم التقريب", len(T), "رواة البخاري منها", len(B), "أرقام مكررة", len(nos) - len(set(nos)), "أعلى رقم", max(nos))
+    print("تراجم التقريب", len(T), "رواة الكتاب منها", len(B), "أرقام مكررة", len(nos) - len(set(nos)), "أعلى رقم", max(nos))
 
 
 if __name__ == "__main__":
     import sys
     sys.stdout.reconfigure(encoding="utf-8")
-    main()
+    main(*sys.argv[1:])

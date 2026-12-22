@@ -1,11 +1,11 @@
 # معجم الرواة
 
-`bukhari.jsonl`: رواة صحيح البخاري، سطر JSON لكل راوٍ. و`id` هو نفسه في حقل `narrators` في بيانات الأحاديث، فبه يُربط الراوي بأحاديثه.
+`bukhari.jsonl`: رواة صحيح البخاري، و`muslim.jsonl`: رواة صحيح مسلم، سطر JSON لكل راوٍ. و`id` هو نفسه في حقل `narrators` في بيانات الأحاديث، فبه يُربط الراوي بأحاديثه.
 
 | الحقل | المعنى |
 |---|---|
 | `id` | معرّف الراوي |
-| `mentions` | عدد مرات ذكره في أسانيد البخاري |
+| `mentions` | عدد مرات ذكره في أسانيد الكتاب |
 | `forms` | صور اسمه (حتى 8 صور): `text` بلا حركات، و`vowelled` مشكولة ما عدا آخر كل كلمة، لأن الإعراب يتغير |
 | `words` | ضبط كل كلمة: `vowelled`، و`basis`، و`source` (الكتاب والمرجع والنقل)، و`alternative` الوجه الثاني |
 | `taqrib_no`، `taqrib_page`، `taqrib_text` | رقم ترجمته في تقريب التهذيب وصفحتها ونصها، دون زيادات المحقق |
@@ -31,4 +31,4 @@ rows = [json.loads(l) for l in open("vowels/names/bukhari.jsonl", encoding="utf-
 thiqat = [r for r in rows if (r.get("grade") or "").startswith("ثقة")]
 ```
 
-السجل: [Docs/changes/2026-12-22-names-bukhari.md](../../Docs/changes/2026-12-22-names-bukhari.md)
+السجل: [Docs/changes/2026-12-22-names-bukhari.md](../../Docs/changes/2026-12-22-names-bukhari.md)، [Docs/changes/2026-12-22-names-muslim.md](../../Docs/changes/2026-12-22-names-muslim.md)

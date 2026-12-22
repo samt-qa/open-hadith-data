@@ -1,6 +1,6 @@
-"""يبني معجم رواة صحيح البخاري من ناتج المراجعة: vowels/names/bukhari.jsonl
+"""يبني معجم رواة كتاب من ناتج المراجعة: vowels/names/<الكتاب>.jsonl
 
-الاستعمال: python -I scripts/names_build.py
+الاستعمال: python -I scripts/names_build.py [bukhari|muslim]
 
 المدخل: work/names/{part,out}-*.jsonl (ناتج الضبط بمراجعه)، و work/names/taqrib.jsonl.
 المخرج: سطر لكل راوٍ: ضبط كلمات اسمه بمرجعها، وصور اسمه في الأسانيد مشكولةً ما عدا آخر كل كلمة،
@@ -18,35 +18,42 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from names_tarjama import parse  # noqa: E402
 
 W = ROOT / "work" / "names"
-OUT = ROOT / "vowels" / "names" / "bukhari.jsonl"
+NAMES = ROOT / "vowels" / "names"
 MARKS = re.compile("[\u064b-\u0652\u0670]")
 WORD = re.compile("[\u0621-\u064a]+")
 VOWEL = re.compile("فتح|ضم|كسر|مصغر|تصغير|تشديد|مشدد|شد |شدة|مثقل|ثقيل|تثقيل|خفيف|مخفف|خفة|سكون|ساكن|سكن|بوزن|على وزن|فتوح|كسور|ضموم|بلفظ|حرك")
 TITLES = {"taqrib": "تقريب التهذيب", "mughni": "المغني في ضبط الأسماء", "ikmal": "الإكمال لابن ماكولا",
           "tawdih": "توضيح المشتبه", "hadysari": "هدى الساري", "mashariq": "مشارق الأنوار",
-          "qastallani": "إرشاد الساري", "fath": "فتح الباري"}
+          "qastallani": "إرشاد الساري", "fath": "فتح الباري", "nawawi": "شرح النووي على مسلم", "taqyid": "تقييد المهمل",
+          "ikmalmuslim": "إكمال المعلم", "mufhim": "المفهم"}
 squeeze = lambda s: " ".join(MARKS.sub("", s).replace("\u0640", "").split())  # noqa: E731
 
 
-def rows(name):
-    return [json.loads(x) for x in (W / name).open(encoding="utf-8") if x.strip()]
+def rows(name, d=W):
+    return [json.loads(x) for x in (d / name).open(encoding="utf-8") if x.strip()]
 
 
-def main():
+def main(col="bukhari"):
+    d = W if col == "bukhari" else W / col
+    # رواة سبق ضبطهم في معجم البخاري: تؤخذ كلماتهم وتراجمهم كما هي، ولا يُضبط إلا ما جدّ من صور أسمائهم
+    old = {} if col == "bukhari" else {r["id"]: r for r in rows("bukhari.jsonl", NAMES)}
     sys.stdout.reconfigure(encoding="utf-8")
     fixes = json.loads((ROOT / "decisions/names-fixes.json").read_text(encoding="utf-8"))
-    common = json.loads((W / "common.json").read_text(encoding="utf-8"))
+    common = json.loads((d / "common.json").read_text(encoding="utf-8"))
     parts, outs = {}, {}
-    for n in range(1, 9):
-        parts.update({r["id"]: r for r in rows(f"part-{n}.jsonl")})
-        outs.update({r["id"]: r for r in rows(f"out-{n}.jsonl")})
-    missing = sorted(set(parts) - set(outs))
+    for p in sorted(d.glob("out-*.jsonl")):
+        outs.update({r["id"]: r for r in rows(p.name, d)})
+        parts.update({r["id"]: r for r in rows(p.name.replace("out", "part"), d)})
+    links = {r["id"]: r for r in rows("links.jsonl", d)}
+    for i in links:
+        if i not in parts and i in old:
+            parts[i], outs[i] = links[i], {"words": {}, "taqrib_no": old[i]["taqrib_no"], "link_note": old[i]["link_note"]}
+    missing = sorted(set(links if old else parts) - set(outs))
     if missing:
         sys.exit(f"ناقص: {len(missing)} راويًا، أولهم {missing[:5]}")
     taq = {}
-    for t in rows("taqrib.jsonl"):
+    for t in rows("taqrib.jsonl", d):
         taq.setdefault(t["no"], []).append(t)
-    links = {r["id"]: r for r in rows("links.jsonl")}
     books, stat, res = {}, collections.Counter(), []
 
     def find(book, quote):
@@ -58,11 +65,23 @@ def main():
         return [a for a, b in books[book] if q in b]
 
     for i in sorted(parts):
-        p, o, fx = parts[i], outs[i], fixes.get(str(i), {})
+        p, o, fx = parts[i], outs[i], fixes.get(f"{col}:{i}") or fixes.get(str(i), {})
         words = {}
         for w in [w for f in links[i]["forms"] for w in WORD.findall(f)]:
             if w in words:
                 continue
+            was = old[i]["words"] if i in old else {}
+            if w in was:
+                words[w] = was[w]
+                stat["من معجم البخاري"] += 1
+                continue
+            if w[0] == "و" and w not in o["words"] and w not in common:   # «وأيوب»: ضبط «أيوب» بعد واو العطف
+                x = words.get(w[1:]) or was.get(w[1:]) or o["words"].get(w[1:]) or {"v": common.get(w[1:]), "basis": "known"}
+                v = x.get("vowelled") or x.get("v")
+                if v:
+                    words[w] = {"vowelled": "وَ" + v, "basis": x["basis"] if x["basis"] == "unsure" else "known"}
+                    stat[words[w]["basis"]] += 1
+                    continue
             x = {**o["words"].get(w, {"v": common.get(w), "basis": "known"}), **fx.get("words", {}).get(w, {})}
             if x["v"] is None and x["basis"] != "unsure":
                 sys.exit(f"{i}: {w} بلا ضبط")
@@ -99,9 +118,11 @@ def main():
             r["same_as"] = fx["same_as"]
         if fx.get("data_issue"):
             r["data_issue"] = fx["data_issue"]
+        for k in ("same_as", "data_issue"):
+            if i in old and k in old[i]:
+                r[k] = old[i][k]
         res.append(r)
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in res), encoding="utf-8", newline="\n")
+    (NAMES / f"{col}.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in res), encoding="utf-8", newline="\n")
     print(len(res), dict(stat))
     for f in ("grade", "tabaqa", "death_year", "kunya"):
         print(f, sum(r.get(f) is not None for r in res))
@@ -109,4 +130,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main(*sys.argv[1:])
