@@ -131,6 +131,55 @@ def names_lines(recs, names):
     return lines
 
 
+DABT = re.compile(r"بفتح|بضم|بكسر|مصغر|بالتصغير|بالفتح|بالضم|بالكسر|بتشديد|بتخفيف|بالتشديد|بالتخفيف|بسكون|بوزن|بلفظ|معجمة|مهملة|"
+                  r"موحدة|مثناة|مثلثة|المعجمة|المهملة|الموحدة|المثناة|المثلثة|تحتانية|فوقانية|الراء|الزاي|النون|الميم")
+KUNYA = {"أبو", "أبي", "أبا"}
+SYMS = {"abudawud": {"د", "ع", "٤", "4"}}   # رموز الكتب في التقريب
+
+
+def names_by_text(others, taqrib, syms):
+    """لكتاب ليس في مصدره معرّفات رواة: يبحث في نص الدفعة عن أسماء معجمَي الصحيحين، وعن أسماء رواة الكتاب
+    في التقريب التي نص ابن حجر على ضبطها. يعيد دالة: نصوص الدفعة ← أسطر الأسماء."""
+    def toks(t):
+        return ["بن" if w == "ابن" else "أبو" if w in KUNYA else w for w in re.findall(r"[\u0621-\u064a]+", t)]
+    index = {}
+    for e in others:
+        hard = {w for w, x in e["words"].items() if x.get("basis") != "known"}
+        for f in e["forms"]:
+            t = tuple(toks(f["text"]))
+            own = hard & set(re.findall(r"[\u0621-\u064a]+", f["text"]))
+            if len(t) > 1 and own and "بن" not in (t[0], t[-1]):
+                alt = "، ".join(f"{e['words'][w]['vowelled']} (وجه آخر: {e['words'][w]['alternative']})" for w in sorted(own) if e["words"][w].get("alternative"))
+                index.setdefault(t[0], {}).setdefault(t, f"- {f['vowelled']}" + (f" | {alt}" if alt else ""))
+    common = Counter(w for r in taqrib for w in set(toks(r["text"])[:4]))
+    for r in taqrib:
+        if not syms & set(r["sym"]) or not DABT.search(r["text"]):
+            continue
+        t = toks(r["text"])
+        m = DABT.search(r["text"])
+        n = len(toks(r["text"][:m.start()]))
+        first = 2 if t[0] in ("عبد", "أبو", "أم") else 1      # الاسم ثم «بن» ثم اسم الأب
+        keys = {tuple(t[:first + 2 + (t[first + 1] in ("عبد", "أبو"))])} if len(t) > first + 2 and t[first] == "بن" else {tuple(t[:first + 1])}
+        keys |= {tuple(t[k:k + 2]) for k in range(1, min(n + 1, 12)) if t[k] == "أبو" and common[t[k + 1]] < 6}
+        for k in range(min(n + 1, 12)):   # كلمة نادرة في أسماء الرواة تكفي وحدها
+            if len(t[k]) > 3 and t[k] not in ("مولى", "المدني", "البصري", "الكوفي") and common[t[k]] <= 1 and k < 6:
+                keys.add((t[k],))
+        for key in keys:
+            index.setdefault(key[0], {})[key] = "- التقريب: " + " ".join(r["text"].split()[:32])
+
+    def lines(texts):
+        seen = {}
+        for text in texts:
+            w = toks(text)
+            for i, x in enumerate(w):
+                hit = [key for key in index.get(x, {}) if tuple(w[i:i + len(key)]) == key]
+                for key in hit:   # أطول صورة من المعجم تكفي عن أجزائها
+                    if index[x][key].startswith("- التقريب") or len(key) == max(map(len, hit)):
+                        seen[index[x][key]] = None
+        return list(seen)
+    return lines
+
+
 def prepare(col):
     import gzip
     d = folder(col)
@@ -139,6 +188,11 @@ def prepare(col):
         recs = [r for r in map(json.loads, f) if r["id"] not in gold and r["text"]]
     np = ROOT / "vowels" / "names" / f"{col}.jsonl"
     names = {e["id"]: e for e in map(json.loads, open(np, encoding="utf-8"))} if np.exists() else {}
+    by_text = None
+    if not names:
+        load_names = [json.loads(x) for c in ("bukhari", "muslim") for x in open(ROOT / "vowels" / "names" / f"{c}.jsonl", encoding="utf-8")]
+        taqrib = [json.loads(x) for x in open(ROOT / "work" / "names" / "taqrib.jsonl", encoding="utf-8")]
+        by_text = names_by_text(load_names, taqrib, SYMS[col])
     batches, size = [[]], 0
     for r in recs:
         n = len(r["text"].split())
@@ -151,7 +205,7 @@ def prepare(col):
         (d / sub).mkdir(parents=True, exist_ok=True)
     for k, b in enumerate(batches, 1):
         (d / "in" / f"{k:03}.txt").write_text("\n".join(f"### {r['id']}\n{r['text']}\n" for r in b), encoding="utf-8", newline="\n")
-        (d / "names" / f"{k:03}.txt").write_text("\n".join(names_lines(b, names)) + "\n", encoding="utf-8", newline="\n")
+        (d / "names" / f"{k:03}.txt").write_text("\n".join(by_text([r["text"] for r in b]) if by_text else names_lines(b, names)) + "\n", encoding="utf-8", newline="\n")
     print(f"{len(recs):,} حديثًا في {len(batches)} دفعة ← {d}")
 
 
@@ -245,7 +299,8 @@ def review(col, checked):
 
 
 SHURUH = {"ق": "إرشاد الساري", "ف": "فتح الباري", "م": "مشارق الأنوار",
-          "ن": "شرح النووي على مسلم", "ع": "إكمال المعلم", "ط": "المفهم"}
+          "ن": "شرح النووي على مسلم", "ع": "إكمال المعلم", "ط": "المفهم",
+          "ر": "شرح ابن رسلان", "د": "عون المعبود", "خ": "معالم السنن", "ه": "النهاية"}
 
 
 def sharh_rows(col, lines):
@@ -256,7 +311,7 @@ def sharh_rows(col, lines):
             continue
         rid, i, decision, *rest = (x.strip() for x in line.split(" | "))
         word, reason, cite = (rest + ["", "", ""])[:3]
-        source = "؛ ".join(f"{SHURUH[b]} {ref}" for b, ref in re.findall(r"([قفمنعط]) (\d+/\d+(?:-\d+)?)", cite))
+        source = "؛ ".join(f"{SHURUH[b]} {ref}" for b, ref in re.findall(r"(?<!\S)([قفمنعطردخه]) (\d+/\d+(?:-\d+)?)", cite))
         if decision == "لم يُحسم":
             decision, reason = "وجهان", "لم يُحسم: " + reason
         rid = f"{col}:{rid}"

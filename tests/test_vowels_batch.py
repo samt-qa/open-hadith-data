@@ -6,7 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from quran_verses import Mushaf, TANZIL, apply_record, conflict  # noqa: E402
-from vowels_batch import apply_reviews, bare_letters, rebuild, sharh_rows  # noqa: E402
+from vowels_batch import apply_reviews, bare_letters, names_by_text, rebuild, sharh_rows  # noqa: E402
 from vowels_check import canonical  # noqa: E402
 
 
@@ -44,6 +44,22 @@ class Batch(unittest.TestCase):
     def test_sharh_sources_of_muslim(self):
         row = sharh_rows("x", ["1 | 1 | وجهان | رَجُلٌ | لغة | ن 2/60، ع 1/329، ط 1/236، نحو\n"])[0]
         self.assertEqual(row[-1], "شرح النووي على مسلم 2/60؛ إكمال المعلم 1/329؛ المفهم 1/236")
+
+    def test_sharh_sources_of_abudawud(self):
+        row = sharh_rows("x", ["1 | 1 | وجهان | رَجُلٌ | لغة | ر 2/60، د 1/329، خ 1/2، ه 3/74\n"])[0]
+        self.assertEqual(row[-1], "شرح ابن رسلان 2/60؛ عون المعبود 1/329؛ معالم السنن 1/2؛ النهاية 3/74")
+        row = sharh_rows("x", ["1 | 1 | وجهان | رَجُلٌ | لغة | توضيح المشتبه 9/193\n"])[0]   # الهاء آخر كلمة، وليست رمز النهاية
+        self.assertEqual(row[-1], "")
+
+    def test_names_by_text(self):
+        known = [{"forms": [{"text": "أبي الزبير", "vowelled": "أَبِي الزُّبَيْر"}],
+                  "words": {"الزبير": {"vowelled": "الزُّبَيْر", "basis": "taqrib"}}}]
+        taqrib = [{"text": "هناد ابن السري بكسر الراء الخفيفة", "sym": ["د"]},
+                  {"text": "صخر ابن وداعة بفتح الواو", "sym": ["ق"]}]
+        lines = names_by_text(known, taqrib, {"د"})
+        self.assertEqual(lines(["حدثنا هناد بن السري، عن أبو الزبير"]),
+                         ["- التقريب: هناد ابن السري بكسر الراء الخفيفة", "- أَبِي الزُّبَيْر"])
+        self.assertEqual(lines(["عن صخر بن وداعة"]), [])
 
 
 @unittest.skipUnless(TANZIL.exists(), "نص المصحف غير موجود")
