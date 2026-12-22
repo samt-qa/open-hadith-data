@@ -6,7 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from quran_verses import Mushaf, TANZIL, apply_record, conflict  # noqa: E402
-from vowels_batch import apply_reviews, bare_letters, rebuild  # noqa: E402
+from vowels_batch import apply_reviews, bare_letters, rebuild, sharh_rows  # noqa: E402
 from vowels_check import canonical  # noqa: E402
 
 
@@ -30,6 +30,16 @@ class Batch(unittest.TestCase):
         self.assertEqual((n["نغيّر"], n["مرفوض"]), (1, 1))   # «رجلا» تزيد حرفًا فتُرفض
         self.assertEqual(rec["text_vowelled"], canonical("قَالَ رَجُلٌ، نَعَمْ"))
         self.assertEqual([r["decision"] for r in rec["reviewed"]], ["changed", "both"])
+
+    def test_sharh_replaces_unsourced(self):
+        rec = {"id": "x:1", "text_vowelled": "قَالَ رَجُلٍ، نَعَمْ",
+               "reviewed": [{"word": "رَجُلٍ،", "decision": "both", "evidence": "memory"}]}
+        rows = sharh_rows("x", ["1 | 1 | نبقي\n", "1 | 1 | نغيّر | رَجُلٌ، | بالرفع | ق 1/20، نحو\n",
+                                "1 | 2 | لم يُحسم | نَعِمْ | لغة | نحو\n"])
+        apply_reviews({"x:1": rec}, rows)
+        self.assertEqual([(r["decision"], r["evidence"], r.get("source")) for r in rec["reviewed"]],
+                         [("changed", "book", "إرشاد الساري 1/20"), ("both", "grammar", None)])
+        self.assertTrue(rec["reviewed"][1]["reason"].startswith("لم يُحسم"))
 
 
 @unittest.skipUnless(TANZIL.exists(), "نص المصحف غير موجود")

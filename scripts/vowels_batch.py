@@ -7,6 +7,7 @@
     python -I scripts/vowels_batch.py collect bukhari          # يكتب vowels/bukhari.jsonl
     python -I scripts/vowels_batch.py review bukhari           # يطبّق قرارات review/out-*.txt (مرة واحدة بعد collect).
                                                                # وتُذكر بعده ملفات القرارات التي فُتحت كتبها
+    python -I scripts/vowels_batch.py sharh bukhari            # يطبّق قرارات المراجعة بالشروح sharh/out-*.txt (مرة واحدة)
 
 النص من الإصدار (بلا حركات)، ولا تُقرأ هنا نسخة مشكولة من أي طبعة. وأحاديث العينة الذهبية المشكولة لا تُعاد.
 الفحص يأخذ من ناتج التشكيل حركاته وحدها ويضعها على حروف النص الأصلي، فلا يتغير ترقيم ولا مسافة.
@@ -179,7 +180,7 @@ def collect(col, version, by):
 
 
 def apply_reviews(recs, rows):
-    """يطبّق قرارات المراجعة [(المعرّف، ترتيب الكلمة، القرار، الكلمة، السبب، [الدليل])] على السجلات. يعيد عدد كل قرار.
+    """يطبّق قرارات المراجعة [(المعرّف، ترتيب الكلمة، القرار، الكلمة، السبب، [الدليل، المصدر])] على السجلات. يعيد عدد كل قرار.
 
     «نغيّر» يبدّل حركات الكلمة وحدها ولا يقبل حرفًا مختلفًا، و«وجهان» يسجّل الوجه الآخر ويُبقي تشكيلنا.
     """
@@ -192,6 +193,8 @@ def apply_reviews(recs, rows):
             n[decision] += 1
             continue
         new, err = rebuild(strip_vowels(old), word)
+        if err and decision == "وجهان" and len(evidence) > 1:   # وجهان معًا، أو عبارة من كلمتين: يُسجَّل كما كُتب ولا يمس النص
+            new, err = canonical(word), None
         if err or decision not in ("نغيّر", "وجهان"):
             n["مرفوض"] += 1
             print("  مرفوض:", rid, i, old, word, err or decision)
@@ -201,9 +204,16 @@ def apply_reviews(recs, rows):
             continue
         n[decision] += 1
         change = decision == "نغيّر"
+        if len(evidence) > 1:   # قرار جديد بمصدره يحل محل قرار سابق للكلمة نفسها بلا كتاب
+            kept = recs[rid].get("reviewed", [])
+            was = next((x for x in kept if x["word"] == old and x["evidence"] != "book"), None)
+            if was:
+                kept.remove(was)
         entry = {"word": new if change else old, "decision": "changed" if change else "both",
                  "alternative": old if change else new, "reason": reason,
                  "evidence": evidence[0] if evidence else "grammar"}
+        if len(evidence) > 1 and evidence[1]:
+            entry["source"] = evidence[1]
         recs[rid].setdefault("reviewed", []).append(entry)
         if change:
             words[idx[i]] = new
@@ -234,9 +244,39 @@ def review(col, checked):
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
 
 
+SHURUH = {"ق": "إرشاد الساري", "ف": "فتح الباري", "م": "مشارق الأنوار"}
+
+
+def sharh_rows(col, lines):
+    """أسطر مراجعة الشروح ← صفوف apply_reviews. آخر سطر للموضع يغلب، فيُصحَّح القرار بملف لاحق."""
+    rows = {}
+    for line in lines:
+        if not line.strip():
+            continue
+        rid, i, decision, *rest = (x.strip() for x in line.split(" | "))
+        word, reason, cite = (rest + ["", "", ""])[:3]
+        source = "؛ ".join(f"{SHURUH[b]} {ref}" for b, ref in re.findall(r"([قفم]) (\d+/\d+(?:-\d+)?)", cite))
+        if decision == "لم يُحسم":
+            decision, reason = "وجهان", "لم يُحسم: " + reason
+        rid = f"{col}:{rid}"
+        rows[rid, int(i)] = (rid, int(i), decision, word, reason,
+                                          "book" if source else "grammar", source)
+    return list(rows.values())
+
+
+def sharh(col):
+    path = ROOT / "vowels" / f"{col}.jsonl"
+    recs = {r["id"]: r for r in map(json.loads, open(path, encoding="utf-8"))}
+    lines = [x for p in sorted((folder(col) / "sharh").glob("out-*.txt")) for x in open(p, encoding="utf-8")]
+    print(dict(apply_reviews(recs, sharh_rows(col, lines))))
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        for r in recs.values():
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("cmd", choices=["prepare", "check", "status", "collect", "review"])
+    ap.add_argument("cmd", choices=["prepare", "check", "status", "collect", "review", "sharh"])
     ap.add_argument("col")
     ap.add_argument("batches", nargs="*")
     ap.add_argument("--by", default="claude-opus-5-6")
@@ -249,6 +289,8 @@ def main():
         collect(args.col, args.version, args.by)
     elif args.cmd == "review":
         review(args.col, set(args.batches))
+    elif args.cmd == "sharh":
+        sharh(args.col)
     elif args.cmd == "check":
         total = 0
         for n in args.batches:
