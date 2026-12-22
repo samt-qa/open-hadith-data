@@ -28,7 +28,7 @@
 - **الحديث في الكتب الأخرى / Cross-book links:** في [`links/`](links/README.md) ربط الحديث الواحد بين الكتب التسعة، ومنه المتفق عليه. الربط آلي، ومقاييسه منشورة.
 - **أحكام العلماء / Attributed gradings:** في [`gradings/`](gradings/README.md) 88 ألف حكم، كل منها منسوب إلى صاحبه، وحكم الإسناد مفصول عن حكم الحديث.
 - **معجم الرواة / Narrators:** في [`vowels/names/`](vowels/names/README.md) رواة البخاري ومسلم بأسماء مشكولة وتراجم منظَّمة.
-- **التشكيل / Vowelling (draft):** في [`vowels/bukhari.jsonl`](vowels/bukhari.jsonl) صحيح البخاري مشكولًا كاملًا. مسودة آلية لم يراجعها إنسان، وتشكيل الآيات من المصحف (تنزيل). [التفصيل](Docs/changes/2026-12-22-vowels-bukhari.md).
+- **التشكيل / Vowelling (draft):** في [`vowels/bukhari.jsonl`](vowels/bukhari.jsonl) و[`vowels/muslim.jsonl`](vowels/muslim.jsonl) صحيحا البخاري ومسلم مشكولين كاملين. مسودة آلية لم يراجعها إنسان، وتشكيل الآيات من المصحف (تنزيل). التفصيل: [البخاري](Docs/changes/2026-12-22-vowels-bukhari.md) و[مسلم](Docs/changes/2026-12-22-vowels-muslim.md).
 
 ## الكتب / Collections
 

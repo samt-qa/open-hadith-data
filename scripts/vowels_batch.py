@@ -67,8 +67,8 @@ def bare_letters(word):
                 cl[-1][1] += c
         elif "\u0621" <= c <= "\u064a":
             cl.append([c, ""])
-    if "".join(c for c, _ in cl) in ("ح", "خ", "حم", "الم", "المص", "الر", "طسم", "طس", "يس"):
-        return False   # حاء التحويل، ورمز النسخة، والحروف المقطّعة
+    if "".join(c for c, _ in cl) in ("ح", "خ", "ك", "ف", "ر", "م", "حم", "الم", "المص", "الر", "طسم", "طس", "يس"):
+        return False   # حاء التحويل، ورمز النسخة، وحروف الهجاء المفردة، والحروف المقطّعة
     if "".join(c for c, _ in cl).endswith("عمرو"):
         cl.pop()       # واو عمرو
     for k, (c, ms) in enumerate(cl):
@@ -244,7 +244,8 @@ def review(col, checked):
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
 
 
-SHURUH = {"ق": "إرشاد الساري", "ف": "فتح الباري", "م": "مشارق الأنوار"}
+SHURUH = {"ق": "إرشاد الساري", "ف": "فتح الباري", "م": "مشارق الأنوار",
+          "ن": "شرح النووي على مسلم", "ع": "إكمال المعلم", "ط": "المفهم"}
 
 
 def sharh_rows(col, lines):
@@ -255,7 +256,7 @@ def sharh_rows(col, lines):
             continue
         rid, i, decision, *rest = (x.strip() for x in line.split(" | "))
         word, reason, cite = (rest + ["", "", ""])[:3]
-        source = "؛ ".join(f"{SHURUH[b]} {ref}" for b, ref in re.findall(r"([قفم]) (\d+/\d+(?:-\d+)?)", cite))
+        source = "؛ ".join(f"{SHURUH[b]} {ref}" for b, ref in re.findall(r"([قفمنعط]) (\d+/\d+(?:-\d+)?)", cite))
         if decision == "لم يُحسم":
             decision, reason = "وجهان", "لم يُحسم: " + reason
         rid = f"{col}:{rid}"

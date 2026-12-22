@@ -20,7 +20,7 @@ class Batch(unittest.TestCase):
 
     def test_bare_letters(self):
         self.assertTrue(bare_letters("كَتبَ"))
-        for ok in ("كَتَبَ", "بِـ", "حم»", "ح", "وَالشَّمْسِ"):
+        for ok in ("كَتَبَ", "بِـ", "حم»", "ح", "(ك", "وَالشَّمْسِ"):
             self.assertFalse(bare_letters(ok), ok)
 
     def test_apply_reviews(self):
@@ -40,6 +40,10 @@ class Batch(unittest.TestCase):
         self.assertEqual([(r["decision"], r["evidence"], r.get("source")) for r in rec["reviewed"]],
                          [("changed", "book", "إرشاد الساري 1/20"), ("both", "grammar", None)])
         self.assertTrue(rec["reviewed"][1]["reason"].startswith("لم يُحسم"))
+
+    def test_sharh_sources_of_muslim(self):
+        row = sharh_rows("x", ["1 | 1 | وجهان | رَجُلٌ | لغة | ن 2/60، ع 1/329، ط 1/236، نحو\n"])[0]
+        self.assertEqual(row[-1], "شرح النووي على مسلم 2/60؛ إكمال المعلم 1/329؛ المفهم 1/236")
 
 
 @unittest.skipUnless(TANZIL.exists(), "نص المصحف غير موجود")
