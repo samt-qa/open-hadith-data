@@ -13,7 +13,12 @@
   يبقى بلا حركة ويُعلَّم.
 - تُحذف من تشكيل المصحف العلامات التي يمنعها الاصطلاح (الألف الخنجرية U+0670 وغيرها).
 - آخر كلمة في المقطع تأخذ حركة المصحف كما هي (وصلًا)، وفق القاعدة 6 من الاصطلاح.
-ما لم يُعثر عليه في المصحف يبقى كما هو ويُعلَّم في التقرير.
+- إن تكرر المقطع في المصحف أُخذ أقرب موضع إلى حروف النص، ثم إلى تشكيل المسودة (﴿قل﴾ ليست «قال»).
+- إن لم يوجد المقطع كاملًا (لاختصار أو لفظ مخالف) نُقل تشكيل كل ثلاث كلمات متتالية فأكثر توجد فيه.
+- أول كلمة في المقطع لا تأخذ شدة الإدغام، لأن ما أُدغم فيها خارج المقطع.
+- الكلمة التي لا تطابق حروفها المصحف وتخالفه حركاتها تبقى كما هي وتُعلَّم.
+ما لم يُعثر عليه في المصحف يبقى كما هو ويُعلَّم في التقرير، وكذلك المقاطع التي على غير رواية حفص
+(decisions/quran-readings.json: {"المعرّف": {"المقطع بلا حركات": "السبب"}}).
 """
 import argparse
 import difflib
@@ -25,9 +30,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from export_release import strip_vowels  # noqa: E402
-from vowels_check import ALLOWED, canonical, check, is_letter, is_mark  # noqa: E402
+from vowels_check import ALLOWED, SHADDA, SUKUN, canonical, check, is_letter, is_mark  # noqa: E402
 
 TANZIL = ROOT / "base" / "tanzil" / "quran-simple.txt"
+READINGS = ROOT / "decisions" / "quran-readings.json"
 SPAN = re.compile(r"﴿([^﴾]*)﴾")
 LOOSE = str.maketrans({"أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا", "ى": "ي", "ة": "ه", "ؤ": "و", "ئ": "ي", "ء": ""})
 
@@ -36,7 +42,8 @@ def loose(word):
     """مفتاح المطابقة: الحروف بلا حركات، والألفات والهمزات موحّدة، ولا ألف بعد حرف (السموات = السماوات)."""
     s = strip_vowels(word).translate(LOOSE)
     s = re.sub(r"[^\u0621-\u064a]", "", s)
-    return s[:1] + s[1:].replace("ا", "") if s else s
+    s = s[:1] + s[1:].replace("ا", "") if s else s
+    return re.sub("و+", "و", s)   # جاؤوا = جاءوا، ورؤوف = رءوف
 
 
 def has_letter(token):
@@ -72,6 +79,31 @@ def transfer(mine, src):
     return canonical("".join(c + "".join(ms) for c, ms in a)), full
 
 
+def plain_letters(word):
+    return "".join(c for c in strip_vowels(word) if is_letter(c))
+
+
+def conflict(old, new):
+    """عدد الحروف المحرَّكة في الطرفين بحركتين مختلفتين، أو بشدة في أحدهما. ولا تُعدّ شدة الإدغام أول الكلمة."""
+    n = 0
+    pairs = [(set(x[1]), set(y[1])) for x, y in zip(clusters(old), clusters(new)) if is_letter(x[0])]
+    for k, (a, b) in enumerate(pairs):
+        va, vb = a - {SHADDA, SUKUN}, b - {SHADDA, SUKUN}
+        if va and vb and (va != vb or (k and (SHADDA in a) != (SHADDA in b))):
+            n += 1
+    return n
+
+
+def drop_idgham(word):
+    """يحذف الشدة من أول حرف في الكلمة: لا تكون أصلية فيه، بل من إدغام ما قبلها."""
+    cs = clusters(word)
+    for c in cs:
+        if is_letter(c[0]):
+            c[1] = [m for m in c[1] if m != SHADDA]
+            break
+    return "".join(c + "".join(ms) for c, ms in cs)
+
+
 class Mushaf:
     def __init__(self, path=TANZIL):
         if not Path(path).exists():
@@ -88,53 +120,94 @@ class Mushaf:
         for k, key in enumerate(self.keys):
             self.index.setdefault(key, []).append(k)
 
-    def find(self, words):
-        """يعيد أول موضع في المصحف تطابق فيه مفاتيح كل الكلمات، أو None."""
+    def positions(self, words):
+        """كل مواضع المصحف التي تطابق فيها مفاتيح كل الكلمات."""
         keys = [loose(w) for w in words]
         keys_i = [k for k, key in enumerate(keys) if key]
         if not keys_i:
-            return None
-        first = keys_i[0]
+            return []
+        first, out = keys_i[0], []
         for start in self.index.get(keys[first], []):
             s0 = start - first
             if s0 < 0 or s0 + len(keys) > len(self.keys):
                 continue
             if all(not keys[k] or self.keys[s0 + k] == keys[k] for k in range(len(keys))):
-                return s0
-        return None
+                out.append(s0)
+        return out
+
+    def find(self, words):
+        """أقرب موضع: الأقل اختلافًا في الحروف، ثم في الحركات، ثم الأول في ترتيب المصحف. أو None."""
+        def cost(s0):
+            pairs = [(w, self.words[s0 + k][2]) for k, w in enumerate(words)]
+            return (sum(plain_letters(w) != plain_letters(q) for w, q in pairs),
+                    sum(conflict(w, transfer(w, q)[0]) for w, q in pairs), s0)
+        return min(self.positions(words), key=cost, default=None)
+
+    def runs(self, words):
+        """[(أول كلمة، موضعها في المصحف، العدد)]: المقطع كاملًا إن وُجد، وإلا أطول ما يوجد منه (ثلاث كلمات فأكثر)."""
+        k = self.find(words)
+        if k is not None:
+            return [(0, k, len(words))]
+        out, i = [], 0
+        while i <= len(words) - 3:
+            for size in range(len(words) - i, 2, -1):
+                k = self.find(words[i:i + size])
+                if k is not None:
+                    out.append((i, k, size))
+                    i += size
+                    break
+            else:
+                i += 1
+        return out
 
     def ref(self, k, n):
         (s1, a1, _), (s2, a2, _) = self.words[k], self.words[k + n - 1]
         return f"{s1}:{a1}" if (s1, a1) == (s2, a2) else f"{s1}:{a1}-{s2}:{a2}"
 
 
-def apply_record(rec, mushaf):
+def apply_record(rec, mushaf, readings=None):
     """ينقل تشكيل كل مقطع ﴿﴾ في السجل. يعيد (النص الجديد، [تقرير لكل مقطع])."""
     v = rec["text_vowelled"]
     out, pos, notes = [], 0, []
+    keep = (readings or {}).get(rec["id"], {})
     for m in SPAN.finditer(v):
         out.append(v[pos:m.start(1)])
         body = m.group(1)
         parts = re.split(r"(\s+)", body)
         words = [p for p in parts if has_letter(p)]
-        k = mushaf.find(words)
-        if k is None:
+        if strip_vowels(body).strip() in keep:
+            notes.append({"span": strip_vowels(body), "found": False, "reading": keep[strip_vowels(body).strip()]})
+            out.append(body)
+            pos = m.end(1)
+            continue
+        runs = mushaf.runs(words)
+        if not runs:
             notes.append({"span": strip_vowels(body), "found": False})
             out.append(body)
         else:
-            new_parts, wi, partial = [], 0, []
+            src = {i + n: k + n for i, k, size in runs for n in range(size)}
+            starts = {i for i, _, _ in runs}
+            new_parts, wi, partial, clash = [], 0, [], []
             for p in parts:
-                if has_letter(p):
-                    nw, full = transfer(p, mushaf.words[k + wi][2])
+                if has_letter(p) and wi in src:
+                    nw, full = transfer(p, mushaf.words[src[wi]][2])
                     if not full:
                         partial.append(strip_vowels(p))
+                    if wi in starts:
+                        nw = drop_idgham(nw)
+                    if conflict(p, nw):
+                        clash.append([p, nw])
+                        if not full:
+                            nw = p
                     new_parts.append(nw)
-                    wi += 1
                 else:
                     new_parts.append(p)
+                wi += has_letter(p)
             out.append("".join(new_parts))
-            notes.append({"span": strip_vowels(body), "found": True, "ref": mushaf.ref(k, len(words)),
-                          "partial_words": partial})
+            notes.append({"span": strip_vowels(body), "found": len(src) == len(words),
+                          "ref": "، ".join(mushaf.ref(k, size) for _, k, size in runs),
+                          "partial_words": partial, "conflicts": clash,
+                          "missing_words": [strip_vowels(w) for i, w in enumerate(words) if i not in src]})
         pos = m.end(1)
     out.append(v[pos:])
     return "".join(out), notes
@@ -166,11 +239,12 @@ def main():
         ap.error("أعطِ ملف تشكيل أو --lookup")
 
     recs = [json.loads(line) for line in open(args.file, encoding="utf-8") if line.strip()]
+    readings = json.loads(READINGS.read_text(encoding="utf-8")) if READINGS.exists() else {}
     report, n_span, n_found, n_changed, bad = [], 0, 0, 0, 0
     for rec in recs:
         if "﴿" not in rec["text_vowelled"]:
             continue
-        new, notes = apply_record(rec, mushaf)
+        new, notes = apply_record(rec, mushaf, readings)
         plain = strip_vowels(rec["text_vowelled"])
         errs = check(plain, new)
         if errs:

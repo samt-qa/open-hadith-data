@@ -1,0 +1,67 @@
+"""اختبارات تشكيل الدفعات (scripts/vowels_batch.py) ونقل الآيات (scripts/quran_verses.py)."""
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+from quran_verses import Mushaf, TANZIL, apply_record, conflict  # noqa: E402
+from vowels_batch import apply_reviews, bare_letters, rebuild  # noqa: E402
+from vowels_check import canonical  # noqa: E402
+
+
+class Batch(unittest.TestCase):
+    def test_rebuild_keeps_letters(self):
+        text = "قال: نعم، يا رسول الله."
+        out, err = rebuild(text, "قَالَ نَعَمْ يَا رَسُولَ اللَّهِ")
+        self.assertIsNone(err)
+        self.assertEqual(out, canonical("قَالَ: نَعَمْ، يَا رَسُولَ اللَّهِ."))
+        self.assertTrue(rebuild(text, "قَالَ نَعَمْ يَا نَبِيَّ اللَّهِ")[1])
+
+    def test_bare_letters(self):
+        self.assertTrue(bare_letters("كَتبَ"))
+        for ok in ("كَتَبَ", "بِـ", "حم»", "ح", "وَالشَّمْسِ"):
+            self.assertFalse(bare_letters(ok), ok)
+
+    def test_apply_reviews(self):
+        rec = {"id": "x:1", "text_vowelled": "قَالَ رَجُلٍ، نَعَمْ"}
+        n = apply_reviews({"x:1": rec}, [("x:1", 1, "نغيّر", "رَجُلٌ", "فاعل"), ("x:1", 2, "وجهان", "نَعِمْ", "لغة"),
+                                         ("x:1", 1, "نغيّر", "رَجُلًا", "سبب"), ("x:1", 0, "نبقي", "قَالَ", "")])
+        self.assertEqual((n["نغيّر"], n["مرفوض"]), (1, 1))   # «رجلا» تزيد حرفًا فتُرفض
+        self.assertEqual(rec["text_vowelled"], canonical("قَالَ رَجُلٌ، نَعَمْ"))
+        self.assertEqual([r["decision"] for r in rec["reviewed"]], ["changed", "both"])
+
+
+@unittest.skipUnless(TANZIL.exists(), "نص المصحف غير موجود")
+class Verses(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.m = Mushaf()
+
+    def run_one(self, text, readings=None):
+        return apply_record({"id": "x:1", "text_vowelled": text}, self.m, readings)[0]
+
+    def test_single_word_takes_nearest(self):
+        for w in ("﴿قُلْ﴾", "﴿الْيَمِّ﴾", "﴿قُبُلًا﴾"):
+            self.assertEqual(self.run_one(w), canonical(w))
+
+    def test_no_idgham_on_first_word(self):
+        self.assertTrue(self.run_one("﴿لَقَدْ كَانَ لَكُمْ﴾").startswith("﴿لَقَدْ"))
+
+    def test_partial_run(self):
+        out = self.run_one("﴿ذَلِكَ مَا كُنَّا نَبْغِي فَارْتَدَّا عَلَى آثَارَهُمَا قَصَصًا﴾")
+        self.assertIn("آثَارِهِمَا", out)
+        self.assertIn("نَبْغِي", out)
+
+    def test_readings_untouched(self):
+        t = "﴿بَلْ عَجِبْتُ وَيَسْخَرُونَ﴾"
+        self.assertEqual(self.run_one(t, {"x:1": {"بل عجبت ويسخرون": "قراءة"}}), t)
+        self.assertNotEqual(self.run_one(t), t)
+
+    def test_conflict_ignores_initial_shadda(self):
+        self.assertEqual(conflict("مِنْ", "مِّن"), 0)
+        self.assertEqual(conflict("قُلْ", "قَلْ"), 1)
+
+
+if __name__ == "__main__":
+    unittest.main()
