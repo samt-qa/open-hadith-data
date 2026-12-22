@@ -43,6 +43,7 @@ SEP_RX = re.compile(r"_{9,}|<hr\s*/?>(?=\s*(?:[(\[]|<span[^>]*>\s*\(تعليق))
 SEP_ANY_HR = re.compile(r"_{9,}|<hr\s*/?>")
 # حكم الألباني بعد الحديث (أبو داود 1726، ابن ماجه 1198): يُحفظ في حقل grades لا في النص
 GRADE_RX = re.compile(r"^\s*\[حكم الألباني\]\s*:?\s*(.+?)\s*$", re.S)
+ADAB_PENDING = {341, 894}
 INLINE_GRADE = re.compile(r"\[حكم الألباني\]\s*:?\s*\n?([^\n]+)")
 # مسند أحمد 25794: حاشية الحكم تبدأ بلفظ حكم («إسناده صحيح على شرط الشيخين.») ← أول جملة إلى grades.arnaout
 AHMAD_MARKS = {"•": "zawaid_abdullah", "°": "wijadat_abdullah", "*": "abdullah_from_father_or_shaykh"}
@@ -717,6 +718,17 @@ class Extractor:
                     and int(mm.group(1).translate(AR)) == self.last_num):
                 html = "\n" + html[mm.end():]
                 self.stats["adab_repeated_number"] += 1
+            # 12991: مدخل بلا رقم ولا عنوان بعد حديث انتهى بحكم الألباني («ثُمَّ طَافَ ابْنُ عُمَرَ…») ← تتمة متنه، وتبدأ
+            # بسطر جديد لئلا تلتصق بسطر الحكم فتُنقل معه إلى grades (Docs/changes/2026-12-22-adabmufrad-missing.md)
+            elif (self.book_id == 12991 and self.current is not None and self.current["type"] == "hadith"
+                    and not mm and not re.match(r"\s*(?:<span[^>]*data-type|بَابُ)", html)
+                    # 341 سقطت منه جملة بالسبب نفسه ولم يوافق عليها المالك بعد؛ و894 تتمته علامة تنصيص زائدة
+                    and self.last_num not in ADAB_PENDING):
+                # «قَالَ:» وحدها قبل رقم الحديث التالي (قبل 13 و14): أول التالي لا آخر الجاري، فلا تُضم إلى أيٍّ منهما
+                html, k = re.subn(r"^\s*قَالَ:\s*(?=(?:⦗[٠-٩]+⦘\s*)?[٠-٩]+ - )", "", html)
+                self.stats["adab_dangling_qala"] += k
+                html = "\n" + html
+                self.stats["adab_continuation"] += 1
             # عنوان باب سطرًا نصيًّا بلا وسم («بَابُ مَنْ خَتَمَ عَلَى خَادِمِهِ…») ← وسم عنوان
             html = re.sub(r'(^|\n)[ \t]*(بَابُ?ٌ?\s[^\n<]{2,150})[ \t]*(?=\n|$)',
                           r'\1<span data-type="title" data-plain="1">\2</span>', html)
