@@ -1154,6 +1154,453 @@
     "date": "2026-11-20",
     "rule": "عيب ظاهر في ملف الشاملة (لفظ الجلالة الساقط وخطأ الصفّ في صيغ الأداء) يُصحَّح بشهادة الطبعة الأخرى (قرار المالك: صحّح عيوب لفظ الجلالة وما شابهها)"
    }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 4809,
+   "find": "٢٧٦١ (م) - ٩ حَدَّثَنَا",
+   "replace": "٢٧٦١ (م) - حَدَّثَنَا",
+   "number": 2761,
+   "item": "رقم زائد في أول النص، وليس في النسختين الأخريين",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 152,
+   "find": "وَقَّاصٍ،: «",
+   "replace": "وَقَّاصٍ: «",
+   "number": 132,
+   "item": "فاصلة زائدة قبل النقطتين، وليست في النسختين",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "shamela": 13174,
+   "entry": 13018,
+   "find": "ثُمَّ حَدَّثَنَا ⦗٢٢⦘. بِهَذَا",
+   "replace": "ثُمَّ حَدَّثَنَا ⦗٢٢⦘ بِهَذَا",
+   "number": 12024,
+   "item": "نقطة مقحمة وسط الجملة، وليست في النسخة الأخرى",
+   "witnesses": [
+    "shamela-84"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
+  },
+  {
+   "collection": "ibnabishaybah",
+   "shamela": 333,
+   "entry": 29705,
+   "find": "وخالد بن الوليدل والمرأة",
+   "replace": "وخالد بن الوليد والمرأة",
+   "number": 25937,
+   "item": "لام زائدة، وليست في النسخة الأخرى",
+   "witnesses": [
+    "shamela-9944"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
+  },
+  {
+   "collection": "ibnabishaybah",
+   "shamela": 333,
+   "entry": 37104,
+   "find": "حدثنا أبونزار المرادي",
+   "replace": "حدثنا أبو نزار المرادي",
+   "number": 32281,
+   "item": "كلمتان ملتصقتان، وهما منفصلتان في النسخة الأخرى",
+   "witnesses": [
+    "shamela-9944"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
+  },
+  {
+   "collection": "ibnabishaybah",
+   "shamela": 333,
+   "entry": 43463,
+   "find": "(فيه) (^٣) فيه حاجة",
+   "replace": "(فيه) (^٣) حاجة",
+   "number": 38045,
+   "item": "كلمة مكررة، وهي مرة واحدة في النسخة الأخرى",
+   "witnesses": [
+    "shamela-9944"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
+  },
+  {
+   "collection": "ibnabishaybah",
+   "shamela": 333,
+   "entry": 45764,
+   "find": "أباط الإبل",
+   "replace": "آباط الإبل",
+   "number": 40154,
+   "item": "سقطت المدة، وهي ثابتة في النسخة الأخرى",
+   "witnesses": [
+    "shamela-9944"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "shamela": 12981,
+   "entry": 8877,
+   "find": "في الجاهليه فقال",
+   "replace": "في الجاهلية فقال",
+   "number": 9078,
+   "item": "هاء مكان التاء المربوطة",
+   "witnesses": [],
+   "note": "لا نسخة ثانية للكتاب عندنا؛ الدليل في item",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "shamela": 12981,
+   "entry": 6397,
+   "find": "صلي الله عليه وسلم: مالك",
+   "replace": "صلى الله عليه وسلم: مالك",
+   "number": 6422,
+   "item": "ياء مكان الألف المقصورة",
+   "witnesses": [],
+   "note": "لا نسخة ثانية للكتاب عندنا؛ الدليل في item",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 2078,
+   "find": "«يَا أُمَامَةَ، مَا لِي",
+   "replace": "«يَا أَبَا أُمَامَةَ، مَا لِي",
+   "number": 1555,
+   "item": "سقطت «أبا»: هي في النسختين، وفي النص نفسه قبلها «يقال له: أبو أمامة»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 4309,
+   "find": "يُفْضِيَ بِهِ الْحِسَابُ",
+   "replace": "يُفْضَى بِهِ إِلَى الْحِسَابِ",
+   "number": 2460,
+   "item": "سقطت «إلى»: كذا في النسختين، ونص شارح تحفة الأحوذي على بناء الفعل للمجهول",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "shamela": 13174,
+   "entry": 4023,
+   "find": "فَنَزَّلَ الْفَتَى عَلَفَهُ",
+   "replace": "فَتَرَكَ الْفَتَى عَلَفَهُ",
+   "number": 3725,
+   "item": "كذا في النسخة الأخرى، و«نزل» لا يستقيم مع «علفه»",
+   "witnesses": [
+    "shamela-84"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "shamela": 13174,
+   "entry": 7254,
+   "find": "جَعَلَ يَتَبَلَّعُ نَفْسَهُ",
+   "replace": "جَعَلَ يَبْتَلِعُ نَفْسَهُ",
+   "number": 6749,
+   "item": "تقديم وتأخير في الحروف، والنسخة الأخرى على الصواب",
+   "witnesses": [
+    "shamela-84"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "shamela": 13174,
+   "entry": 18479,
+   "find": "إِنْ تَلْتَقِيَ الْخَيْلُ",
+   "replace": "أَنْ تَلْتَقِيَ الْخَيْلُ",
+   "number": 17077,
+   "item": "كذا في النسخة الأخرى، وفي ابن أبي شيبة 36002 «أن تردى الخيل»",
+   "witnesses": [
+    "shamela-84"
+   ],
+   "parallels": [
+    "ibnabishaybah:36002"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "shamela": 13174,
+   "entry": 13143,
+   "find": "وَهِيَ عَلَيْهَا الزِّينَةُ هِيَ مَا",
+   "replace": "وَهِيَ عَلَيْهَا أَزِينَةٌ هِيَ مَا",
+   "number": 12145,
+   "item": "همزة الاستفهام صارت «ال»: كذا في النسخة الأخرى، والجملة سؤال",
+   "witnesses": [
+    "shamela-84"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "shamela": 13174,
+   "entry": 5255,
+   "find": "عَنْ إِسْحَاقَ بْنِ عَبْدِ اللَّهِ بْنِ كِنَانَةَ",
+   "replace": "عَنِ ابْنِ إِسْحَاقَ بْنِ عَبْدِ اللَّهِ بْنِ كِنَانَةَ",
+   "number": 4894,
+   "item": "سقطت «ابن»: كذا في النسخة الأخرى، والراوي هشام بن إسحاق يروي عن أبيه عن ابن عباس (أحمد 2039)",
+   "witnesses": [
+    "shamela-84"
+   ],
+   "parallels": [
+    "ahmad:2039"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "shamela": 13174,
+   "entry": 19277,
+   "find": "قَالَا: «عُمَرُ يَدٌ مِنْ",
+   "replace": "قَالَا عَنْ عُمَرَ: «يَدٌ مِنْ",
+   "number": 17826,
+   "item": "سقطت «عن»: كذا في النسخة الأخرى، وفي عبد الرزاق 17837 «قال عمر: يد من أيدي المسلمين»",
+   "witnesses": [
+    "shamela-84"
+   ],
+   "parallels": [
+    "abdurrazzaq:17837"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
+  },
+  {
+   "collection": "ibnabishaybah",
+   "shamela": 333,
+   "entry": 39121,
+   "find": "أنه لا أبصرها",
+   "replace": "أنه لما أبصرها",
+   "number": 34053,
+   "item": "كذا في النسخة الأخرى، وفي ابن أبي شيبة 36965 «أنه لما أبصر»",
+   "witnesses": [
+    "shamela-9944"
+   ],
+   "parallels": [
+    "ibnabishaybah:36965"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
+  },
+  {
+   "collection": "ibnabishaybah",
+   "shamela": 333,
+   "entry": 29705,
+   "find": "يزيد بن الاسم قال",
+   "replace": "يزيد بن الأصم قال",
+   "number": 25937,
+   "item": "كذا في النسخة الأخرى، وفي مسلم 47.23 من طريق ابن أبي شيبة نفسه",
+   "witnesses": [
+    "shamela-9944"
+   ],
+   "parallels": [
+    "muslim:47.23"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
+  },
+  {
+   "collection": "ibnabishaybah",
+   "shamela": 333,
+   "entry": 42508,
+   "find": "جعل يرفع إزاره",
+   "replace": "جعل يرقع إزاره",
+   "number": 37146,
+   "item": "كذا في النسخة الأخرى، والأدم جلد يُرقع به",
+   "witnesses": [
+    "shamela-9944"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
+  },
+  {
+   "collection": "ibnabishaybah",
+   "shamela": 333,
+   "entry": 42508,
+   "find": "ثلاثة أيام، ولا، حتى",
+   "replace": "ثلاثة أيام ولاء حتى",
+   "number": 37146,
+   "item": "سقطت الهمزة: كذا في النسخة الأخرى، أي متتابعة",
+   "witnesses": [
+    "shamela-9944"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "shamela": 12981,
+   "entry": 8877,
+   "find": "قدم رجلا أخوان",
+   "replace": "قدم رجلان أخوان",
+   "number": 9078,
+   "item": "سقطت النون: وفي النص نفسه بعدها «بالرجلين الأخوين»",
+   "witnesses": [],
+   "note": "لا نسخة ثانية للكتاب عندنا؛ الدليل في item",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "shamela": 12981,
+   "entry": 8592,
+   "find": "عن شيء أن فاعله",
+   "replace": "عن شيء أنا فاعله",
+   "number": 8750,
+   "item": "سقطت الألف: وفي البخاري 6502 «عن شيء أنا فاعله»",
+   "witnesses": [],
+   "parallels": [
+    "bukhari:6502"
+   ],
+   "note": "لا نسخة ثانية للكتاب عندنا؛ الدليل في item",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "shamela": 12981,
+   "entry": 6961,
+   "find": "يَحْيَى بْنِ عُبَادَةَ وَرَوَاهُ",
+   "replace": "يَحْيَى بْنِ عَبَّادٍ وَرَوَاهُ",
+   "number": 7008,
+   "item": "هو «يحيى بن عباد» مرتين في النص نفسه، وكذلك في البزار 7606",
+   "witnesses": [],
+   "parallels": [
+    "bazzar:7606"
+   ],
+   "note": "لا نسخة ثانية للكتاب عندنا؛ الدليل في item",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "shamela": 12981,
+   "entry": 4008,
+   "find": "فِدَاءً لِمَا رَأَيْتَ مَنْ",
+   "replace": "فِدَاءَكَ، أَرَأَيْتَ مَنْ",
+   "number": 3677,
+   "item": "اختلطت الكلمات: وفي أحمد 20490 «جعلني الله فداءك، أرأيت من ليست له غنم»",
+   "witnesses": [],
+   "parallels": [
+    "ahmad:20490"
+   ],
+   "note": "لا نسخة ثانية للكتاب عندنا؛ الدليل في item",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ25 (Docs/changes/2026-12-22-text-fixes.md)"
+   }
   }
  ]
 }
