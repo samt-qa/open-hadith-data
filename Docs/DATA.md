@@ -1,7 +1,7 @@
 # open-hadith-data — دليل البيانات / Data guide
 
-الإصدار 0.1.0 · 27 كتابًا · 251,348 حديثًا
-Release 0.1.0 · 27 collections · 251,348 hadith records
+الإصدار 0.2.0 · 27 كتابًا · 251,348 حديثًا
+Release 0.2.0 · 27 collections · 251,348 hadith records
 
 يُبنى الإصدار بالأمر `make release` (أو `python -I scripts/export_release.py`) في `build/release/`.
 The release is built with `make release` into `build/release/`.
@@ -15,10 +15,11 @@ The release is built with `make release` into `build/release/`.
 | `jsonl/<collection>.jsonl.gz` | سجل JSON لكل حديث، كامل الحقول / one JSON record per hadith, all fields |
 | `csv/<collection>.csv.gz` | الأعمدة البسيطة فقط / flat columns only |
 | `open-hadith-data.sqlite` | كل الكتب في قاعدة واحدة مع بحث FTS5 / everything in one SQLite DB with FTS5 search |
+| `narrators/bukhari.jsonl.gz` | رواة صحيح البخاري: أسماؤهم مشكولة، وتراجمهم / narrators of al-Bukhari, vowelled names and biographies |
 | `manifest.json` | الإصدار، والتاريخ، والأعداد، والطبعات، وsha256 كل ملف وحجمه / version, date, counts, editions, sha256 + size of every file |
 | `README_DATA.md` | هذا الملف / this file |
 | `LICENSE-DATA.md` | الرخصة / license |
-| `open-hadith-data-0.1.0.zip` | الحزمة كاملة / the whole bundle |
+| `open-hadith-data-0.2.0.zip` | الحزمة كاملة / the whole bundle |
 
 الترميز UTF-8 في كل الملفات. ترتيب السجلات ترتيب الطبعة.
 All files are UTF-8. Records follow the order of the printed edition.
@@ -45,6 +46,8 @@ All files are UTF-8. Records follow the order of the printed edition.
 | `matn_method` | string \| null | الطريقة التي فُصل بها | how the split was made |
 | `narrators` | [{id, name}] | الرواة بترتيبهم في السند، في الكتب التي فيها ذلك فقط. المعرّف من الشاملة | narrators in chain order (only where the source tags them); ids from Shamela |
 | `refs` | object | رقم الحديث في ترقيمات أخرى: `{"نظام": قيمة}` | numbers of this hadith in other numbering systems |
+| `links` | object | الكتب التسعة وحدها. `books`: الكتب التي وُجد فيها الحديث نفسه، و`agreed_upon`: في الصحيحين معًا، و`same` و`unknown` و`shahid`: المعرّفات المرتبطة. ربط آلي، وغيابه ليس دليلًا على العدم. الشرح: `links/README.md` | Nine Books only: computed links to the same hadith elsewhere. `agreed_upon` = found in both al-Bukhari and Muslim. A missing link is not proof of absence |
+| `gradings` | [object] | أحكام العلماء منسوبة إليهم: `by` و`text`، وتصنيفها في `hadith` (على الحديث) و`isnad` (على الإسناد وحده) و`general`. الشرح: `gradings/README.md` | rulings attributed to the named scholar: verbatim `text`, plus an automatic class for the hadith, for this isnad only, or unspecified |
 | `verse_refs` | [string] | الآيات المحال إليها، مثل `"التوبة: ١٠٨"` | Quran verses referenced |
 | `taqasim` | [string] | ابن حبان وحده: موضعه في «التقاسيم والأنواع» | Ibn Hibban only: position in al-Taqasim |
 | `abdullah_mark` | string | أحمد وحده: من زيادات ابنه عبد الله | Ahmad only: addition by his son Abdullah |
@@ -52,8 +55,8 @@ All files are UTF-8. Records follow the order of the printed edition.
 | `corrected` | bool | هل صُحّح النص عن ملف الشاملة | whether the text was corrected |
 | `corrections` | [{item, witnesses}] | البند المصحَّح والشهود عليه | the correction and its witnesses |
 
-الحقول الثلاثة `taqasim` و`abdullah_mark` و`duplicate_fragment` لا تظهر إلا حيث وُجدت، وكذلك `narrators`.
-`taqasim`, `abdullah_mark`, `duplicate_fragment` and `narrators` appear only where present.
+الحقول الثلاثة `taqasim` و`abdullah_mark` و`duplicate_fragment` لا تظهر إلا حيث وُجدت، وكذلك `narrators` و`links` و`gradings`.
+`taqasim`, `abdullah_mark`, `duplicate_fragment`, `narrators`, `links` and `gradings` appear only where present.
 
 المخطط الكامل: `Docs/record.schema.json` (JSON Schema 2020-12).
 Full schema: `Docs/record.schema.json`.
@@ -109,7 +112,7 @@ Full schema: `Docs/record.schema.json`.
 | الحقل في المصدر | سبب الاستبعاد | Reason |
 |---|---|---|
 | `notes` | حواشي المحققين | editors' footnotes |
-| `grades` | أحكام المحققين على الأحاديث (الألباني، والأرنؤوط، وغيرهما) | modern editors' gradings |
+| `grades` | الحقل الخام. عبارة الحكم منشورة منسوبة إلى صاحبها في `gradings` | raw field; the ruling itself is published, attributed, in `gradings` |
 | `sharh` | شرح المحقق | editor's commentary |
 | `meter` | بحور الشعر من إضافة المحقق | editor's annotation of poetic meter |
 | `colophon` | خاتمة الطبعة، خارج نص الحديث | edition colophon, not hadith text |
@@ -133,6 +136,10 @@ Records are built from a whitelist and every record is checked automatically; th
 | `abwab` | collection, kitab_n, n, title, hadith_count, first_id |
 | `hadith_narrators` | hadith_id, narrator_id, name, position |
 | `hadith_refs` | hadith_id, system, value |
+| `hadith_books` | hadith_id, books (JSON), book_count, agreed_upon |
+| `hadith_links` | hadith_id, other_id, relation (same / unknown / shahid), score |
+| `gradings` | hadith_id, scholar, text, hadith, isnad, general, flaws (JSON), qualified, truncated |
+| `narrators` | id, name, name_vowelled, kunya, grade, tabaqa, sahabi, death_year, death_basis, taqrib_no, taqrib_text |
 | `hadiths_fts` | FTS5 على / over `text_plain`, `matn_plain` (external content = `hadiths`) |
 | `meta` | key, value |
 
@@ -167,6 +174,14 @@ WHERE hadiths_fts MATCH 'matn_plain : "الدين النصيحه"';
 
 -- أحاديث راوٍ معيّن / hadiths of a narrator
 SELECT hadith_id, position FROM hadith_narrators WHERE narrator_id = 2478;
+
+-- المتفق عليه مما في البخاري / agreed upon
+SELECT h.id FROM hadiths h JOIN hadith_books b ON b.hadith_id = h.id
+WHERE h.collection = 'bukhari' AND b.agreed_upon = 1;
+
+-- ما ضعّفه الألباني في سنن أبي داود / graded weak by al-Albani
+SELECT hadith_id, text FROM gradings
+WHERE scholar = 'albani' AND hadith = 'daif' AND hadith_id LIKE 'abudawud:%';
 
 -- عدد الأحاديث في كل كتاب / counts
 SELECT key, name_ar, hadith_count FROM collections ORDER BY ord;

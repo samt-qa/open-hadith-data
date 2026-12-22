@@ -7,6 +7,8 @@
 المخرجات: jsonl/<col>.jsonl.gz، وcsv/<col>.csv.gz، وopen-hadith-data.sqlite (مع FTS5)،
 وmanifest.json، وopen-hadith-data-<version>.zip.
 
+الروابط بين الكتب من links/، وأحكام العلماء منسوبة إليهم من gradings/ (لا من حقل grades الخام).
+
 قواعد الحقوق: السجل يُبنى بقائمة بيضاء من الحقول، ثم يُفحص آليًّا فلا يدخله حقل محظور
 (notes، grades، sharh، meter، colophon، text_source، editor_omitted، from_margin)؛ ويفشل البناء إن وُجد.
 التشكيل من عمل محققي الطبعات، فالافتراضي إزالته من كل نص (text، isnad، matn، العناوين، أسماء الرواة).
@@ -30,7 +32,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from hadith_ids import COLLECTIONS, load  # noqa: E402
 
-VERSION = "0.1.1"
+VERSION = "0.2.0"
 EXPECTED_TOTAL = 251348
 FORBIDDEN = {"notes", "grades", "sharh", "meter", "colophon", "text_source", "editor_omitted", "from_margin"}
 
@@ -111,6 +113,23 @@ def load_concordance(path):
     return conc
 
 
+def load_links():
+    """روابط الكتب التسعة من links/parallels.jsonl (scripts/parallels.py)."""
+    with open(ROOT / "links" / "parallels.jsonl", encoding="utf-8") as f:
+        return {d.pop("id"): d for d in map(json.loads, f)}
+
+
+def load_gradings(v):
+    """أحكام العلماء منسوبة إليهم من gradings/ (scripts/gradings.py)."""
+    out = {}
+    for p in sorted((ROOT / "gradings").glob("*.jsonl")):
+        with open(p, encoding="utf-8") as f:
+            for d in map(json.loads, f):
+                d["text"] = v(d["text"])
+                out.setdefault(d.pop("id"), []).append(d)
+    return out
+
+
 def load_edition_names():
     names = dict(EDITION_FALLBACK)
     with open(ROOT / "base" / "shamela" / "MANIFEST.tsv", encoding="utf-8") as f:
@@ -122,7 +141,7 @@ def load_edition_names():
     return names
 
 
-def build_record(r, col, editions, split, conc, keep_vowels, stats):
+def build_record(r, col, editions, split, conc, links, gradings, keep_vowels, stats):
     v = (lambda s: s) if keep_vowels else strip_vowels
     printed = (r.get("numbers") or {}).get("printed") or []
     sid = r["source"]["shamela"]
@@ -161,6 +180,10 @@ def build_record(r, col, editions, split, conc, keep_vowels, stats):
     if r.get("narrators"):
         out["narrators"] = [{"id": n["id"], "name": v(n["name"])} for n in r["narrators"]]
     out["refs"] = conc.get(r["id"], {})
+    if r["id"] in links:
+        out["links"] = links[r["id"]]
+    if r["id"] in gradings:
+        out["gradings"] = gradings[r["id"]]
     out["verse_refs"] = r.get("verse_refs") or []
     if "taqasim" in r:
         out["taqasim"] = r["taqasim"]
@@ -225,6 +248,18 @@ CREATE INDEX hadith_narrators_nid ON hadith_narrators(narrator_id);
 CREATE TABLE hadith_refs (hadith_id TEXT NOT NULL, system TEXT NOT NULL, value TEXT NOT NULL);
 CREATE INDEX hadith_refs_sv ON hadith_refs(system, value);
 CREATE INDEX hadith_refs_h ON hadith_refs(hadith_id);
+CREATE TABLE hadith_books (  -- في أي الكتب التسعة وُجد الحديث نفسه عن الصحابي نفسه
+  hadith_id TEXT PRIMARY KEY, books TEXT NOT NULL, book_count INTEGER NOT NULL, agreed_upon INTEGER NOT NULL);
+CREATE TABLE hadith_links (  -- relation: same / unknown / shahid
+  hadith_id TEXT NOT NULL, other_id TEXT NOT NULL, relation TEXT NOT NULL, score REAL,
+  PRIMARY KEY (hadith_id, other_id)) WITHOUT ROWID;
+CREATE TABLE gradings (
+  hadith_id TEXT NOT NULL, scholar TEXT NOT NULL, text TEXT NOT NULL, hadith TEXT, isnad TEXT, general TEXT,
+  flaws TEXT, qualified INTEGER NOT NULL, truncated INTEGER NOT NULL);
+CREATE INDEX gradings_h ON gradings(hadith_id);
+CREATE TABLE narrators (  -- رواة صحيح البخاري (vowels/names/bukhari.jsonl)
+  id INTEGER PRIMARY KEY, name TEXT, name_vowelled TEXT, kunya TEXT, grade TEXT, tabaqa INTEGER, sahabi INTEGER,
+  death_year INTEGER, death_basis TEXT, taqrib_no INTEGER, taqrib_text TEXT);
 CREATE VIRTUAL TABLE hadiths_fts USING fts5(
   text_plain, matn_plain, content='hadiths', content_rowid='rowid', tokenize='unicode61');
 """
@@ -273,6 +308,8 @@ def main():
     editions = load_edition_names()
     split = load_matn_splitter()
     conc = load_concordance(ROOT / "build" / "concordance.jsonl")
+    links = load_links()
+    gradings = load_gradings((lambda s: s) if args.keep_vowels else strip_vowels)
 
     db_path = out / "open-hadith-data.sqlite"
     db = sqlite3.connect(db_path)
@@ -296,7 +333,7 @@ def main():
             for r in load(col):
                 if r.get("type") != "hadith":
                     continue
-                rec = build_record(r, col, editions, split, conc, args.keep_vowels, stats)
+                rec = build_record(r, col, editions, split, conc, links, gradings, args.keep_vowels, stats)
                 if rec["id"] in ids_seen:
                     sys.exit(f"خطأ: معرّف مكرر {rec['id']}")
                 ids_seen.add(rec["id"])
@@ -340,6 +377,27 @@ def main():
         db.execute("INSERT INTO collections VALUES (?,?,?,?,?,?)",
                    (col, AR_NAMES.get(col, col), sid, editions.get(sid), n, ci + 1))
         print(f"{col:15} {n:7,}  ط {sid}")
+
+    lk = {k: d for k, d in links.items() if k in ids_seen}
+    db.executemany("INSERT INTO hadith_books VALUES (?,?,?,?)",
+                   [(k, j(d["books"]), len(d["books"]), int(d["agreed_upon"])) for k, d in lk.items()])
+    db.executemany("INSERT INTO hadith_links VALUES (?,?,?,?)",
+                   [(k, o, t, s) for k, d in lk.items() for t in ("same", "unknown") for o, s in d.get(t, {}).items()]
+                   + [(k, o, "shahid", None) for k, d in lk.items() for o in d.get("shahid", [])])
+    db.executemany("INSERT INTO gradings VALUES (?,?,?,?,?,?,?,?,?)",
+                   [(k, g["by"], g["text"], g.get("hadith"), g.get("isnad"), g.get("general"),
+                     j(g["flaws"]) if g.get("flaws") else None, int(g.get("qualified", False)), int(g.get("truncated", False)))
+                    for k, L in gradings.items() if k in ids_seen for g in L])
+    src = (ROOT / "vowels" / "names" / "bukhari.jsonl").read_bytes()
+    (out / "narrators").mkdir()
+    with open(out / "narrators" / "bukhari.jsonl.gz", "wb") as raw, gzip.GzipFile(fileobj=raw, mode="wb", mtime=0) as z:
+        z.write(src)
+    db.executemany("INSERT INTO narrators VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                   [(n["id"], n["forms"][0]["text"] if n["forms"] else None, n["forms"][0]["vowelled"] if n["forms"] else None,
+                     n.get("kunya"), n.get("grade"), n.get("tabaqa"), n.get("sahabi"), n.get("death_year"),
+                     n.get("death_basis"), n.get("taqrib_no"), n.get("taqrib_text")) for n in map(json.loads, src.decode("utf-8").splitlines())])
+    if not args.only and (len(lk) != len(links) or set(gradings) - ids_seen):
+        sys.exit("خطأ: معرّفات في links أو gradings ليست في الأحاديث")
 
     total = sum(counts.values())
     db.execute("INSERT INTO hadiths_fts(hadiths_fts) VALUES ('rebuild')")

@@ -1,0 +1,54 @@
+{
+ "same": 0.5,
+ "unknown": 0.7,
+ "weights": [
+  -5.70392,
+  4.32963,
+  1.23625,
+  0.90798,
+  -0.69806,
+  5.88266,
+  1.30477,
+  -1.06955,
+  -1.58075,
+  0.09039,
+  7.07581,
+  -0.21502,
+  -2.23326,
+  -0.87998,
+  -0.50545,
+  -0.41066
+ ],
+ "held_out": {
+  "ahmad-bukhari": {
+   "n": 1897,
+   "recall": 0.741,
+   "top1_agree": 0.817
+  },
+  "ahmad-muslim": {
+   "n": 2962,
+   "recall": 0.795,
+   "top1_agree": 0.961
+  },
+  "ahmad-abudawud": {
+   "n": 1849,
+   "recall": 0.784,
+   "top1_agree": 0.931
+  },
+  "ahmad-tirmidhi": {
+   "n": 1413,
+   "recall": 0.786,
+   "top1_agree": 0.942
+  },
+  "ahmad-ibnmajah": {
+   "n": 1571,
+   "recall": 0.787,
+   "top1_agree": 0.946
+  },
+  "bukhari-muslim": {
+   "n": 665,
+   "recall": 0.88,
+   "top1_agree": 0.96
+  }
+ }
+}

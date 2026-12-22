@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/samt-qa/open-hadith-data/Docs/record.schema.json",
   "title": "open-hadith-data record",
-  "description": "One hadith record in jsonl/<collection>.jsonl.gz (release 0.1.0). See Docs/DATA.md.",
+  "description": "One hadith record in jsonl/<collection>.jsonl.gz (release 0.2.0). See Docs/DATA.md.",
   "type": "object",
   "required": ["id", "collection", "number", "numbers", "kitab", "bab", "loc", "edition", "text", "text_plain",
                "isnad", "matn", "matn_confidence", "matn_method", "refs", "verse_refs", "corrected", "corrections"],
@@ -47,6 +47,20 @@
                   "properties": {"id": {"type": "integer"}, "name": {"type": "string"}}}},
     "refs": {"type": "object", "description": "Numbers of this hadith in other numbering systems (system -> value).",
              "additionalProperties": {"type": ["string", "integer", "array"]}},
+    "links": {"type": "object", "required": ["books", "agreed_upon"], "additionalProperties": false,
+      "description": "Nine Books only. Computed links to the same hadith in other books; absence of a link is not proof of absence.",
+      "properties": {
+        "books": {"type": "array", "items": {"type": "string"}, "description": "Books (own book included) with the same hadith from the same Companion."},
+        "agreed_upon": {"type": "boolean", "description": "Found in both al-Bukhari and Muslim (computed)."},
+        "same": {"type": "object", "additionalProperties": {"type": "number"}, "description": "id -> score 0..1, same Companion."},
+        "unknown": {"type": "object", "additionalProperties": {"type": "number"}, "description": "id -> score; the Companion could not be determined in one of the two."},
+        "shahid": {"type": "array", "items": {"type": "string"}, "description": "Ids with matching wording from a different Companion."}}},
+    "gradings": {"type": "array", "description": "Rulings quoted from the named scholar. The project issues no ruling of its own.",
+      "items": {"type": "object", "required": ["by", "text"], "additionalProperties": false, "properties": {
+        "by": {"type": "string", "enum": ["tirmidhi", "albani", "arnaout", "husayn_asad", "shathri", "azami", "risala"]},
+        "text": {"type": "string"}, "truncated": {"type": "boolean"},
+        "hadith": {"$ref": "#/$defs/grade"}, "isnad": {"$ref": "#/$defs/grade"}, "general": {"$ref": "#/$defs/grade"},
+        "flaws": {"type": "array", "items": {"type": "string"}}, "qualified": {"type": "boolean"}}}},
     "verse_refs": {"type": "array", "items": {"type": "string"}},
     "taqasim": {"type": "array", "items": {"type": "string"}, "description": "Ibn Hibban only: position in al-Taqasim wa-l-Anwa'."},
     "abdullah_mark": {"type": "string", "description": "Ahmad only: narration added by his son Abdullah."},
@@ -62,6 +76,7 @@
     {"required": ["colophon"]}, {"required": ["text_source"]}, {"required": ["editor_omitted"]}, {"required": ["from_margin"]}
   ]},
   "$defs": {
+    "grade": {"type": "string", "enum": ["sahih", "hasan_sahih", "hasan", "jayyid", "daif", "daif_jiddan", "munkar", "shadh", "mawdu"]},
     "section": {"type": "object", "required": ["n", "title"],
                 "properties": {"n": {"type": "integer"}, "title": {"type": ["string", "null"]}}}
   }

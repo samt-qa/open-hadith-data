@@ -9,6 +9,7 @@ https://creativecommons.org/licenses/by/4.0/legalcode
 
 - `decisions/` — documented source fixes and editorial decisions / التصحيحات والقرارات الموثَّقة
 - `reports/`, `Docs/`, `PROVENANCE.md`, `README.md` — reports and documentation / التقارير والتوثيق
+- `links/`, `vowels/` — cross-book links, narrator dictionary and vocalisation made by this project / الروابط بين الكتب، ومعجم الرواة، وتشكيل المشروع
 - the record structure, collation results and corrections this project produces / بنية السجلات ونتائج المقابلة والتصحيحات التي ينتجها المشروع
 
 The code (`scripts/`, `tests/`, `Makefile`) is under the MIT license in `LICENSE`.
@@ -17,8 +18,12 @@ The code (`scripts/`, `tests/`, `Makefile`) is under the MIT license in `LICENSE
 
 - **Hadith texts (matn and isnad)** are classical works in the public domain. No one owns them, including this project.
   **متون الأحاديث وأسانيدها** نصوص تراثية ملك عام، لا يملكها أحد، ولا هذا المشروع.
-- **Modern editors' work** — footnotes (`notes`), grading (`grades`), and an edition's own vocalisation and numbering — belongs to those editors and publishers. This license grants no rights over it.
-  **عمل المحققين المعاصرين**: حواشيهم وأحكامهم وتشكيل طبعاتهم وترقيمها، حقٌّ لأصحابه، ولا تمنح هذه الرخصة فيه شيئًا.
+- **Scholars' rulings** (`gradings/`) are quoted and attributed to each scholar. They remain theirs. The project owner reports that the publishers did not object to their inclusion (see `Docs/changes/2026-12-22-gradings.md`). If you hold rights and object, open an issue and they will be removed.
+  **أحكام العلماء** (`gradings/`) منقولة منسوبة إلى أصحابها، وتبقى لهم. أفاد مالك المشروع بأن المكتبات لم تمانع. ومن له حق ويعترض فليفتح بلاغًا، وتُزال.
+- **Ibn Hajar's Taqrib al-Tahdhib** (`taqrib_text` in `vowels/names/`) is a classical work in the public domain.
+  **تقريب التهذيب** لابن حجر (`taqrib_text`) تراث ملك عام.
+- **Modern editors' work** — footnotes (`notes`), the raw `grades` field, and an edition's own vocalisation and numbering — belongs to those editors and publishers. This license grants no rights over it.
+  **عمل المحققين المعاصرين**: حواشيهم وتشكيل طبعاتهم وترقيمها، حقٌّ لأصحابه، ولا تمنح هذه الرخصة فيه شيئًا.
 - **Source files** from al-Maktaba al-Shamela / turath are not redistributed here; see `PROVENANCE.md`.
   **ملفات الشاملة/تراث** الأصلية لا تُوزَّع هنا.
 

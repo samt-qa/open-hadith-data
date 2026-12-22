@@ -1,6 +1,6 @@
 PY ?= python
 
-.PHONY: test test-vowels vowels-check vowels-stats release pilot fetch-a check-a inventory shamela-core shamela-sunnah bukhari muslim abudawud tirmidhi nasai ibnmajah malik darimi ahmad additions tabarani tayalisi humaydi ibnjarud adabmufrad tahawi nasaikubra ibnabishaybah hakim daraqutni ibnkhuzaymah ibnhibban abdurrazzaq bayhaqi abuyala bazzar
+.PHONY: test test-vowels vowels-check vowels-stats links gradings release pilot fetch-a check-a inventory shamela-core shamela-sunnah bukhari muslim abudawud tirmidhi nasai ibnmajah malik darimi ahmad additions tabarani tayalisi humaydi ibnjarud adabmufrad tahawi nasaikubra ibnabishaybah hakim daraqutni ibnkhuzaymah ibnhibban abdurrazzaq bayhaqi abuyala bazzar
 
 # أبو داود: ت محيي الدين عبد الحميد (1726)، ومعه حكم الألباني في حقل grades
 abudawud:
@@ -168,5 +168,13 @@ vowels-stats:
 	$(PY) -I scripts/vowels_stats.py
 
 # إصدار البيانات العام (build/release/): النص بلا حركات افتراضيًّا؛ نسخة مشكولة بـ --keep-vowels
+# ربط الحديث بين الكتب التسعة، وأحكام العلماء
+links:
+	$(PY) -I scripts/parallels.py pairs
+	$(PY) -I scripts/parallels.py build
+
+gradings:
+	$(PY) -I scripts/gradings.py
+
 release:
 	$(PY) -I scripts/export_release.py
