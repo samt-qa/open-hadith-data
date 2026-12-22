@@ -20,8 +20,9 @@ class Batch(unittest.TestCase):
 
     def test_bare_letters(self):
         self.assertTrue(bare_letters("كَتبَ"))
-        for ok in ("كَتَبَ", "بِـ", "حم»", "ح", "(ك", "وَالشَّمْسِ"):
+        for ok in ("كَتَبَ", "بِـ", "حم»", "ح", "(ك", "وَالشَّمْسِ", "وَحم،"):
             self.assertFalse(bare_letters(ok), ok)
+        self.assertTrue(bare_letters("وحم"))
 
     def test_apply_reviews(self):
         rec = {"id": "x:1", "text_vowelled": "قَالَ رَجُلٍ، نَعَمْ"}
@@ -50,6 +51,10 @@ class Batch(unittest.TestCase):
         self.assertEqual(row[-1], "شرح ابن رسلان 2/60؛ عون المعبود 1/329؛ معالم السنن 1/2؛ النهاية 3/74")
         row = sharh_rows("x", ["1 | 1 | وجهان | رَجُلٌ | لغة | توضيح المشتبه 9/193\n"])[0]   # الهاء آخر كلمة، وليست رمز النهاية
         self.assertEqual(row[-1], "")
+
+    def test_sharh_sources_of_tirmidhi(self):
+        row = sharh_rows("x", ["1 | 1 | وجهان | رَجُلٌ | لغة | ت 2/60، و 1/329، ش 1/72، ي 1/2\n"])[0]
+        self.assertEqual(row[-1], "تحفة الأحوذي 2/60؛ قوت المغتذي 1/329؛ النفح الشذي 1/72؛ العرف الشذي 1/2")
 
     def test_names_by_text(self):
         known = [{"forms": [{"text": "أبي الزبير", "vowelled": "أَبِي الزُّبَيْر"}],
