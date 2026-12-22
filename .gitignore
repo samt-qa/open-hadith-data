@@ -21,6 +21,7 @@ __pycache__/
 /work/
 # الشاهد A يُنزَّل بـ make fetch-a، ومصوّرات المالك محلية
 /base/fawazahmed0/*
+/base/tanzil/*
 /sources/
 /Books/
 *.pyc
