@@ -1802,7 +1802,8 @@ def attach_fixes(ex, recs):
             cands = [r for r in recs if r["type"] == "bab" and r.get("title") == title]
         else:
             cands = [r for r in recs if r["type"] == "hadith" and f["number"] in r["numbers"].get("printed", [])
-                     and r["source"]["entry"] <= f["entry"] and ("kitab" not in f or r["kitab"]["n"] == f["kitab"])]
+                     and r["source"]["entry"] <= f["entry"] and ("kitab" not in f or r["kitab"]["n"] == f["kitab"])
+                     and ("sub" not in f or r["numbers"].get("sub") == f["sub"])]
             cands = [max(cands, key=lambda r: r["source"]["entry"])] if cands else []
         if len(cands) != 1:
             raise SystemExit(f"source fix target not found: {f['collection']} {f['item']} {f.get('number')}")

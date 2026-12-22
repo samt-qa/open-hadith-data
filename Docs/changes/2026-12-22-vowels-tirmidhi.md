@@ -70,7 +70,7 @@
 
 ## للمالك
 
-`vowels/tirmidhi-text-suspects.md`: 183 موضعًا يُشك في حروفها، ومعها لفظ طبعة شاكر. لم يتغير منها شيء.
+`vowels/tirmidhi-text-suspects.md`: 183 موضعًا يُشك في حروفها، ومعها لفظ طبعة شاكر. لم يتغير منها شيء. **ثم صُحّح الظاهر منها** في [2026-12-22-text-fixes-tirmidhi.md](2026-12-22-text-fixes-tirmidhi.md).
 
 ## ما لم يُتحقق منه
 

@@ -4561,6 +4561,1657 @@
     "date": "2026-12-22",
     "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
    }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 727,
+   "find": "وَقَدْ رَوَى عَنْ أَبِي أَحْمَدَ",
+   "replace": "وَقَدْ رُوِيَ عَنْ أَبِي أَحْمَدَ",
+   "number": 417,
+   "item": "ألف مقصورة مكان الياء، ولا فاعل مذكور",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 747,
+   "find": "رَسُولَ اللهِ ﷺ ﷺ",
+   "replace": "رَسُولَ اللهِ ﷺ",
+   "number": 428,
+   "item": "الصلاة مكررة",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 1244,
+   "find": "فَدَعَى بِشَرَابٍ",
+   "replace": "فَدَعَا بِشَرَابٍ",
+   "number": 732,
+   "item": "من «دعا يدعو»",
+   "witnesses": [
+    "shamela-1435"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 1347,
+   "find": "ثَلَاثِ أَوَاخِرِ لَيْلَةٍ",
+   "replace": "ثَلَاثٍ أَوْ آخِرِ لَيْلَةٍ",
+   "number": 794,
+   "item": "كلمتان ملتصقتان، وقبلها «أو في سبع… أو في خمس»",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 1506,
+   "find": "وَمَعْنَى هَذَا الْحَدِيثِ إِنَّ أَهْلَ",
+   "replace": "وَمَعْنَى هَذَا الْحَدِيثِ أَنَّ أَهْلَ",
+   "number": 884,
+   "item": "خبر المبتدأ، فتُفتح الهمزة",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 1560,
+   "find": "الْجُرَشِيُّ",
+   "replace": "الْحَرَشِيُّ",
+   "number": 914,
+   "item": "جيم مكان الحاء، وهو شيخ الترمذي محمد بن موسى",
+   "witnesses": [],
+   "note": "شاهده من التقريب",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 1727,
+   "find": "سَالِمٌ ٠ أَنَّ",
+   "replace": "سَالِمٌ أَنَّ",
+   "number": 1009,
+   "item": "رمز صفر دخيل",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 2000,
+   "find": "عَلَى نِسَاءِكُمْ حَقًّا",
+   "replace": "عَلَى نِسَائِكُمْ حَقًّا",
+   "number": 1163,
+   "item": "الهمزة مكسورة، فترسم على ياء",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 2467,
+   "find": "١٠ - وَيَزِيدُ",
+   "replace": "وَيَزِيدُ",
+   "number": 1424,
+   "item": "رقم دخيل",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 2483,
+   "find": "فَزَنَا بِامْرَأَتِهِ",
+   "replace": "فَزَنَى بِامْرَأَتِهِ",
+   "number": 1433,
+   "item": "من «زنى يزني»",
+   "witnesses": [
+    "shamela-1435"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 2578,
+   "find": "وَيُسْقِطَانِ الْحُبْلَى",
+   "replace": "وَيُسْقِطَانِ الْحَبَلَ",
+   "number": 1483,
+   "item": "ألف زائدة",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 2605,
+   "find": "لَا تَنْقَى.",
+   "replace": "لَا تُنْقِي.",
+   "number": 1497,
+   "item": "من «أنقى» أي صار ذا مخ، كما في أبي داود 2802",
+   "witnesses": [
+    "shamela-1435"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 2729,
+   "find": "عَائِذُ اللهِ بْنُ عُبَيْدِ اللهِ",
+   "replace": "عَائِذُ اللهِ بْنُ عَبْدِ اللهِ",
+   "number": 1560,
+   "item": "ياء زائدة، وقال صاحب التحفة: «وهو غلط»",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 2742,
+   "find": "قَالَ <a href=\"inr://man-6014\">مَحْمُودًا، </a>وَقَالَ",
+   "replace": "قَالَ <a href=\"inr://man-6014\">مَحْمُودٌ: </a>وَقَالَ",
+   "number": 1565,
+   "item": "فاعل «قال»، والألف زائدة",
+   "witnesses": [
+    "shamela-1435"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 2747,
+   "find": "مِنْهُمْ قَابِلٌ مِثْلُهُمْ",
+   "replace": "مِنْهُمْ قَابِلًا مِثْلُهُمْ",
+   "number": 1567,
+   "item": "ظرف منصوب، سقطت الألف",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 2884,
+   "find": "اغْزُو فِي سَبِيلِ",
+   "replace": "اغْزُوا فِي سَبِيلِ",
+   "number": 1650,
+   "item": "سقطت الألف بعد واو الجماعة",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 2988,
+   "find": "بَلَغَ الْخَمْسَةَ عَشْرَةَ",
+   "replace": "بَلَغَ الْخَمْسَ عَشْرَةَ",
+   "number": 1711,
+   "item": "تاء زائدة",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 3472,
+   "find": "الضُّبَيْعِيُّ",
+   "replace": "الضُّبَعِيُّ",
+   "number": 1989,
+   "item": "ياء زائدة",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 3559,
+   "find": "لَيَرْتُقُ فُؤَادَ",
+   "replace": "لَيَرْتُو فُؤَادَ",
+   "number": 2039,
+   "item": "قاف مكان الواو، أي يشده ويقويه",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 3719,
+   "find": "وَأَنْتُمْ تُقِرُّونَ الْوَصِيَّةَ",
+   "replace": "وَأَنْتُمْ تَقْرَءُونَ الْوَصِيَّةَ",
+   "number": 2122,
+   "item": "سقطت الهمزة",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 3963,
+   "find": "فَنَزَّى نَزْوَةً",
+   "replace": "فَنَزَا نَزْوَةً",
+   "number": 2253,
+   "item": "من «نزا ينزو»",
+   "witnesses": [],
+   "note": "الدليل من السياق أو الإملاء، والتفصيل في ملف السجل",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 4055,
+   "find": "عَبْدُ اللهِ بْنُ بَجِيرٍ",
+   "replace": "عَبْدُ اللهِ بْنُ بَحِيرٍ",
+   "number": 2308,
+   "item": "جيم مكان الحاء",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 4121,
+   "find": "فَشَكَى الْمُحْتَرِفُ",
+   "replace": "فَشَكَا الْمُحْتَرِفُ",
+   "number": 2345,
+   "item": "من «شكا يشكو»",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 4288,
+   "find": "سَهَا وَلَهَى وَنَسِيَ",
+   "replace": "سَهَا وَلَهَا وَنَسِيَ",
+   "number": 2448,
+   "item": "من «لها يلهو»",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 4414,
+   "find": "يَنْعَمُ وَلَا يَيْأَسُ",
+   "replace": "يَنْعَمُ وَلَا يَبْأَسُ",
+   "number": 2526,
+   "item": "ياء مكان الباء، وهو ضد «ينعم»",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 4634,
+   "find": "وَالْمُقَنَّعِ، وَأَوْسٍ",
+   "replace": "وَالْمُنْقَعِ، وَأَوْسٍ",
+   "number": 2660,
+   "item": "القاف قبل النون. وفي بعض نسخ الشرح مثل لفظنا",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 4880,
+   "find": "تَضَعُ أَثْيَابَهَا",
+   "replace": "تَضَعُ ثِيَابَهَا",
+   "number": 2803,
+   "item": "ألف زائدة",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5137,
+   "find": "فَإِنِّي ضَيْفٌ مُسْلِمٌ",
+   "replace": "فَإِنِّي حَنِيفٌ مُسْلِمٌ",
+   "number": 2953,
+   "item": "ضاد مكان الحاء والنون",
+   "witnesses": [],
+   "note": "شاهده من التحفة",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5144,
+   "find": "٢٩٥٨ - ٣٩ ح",
+   "replace": "٢٩٥٨ - ح",
+   "number": 2958,
+   "item": "رقم دخيل",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5238,
+   "find": "الْقُرْآنُ أَتَى رَسُولَ اللهِ",
+   "replace": "الْقُرْآنُ أُتِيَ رَسُولُ اللهِ",
+   "number": 3036,
+   "item": "ألف مقصورة مكان الياء: «أُتي بالسلاح فرده»",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5382,
+   "find": "إِلَّا مَا حَلَّ بِهَا",
+   "replace": "إِلَّا مَاحَلَ بِهَا",
+   "number": 3148,
+   "item": "مسافة زائدة: من «المماحلة» أي المدافعة",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5419,
+   "find": "عَلَيْنَا، وَارْضِنَا",
+   "replace": "عَلَيْنَا، وَأَرْضِنَا",
+   "number": 3173,
+   "item": "أمر من «أرضى»، وهمزته همزة قطع",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5425,
+   "find": "أَحْمِلُهُ وَيُعِينُنِي",
+   "replace": "أَحْمِلُهُ وَيُعْيِينِي",
+   "number": 3177,
+   "item": "نون مكان الياء: من الإعياء",
+   "witnesses": [
+    "shamela-1435"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5428,
+   "find": "فَقَالَ: أَصْدِقِي رَسُولَ",
+   "replace": "فَقَالَ: اصْدُقِي رَسُولَ",
+   "number": 3180,
+   "item": "أمر من «صدق»، وهمزته همزة وصل",
+   "witnesses": [],
+   "note": "الدليل من السياق أو الإملاء، والتفصيل في ملف السجل",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5502,
+   "find": "بَعْدَ الصَّلَاتِ، ",
+   "replace": "بَعْدَ الصَّلَوَاتِ، ",
+   "number": 3233,
+   "item": "سقطت الواو",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5503,
+   "find": "٥٠ - وَفِي الْبَابِ",
+   "replace": "وَفِي الْبَابِ",
+   "number": 3234,
+   "item": "رقم دخيل",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5697,
+   "find": "هُوَ الصَّنْعَانِيُّ",
+   "replace": "هُوَ الصَّغَانِيُّ",
+   "number": 3364,
+   "item": "نون وعين مكان الغين. وفي التقريب «الصاغاني»، وهما نسبة واحدة",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5740,
+   "find": "الطَّيَالِيسِيُّ",
+   "replace": "الطَّيَالِسِيُّ",
+   "number": 3388,
+   "item": "ياء زائدة",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5775,
+   "find": "أَلْفَيْ وَخَمْسَ مِائَةِ",
+   "replace": "أَلْفَيْنِ وَخَمْسَ مِائَةِ",
+   "number": 3410,
+   "item": "سقطت النون، ولا إضافة هنا",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5910,
+   "find": "عَبْدِ اللهِ الْبَزَّارُ",
+   "replace": "عَبْدِ اللهِ الْبَزَّازُ",
+   "number": 3488,
+   "item": "راء مكان الزاي",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5925,
+   "find": "<hadeeth>\n(٧٧)<hadeeth-150> <hadeeth>(٧٩)<hadeeth-150> <hadeeth>",
+   "replace": "<hadeeth>\n<hadeeth-150> <hadeeth>",
+   "number": 3496,
+   "item": "رقمان دخيلان",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5969,
+   "find": "وَمَنْ أَشَاءَ أَزَاغَ",
+   "replace": "وَمَنْ شَاءَ أَزَاغَ",
+   "number": 3522,
+   "item": "ألف زائدة، وقبله «فمن شاء أقام»",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 6052,
+   "find": "مُتَأَخِّرًا فَارْفَعْنِي",
+   "replace": "مُتَأَخِّرًا فَارْفُغْنِي",
+   "number": 3564,
+   "item": "عين مكان الغين، أي وسّع عليّ",
+   "witnesses": [],
+   "note": "شاهده من التحفة",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 6093,
+   "find": "وَأَصْوَاتُ دُعَائِكَ",
+   "replace": "وَأَصْوَاتُ دُعَاتِكَ",
+   "number": 3589,
+   "item": "همزة مكان التاء. وفسرها الشارح بجمع «داع»، وكذا في أبي داود 530",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 6183,
+   "find": "فِي شَعَرِهِ جُحُونَةٌ",
+   "replace": "فِي شَعَرِهِ حُجُونَةٌ",
+   "number": 3638,
+   "item": "الجيم قبل الحاء",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 6338,
+   "find": "الْحَبَلِيِّ </a>(كَذَا)، ",
+   "replace": "الْجَمَلِيِّ، </a>",
+   "number": 3729,
+   "item": "حاء وباء مكان الجيم والميم، و«كذا» من كلام المحقق، وهو على الصواب في 3722",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 6400,
+   "find": "حَاتِمُ بْنُ سَيَّارٍ",
+   "replace": "حَاتِمُ بْنُ سِيَاهٍ",
+   "number": 3767,
+   "item": "راء مكان الهاء، وهو على الصواب في 1418",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 6433,
+   "find": "الْقُرْآنَ <hadeeth>(١)<hadeeth-7115>.",
+   "replace": "الْقُرْآنَ.",
+   "number": 3793,
+   "item": "رقم حاشية دخيل",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 6549,
+   "find": "صَدَايِقَ خَدِيجَةَ",
+   "replace": "صَدَائِقَ خَدِيجَةَ",
+   "number": 3875,
+   "item": "ياء مكان الهمزة",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 6637,
+   "find": "الَّذِي رَوَى عَنْ أَيُّوبَ",
+   "replace": "الَّذِي رُوِيَ عَنْ أَيُّوبَ",
+   "number": 3945,
+   "item": "ألف مقصورة مكان الياء",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 781,
+   "find": "النَّبِيِّ ﷺ بِاللَّيْلِ فَقَالَتْ",
+   "replace": "النَّبِيِّ ﷺ بِاللَّيْلِ، أَكَانَ يُسِرُّ بِالْقِرَاءَةِ أَمْ يَجْهَرُ؟ فَقَالَتْ",
+   "number": 449,
+   "item": "سقط آخر السؤال، والجواب عنه: «ربما أسر وربما جهر»",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 1037,
+   "find": "عَنِ النَّبِيِّ ﷺ شَيْئًا فِي هَذَا",
+   "replace": "عَنِ النَّبِيِّ ﷺ أَشْيَاءُ فِي هَذَا",
+   "number": 606,
+   "item": "نائب فاعل «روي» لا يُنصب",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 1090,
+   "find": "بْنِ الْأَشَجِّ، وَعَنْ سُلَيْمَانَ",
+   "replace": "بْنِ الْأَشَجِّ، عَنْ سُلَيْمَانَ",
+   "number": 639,
+   "item": "الواو زائدة، وبكير يروي عن سليمان",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 1385,
+   "find": "ثَلَاثَةً وَسِتِّينَ بَدَنَةً",
+   "replace": "ثَلَاثًا وَسِتِّينَ بَدَنَةً",
+   "number": 815,
+   "item": "البدنة مؤنثة، فيُذكّر العدد",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 1955,
+   "find": "أَنْ يَخْلُقَهُ فَلَمْ يَمْنَعْهُ",
+   "replace": "أَنْ يَخْلُقَهُ لَمْ يَمْنَعْهُ",
+   "number": 1136,
+   "item": "جواب «إذا»، والفاء زائدة",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 2558,
+   "find": "أَرْنَبًا أَوْ ثِنْتَيْنِ فَذَبَحَهُمَا",
+   "replace": "أَرْنَبًا أَوِ اثْنَيْنِ فَذَبَحَهُمَا",
+   "number": 1472,
+   "item": "مذكر، وبعده «فذبحهما»",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 2821,
+   "find": "لَا تُغْزَى هَذِهِ بَعْدَ<hadeeth>\n\n<hadeeth-9936>⦗٢٥٧⦘<hadeeth>\n<hadeeth-9936>هَذِهِ بَعْدَ الْيَوْمِ",
+   "replace": "لَا تُغْزَى هَذِهِ بَعْدَ<hadeeth>\n\n<hadeeth-9936>⦗٢٥٧⦘<hadeeth>\n<hadeeth-9936>الْيَوْمِ",
+   "number": 1611,
+   "item": "«هذه بعد» مكررة",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 2997,
+   "find": "بْنُ أَبِي لَيْلَى عَبْدُ اللهِ بْنُ شُبْرُمَةَ",
+   "replace": "بْنُ أَبِي لَيْلَى وَعَبْدُ اللهِ بْنُ شُبْرُمَةَ",
+   "number": 1715,
+   "item": "سقطت الواو بين رجلين",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 3178,
+   "find": "وَأَبِي نَضْرَةَ الْغِفَارِيِّ",
+   "replace": "وَأَبِي بَصْرَةَ الْغِفَارِيِّ",
+   "number": 1818,
+   "item": "الصحابي أبو بصرة، وأبو نضرة تابعي عبدي",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 3244,
+   "find": "وَعَبْدِ الرَّحْمَنِ بْنِ عَائِشَةَ، وَشُرَيْحِ",
+   "replace": "وَعَبْدِ الرَّحْمَنِ بْنِ عَائِشٍ، وَشُرَيْحِ",
+   "number": 1854,
+   "item": "تاء زائدة",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 3380,
+   "find": "حَدَّثَنَا <a href=\"inr://man-5974\">ابْنُ عُمَرَ، </a>قَالَ",
+   "replace": "حَدَّثَنَا <a href=\"inr://man-5974\">ابْنُ أَبِي عُمَرَ، </a>قَالَ",
+   "number": 1936,
+   "item": "سقطت «أبي»، وهو شيخ الترمذي",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 3488,
+   "find": "يَقُولُونَ لِي: تَكُونُونَ فِيَّ التِّيهِ",
+   "replace": "يَقُولُونَ لِي: فِيَّ التِّيهُ",
+   "number": 2001,
+   "item": "«تكونون» زائدة، والتيه الكبر",
+   "witnesses": [],
+   "note": "شاهده من التحفة",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 3690,
+   "find": "لَا يَرِثُ وَرَثَتُهُ مِنَ الْمُسْلِمِينَ",
+   "replace": "لَا يَرِثُهُ وَرَثَتُهُ مِنَ الْمُسْلِمِينَ",
+   "number": 2107,
+   "item": "سقطت الهاء",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 4242,
+   "find": "حَمَّلُوهُ عَلَيْهِ مِنْ سَيِّئَاتِهِمْ",
+   "replace": "حَمَلُوا عَلَيْهِ مِنْ سَيِّئَاتِهِمْ",
+   "number": 2419,
+   "item": "الهاء زائدة",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 4880,
+   "find": "يَدْخُلْنَ نِسَاؤُكُمُ الْحَمَّامَاتِ",
+   "replace": "يَدْخُلْنَ نِسَاؤُكُنَّ الْحَمَّامَاتِ",
+   "number": 2803,
+   "item": "الخطاب لنساء",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5004,
+   "find": "وَهُوَ فِي جَوْفِهِ مِسْكٍ",
+   "replace": "وَهُوَ فِي جَوْفِهِ كَمَثَلِ جِرَابٍ أُوكِيَ عَلَى مِسْكٍ",
+   "number": 2876,
+   "item": "سقط آخر التشبيه",
+   "witnesses": [],
+   "note": "شاهده من التحفة",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5174,
+   "find": "حَدَّثَنَا <a href=\"inr://man-6656\">الْهَاشِمُ بْنُ الْقَاسِمِ",
+   "replace": "حَدَّثَنَا <a href=\"inr://man-6656\">هَاشِمُ بْنُ الْقَاسِمِ",
+   "number": 2981,
+   "item": "«ال» زائدة",
+   "witnesses": [],
+   "note": "شاهده من التقريب",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5322,
+   "find": "وَيُنْجِينَا مِنَ النَّارِ",
+   "replace": "وَيُنْجِنَا مِنَ النَّارِ",
+   "number": 3105,
+   "item": "معطوف على مجزوم",
+   "witnesses": [
+    "shamela-1435"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5354,
+   "find": "وَالسَّبْعُ وَالْمَثَانِي",
+   "replace": "وَالسَّبْعُ الْمَثَانِي",
+   "number": 3124,
+   "item": "الواو زائدة، وكذا في 3125",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5363,
+   "find": "مُضْطَرِبُ الرَّجِلِ الرَّأْسِ",
+   "replace": "مُضْطَرِبٌ رَجِلُ الرَّأْسِ",
+   "number": 3130,
+   "item": "«ال» زائدة، أي شعره بين السبوطة والجعودة",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5384,
+   "find": "فَكَانَ يَقُصَّانِ",
+   "replace": "فَكَانَا يَقُصَّانِ",
+   "number": 3149,
+   "item": "الفاعل اثنان",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5511,
+   "find": "﴾ قَالَ: قُلْتُ: فَأَيْنَ",
+   "replace": "﴾ قَالَتْ: قُلْتُ: فَأَيْنَ",
+   "number": 3241,
+   "item": "السائلة عائشة",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5530,
+   "find": "وَقَالَ أَحَدُهُمُ: الْقَمَرُ",
+   "replace": "وَقَالَ أَحَدُهُمَا: الْقَمَرُ",
+   "number": 3254,
+   "item": "الراويان اثنان، وقال صاحب التحفة: «وهو الظاهر»",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5590,
+   "find": "مَا تَرَى دِينَارٌ؟ قَالَ: لَا يُطِيقُونَهُ",
+   "replace": "مَا تَرَى دِينَارٌ؟ قُلْتُ: لَا يُطِيقُونَهُ",
+   "number": 3300,
+   "item": "المجيب علي، كما في الجملة بعدها",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5618,
+   "find": "ابْنَ عَبَّاسٍ </a>مَا يَقُولُ",
+   "replace": "ابْنَ عَبَّاسٍ </a>يَقُولُ",
+   "number": 3318,
+   "item": "«ما» زائدة",
+   "witnesses": [
+    "shamela-1435"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5622,
+   "find": "عَنْ <a href=\"inr://man-4791\">عَمْرِو بْنِ قَيْسٍ، </a>عَنْ <a href=\"inr://man-2644\">سِمَاكِ",
+   "replace": "عَنْ <a href=\"inr://man-4791\">عَمْرِو بْنِ أَبِي قَيْسٍ، </a>عَنْ <a href=\"inr://man-2644\">سِمَاكِ",
+   "number": 3320,
+   "item": "سقطت «أبي»، وهو الرازي",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5656,
+   "find": "انْظُرُوا إِلَيَّ غُلَامًا",
+   "replace": "انْظُرُوا لِي غُلَامًا",
+   "number": 3340,
+   "item": "«إلي» مكان «لي»",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "sub": "م",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5656,
+   "find": "فَأَسْأَلُكَ أَنْ أَقْتُلَهُ",
+   "replace": "فَأَسْأَلُكَ أَنْ أَقْتُلَهَا",
+   "number": 3340,
+   "item": "الضمير للدابة",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "sub": "م",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5830,
+   "find": "أَحْمَدُ بْنُ عُبَيْدِ اللهِ السَّلِيمِيُّ",
+   "replace": "أَحْمَدُ بْنُ أَبِي عُبَيْدِ اللهِ السَّلِيمِيُّ",
+   "number": 3442,
+   "item": "سقطت «أبي»",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5941,
+   "find": "وَلَمْ يَذْكُرْ فِيهِ عَنْ عَائِشَةَ",
+   "replace": "وَلَمْ يَذْكُرْ فِيهِ عَنْ أَبِيهِ",
+   "number": 3505,
+   "item": "لا ذكر لعائشة في الإسناد، والخلاف في ذكر أبيه",
+   "witnesses": [
+    "shamela-1435"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5941,
+   "find": "نَحْوَ رِوَايَةِ مُحَمَّدِ بْنِ<hadeeth>\n\n<hadeeth-7083>⦗٤٨٥⦘<hadeeth>\n<hadeeth-7083>سَعْدٍ نَحْوَ رِوَايَةِ مُحَمَّدِ بْنِ يُوسُفَ",
+   "replace": "نَحْوَ رِوَايَةِ مُحَمَّدِ بْنِ<hadeeth>\n\n<hadeeth-7083>⦗٤٨٥⦘<hadeeth>\n<hadeeth-7083>يُوسُفَ",
+   "number": 3505,
+   "item": "جملة مكررة محرّفة",
+   "witnesses": [
+    "shamela-1435"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5982,
+   "find": "فَكَانَ عَبْدُ اللهِ بْنُ عُمَرَ يُلَقِّنُهَا",
+   "replace": "فَكَانَ عَبْدُ اللهِ بْنُ عَمْرٍو يُلَقِّنُهَا",
+   "number": 3528,
+   "item": "من رواية عمرو بن شعيب عن أبيه عن جده",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 6174,
+   "find": "الْيَوْمِ الْبَرْدِ الشَّدِيدِ",
+   "replace": "الْيَوْمِ الشَّدِيدِ الْبَرْدِ",
+   "number": 3634,
+   "item": "تقدمت كلمة على أختها",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 6232,
+   "find": "قَالَ <a href=\"inr://man-3783\">أَبُو بَكْرٍ </a>: <hadeeth-6603>«أَحَقُّ النَّاسِ بِهَا؟ ",
+   "replace": "قَالَ <a href=\"inr://man-3783\">أَبُو بَكْرٍ </a>: <hadeeth-6603>«أَلَسْتُ أَحَقَّ النَّاسِ بِهَا؟ ",
+   "number": 3667,
+   "item": "سقطت «ألست»، وبعدها «ألست أول من»",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 6468,
+   "find": "دَعْنِي حَتَّى أَنَا الَّذِي أَفْعَلُ",
+   "replace": "دَعْنِي حَتَّى أَكُونَ أَنَا الَّذِي أَفْعَلُ",
+   "number": 3818,
+   "item": "سقط الفعل",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 1962,
+   "find": "حَدِيثُ عَائِشَةَ هَكَذَا، رَوَاهُ غَيْرُ وَاحِدٍ",
+   "replace": "حَدِيثُ عَائِشَةَ هَكَذَا رَوَاهُ غَيْرُ وَاحِدٍ",
+   "number": 1140,
+   "item": "الفاصلة تقطع الجملة",
+   "witnesses": [],
+   "note": "الدليل من السياق أو الإملاء، والتفصيل في ملف السجل",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 3128,
+   "find": "قَالَ مُحَمَّدُ بْنُ بَشَّارٍ وَيُونُسُ: هَذَا",
+   "replace": "قَالَ مُحَمَّدُ بْنُ بَشَّارٍ: وَيُونُسُ هَذَا",
+   "number": 1788,
+   "item": "القائل ابن بشار وحده",
+   "witnesses": [],
+   "note": "الدليل من السياق أو الإملاء، والتفصيل في ملف السجل",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 3221,
+   "find": "فَقَالَ أَحْمَدُ بْنُ حَنْبَلٍ: تَكَلَّمَ",
+   "replace": "فَقَالَ: أَحْمَدُ بْنُ حَنْبَلٍ تَكَلَّمَ",
+   "number": 1841,
+   "item": "القائل البخاري، وهو المسؤول",
+   "witnesses": [],
+   "note": "الدليل من السياق أو الإملاء، والتفصيل في ملف السجل",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 3276,
+   "find": "وَقَالَ: عَلِيُّ ابْنُ الْمَدِينِيِّ، قَالَ يَحْيَى",
+   "replace": "وَقَالَ عَلِيُّ ابْنُ الْمَدِينِيِّ: قَالَ يَحْيَى",
+   "number": 1874,
+   "item": "القائل ابن المديني",
+   "witnesses": [],
+   "note": "الدليل من السياق أو الإملاء، والتفصيل في ملف السجل",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5163,
+   "find": "قَالَ قَالَ: <a href=\"inr://man-5307\">كَعْبُ بْنُ عُجْرَةَ",
+   "replace": "قَالَ: قَالَ <a href=\"inr://man-5307\">كَعْبُ بْنُ عُجْرَةَ",
+   "number": 2973,
+   "item": "القائل كعب",
+   "witnesses": [],
+   "note": "الدليل من السياق أو الإملاء، والتفصيل في ملف السجل",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5307,
+   "find": "وَقَالَ زَيْدُ بْنُ أُثَيْلٍ: وَلَا",
+   "replace": "وَقَالَ: زَيْدُ بْنُ أُثَيْلٍ، وَلَا",
+   "number": 3092,
+   "item": "القائل شعبة، وهذا وهمه",
+   "witnesses": [],
+   "note": "الدليل من السياق أو الإملاء، والتفصيل في ملف السجل",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 5479,
+   "find": "حَاتِمٍ </a>قَالَ <a href=\"inr://man-3834\">ابْنُ عَوْنٍ: </a>حَدَّثَنَاهُ",
+   "replace": "حَاتِمٍ </a>قَالَ: <a href=\"inr://man-3834\">ابْنُ عَوْنٍ </a>حَدَّثَنَاهُ",
+   "number": 3217,
+   "item": "القائل أشهل",
+   "witnesses": [],
+   "note": "الدليل من السياق أو الإملاء، والتفصيل في ملف السجل",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 6639,
+   "find": "فَقَالَ: لَيْسَ هَكَذَا. قَالَ رَسُولُ اللهِ ﷺ: قَالَ: هُمْ مِنِّي",
+   "replace": "فَقَالَ: لَيْسَ هَكَذَا قَالَ رَسُولُ اللهِ ﷺ، قَالَ: هُمْ مِنِّي",
+   "number": 3947,
+   "item": "النفي متصل بما بعده",
+   "witnesses": [],
+   "note": "الدليل من السياق أو الإملاء، والتفصيل في ملف السجل",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 3218,
+   "find": "١٨٤٢ (١) - ",
+   "replace": "١٨٤٢ - ",
+   "number": 1842,
+   "item": "رقم إحالة إلى تعليق المحقق، دخل في أول المتن",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
+  },
+  {
+   "collection": "tirmidhi",
+   "shamela": 7895,
+   "entry": 3218,
+   "find": "\n(١)<hadeeth-3260> كذا في طبعة",
+   "replace": "\n_________\n(^١) كذا في طبعة",
+   "number": 1842,
+   "item": "تعليق محقق معاصر دخل في آخر المتن لأنه بلا خط فاصل، فيُكتب على صورة نظائره في الملف (المدخلان 6338 و6433) فينتقل إلى notes",
+   "witnesses": [
+    "shamela-1435",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
+   }
   }
  ]
 }
