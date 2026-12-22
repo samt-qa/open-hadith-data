@@ -55,3 +55,5 @@
 ## التراجع
 
 احذف مجلد `links/`، وأزل `load_links` من `scripts/export_release.py`.
+
+**حالة (2026-12-22):** أُعيد بناء الروابط بعد تصحيح سنن أبي داود، فصارت أزواج `same` 147,599. التفصيل في [2026-12-22-text-fixes-abudawud.md](2026-12-22-text-fixes-abudawud.md).

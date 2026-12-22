@@ -4,6 +4,7 @@
 # الاستعمال: bash tests/regression.sh        (من جذر المشروع؛ يحتاج base/shamela منزَّلة)
 #            bash tests/regression.sh --update   (بعد تغيير مقصود: يحدّث البصمات)
 set -u
+MODE="${1:-}"  # يُحفظ أولًا: «set --» في الحلقات أدناه يمحو $1
 cd "$(dirname "$0")/.."
 PY="${PY:-python}"
 run() { "$PY" -I "$@" >/dev/null 2>&1 || echo "FAILED: $*"; }
@@ -33,7 +34,7 @@ run scripts/compare_witness.py ibnabishaybah 9944 --whole --no-key --text-key
 run scripts/compare_witness.py bayhaqi 7861 --whole --no-key
 run scripts/compare_witness.py abuyala 181 --whole
 
-if [ "${1:-}" = "--update" ]; then
+if [ "$MODE" = "--update" ]; then
   cut -c67- tests/expected.sha256 | xargs sha256sum > tests/expected.sha256.new && mv tests/expected.sha256.new tests/expected.sha256
   echo "updated $(wc -l < tests/expected.sha256) fingerprints"
 else

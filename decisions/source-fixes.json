@@ -1648,6 +1648,2919 @@
     "date": "2026-12-22",
     "rule": "نقل التعليق إلى الحواشي بموافقة المالك (Docs/changes/2026-12-22-muslim-231.md)"
    }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 14,
+   "find": "وَأَبُوزَيْدٍ",
+   "replace": "وَأَبُو زَيْدٍ",
+   "number": 10,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 20,
+   "find": "أَبُوعِيسَى",
+   "replace": "أَبُو عِيسَى",
+   "number": 14,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 202,
+   "find": "حَجَّاجُ بْنُ حَجَّاحٍ",
+   "replace": "حَجَّاجُ بْنُ حَجَّاجٍ",
+   "number": 145,
+   "item": "حاء مكان الجيم",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 242,
+   "find": "رَجُلًا يُصَلِّ وَفِي",
+   "replace": "رَجُلًا يُصَلِّي وَفِي",
+   "number": 175,
+   "item": "سقطت الياء، ولا جازم",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 263,
+   "find": "وَقَامَ يُصَلِّ، زَادَ",
+   "replace": "وَقَامَ يُصَلِّي، زَادَ",
+   "number": 188,
+   "item": "سقطت الياء، ولا جازم",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 277,
+   "find": "الْأَنْصَارِيُّ يُصَلِّ، وَأَتَى",
+   "replace": "الْأَنْصَارِيُّ يُصَلِّي، وَأَتَى",
+   "number": 198,
+   "item": "سقطت الياء، ولا جازم",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 299,
+   "find": "مَنْ أَرْضَي، أَنَّ",
+   "replace": "مَنْ أَرْضَى، أَنَّ",
+   "number": 214,
+   "item": "ياء مكان الألف المقصورة",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 344,
+   "find": "وَضَعْتُ للنبى ﷺ",
+   "replace": "وَضَعْتُ لِلنَّبِيِّ ﷺ",
+   "number": 245,
+   "item": "ألف مقصورة مكان الياء",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 467,
+   "find": "وَذِكْرُ أَبِى سَعِيدٍ",
+   "replace": "وَذِكْرُ أَبِي سَعِيدٍ",
+   "number": 338,
+   "item": "ألف مقصورة مكان الياء",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 500,
+   "find": "ﷺ يُصَلِّ فِي الثَّوْبِ",
+   "replace": "ﷺ يُصَلِّي فِي الثَّوْبِ",
+   "number": 366,
+   "item": "سقطت الياء، ولا جازم",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 502,
+   "find": "لَا يُصَلِّ فِي شُعُرِنَا",
+   "replace": "لَا يُصَلِّي فِي شُعُرِنَا",
+   "number": 367,
+   "item": "سقطت الياء، و«لا» نافية",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 508,
+   "find": "فَ أَخْبَرَتْ عَائِشَةَ",
+   "replace": "فَأَخْبَرَتْ عَائِشَةَ",
+   "number": 371,
+   "item": "مسافة زائدة",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 531,
+   "find": "ثُمَّ أَجْفَفْتُهَ فَأَحَرْتُهَا",
+   "replace": "ثُمَّ أَجْفَفْتُهَا فَأَحَرْتُهَا",
+   "number": 388,
+   "item": "الضمير للقصعة",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 685,
+   "find": "يَعْنِى الْعَقَدِيَّ",
+   "replace": "يَعْنِي الْعَقَدِيَّ",
+   "number": 511,
+   "item": "ألف مقصورة مكان الياء",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 704,
+   "find": "ثُمَّ صَلُّواعَلَيَّ",
+   "replace": "ثُمَّ صَلُّوا عَلَيَّ",
+   "number": 523,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "shamela-117359"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 772,
+   "find": "وَأَبُوسَلَمَةَ",
+   "replace": "وَأَبُو سَلَمَةَ",
+   "number": 572,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 772,
+   "find": "وَأَبُوقَتَادَةَ",
+   "replace": "وَأَبُو قَتَادَةَ",
+   "number": 572,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 773,
+   "find": "وَأَبُوذَرٍّ",
+   "replace": "وَأَبُو ذَرٍّ",
+   "number": 573,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 777,
+   "find": "بِهِمَا فَجِئَ بِهِمَا",
+   "replace": "بِهِمَا فَجِيءَ بِهِمَا",
+   "number": 575,
+   "item": "الفعل مبني للمجهول، ورسمه «جيء»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 794,
+   "find": "وَأَبُوسَلَمَةَ",
+   "replace": "وَأَبُو سَلَمَةَ",
+   "number": 588,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 820,
+   "find": "وَأَبُوبَكْرٍ",
+   "replace": "وَأَبُو بَكْرٍ",
+   "number": 606,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 865,
+   "find": "وَأَبُومُعَاوِيَةَ",
+   "replace": "وَأَبُو مُعَاوِيَةَ",
+   "number": 637,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 883,
+   "find": "أَوْ خْتَلَفُوا",
+   "replace": "أَوِ اخْتَلَفُوا",
+   "number": 649,
+   "item": "سقطت الألف",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 904,
+   "find": "وَأَبُوعَاصِمِ",
+   "replace": "وَأَبُو عَاصِمِ",
+   "number": 664,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 906,
+   "find": "أَبُو دَاوُدَوَ: &quot; مَعْنَى",
+   "replace": "أَبُو دَاوُدَ: &quot; وَمَعْنَى",
+   "number": 666,
+   "item": "الواو في غير موضعها",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 940,
+   "find": "الْخَطُّبِ الطُّولِ",
+   "replace": "الْخَطُّ بِالطُّولِ",
+   "number": 690,
+   "item": "الباء في غير موضعها",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 969,
+   "find": "وَأَبُوسَلَمَةَ",
+   "replace": "وَأَبُو سَلَمَةَ",
+   "number": 710,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1000,
+   "find": "بْنَ سَهْلٍيُ، حَدِّثُ فَلَمْ",
+   "replace": "بْنَ سَهْلٍ يُحَدِّثُ فَلَمْ",
+   "number": 735,
+   "item": "الياء في غير موضعها",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1012,
+   "find": "إِذَ اكَبَّرَ",
+   "replace": "إِذَا كَبَّرَ",
+   "number": 746,
+   "item": "المسافة في غير موضعها",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1029,
+   "find": "لَاشَرِيكَ لَهُ",
+   "replace": "لَا شَرِيكَ لَهُ",
+   "number": 760,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1060,
+   "find": "وَأَبُومَالِكٍ",
+   "replace": "وَأَبُو مَالِكٍ",
+   "number": 787,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1105,
+   "find": "أَثْنَىعَلَيَّ عَبْدِي",
+   "replace": "أَثْنَى عَلَيَّ عَبْدِي",
+   "number": 821,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "shamela-117359"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1112,
+   "find": "وَرَوَاهُا لْأَوْزَاعِيُّ",
+   "replace": "وَرَوَاهُ الْأَوْزَاعِيُّ",
+   "number": 827,
+   "item": "المسافة في غير موضعها",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1118,
+   "find": "وَفِيكُمْا لْأَسْوَدُ",
+   "replace": "وَفِيكُمُ الْأَسْوَدُ",
+   "number": 831,
+   "item": "المسافة في غير موضعها",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1229,
+   "find": "أَوْلَا تَرْجِعُ",
+   "replace": "أَوْ لَا تَرْجِعُ",
+   "number": 912,
+   "item": "كلمتان ملتصقتان، والمعنى التخيير",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1234,
+   "find": "أَبُوكَبْشَةَ",
+   "replace": "أَبُو كَبْشَةَ",
+   "number": 916,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1339,
+   "find": "أُسْكُنُوا فِي الصَّلَاةِ",
+   "replace": "اسْكُنُوا فِي الصَّلَاةِ",
+   "number": 1000,
+   "item": "أمر من «سكن»، وهمزته همزة وصل",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1416,
+   "find": "مَنْ فَاتَهُ الْجُمُعَةُ",
+   "replace": "مَنْ فَاتَتْهُ الْجُمُعَةُ",
+   "number": 1054,
+   "item": "سقطت التاء",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1435,
+   "find": "بِجَوْثَاءَ",
+   "replace": "بِجُوَاثَاءَ",
+   "number": 1068,
+   "item": "سقطت الألف، وهي قرية بالبحرين",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1568,
+   "find": "مِنَ الْقَرَوِيِّينَ",
+   "replace": "مِنَ الْفَرْوِيِّينَ",
+   "number": 1160,
+   "item": "قاف مكان الفاء: نسبة إلى أبي فروة، جدّ شيخه عيسى",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1665,
+   "find": "ثُمَّ يَدْعُوا ⦗١١⦘ بِعَشَائِهِ",
+   "replace": "ثُمَّ يَدْعُو ⦗١١⦘ بِعَشَائِهِ",
+   "number": 1234,
+   "item": "ألف زائدة بعد واو المفرد",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 2145,
+   "find": "فَجُذُّوا، وَدَعُوا",
+   "replace": "فَخُذُوا، وَدَعُوا",
+   "number": 1605,
+   "item": "جيم وذال مكان الخاء والذال",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 2544,
+   "find": "الضَّبِّىُّ",
+   "replace": "الضَّبِّيُّ",
+   "number": 1911,
+   "item": "ألف مقصورة مكان الياء",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 2580,
+   "find": "يَلْطَخُ أَفْخَاذَنَا",
+   "replace": "يَلْطَحُ أَفْخَاذَنَا",
+   "number": 1940,
+   "item": "خاء مكان الحاء، وفسّره أبو داود بالضرب اللين",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 2580,
+   "find": "اللَّطْخُ: الضَّرْبُ",
+   "replace": "اللَّطْحُ: الضَّرْبُ",
+   "number": 1940,
+   "item": "خاء مكان الحاء",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 2737,
+   "find": "تَعْرِضْنَة",
+   "replace": "تَعْرِضْنَ",
+   "number": 2056,
+   "item": "تاء مربوطة زائدة",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3038,
+   "find": "وَأَبُوعَاصِمٍ",
+   "replace": "وَأَبُو عَاصِمٍ",
+   "number": 2277,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3090,
+   "find": "وَمَنْ يُكْرِهُّنَّ",
+   "replace": "وَمَنْ يُكْرِههُّنَّ",
+   "number": 2312,
+   "item": "لفظ المصحف (النور 33)، سقطت هاء",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3100,
+   "find": "يَوْمٍ سْكِينًا",
+   "replace": "يَوْمٍ مِسْكِينًا",
+   "number": 2318,
+   "item": "سقطت الميم",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3201,
+   "find": "أَنَّ رَجُلً سَأَلَ",
+   "replace": "أَنَّ رَجُلًا سَأَلَ",
+   "number": 2387,
+   "item": "اسم «أن» منصوب",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3528,
+   "find": "مَاهى؟",
+   "replace": "مَا هِيَ؟",
+   "number": 2591,
+   "item": "كلمتان ملتصقتان، وألف مقصورة مكان الياء",
+   "witnesses": [],
+   "note": "الدليل من الإملاء، والتفصيل في ملف السجل",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3622,
+   "find": "إِنَّى مُسْلِمٌ",
+   "replace": "إِنِّي مُسْلِمٌ",
+   "number": 2652,
+   "item": "ألف مقصورة مكان الياء",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3798,
+   "find": "نَرْهَنُكَ للَّأْمَةَ",
+   "replace": "نَرْهَنُكَ اللَّأْمَةَ",
+   "number": 2768,
+   "item": "سقطت ألف «اللأمة»، وهي السلاح",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3823,
+   "find": "فَيَنْتَقِصُ مِنْهُ» حَ",
+   "replace": "فَيَنْتَقِصُ مِنْهُ»",
+   "number": 2783,
+   "item": "الحاء أول كلمة «حدثنا» في الحديث بعده",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3824,
+   "find": "دَّثَنَا عَبْدُ اللَّهِ",
+   "replace": "حَدَّثَنَا عَبْدُ اللَّهِ",
+   "number": 2784,
+   "item": "سقطت الحاء إلى آخر الحديث قبله",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3852,
+   "find": "الَّتِي لَا تَنْقَى",
+   "replace": "الَّتِي لَا تُنْقِي",
+   "number": 2802,
+   "item": "من «أنقى» أي صار ذا مخ",
+   "witnesses": [
+    "shamela-117359"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3853,
+   "find": "وَكِسَرَا، وَالْمُصْفَرَّةُ",
+   "replace": "وَالْكَسْرَاءِ، وَالْمُصْفَرَّةُ",
+   "number": 2803,
+   "item": "وهي «الكسراء» في تفسيرها آخر الحديث",
+   "witnesses": [
+    "shamela-117359"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3925,
+   "find": "مَا لَمْ يَضِلَّ",
+   "replace": "مَا لَمْ يَصِلَّ",
+   "number": 2857,
+   "item": "ضاد مكان الصاد: من «صلّ اللحم» إذا أنتن",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4083,
+   "find": "حَدَّثَنِي أَبِى مُطَيْرٌ",
+   "replace": "حَدَّثَنِي أَبِي مُطَيْرٌ",
+   "number": 2958,
+   "item": "ألف مقصورة مكان الياء",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4090,
+   "find": "بِشَيْءٍ فَأَقْسِمْ فِيهِمْ",
+   "replace": "بِشَيْءٍ فَاقْسِمْ فِيهِمْ",
+   "number": 2963,
+   "item": "أمر من «قسم»، وهمزته همزة وصل",
+   "witnesses": [
+    "shamela-117359"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4113,
+   "find": "مَحْمِئَةَ بْنَ جَزْءٍ",
+   "replace": "مَحْمِيَةَ بْنَ جَزْءٍ",
+   "number": 2985,
+   "item": "همزة مكان الياء",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4113,
+   "find": "لِمَحْمِئَةَ",
+   "replace": "لِمَحْمِيَةَ",
+   "number": 2985,
+   "item": "همزة مكان الياء",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4113,
+   "find": "إِلَيْكُمَا ابْنَايَ بِجَوَابِ",
+   "replace": "إِلَيْكُمَا ابْنَاكُمَا بِجَوَابِ",
+   "number": 2985,
+   "item": "سقطت الكاف",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4300,
+   "find": "الْحُبُلِىِّ",
+   "replace": "الْحُبُلِيِّ",
+   "number": 3123,
+   "item": "ألف مقصورة مكان الياء",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4474,
+   "find": "وَقَالَ عَمْرٌ: وثَوْبَيْنِ",
+   "replace": "وَقَالَ عَمْرٌو: ثَوْبَيْنِ",
+   "number": 3239,
+   "item": "الواو في غير موضعها",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4547,
+   "find": "الْقَعْنَبِىُّ",
+   "replace": "الْقَعْنَبِيُّ",
+   "number": 3289,
+   "item": "ألف مقصورة مكان الياء",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4585,
+   "find": "أَبُولُبَابَةَ",
+   "replace": "أَبُو لُبَابَةَ",
+   "number": 3320,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4791,
+   "find": "ابْنَ أَبْزَي",
+   "replace": "ابْنَ أَبْزَى",
+   "number": 3464,
+   "item": "ياء مكان الألف المقصورة",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 5075,
+   "find": "الْعَمِّىُّ",
+   "replace": "الْعَمِّيُّ",
+   "number": 3667,
+   "item": "ألف مقصورة مكان الياء",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 5097,
+   "find": "السَّرِىِّ",
+   "replace": "السَّرِيِّ",
+   "number": 3683,
+   "item": "ألف مقصورة مكان الياء",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 5107,
+   "find": "الْمَعْنِيِّ، قَالَا",
+   "replace": "الْمَعْنَى، قَالَا",
+   "number": 3691,
+   "item": "ياء مكان الألف المقصورة",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 5423,
+   "find": "أَلَيْسَ قَدْ حَدَّثَنَا أَنَّ",
+   "replace": "أَلَيْسَ قَدْ حَدَّثْتَنَا أَنَّ",
+   "number": 3911,
+   "item": "سقطت التاء، والخطاب لأبي هريرة",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 5833,
+   "find": "أَبِي نَمِرَةَ",
+   "replace": "أَبِي نَمِرٍ",
+   "number": 4226,
+   "item": "هاء زائدة",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 5882,
+   "find": "شَغَفَ الْجِبَالِ",
+   "replace": "شَعَفَ الْجِبَالِ",
+   "number": 4267,
+   "item": "غين مكان العين، وهي رؤوس الجبال",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 5998,
+   "find": "يَعْنِى عَبْدَ الْحَمِيدِ",
+   "replace": "يَعْنِي عَبْدَ الْحَمِيدِ",
+   "number": 4355,
+   "item": "ألف مقصورة مكان الياء",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 6078,
+   "find": "فَنَسَحَ ذَلِكَ",
+   "replace": "فَنَسَخَ ذَلِكَ",
+   "number": 4413,
+   "item": "حاء مكان الخاء",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 6082,
+   "find": "يَتَتَابَعَ فِيهَا",
+   "replace": "يَتَتَايَعَ فِيهَا",
+   "number": 4417,
+   "item": "باء مكان الياء: التهافت في الشر",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 6159,
+   "find": "مَنْ تَوَلَّيْ قَارَّهَا",
+   "replace": "مَنْ تَوَلَّى قَارَّهَا",
+   "number": 4481,
+   "item": "ياء مكان الألف المقصورة، وهي على الصواب في 4480",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 6192,
+   "find": "أَبُو شَاةٍ",
+   "replace": "أَبُو شَاهٍ",
+   "number": 4505,
+   "item": "تاء مربوطة مكان الهاء",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 6192,
+   "find": "لِأَبِي شَاةٍ",
+   "replace": "لِأَبِي شَاهٍ",
+   "number": 4505,
+   "item": "تاء مربوطة مكان الهاء",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 6496,
+   "find": "مَنْ وَلِيَهُ غَيْرُ",
+   "replace": "مَنْ يَلِيهِ غَيْرُ",
+   "number": 4752,
+   "item": "واو مكان الياء",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 6559,
+   "find": "وَعُثْمَانُ ابْنُ أَبِي",
+   "replace": "وَعُثْمَانُ ابْنَا أَبِي",
+   "number": 4801,
+   "item": "هما اثنان: أبو بكر وعثمان",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 6718,
+   "find": "بْنُ الْمُثَنَّي",
+   "replace": "بْنُ الْمُثَنَّى",
+   "number": 4913,
+   "item": "ياء مكان الألف المقصورة",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 6767,
+   "find": "ابْنُ أَبِى زَكَرِيَّا",
+   "replace": "ابْنُ أَبِي زَكَرِيَّا",
+   "number": 4948,
+   "item": "ألف مقصورة مكان الياء",
+   "witnesses": [
+    "shamela-117359"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 6773,
+   "find": "سَمَّيْتُهَا مُرَّةَ",
+   "replace": "سَمَّيْتُهَا بَرَّةَ",
+   "number": 4953,
+   "item": "ميم مكان الباء، والحديث في النهي عن هذا الاسم",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 6798,
+   "find": "ابْن اخْتُهَا",
+   "replace": "ابْن أُخْتِهَا",
+   "number": 4970,
+   "item": "سقطت الهمزة",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 6835,
+   "find": "عَنْ عَلِىِّ بْنِ",
+   "replace": "عَنْ عَلِيِّ بْنِ",
+   "number": 4996,
+   "item": "ألف مقصورة مكان الياء",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 6872,
+   "find": "ابْنِ أَبِى سَعِيدٍ",
+   "replace": "ابْنِ أَبِي سَعِيدٍ",
+   "number": 5026,
+   "item": "ألف مقصورة مكان الياء",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 6987,
+   "find": "الْمُعَافَي",
+   "replace": "الْمُعَافَى",
+   "number": 5116,
+   "item": "ياء مكان الألف المقصورة",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 7052,
+   "find": "وَأَبُو كَامِلٍ، قَالَ: حَدَّثَنَا",
+   "replace": "وَأَبُو كَامِلٍ، قَالَا: حَدَّثَنَا",
+   "number": 5168,
+   "item": "هما اثنان: مسدد وأبو كامل",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 7081,
+   "find": "أَبُو عَلِىٍّ الْلُّؤْلُؤِيُّ",
+   "replace": "أَبُو عَلِيٍّ الْلُّؤْلُؤِيُّ",
+   "number": 5190,
+   "item": "ألف مقصورة مكان الياء",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 7094,
+   "find": "هَمَّامِ بْنِ مُنَبِّةٍ",
+   "replace": "هَمَّامِ بْنِ مُنَبِّهٍ",
+   "number": 5198,
+   "item": "تاء مربوطة مكان الهاء",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 7167,
+   "find": "الدِّيلِىِّ",
+   "replace": "الدِّيلِيِّ",
+   "number": 5244,
+   "item": "ألف مقصورة مكان الياء",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 168,
+   "find": "حَجَّاجُ بْنُ مُحَمَّدِ بْنِ جُرَيْجٍ",
+   "replace": "حَجَّاجُ بْنُ مُحَمَّدٍ عَنِ ابْنِ جُرَيْجٍ",
+   "number": 117,
+   "item": "راويان صارا واحدًا",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 172,
+   "find": "بْنَ مَعْدِي الْكِنْدِيَّ",
+   "replace": "بْنَ مَعْدِي كَرِبَ الْكِنْدِيَّ",
+   "number": 121,
+   "item": "سقطت «كرب»",
+   "witnesses": [
+    "shamela-117359"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 334,
+   "find": "وَوَافَقَ الزُّهْرِيُّ: مُسَافِعًا الْحَجَبِيَّ قَالَ: عَنْ",
+   "replace": "وَوَافَقَ الزُّهْرِيَّ مُسَافِعٌ الْحَجَبِيُّ قَالَ: عَنْ",
+   "number": 237,
+   "item": "مسافع هو الذي وافق الزهري",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 355,
+   "find": "عَنْ عَمْرِو بْنِ سُوَيْدٍ",
+   "replace": "عَنْ عُمَرَ بْنِ سُوَيْدٍ",
+   "number": 254,
+   "item": "واو زائدة في اسم الراوي",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 708,
+   "find": "عَنْ حَبِيبِ بْنِ عَبْدِ الرَّحْمَنِ",
+   "replace": "عَنْ خُبَيْبِ بْنِ عَبْدِ الرَّحْمَنِ",
+   "number": 527,
+   "item": "حاء مكان الخاء في اسم الراوي",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 809,
+   "find": "أَنَّ حُذَيْفَةَ، أَمَّ بِالْمَدَائِنِ",
+   "replace": "أَنَّ حُذَيْفَةَ، أَمَّ النَّاسَ بِالْمَدَائِنِ",
+   "number": 597,
+   "item": "سقطت «الناس»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 954,
+   "find": "عَطَاءَ بْنَ زَيْدٍ اللَّيْثِيَّ",
+   "replace": "عَطَاءَ بْنَ يَزِيدَ اللَّيْثِيَّ",
+   "number": 699,
+   "item": "سقطت الياء من اسم الراوي",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1034,
+   "find": "حَدَّثَنَا يَحْيَى بْنُ مِسْعَرٍ، عَنْ مِسْعَرٍ",
+   "replace": "حَدَّثَنَا يَحْيَى، عَنْ مِسْعَرٍ",
+   "number": 765,
+   "item": "«بن مسعر» مقحمة",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1353,
+   "find": "فَوَضَعَ يَدَيْهِ عَلَيْهِمَا",
+   "replace": "فَوَضَعَ يَدَيْهِ عَلَيْهَا",
+   "number": 1008,
+   "item": "الضمير للخشبة",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1714,
+   "find": "يُصَلِّي بَعْدَ رَكْعَتَيْنِ",
+   "replace": "يُصَلِّي بَعْدَ صَلَاةِ الصُّبْحِ رَكْعَتَيْنِ",
+   "number": 1267,
+   "item": "سقطت «صلاة الصبح»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1743,
+   "find": "رَسُولَ اللَّهِ اللَّهُ عَلَيْهِ وَسَلَّمَ",
+   "replace": "رَسُولَ اللَّهِ ﷺ",
+   "number": 1290,
+   "item": "سقطت «صلى»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1821,
+   "find": "حَتَّى أَسَنَّ لَحُمَ",
+   "replace": "حَتَّى أَسَنَّ وَلَحُمَ",
+   "number": 1352,
+   "item": "سقطت الواو",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1830,
+   "find": "رَسُولَ اللَّهِ اللَّهُ عَلَيْهِ وَسَلَّمَ",
+   "replace": "رَسُولَ اللَّهِ ﷺ",
+   "number": 1361,
+   "item": "سقطت «صلى»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1845,
+   "find": "زَوْجِ النَّبِيِّ اللَّهُ عَلَيْهِ وَسَلَّمَ",
+   "replace": "زَوْجِ النَّبِيِّ ﷺ",
+   "number": 1373,
+   "item": "سقطت «صلى»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1845,
+   "find": "أَنَّ النَّبِيَّ اللَّهُ عَلَيْهِ وَسَلَّمَ",
+   "replace": "أَنَّ النَّبِيَّ ﷺ",
+   "number": 1373,
+   "item": "سقطت «صلى»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1848,
+   "find": "ﷺ، وَكَانَ إِذَا دَخَلَ",
+   "replace": "ﷺ كَانَ إِذَا دَخَلَ",
+   "number": 1376,
+   "item": "واو زائدة تترك «أن» بلا خبر",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1905,
+   "find": "ابْنُ عُمَرَ أَنْتَهِ",
+   "replace": "ابْنُ عُمَرَ فَلَمْ أَنْتَهِ",
+   "number": 1415,
+   "item": "سقطت «فلم»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 1991,
+   "find": "فَقَالَ: ﷿ يَأْمُرُكَ",
+   "replace": "فَقَالَ: إِنَّ اللَّهَ ﷿ يَأْمُرُكَ",
+   "number": 1478,
+   "item": "سقطت «إن الله»، وهي في آخر الحديث",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 2156,
+   "find": "ﷺ فَرَضَ قَالَ فِيهِ",
+   "replace": "ﷺ فَرَضَ زَكَاةَ الْفِطْرِ، قَالَ فِيهِ",
+   "number": 1611,
+   "item": "سقط المفعول",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 2198,
+   "find": "حَتَّى إِذَا نَفَدَ عِنْدَهُ",
+   "replace": "حَتَّى إِذَا نَفَدَ مَا عِنْدَهُ",
+   "number": 1644,
+   "item": "سقطت «ما»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 2215,
+   "find": "عَوَرَ الدَّلْوِ",
+   "replace": "عَارِيَّةَ الدَّلْوِ",
+   "number": 1657,
+   "item": "«عارية» صارت «عور»، وتكرر هذا الخلل في الكتاب",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 2251,
+   "find": "خَمْسَةَ عَشَرَ خَصْلَةً",
+   "replace": "خَمْسَ عَشْرَةَ خَصْلَةً",
+   "number": 1683,
+   "item": "المعدود مؤنث",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 2312,
+   "find": "مُحَمَّدُ بْنُ خَازِمٍ عَنِ الْحَسَنِ",
+   "replace": "مُحَمَّدُ بْنُ خَازِمٍ، عَنِ الْأَعْمَشِ، عَنِ الْحَسَنِ",
+   "number": 1732,
+   "item": "سقط راوٍ من الإسناد",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 2341,
+   "find": "رَسُولَ اللَّهِ اللَّهُ عَلَيْهِ وَسَلَّمَ",
+   "replace": "رَسُولَ اللَّهِ ﷺ",
+   "number": 1752,
+   "item": "سقطت «صلى»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 2346,
+   "find": "فَأَعْطَى بِهَا",
+   "replace": "فَأُعْطِيَ بِهَا",
+   "number": 1756,
+   "item": "بعده «فأعطيت بها ثلاث مائة»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 2369,
+   "find": "أَنَّ النَّبِيَّ اللَّهُ عَلَيْهِ وَسَلَّمَ",
+   "replace": "أَنَّ النَّبِيَّ ﷺ",
+   "number": 1774,
+   "item": "سقطت «صلى»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 2464,
+   "find": "فَأَنَا حُرُمٌ",
+   "replace": "فَإِنَّا حُرُمٌ",
+   "number": 1849,
+   "item": "«حرم» جمع",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 2616,
+   "find": "حَارِثَةُ بْنُ خُزَاعَةَ:",
+   "replace": "حَارِثَةُ مِنْ خُزَاعَةَ،",
+   "number": 1965,
+   "item": "هو حارثة بن وهب الخزاعي",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 2681,
+   "find": "فَقَالَ عَبَّاسٌ: - أَوْ قَالَ: - قَالَ الْعَبَّاسُ",
+   "replace": "فَقَامَ عَبَّاسٌ - أَوْ قَالَ: قَالَ الْعَبَّاسُ",
+   "number": 2017,
+   "item": "شك الراوي بين «قام» و«قال»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3180,
+   "find": "عَبْدُ اللَّهِ بْنُ عُمَرَ، حَدَّثَنَا عَبْدُ الْوَارِثِ",
+   "replace": "عَبْدُ اللَّهِ بْنُ عَمْرٍو، حَدَّثَنَا عَبْدُ الْوَارِثِ",
+   "number": 2372,
+   "item": "سقطت واو اسم الراوي أبي معمر",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3418,
+   "find": "بْنُ شُعَيْبٍ، وَحَدَّثَنَا ابْنُ وَهْبٍ",
+   "replace": "بْنُ شُعَيْبٍ، حَدَّثَنَا ابْنُ وَهْبٍ",
+   "number": 2526,
+   "item": "عبد الملك يروي عن ابن وهب، فالواو زائدة",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3457,
+   "find": "أَحَدًا النَّاسِ",
+   "replace": "أَحَدًا مِنَ النَّاسِ",
+   "number": 2549,
+   "item": "سقطت «من»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3457,
+   "find": "لِرَجُلٍ الْأَنْصَارِ",
+   "replace": "لِرَجُلٍ مِنَ الْأَنْصَارِ",
+   "number": 2549,
+   "item": "سقطت «من»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3468,
+   "find": "أَبُو بَكْرِ بْنُ أُوَيْسٍ",
+   "replace": "أَبُو بَكْرِ بْنُ أَبِي أُوَيْسٍ",
+   "number": 2556,
+   "item": "سقطت «أبي» من اسم الراوي",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3624,
+   "find": "حَدَّثَنَا قَالَ أَبُو نُعَيْمٍ: حَدَّثَنَا",
+   "replace": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ: حَدَّثَنَا",
+   "number": 2653,
+   "item": "«قال» في غير موضعها",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3710,
+   "find": "أَتْقَنُ - قَالَ: حَدَّثَنَا",
+   "replace": "أَتْقَنُ - قَالَا: حَدَّثَنَا",
+   "number": 2708,
+   "item": "الشيخان اثنان",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3983,
+   "find": "فَقَالَا: وَلِلْأُخْتِ",
+   "replace": "فَقَالَا: لِابْنَتِهِ النِّصْفُ، وَلِلْأُخْتِ",
+   "number": 2890,
+   "item": "سقط نصيب البنت",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3992,
+   "find": "مَا رَسُولُ اللَّهِ",
+   "replace": "مَا وَرَّثَ رَسُولُ اللَّهِ",
+   "number": 2897,
+   "item": "سقط الفعل",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4062,
+   "find": "إِنَّمَا لِلَّهِ",
+   "replace": "إِنَّمَا عَمِلْتُ لِلَّهِ",
+   "number": 2944,
+   "item": "سقط الفعل، وبعده «فإني قد عملت»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4070,
+   "find": "هَذَا حَدَّثَنَا بِهِ",
+   "replace": "هَذَا مَا حَدَّثَنَا بِهِ",
+   "number": 2949,
+   "item": "سقطت «ما»",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4130,
+   "find": "يَكْتُبَ بَيْنَهُ كِتَابًا",
+   "replace": "يَكْتُبَ بَيْنَهُ وَبَيْنَهُمْ كِتَابًا",
+   "number": 3000,
+   "item": "سقطت «وبينهم»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4180,
+   "find": "وَعَوَرِ ثَلَاثِينَ",
+   "replace": "وَعَارِيَّةِ ثَلَاثِينَ",
+   "number": 3041,
+   "item": "«عارية» صارت «عور»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4580,
+   "find": "فَجَعَلَتْ تَضَعُ",
+   "replace": "فَجَعَلَتْ لَا تَضَعُ",
+   "number": 3316,
+   "item": "سقطت «لا»، وبعدها «إلا رغا»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4599,
+   "find": "وَاللَّهِ أُفَارِقُكَ",
+   "replace": "وَاللَّهِ لَا أُفَارِقُكَ",
+   "number": 3328,
+   "item": "سقط النفي",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4646,
+   "find": "الْبَيْضَاءُ عَنْ ذَلِكَ",
+   "replace": "الْبَيْضَاءُ، فَنَهَاهُ عَنْ ذَلِكَ",
+   "number": 3359,
+   "item": "سقط الفعل",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4693,
+   "find": "كِرَاءِ الْأَرْضِ، فَقَالَ: أَبِالذَّهَبِ",
+   "replace": "كِرَاءِ الْأَرْضِ، فَقُلْتُ: أَبِالذَّهَبِ",
+   "number": 3393,
+   "item": "السائل هو الراوي، والجواب بعده",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4698,
+   "find": "فَقَالَ رَسُولُ اللَّهِ ﷺ: عَنْ أَمْرٍ",
+   "replace": "فَقَالَ: نَهَانَا رَسُولُ اللَّهِ ﷺ عَنْ أَمْرٍ",
+   "number": 3397,
+   "item": "سقط الفعل",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4699,
+   "find": "إِنَّ رَسُولَ اللَّهِ ﷺ أَمْرٍ كَانَ",
+   "replace": "إِنَّ رَسُولَ اللَّهِ ﷺ يَنْهَاكُمْ عَنْ أَمْرٍ كَانَ",
+   "number": 3398,
+   "item": "سقط «ينهاكم عن»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4922,
+   "find": "بَلْ عَمَقٌ مَضْمُونَةٌ",
+   "replace": "بَلْ عَارِيَّةٌ مَضْمُونَةٌ",
+   "number": 3562,
+   "item": "«عارية» صارت «عمق»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4923,
+   "find": "عَوَرً أَمْ غَصْبًا",
+   "replace": "عَارِيَّةٌ أَمْ غَصْبًا",
+   "number": 3563,
+   "item": "«عارية» صارت «عور»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4923,
+   "find": "لَا، بَلْ عَوَرً",
+   "replace": "لَا، بَلْ عَارِيَّةٌ",
+   "number": 3563,
+   "item": "«عارية» صارت «عور»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4925,
+   "find": "الْعَوَرُ مُؤَدَّاةٌ",
+   "replace": "الْعَارِيَّةُ مُؤَدَّاةٌ",
+   "number": 3565,
+   "item": "«العارية» صارت «العور»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4926,
+   "find": "أَعَوَرٌ مَضْمُونَةٌ، أَوْ عَوَرٌ مُؤَدَّاةٌ",
+   "replace": "أَعَارِيَّةٌ مَضْمُونَةٌ، أَوْ عَارِيَّةٌ مُؤَدَّاةٌ",
+   "number": 3566,
+   "item": "«عارية» صارت «عور» في الموضعين",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 4996,
+   "find": "ضَلَالَةَ نَمَل",
+   "replace": "ضَلَالَةَ الْعَمَلِ",
+   "number": 3612,
+   "item": "تبدّلت الكلمة",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 5400,
+   "find": "وَكَانَ عَبْدُ اللَّهِ بْنُ عُمَرَ يُعَلِّمُهُنَّ",
+   "replace": "وَكَانَ عَبْدُ اللَّهِ بْنُ عَمْرٍو يُعَلِّمُهُنَّ",
+   "number": 3893,
+   "item": "الحديث حديثه، من رواية عمرو بن شعيب عن أبيه عن جده",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 5432,
+   "find": "اسْمُهَا فَرِحَ وَرُئِيَ",
+   "replace": "اسْمُهَا فَرِحَ بِهَا وَرُئِيَ",
+   "number": 3920,
+   "item": "وقبله «فرح به ورئي»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 6117,
+   "find": "ثُمَّ قَالَ: «بِالتَّوْرَاةِ»",
+   "replace": "ثُمَّ قَالَ: «ائْتُونِي بِالتَّوْرَاةِ»",
+   "number": 4449,
+   "item": "سقط الفعل، وبعده «فأتي بها»",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 6249,
+   "find": "فِي بُطُونِ أَوْلَادِهَا",
+   "replace": "فِي بُطُونِهَا أَوْلَادُهَا",
+   "number": 4547,
+   "item": "كذا في 4588 بالإسناد نفسه",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 6405,
+   "find": "الْمَعْنَى، قَالَ: حَدَّثَنَا",
+   "replace": "الْمَعْنَى، قَالَا: حَدَّثَنَا",
+   "number": 4674,
+   "item": "الشيخان اثنان",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 6437,
+   "find": "زَيْدِ بْنِ أُنَيْسَةَ",
+   "replace": "زَيْدِ بْنِ أَبِي أُنَيْسَةَ",
+   "number": 4703,
+   "item": "كذا في 4704",
+   "witnesses": [
+    "shamela-117359",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 76,
+   "find": "عَنْ أَبِيهِ قَالَ: مُسَدَّدٌ قَالَ:",
+   "replace": "عَنْ أَبِيهِ، قَالَ مُسَدَّدٌ: قَالَ:",
+   "number": 49,
+   "item": "القائل مسدد",
+   "witnesses": [
+    "shamela-117359"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 234,
+   "find": "مِنْ بَيْنِ يَدَيَّ الَّتِي قَبْلَهَا: يَا عُقْبَةُ، أَجْوَدُ",
+   "replace": "مِنْ بَيْنِ يَدَيَّ: الَّتِي قَبْلَهَا يَا عُقْبَةُ أَجْوَدُ",
+   "number": 169,
+   "item": "القول يبدأ بعد «يدي»",
+   "witnesses": [
+    "shamela-117359"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 2464,
+   "find": "فَقَالَ: عَلِيٌّ",
+   "replace": "فَقَالَ عَلِيٌّ",
+   "number": 1849,
+   "item": "القائل علي",
+   "witnesses": [
+    "shamela-117359"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3636,
+   "find": "قَالَ لَهُمْ: خُبَيْبٌ دَعُونِي",
+   "replace": "قَالَ لَهُمْ خُبَيْبٌ: دَعُونِي",
+   "number": 2660,
+   "item": "القائل خبيب",
+   "witnesses": [
+    "shamela-117359"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3658,
+   "find": "قَالَ: غَيْرُ أَبِي صَالِحٍ - عَنِ",
+   "replace": "قَالَ غَيْرُ أَبِي صَالِحٍ: - عَنِ",
+   "number": 2675,
+   "item": "القائل غير أبي صالح",
+   "witnesses": [
+    "shamela-117359"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3719,
+   "find": "قَالَ: النُّفَيْلِيُّ الْأَنْدَرَاوَرْدِيُّ",
+   "replace": "قَالَ النُّفَيْلِيُّ: الْأَنْدَرَاوَرْدِيُّ",
+   "number": 2713,
+   "item": "القائل النفيلي",
+   "witnesses": [
+    "shamela-117359"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 3958,
+   "find": "قَالَ مُصْعَبُ بْنُ عُمَيْرٍ: قُتِلَ",
+   "replace": "قَالَ: مُصْعَبُ بْنُ عُمَيْرٍ قُتِلَ",
+   "number": 2876,
+   "item": "القائل خباب، ومصعب هو المقتول",
+   "witnesses": [
+    "shamela-117359"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 5750,
+   "find": "بِيَدِهَا، كِتَابٌ",
+   "replace": "بِيَدِهَا كِتَابٌ",
+   "number": 4166,
+   "item": "الفاصلة تقطع الجملة",
+   "witnesses": [
+    "shamela-117359"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 5966,
+   "find": "فَقَالَ: لِي ابْنُ أَبِي سَلَمَةَ",
+   "replace": "فَقَالَ لِي ابْنُ أَبِي سَلَمَةَ",
+   "number": 4328,
+   "item": "القائل ابن أبي سلمة",
+   "witnesses": [
+    "shamela-117359"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 6086,
+   "find": "فَقَالَ: لِي حَدَّثَنِي",
+   "replace": "فَقَالَ لِي: حَدَّثَنِي",
+   "number": 4420,
+   "item": "«لي» متعلقة بالفعل",
+   "witnesses": [
+    "shamela-117359"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
+  },
+  {
+   "collection": "abudawud",
+   "shamela": 1726,
+   "entry": 6102,
+   "find": "وَقَالَ: هِشَامٌ مُحَمَّدُ",
+   "replace": "وَقَالَ هِشَامٌ: مُحَمَّدُ",
+   "number": 4436,
+   "item": "القائل هشام",
+   "witnesses": [
+    "shamela-117359"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ164 (Docs/changes/2026-12-22-text-fixes-abudawud.md)"
+   }
   }
  ]
 }
