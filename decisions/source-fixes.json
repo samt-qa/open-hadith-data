@@ -6212,6 +6212,3937 @@
     "date": "2026-12-22",
     "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ98 (Docs/changes/2026-12-22-text-fixes-tirmidhi.md)"
    }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 860,
+   "find": "وَلَمْ يَكُنْ يُصَلِّي",
+   "replace": "وَلَمْ يَكُنْ يُصَلَّى",
+   "number": 535,
+   "item": "ياء مكان الألف المقصورة، والمراد صلاة العشاء",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 2200,
+   "find": "بَقِيَ ثُلُثٌ مِنَ",
+   "replace": "بَقِيَ ثَلَاثٌ مِنَ",
+   "number": 1364,
+   "item": "سقطت الألف، وقبلها «بقي سبع من الشهر»",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 2467,
+   "find": "أَخْرَاسِكُمْ",
+   "replace": "أَحْرَاسِكُمْ",
+   "number": 1535,
+   "item": "خاء مكان الحاء، جمع «حرس»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 2941,
+   "find": "نَعَى لَهُمَا",
+   "replace": "نَعَى لَهُمُ",
+   "number": 1879,
+   "item": "ألف زائدة، والضمير للناس",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 3070,
+   "find": "أُبَيٍّ بْنُ سَلُولَ",
+   "replace": "أُبَيٍّ ابْنُ سَلُولَ",
+   "number": 1966,
+   "item": "«سلول» ليست اسم أبيه، فتثبت الألف",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 3070,
+   "find": "يَا ٩٢٤٧ عُمَرُ",
+   "replace": "يَا عُمَرُ",
+   "number": 1966,
+   "item": "رقم دخيل",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 3167,
+   "find": "فَامْسِكُوا",
+   "replace": "فَأَمْسِكُوا",
+   "number": 2032,
+   "item": "من «أمسك»، وهمزته همزة قطع",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 3239,
+   "find": "حَتَّى أَنَّ",
+   "replace": "حَتَّى إِنَّ",
+   "number": 2086,
+   "item": "«إن» بعد «حتى» الابتدائية مكسورة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 3359,
+   "find": "قَالَ: ٤ أَنْبَأَنَا",
+   "replace": "قَالَ: أَنْبَأَنَا",
+   "number": 2172,
+   "item": "رقم دخيل",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 3469,
+   "find": "ادْنِيَا فَكُلَا",
+   "replace": "أَدْنِيَا فَكُلَا",
+   "number": 2264,
+   "item": "من «أدنى»، وهمزته همزة قطع",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 3711,
+   "find": "فَآتَاهُ فَصِيلًا",
+   "replace": "فَأَتَاهُ فَصِيلًا",
+   "number": 2458,
+   "item": "من «أتى» لا من «آتى»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4021,
+   "find": "حَيْثُ بَدَا",
+   "replace": "حَيْثُ بَدَأَ",
+   "number": 2657,
+   "item": "من «بدأ»، سقطت الهمزة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4123,
+   "find": "وَبَدَا رَسُولُ",
+   "replace": "وَبَدَأَ رَسُولُ",
+   "number": 2732,
+   "item": "من «بدأ»، سقطت الهمزة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4137,
+   "find": "فَاهْدِ",
+   "replace": "فَأَهْدِ",
+   "number": 2744,
+   "item": "من «أهدى»، وهمزته همزة قطع",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4563,
+   "find": "حَتَّى أَنَّ ذِفْرَاهَا",
+   "replace": "حَتَّى إِنَّ ذِفْرَاهَا",
+   "number": 3018,
+   "item": "مكسورة بعد «حتى» الابتدائية، ونص عليه الشارح",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4723,
+   "find": "هَاجِرًا، وَمَاتَ",
+   "replace": "هَاجَرَ أَوْ مَاتَ",
+   "number": 3132,
+   "item": "ألف «أو» التصقت بالفعل قبلها",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4815,
+   "find": "وَالْمَجْنُونُ",
+   "replace": "وَالْمَجْنُوبُ",
+   "number": 3194,
+   "item": "نون مكان الباء، وهو من مات بذات الجنب",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5065,
+   "find": "جَثْمٍ",
+   "replace": "جُشَمَ",
+   "number": 3371,
+   "item": "ثاء مكان الشين، وهي قبيلة معروفة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5170,
+   "find": "أَنَّ أَبَوَايَ",
+   "replace": "أَنَّ أَبَوَيَّ",
+   "number": 3439,
+   "item": "اسم «أن» منصوب",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5212,
+   "find": "بِاللهِ أَنَّهُ لَمِنَ الْكَاذِبِينَ، فَلَمَّا",
+   "replace": "بِاللهِ إِنَّهُ لَمِنَ الْكَاذِبِينَ، فَلَمَّا",
+   "number": 3469,
+   "item": "مكسورة في جواب القسم وبعدها لام الابتداء",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5256,
+   "find": "» ١٥٠.",
+   "replace": "».",
+   "number": 3498,
+   "item": "رقم دخيل",
+   "witnesses": [],
+   "note": "رقم إحالة دخل في المتن، والتفصيل في ملف السجل",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5260,
+   "find": "» ١٥٠.",
+   "replace": "».",
+   "number": 3500,
+   "item": "رقم دخيل",
+   "witnesses": [],
+   "note": "رقم إحالة دخل في المتن، والتفصيل في ملف السجل",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5261,
+   "find": "» ١٥٠.",
+   "replace": "».",
+   "number": 3501,
+   "item": "رقم دخيل",
+   "witnesses": [],
+   "note": "رقم إحالة دخل في المتن، والتفصيل في ملف السجل",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5284,
+   "find": "» ٢٠.",
+   "replace": "».",
+   "number": 3523,
+   "item": "رقم دخيل",
+   "witnesses": [],
+   "note": "رقم إحالة دخل في المتن، والتفصيل في ملف السجل",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5465,
+   "find": "فَاعْتِقْهَا",
+   "replace": "فَأَعْتِقْهَا",
+   "number": 3653,
+   "item": "من «أعتق»، وهمزته همزة قطع",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5993,
+   "find": "ذَلِكَ لِذَلِكَ [الْيَهُودِ]",
+   "replace": "ذَلِكَ لِذَلِكَ الْيَهُودِيِّ",
+   "number": 4080,
+   "item": "سقطت الياء، والمراد رجل واحد",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6212,
+   "find": "رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ ﷺ",
+   "replace": "رَسُولِ اللهِ ﷺ",
+   "number": 4242,
+   "item": "بقية من الصلاة مكررة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6354,
+   "find": "فَاهْدُوا",
+   "replace": "فَأَهْدُوا",
+   "number": 4345,
+   "item": "من «أهدى»، وهمزته همزة قطع",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6903,
+   "find": "قَالَ: نَعَمْ، أَعْفُ.",
+   "replace": "قَالَ: نَعَمْ، اعْفُ.",
+   "number": 4726,
+   "item": "من «عفا»، وهمزته همزة وصل",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7023,
+   "find": "امْرَأَةً حَذَفَتِ",
+   "replace": "امْرَأَةً خَذَفَتِ",
+   "number": 4813,
+   "item": "حاء مكان الخاء، من «الخذف» بالحصى",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7572,
+   "find": "الْارْفَاهِ",
+   "replace": "الْإِرْفَاهِ",
+   "number": 5239,
+   "item": "مصدر «أرفه»، وهمزته همزة قطع",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7606,
+   "find": "فَلَا تَمَسِّ طِيبًا",
+   "replace": "فَلَا تَمَسِّي طِيبًا",
+   "number": 5261,
+   "item": "خطاب للمرأة، سقطت الياء",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7806,
+   "find": "اعْطُونَا",
+   "replace": "أَعْطُونَا",
+   "number": 5400,
+   "item": "من «أعطى»، وهمزته همزة قطع",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7837,
+   "find": "يَمُرُّ؟؟،",
+   "replace": "يَمُرُّ،",
+   "number": 5416,
+   "item": "علامتان دخيلتان",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 8121,
+   "find": "حَزْنٍ؟؟",
+   "replace": "حَزْنٍ",
+   "number": 5601,
+   "item": "علامتان دخيلتان",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 72,
+   "find": "<a href=\"inr://man-729\">الْأَشْعَثِ بْنِ عَبْدِ الْمَلِكِ",
+   "replace": "<a href=\"inr://man-0\">الْأَشْعَثِ بْنِ عَبْدِ اللهِ",
+   "number": 36,
+   "item": "هو أشعث بن عبد الله",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 227,
+   "find": "هُذَيْلِ بْنِ شُرَحْبِيلَ",
+   "replace": "هُزَيْلِ بْنِ شُرَحْبِيلَ",
+   "number": 125,
+   "item": "ذال مكان الزاي، وفي التقريب «هزيل»",
+   "witnesses": [],
+   "sub": "م",
+   "note": "شاهده من الذخيرة",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 291,
+   "find": "بْنِ الْحَكَمِ",
+   "replace": "بْنِ عَبْدِ الْحَكَمِ",
+   "number": 166,
+   "item": "سقطت «عبد»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 333,
+   "find": "[شُعَيْبُ بْنُ يُونُسَ]",
+   "replace": "شُعَيْبُ بْنُ يُوسُفَ",
+   "number": 197,
+   "item": "هو شيخ النسائي",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 542,
+   "find": "[مُحَمَّدِ بْنِ عَبْدِ الْوَاحِدِ]",
+   "replace": "عُمَرَ بْنِ عَبْدِ الْوَاحِدِ",
+   "number": 330,
+   "item": "هو الراوي عن الأوزاعي، وعلى الصواب في 56",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 542,
+   "find": "[عَمْرِو بْنِ الْوَلِيدِ]",
+   "replace": "مُحَمَّدِ بْنِ الْوَلِيدِ",
+   "number": 330,
+   "item": "هو الزبيدي، وعلى الصواب في 56",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 546,
+   "find": "[سَعِيدِ بْنِ أَبِي سَلَمَةَ]",
+   "replace": "سَعِيدِ بْنِ سَلَمَةَ",
+   "number": 332,
+   "item": "«أبي» زائدة، وعلى الصواب في 59",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 583,
+   "find": "أَخْبَرَنَا <a href=\"inr://man-5898\">مُوسَى",
+   "replace": "أَخْبَرَنَا <a href=\"inr://man-5898\">أَبُو مُوسَى",
+   "number": 357,
+   "item": "سقطت «أبو»، وهو محمد بن المثنى",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 678,
+   "find": "عَنْ <a href=\"inr://man-6092\">سَعْدٍ </a>(^١) <a href=\"inr://man-2472\">وَسُفْيَانَ",
+   "replace": "عَنْ <a href=\"inr://man-6092\">مِسْعَرٍ </a>(^١) <a href=\"inr://man-2472\">وَسُفْيَانَ",
+   "number": 417,
+   "item": "سقطت الميم وتغيرت الراء",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 754,
+   "find": "عَنِ <a href=\"inr://man-1389\">الْحَسَنِ بْنِ زِيَادٍ",
+   "replace": "عَنِ <a href=\"inr://man-1389\">الْحَسَنِ",
+   "number": 466,
+   "item": "«بن زياد» زائدة، وهو الحسن البصري",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 839,
+   "find": "ابْنِ جُبَيْرَةَ",
+   "replace": "ابْنِ هُبَيْرَةَ",
+   "number": 521,
+   "item": "جيم مكان الهاء",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 868,
+   "find": "الْخُضَرِيُّ",
+   "replace": "الْحَفَرِيُّ",
+   "number": 541,
+   "item": "هو أبو داود الحفري",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 1532,
+   "find": "[مَسْعُودٍ] </a>(^١) <a href=\"inr://man-3340\">[و] </a>(^٢)<a href=\"inr://man-3340\"> الْمَسْعُودِيِّ",
+   "replace": "مِسْعَرٍ </a>(^١) (^٢)<a href=\"inr://man-3340\">وَالْمَسْعُودِيِّ",
+   "number": 951,
+   "item": "دال مكان الراء، واختلطت الواو",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 1542,
+   "find": "عَمْرِو بْنِ ذَرٍّ",
+   "replace": "عُمَرَ بْنِ ذَرٍّ",
+   "number": 957,
+   "item": "واو زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 1620,
+   "find": "[مُحَمَّدُ بْنُ عَلِيٍّ]",
+   "replace": "مُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى",
+   "number": 1007,
+   "item": "سقط بعض الاسم",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 1772,
+   "find": "بْنِ الْحَكَمِ",
+   "replace": "بْنِ عَبْدِ الْحَكَمِ",
+   "number": 1099,
+   "item": "سقطت «عبد»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 1774,
+   "find": "عُبَيْدَةُ",
+   "replace": "عَبْدَةُ",
+   "number": 1100,
+   "item": "ياء زائدة، وهو عبدة بن سليمان",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 1885,
+   "find": "[الْمَعَافِرِيِّ]",
+   "replace": "الْمُعَاوِيِّ",
+   "number": 1160,
+   "item": "نسبة إلى بني معاوية من الأنصار",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 1920,
+   "find": "حَدَّثَنَا <a href=\"inr://man-4195\">عَبْدُ اللهِ وَهُوَ",
+   "replace": "حَدَّثَنَا <a href=\"inr://man-4195\">عُبَيْدُ اللهِ وَهُوَ",
+   "number": 1183,
+   "item": "سقطت الياء، وهو العمري",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 1935,
+   "find": "[عَبْدُ اللهِ]",
+   "replace": "عُبَيْدُ اللهِ",
+   "number": 1193,
+   "item": "سقطت الياء، وهو ابن سعيد",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 1945,
+   "find": "[عَبْدِ اللهِ بْنِ سَعِيدِ عَنْ أَبِي هِنْدٍ]",
+   "replace": "عَبْدِ اللهِ بْنِ سَعِيدِ بْنِ أَبِي هِنْدٍ",
+   "number": 1201,
+   "item": "«عن» مكان «بن»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 1982,
+   "find": "[سَعِيدِ بْنِ إِبْرَاهِيمَ]",
+   "replace": "سَعْدِ بْنِ إِبْرَاهِيمَ",
+   "number": 1227,
+   "item": "ياء زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 2000,
+   "find": "[<a href=\"inr://man-3875\">عَبْدُ اللهِ </a>بْنُ <a href=\"inr://man-6092\">مِسْعَرٍ </a>]",
+   "replace": "<a href=\"inr://man-3875\">عَبْدُ اللهِ </a>عَنْ <a href=\"inr://man-6092\">مِسْعَرٍ </a>",
+   "number": 1242,
+   "item": "«بن» مكان «عن»، وهو ابن المبارك",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 2024,
+   "find": "[بِنْ دَارٍ]",
+   "replace": "بُنْدَارٌ",
+   "number": 1262,
+   "item": "لقب محمد بن بشار، انقسم كلمتين",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 2120,
+   "find": "<a href=\"inr://man-4869\">عَمْرُو بْنُ عَلِيٍّ",
+   "replace": "<a href=\"inr://man-4900\">عَمْرُو بْنُ مَنْصُورٍ",
+   "number": 1318,
+   "item": "هو الراوي عن أبي نعيم",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 2159,
+   "find": "<a href=\"inr://man-4014\">عَبْدِ الْمَلِكِ بْنِ أَعْيَنَ",
+   "replace": "<a href=\"inr://man-4042\">عَبْدِ الْمَلِكِ بْنِ عُمَيْرٍ",
+   "number": 1341,
+   "item": "بيّن الشارح أنه ابن عمير",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 2210,
+   "find": "[الْحَكَمِ بْنِ أَبِي مِينَاءَ]",
+   "replace": "الْحَكَمِ بْنِ مِينَاءَ",
+   "number": 1370,
+   "item": "«أبي» زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 2285,
+   "find": "[إِسْرَائِيلُ]",
+   "replace": "شَرِيكٌ",
+   "number": 1415,
+   "item": "علي بن حجر لم يدرك إسرائيل",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 2333,
+   "find": "بْنِ أَبِي سُلَيْمَانَ",
+   "replace": "بْنِ أَبِي سُلَيْمٍ",
+   "number": 1447,
+   "item": "ألف ونون زائدتان",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 2454,
+   "find": "يَزِيدَ بْنِ خَالِدٍ",
+   "replace": "زَيْدِ بْنِ خَالِدٍ",
+   "number": 1525,
+   "item": "ياء زائدة، وهو الجهني الصحابي",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 2503,
+   "find": "بْنُ دِينَارٍ",
+   "replace": "بْنُ نِيَارٍ",
+   "number": 1563,
+   "item": "هو أبو بردة بن نيار",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 2764,
+   "find": "[عَنْ <a href=\"inr://man-1972\">أَبِي الْجَوْزَاءِ]",
+   "replace": "عَنْ <a href=\"inr://man-1972\">أَبِي الْحَوْرَاءِ",
+   "number": 1745,
+   "item": "جيم وزاي مكان الحاء والراء",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 2791,
+   "find": "عَنْ <a href=\"inr://man-4671\">عَمْرِو </a>(^١)  بْنِ الْحَكَمِ",
+   "replace": "عَنْ <a href=\"inr://man-4671\">عُمَرَ </a>(^١)  بْنِ الْحَكَمِ",
+   "number": 1764,
+   "item": "واو زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 2828,
+   "find": "الْحَسَنُ بْنُ مَنْصُورِ",
+   "replace": "الْحُسَيْنُ بْنُ مَنْصُورِ",
+   "number": 1794,
+   "item": "سقطت الياء",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 2991,
+   "find": "بْنِ يُونُسَ",
+   "replace": "بْنِ جَوْشَنٍ",
+   "number": 1912,
+   "item": "هو عيينة بن عبد الرحمن بن جوشن",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 3027,
+   "find": "بْنِ سَعْدٍ",
+   "replace": "بْنِ سُوَيْدٍ",
+   "number": 1939,
+   "item": "هو معاوية بن سويد",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 3241,
+   "find": "مُحَمَّدُ بْنُ غَيْلَانَ",
+   "replace": "مَحْمُودُ بْنُ غَيْلَانَ",
+   "number": 2087,
+   "item": "سقطت الواو",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 3259,
+   "find": "أَخْبَرَنَا <a href=\"inr://man-4166\">عَبْدُ اللهِ بْنُ سَعْدِ",
+   "replace": "أَخْبَرَنَا <a href=\"inr://man-4166\">عُبَيْدُ اللهِ بْنُ سَعْدِ",
+   "number": 2099,
+   "item": "سقطت الياء",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 3433,
+   "find": "الْآدَمِيُّ",
+   "replace": "الْأَدَمِيُّ",
+   "number": 2234,
+   "item": "نسبة إلى بيع الأدم، أي الجلد",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 3452,
+   "find": "الْعَدَّانِيُّ",
+   "replace": "الْعَدَنِيُّ",
+   "number": 2251,
+   "item": "ألف زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 3706,
+   "find": "[شُرَيْحُ بْنُ النُّعْمَانِ]",
+   "replace": "سُرَيْجُ بْنُ النُّعْمَانِ",
+   "number": 2455,
+   "item": "شريح تابعي لا يدرك حماد بن سلمة",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 3813,
+   "find": "الزَّارِعُ",
+   "replace": "الذَّارِعُ",
+   "number": 2524,
+   "item": "زاي مكان الذال",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 3870,
+   "find": "[يَحْيَى بْنِ سَعِيدٍ]",
+   "replace": "بَحِيرِ بْنِ سَعْدٍ",
+   "number": 2561,
+   "item": "هو الراوي عن خالد بن معدان",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 3898,
+   "find": "[عَبْدِ الرَّحْمَنِ بْنِ أَبِي نُعَيْمٍ]",
+   "replace": "عَبْدِ الرَّحْمَنِ بْنِ أَبِي نُعْمٍ",
+   "number": 2578,
+   "item": "ياء زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4112,
+   "find": "الْأَشْعَثُ",
+   "replace": "الْأَعْمَشُ",
+   "number": 2722,
+   "item": "تغير الاسم",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4332,
+   "find": "[عَمْرُو بْنُ حَفْصِ بْنِ غِيَاثٍ]",
+   "replace": "عُمَرُ بْنُ حَفْصِ بْنِ غِيَاثٍ",
+   "number": 2878,
+   "item": "واو زائدة",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4443,
+   "find": "[الزُّبَيْرِ بْنِ عَدِيٍّ]",
+   "replace": "الزُّبَيْرِ بْنِ عَرَبِيٍّ",
+   "number": 2946,
+   "item": "دال مكان الراء والباء",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4488,
+   "find": "بْنِ الْحَكَمِ",
+   "replace": "بْنِ عَبْدِ الْحَكَمِ",
+   "number": 2974,
+   "item": "سقطت «عبد»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4493,
+   "find": "[ابنَ عَمْرٍو </a><hadeeth><hadeeth-5325>ذَكَرَ]",
+   "replace": "ابْنَ عُمَرَ </a><hadeeth><hadeeth-5325>وَذَكَرَ",
+   "number": 2977,
+   "item": "واو العطف التصقت بالاسم",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4594,
+   "find": "عَنْ <a href=\"inr://man-2717\">يَسَارٍ",
+   "replace": "عَنْ <a href=\"inr://man-2717\">سَيَّارٍ",
+   "number": 3041,
+   "item": "تقدمت الياء على السين",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4614,
+   "find": "سُفْيَانُ </a>[عَنْ <a href=\"inr://man-1277\">سُفْيَانُ بْنُ حَبِيبٍ]",
+   "replace": "سُفْيَانُ </a>عَنْ <a href=\"inr://man-1277\">حَبِيبٍ",
+   "number": 3056,
+   "item": "هو حبيب بن أبي ثابت، و«سفيان بن» زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4672,
+   "find": "[عَمْرُو بْنُ مُحَمَّدِ بْنِ الْمُنْكَدِرِ]",
+   "replace": "عُمَرُ بْنُ مُحَمَّدِ بْنِ الْمُنْكَدِرِ",
+   "number": 3097,
+   "item": "واو زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4718,
+   "find": "حَدَّثَنَا <a href=\"inr://man-4412\">حَمَّادٌ",
+   "replace": "حَدَّثَنَا <a href=\"inr://man-4412\">عَفَّانُ",
+   "number": 3128,
+   "item": "تغير الاسم",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4804,
+   "find": "يُسَيْرِ بْنِ عَمْرٍو",
+   "replace": "يُسَيْرِ بْنِ عَمِيلَةَ",
+   "number": 3186,
+   "item": "تغير اسم الأب",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4917,
+   "find": "زِيَادِ بْنِ سَعِيدٍ",
+   "replace": "زِيَادِ بْنِ سَعْدٍ",
+   "number": 3264,
+   "item": "ياء زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4995,
+   "find": "يَحْيَى أَبُو الْوَزِيرِ",
+   "replace": "يَحْيَى بْنِ الْوَزِيرِ",
+   "number": 3321,
+   "item": "«أبو» مكان «بن»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5043,
+   "find": "عَبْدُ الرَّحْمَنِ بْنُ مُحَمَّدِ",
+   "replace": "عَبْدُ اللهِ بْنُ مُحَمَّدِ",
+   "number": 3354,
+   "item": "سبق نظر إلى اسم الجد",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5130,
+   "find": "يَحْيَى، عَنْ أَبِي إِسْحَاقَ",
+   "replace": "يَحْيَى بْنُ أَبِي إِسْحَاقَ",
+   "number": 3413,
+   "item": "«عن» مكان «بن»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5130,
+   "find": "عَنْ <a href=\"inr://man-3732\">عَبْدِ اللهِ بْنِ عَبَّاسٍ",
+   "replace": "عَنْ <a href=\"inr://man-0\">عُبَيْدِ اللهِ بْنِ عَبَّاسٍ",
+   "number": 3413,
+   "item": "سقطت الياء",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5131,
+   "find": "سَلْمَ بْنَ زَرِيرٍ",
+   "replace": "سَالِمَ بْنَ رَزِينٍ",
+   "number": 3414,
+   "item": "انقلب الاسم إلى راو آخر",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5154,
+   "find": "أَبِي مَعْمَرٍ الْخَطْمِيِّ",
+   "replace": "أَبِي جَعْفَرٍ الْخَطْمِيِّ",
+   "number": 3429,
+   "item": "تغيرت الكنية",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5354,
+   "find": "سَالِمُ بْنُ عَبْدِ الرَّحْمَنِ",
+   "replace": "سَلْمُ بْنُ عَبْدِ الرَّحْمَنِ",
+   "number": 3567,
+   "item": "ألف زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5400,
+   "find": "عَنْ <a href=\"inr://man-3834\">أَيُّوبَ بْنِ عَوْنٍ",
+   "replace": "عَنِ <a href=\"inr://man-3834\">ابْنِ عَوْنٍ",
+   "number": 3598,
+   "item": "«أيوب» زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5469,
+   "find": "[مُحَمَّدُ بْنُ مُحَمَّدٍ]",
+   "replace": "مُحَمَّدُ بْنُ أَحْمَدَ",
+   "number": 3657,
+   "item": "تغير اسم الأب",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5510,
+   "find": "عَنْ <a href=\"inr://man-6858\">وَهْبٍ",
+   "replace": "عَنْ <a href=\"inr://man-6858\">وُهَيْبٍ",
+   "number": 3691,
+   "item": "سقطت الياء",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5548,
+   "find": "مُحَمَّدُ بْنُ عَبْدِ اللهِ </a>(^١)<a href=\"inr://man-5798\"> بْنِ يَزِيدَ",
+   "replace": "مُحَمَّدُ بْنُ عُبَيْدِ اللهِ </a>(^١)<a href=\"inr://man-5798\"> بْنِ يَزِيدَ",
+   "number": 3723,
+   "item": "سقطت الياء",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5591,
+   "find": "يَحْيَى بْنِ أَبِي هَانِئٍ",
+   "replace": "يَحْيَى بْنِ هَانِئٍ",
+   "number": 3758,
+   "item": "«أبي» زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5611,
+   "find": "[أَبُو الْوَلِيدِ]",
+   "replace": "الْوَلِيدُ",
+   "number": 3771,
+   "item": "«أبو» زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5648,
+   "find": "[عُبَيْدَ اللهِ بْنَ عُمَيْرٍ]",
+   "replace": "عُبَيْدَ بْنَ عُمَيْرٍ",
+   "number": 3795,
+   "item": "لفظ الجلالة زائد",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5685,
+   "find": "لَهُ، عَنْ <a href=\"inr://man-2478\">سُلَيْمَانَ </a>(^١)،\n\n⦗٢١⦘",
+   "replace": "لَهُ، عَنْ <a href=\"inr://man-2478\">سُفْيَانَ </a>(^١)،\n\n⦗٢١⦘",
+   "number": 3817,
+   "item": "هو ابن عيينة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5761,
+   "find": "خَالَفَهُ عَمْرُو بْنُ أَبِي سَلَمَةَ",
+   "replace": "خَالَفَهُ عُمَرُ بْنُ أَبِي سَلَمَةَ",
+   "number": 3883,
+   "item": "واو زائدة",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5793,
+   "find": "حَفْصُ بْنُ غِيَاثٍ",
+   "replace": "حَفْصُ بْنُ عِنَانٍ",
+   "number": 3915,
+   "item": "هو الراوي عن نافع",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5799,
+   "find": "شُرَيْحٌ",
+   "replace": "سُرَيْجٌ",
+   "number": 3920,
+   "item": "هو ابن النعمان، كما في 2455",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5804,
+   "find": "حَفْصِ بْنِ رَبِيعَةَ",
+   "replace": "جَعْفَرِ بْنِ رَبِيعَةَ",
+   "number": 3925,
+   "item": "سقطت العين وتغير أول الاسم",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5838,
+   "find": "[مُرَّةَ الْجُهَنِيِّ]",
+   "replace": "مُرَّةَ",
+   "number": 3947,
+   "item": "«الجهني» زائدة، وهو مرة الهمداني",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5840,
+   "find": "الصَّنْعَانِيُّ",
+   "replace": "الصَّغَانِيُّ",
+   "number": 3949,
+   "item": "نون وعين مكان الغين",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5842,
+   "find": "[هَاشَمُ </a>بْنُ <a href=\"inr://man-4361\">عَبْدِ اللهِ، </a>]",
+   "replace": "هِشَامٌ، </a>عَنْ <a href=\"inr://man-4361\">أَبِيهِ، </a>",
+   "number": 3951,
+   "item": "هو هشام بن عروة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5843,
+   "find": "هَاشَمٍ",
+   "replace": "هِشَامٍ",
+   "number": 3952,
+   "item": "هو هشام بن عروة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5860,
+   "find": "حُمَيْدِ بْنِ الطَّوِيلِ",
+   "replace": "حُمَيْدٍ الطَّوِيلِ",
+   "number": 3967,
+   "item": "«بن» زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5879,
+   "find": "عَبْدِ الرَّحْمَنِ بْنِ مُرَّةَ",
+   "replace": "عَبْدِ اللهِ بْنِ مُرَّةَ",
+   "number": 3985,
+   "item": "تغير الاسم",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5920,
+   "find": "عَبْدُ اللهِ عَنْ عُثْمَانَ",
+   "replace": "عَبْدُ اللهِ بْنُ عُثْمَانَ",
+   "number": 4021,
+   "item": "«عن» مكان «بن»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5960,
+   "find": "خَالِدٌ عَنْ عَبْدِ الرَّحْمَنِ",
+   "replace": "خَالِدُ بْنُ عَبْدِ الرَّحْمَنِ",
+   "number": 4054,
+   "item": "«عن» مكان «بن»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5960,
+   "find": "[عَنْ <a href=\"inr://man-611\">إِسْرَئِيلُ </a>]",
+   "replace": "عَنْ <a href=\"inr://man-611\">إِسْرَائِيلَ </a>",
+   "number": 4054,
+   "item": "سقطت الألف",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6022,
+   "find": "الْبَصْرِيُّ الْحَرَّانِيُّ",
+   "replace": "الْبَصْرِيُّ الْبَحْرَانِيُّ",
+   "number": 4103,
+   "item": "سقطت الباء",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6024,
+   "find": "[عَمْرِو بْنِ سَعْدٍ]",
+   "replace": "عُمَرَ بْنِ سَعْدٍ",
+   "number": 4104,
+   "item": "واو زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6035,
+   "find": "زِيَادِ بْنِ رَبَاحٍ",
+   "replace": "زِيَادِ بْنِ رِيَاحٍ",
+   "number": 4114,
+   "item": "باء مكان الياء",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6126,
+   "find": "عَمْرُو </a>(^١)<a href=\"inr://man-4752\"> بْنُ يُونُسَ",
+   "replace": "عُمَرُ </a>(^١)<a href=\"inr://man-4752\"> بْنُ يُونُسَ",
+   "number": 4183,
+   "item": "واو زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6192,
+   "find": "الْخَيْفِيُّ",
+   "replace": "الْحَنَفِيُّ",
+   "number": 4225,
+   "item": "هو أبو علي الحنفي",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6224,
+   "find": "ثَوْبَانَ </a>،  عَنْ <a href=\"inr://man-792\">أَبِيهِ",
+   "replace": "ثَوْبَانَ </a>،  عَنْ <a href=\"inr://man-792\">أُمِّهِ",
+   "number": 4252,
+   "item": "باء وياء مكان الميم",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6236,
+   "find": "بُؤْذُويَةَ",
+   "replace": "بُوذَوَيْهِ",
+   "number": 4260,
+   "item": "همزة ونقط في غير موضعهما",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6313,
+   "find": "عَنْ <a href=\"inr://man-7061\">أَبِي الْحَوْتَكِيَّةِ",
+   "replace": "عَنِ <a href=\"inr://man-7061\">ابْنِ الْحَوْتَكِيَّةِ",
+   "number": 4311,
+   "item": "«أبي» مكان «ابن»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6378,
+   "find": "عَنْ <a href=\"inr://man-4898\">[أَبِي مُسْلِمٍ]",
+   "replace": "عَنِ <a href=\"inr://man-4898\">ابْنِ مُسْلِمٍ",
+   "number": 4361,
+   "item": "«أبي» مكان «ابن»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6439,
+   "find": "عَمْرِو بْنِ سَعِيدٍ",
+   "replace": "عُمَرَ بْنِ سَعِيدٍ",
+   "number": 4403,
+   "item": "واو زائدة، وهو أخو سفيان الثوري",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6455,
+   "find": "الْحَسَنُ </a>(^١)<a href=\"inr://man-1465\"> بْنُ حُرَيْثٍ",
+   "replace": "الْحُسَيْنُ </a>(^١)<a href=\"inr://man-1465\"> بْنُ حُرَيْثٍ",
+   "number": 4412,
+   "item": "سقطت الياء",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6482,
+   "find": "أَبِي إِسْحَاقَ </a>بْنِ (^١) <a href=\"inr://man-2063\">الزُّبَيْرِ",
+   "replace": "أَبِي إِسْحَاقَ </a>عَنِ (^١) <a href=\"inr://man-2063\">الزُّبَيْرِ",
+   "number": 4430,
+   "item": "«بن» مكان «عن»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6506,
+   "find": "سَهَيْلُ </a>(^١)<a href=\"inr://man-2672\"> بْنُ بَكَّارٍ",
+   "replace": "سَهْلُ </a>(^١)<a href=\"inr://man-2672\"> بْنُ بَكَّارٍ",
+   "number": 4447,
+   "item": "ياء زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6513,
+   "find": "عَمْرِو بْنِ سَعِيدٍ",
+   "replace": "عُمَرَ بْنِ سَعِيدٍ",
+   "number": 4452,
+   "item": "واو زائدة، وهو أخو سفيان الثوري",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6536,
+   "find": "مُحْرِزٌ الْوَضَّاحُ",
+   "replace": "مُحْرِزُ بْنُ الْوَضَّاحِ",
+   "number": 4467,
+   "item": "سقطت «بن»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6602,
+   "find": "[هَارُونُ بْنُ يَزِيدَ]",
+   "replace": "هَارُونُ بْنُ زَيْدِ",
+   "number": 4516,
+   "item": "ياء زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6643,
+   "find": "زَيْدِ بْنِ أَبِي عَيَّاشٍ",
+   "replace": "زَيْدِ بْنِ عَيَّاشٍ",
+   "number": 4545,
+   "item": "«أبي» زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6700,
+   "find": "مُوسَى بْنِ شِهَابٍ",
+   "replace": "مُوسَى أَبِي شِهَابٍ",
+   "number": 4587,
+   "item": "«بن» مكان «أبي»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6714,
+   "find": "مُحَمَّدُ بْنُ حَرْبٍ",
+   "replace": "أَحْمَدُ بْنُ حَرْبٍ",
+   "number": 4597,
+   "item": "ميم مكان الهمزة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6776,
+   "find": "سَعْدٌ أنَّ ابْنَ يَحْيَى",
+   "replace": "سَعْدَانُ بْنُ يَحْيَى",
+   "number": 4637,
+   "item": "انقسم الاسم كلمتين",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6856,
+   "find": "حَدَّثَنَا <a href=\"inr://man-2779\">سَعِيدٌ، </a>(^١)  عَنْ <a href=\"inr://man-4301\">عُثْمَانَ",
+   "replace": "حَدَّثَنَا <a href=\"inr://man-2779\">شُعْبَةُ، </a>(^١)  عَنْ <a href=\"inr://man-4301\">عُثْمَانَ",
+   "number": 4692,
+   "item": "وعلى الصواب في الجنائز",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6914,
+   "find": "عَمْرُو بْنُ عَامِرٍ",
+   "replace": "عُمَرُ بْنُ عَامِرٍ",
+   "number": 4735,
+   "item": "واو زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6934,
+   "find": "حَدَّثَنَا <a href=\"inr://man-6068\">هَارُونُ",
+   "replace": "حَدَّثَنَا <a href=\"inr://man-6068\">مَرْوَانُ",
+   "number": 4750,
+   "item": "تغير الاسم",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6988,
+   "find": "حَدَّثَنِي <a href=\"inr://man-1506\">حُصَيْنٌ </a>(^١)\n\n⦗٣٩⦘\nقَالَ",
+   "replace": "حَدَّثَنِي <a href=\"inr://man-1506\">حِصْنٌ </a>(^١)\n\n⦗٣٩⦘\nقَالَ",
+   "number": 4788,
+   "item": "ياء زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6988,
+   "find": "حَدَّثَنِي <a href=\"inr://man-1506\">حُصَيْنٌ </a>(^١)  أَنَّهُ",
+   "replace": "حَدَّثَنِي <a href=\"inr://man-1506\">حِصْنٌ </a>(^١)  أَنَّهُ",
+   "number": 4788,
+   "item": "ياء زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7017,
+   "find": "الطَّائِفِيُّ",
+   "replace": "الطَّرَائِفِيُّ",
+   "number": 4809,
+   "item": "سقطت الراء والألف",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7125,
+   "find": "زُرَيْقٍ",
+   "replace": "رُزَيْقٍ",
+   "number": 4900,
+   "item": "تقدمت الزاي على الراء",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7137,
+   "find": "وَعَبْدِ اللَّهِ </a>(^١) <a href=\"inr://man-6437\">وَمُوسَى",
+   "replace": "وَعُبَيْدِ اللهِ </a>(^١) <a href=\"inr://man-6437\">وَمُوسَى",
+   "number": 4910,
+   "item": "سقطت الياء، وهو العمري",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7158,
+   "find": "عَبْدُ الرَّحْمَنِ بْنُ سُلَيْمَانَ",
+   "replace": "عَبْدُ الرَّحْمَنِ بْنُ سَلْمَانَ",
+   "number": 4929,
+   "item": "ياء زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7224,
+   "find": "[عُبَيْدِ اللهِ بْنِ عُمَيْرٍ]",
+   "replace": "عُبَيْدِ بْنِ عُمَيْرٍ",
+   "number": 4986,
+   "item": "لفظ الجلالة زائد",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7242,
+   "find": "بْنِ عُمَرَ </a>(^١)  قَالَ",
+   "replace": "بْنِ عَمْرٍو </a>(^١)  قَالَ",
+   "number": 4996,
+   "item": "سقطت الواو",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7275,
+   "find": "بْنِ جُبَيْرٍ",
+   "replace": "بْنِ جَبْرٍ",
+   "number": 5019,
+   "item": "ياء زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7299,
+   "find": "عَمْرُو بْنُ عَلِيٍّ",
+   "replace": "عُمَرُ بْنُ عَلِيٍّ",
+   "number": 5034,
+   "item": "واو زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7309,
+   "find": "بْنَ أَيُّوبَ الْبَصْرِيَّ",
+   "replace": "بْنُ أَيُّوبَ الْمِصْرِيُّ",
+   "number": 5039,
+   "item": "باء مكان الميم",
+   "witnesses": [],
+   "note": "شاهده من الذخيرة",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7426,
+   "find": "سَمِعْتُ <a href=\"inr://man-3623\">حَفْصَ",
+   "replace": "سَمِعْتُ <a href=\"inr://man-3623\">أَبَا حَفْصِ",
+   "number": 5122,
+   "item": "سقطت «أبا»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7429,
+   "find": "الصَّبْحِيُّ",
+   "replace": "الصَّبِيحِيُّ",
+   "number": 5125,
+   "item": "سقطت الياء",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7473,
+   "find": "بْنِ كُرَيْبٍ",
+   "replace": "بْنِ كَرِبٍ",
+   "number": 5162,
+   "item": "ياء زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7494,
+   "find": "عَمْرُو بْنُ سَعِيدٍ",
+   "replace": "عَمْرُو بْنُ سَعْدٍ",
+   "number": 5180,
+   "item": "ياء زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7504,
+   "find": "أَنَّ <a href=\"inr://man-3018\">أَبَا الْبَخْتَرِيِّ",
+   "replace": "أَنَّ <a href=\"inr://man-3018\">أَبَا النَّجِيبِ",
+   "number": 5188,
+   "item": "تغيرت الكنية",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7522,
+   "find": "حَدَّثَنَا <a href=\"inr://man-3976\">وَهْبٌ",
+   "replace": "حَدَّثَنَا <a href=\"inr://man-3976\">ابْنُ وَهْبٍ",
+   "number": 5203,
+   "item": "سقطت «ابن»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7527,
+   "find": "أَبِي الْبَخْتَرِيِّ",
+   "replace": "أَبِي النَّجِيبِ",
+   "number": 5206,
+   "item": "تغيرت الكنية",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7541,
+   "find": "المَعْمَرِ </a>(^١)<a href=\"inr://man-6299\"> بْنِ زِيَادٍ",
+   "replace": "الْمُغِيرَةِ </a>(^١)<a href=\"inr://man-6299\"> بْنِ زِيَادٍ",
+   "number": 5217,
+   "item": "تغير الاسم",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7722,
+   "find": "مُحَمَّدٍ </a>قَالَ: حَدَّثَنِي عَبْدُ الرَّحْمَنِ",
+   "replace": "مُحَمَّدِ </a>بْنِ عَبْدِ الرَّحْمَنِ",
+   "number": 5343,
+   "item": "هو نسب الشيخ لا شيخ آخر",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7778,
+   "find": "أَبِي بَكْرٍ مُحَمَّدِ",
+   "replace": "أَبِي بَكْرِ بْنِ مُحَمَّدِ",
+   "number": 5381,
+   "item": "سقطت «بن»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7943,
+   "find": "عُبَيْدُ اللهِ بْنُ وَكِيعٍ",
+   "replace": "عُبَيْدُ بْنُ وَكِيعٍ",
+   "number": 5484,
+   "item": "لفظ الجلالة زائد",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7984,
+   "find": "[أَنَّ <a href=\"inr://man-3745\">أَبَا أُسَامَةَ </a>]",
+   "replace": "أَنَّ <a href=\"inr://man-3745\">أَبَا سَلَمَةَ </a>",
+   "number": 5506,
+   "item": "تغيرت الكنية",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 8073,
+   "find": "هِشَامِ بْنِ هِشَامٍ",
+   "replace": "هِشَامِ بْنِ حَسَّانَ",
+   "number": 5564,
+   "item": "تكرر الاسم مكان اسم الأب",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 8110,
+   "find": "ابْنُ زَيْدٍ",
+   "replace": "ابْنُ زَبْرٍ",
+   "number": 5590,
+   "item": "ياء ودال مكان الباء والراء",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 8142,
+   "find": "خَالِدِ بْنِ سُحَيْمٍ",
+   "replace": "جَبَلَةَ بْنِ سُحَيْمٍ",
+   "number": 5617,
+   "item": "تغير الاسم",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 8172,
+   "find": "أَبَانَ",
+   "replace": "زَبَّانَ",
+   "number": 5641,
+   "item": "سقطت الزاي",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 8179,
+   "find": "بْنَ عَمْرٍو </a><hadeeth>(^١)<hadeeth-3232>  قُلْتُ",
+   "replace": "بْنَ عُمَرَ </a><hadeeth>(^١)<hadeeth-3232>  قُلْتُ",
+   "number": 5645,
+   "item": "واو زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 8191,
+   "find": "جَابِرِ بْنِ أَبِي سُلَيْمَانَ",
+   "replace": "حَمَّادِ بْنِ أَبِي سُلَيْمَانَ",
+   "number": 5654,
+   "item": "تغير الاسم",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 8200,
+   "find": "أَبِي نُعَيْمٍ",
+   "replace": "أَبِي نُعْمٍ",
+   "number": 5661,
+   "item": "ياء زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 8202,
+   "find": "وَائِلِ بْنِ بَكْرٍ",
+   "replace": "وَائِلٍ أَبِي بَكْرٍ",
+   "number": 5663,
+   "item": "هو وائل بن داود، وكنيته أبو بكر",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 8289,
+   "find": "عَنِ <a href=\"inr://man-6881\">الشَّيْبَانِيِّ",
+   "replace": "عَنِ <a href=\"inr://man-6881\">السَّيْبَانِيِّ",
+   "number": 5736,
+   "item": "شين مكان السين",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 8290,
+   "find": "عَنْ <a href=\"inr://man-6962\">أَبِي عُثْمَانَ </a>(^٢)،",
+   "replace": "عَنْ <a href=\"inr://man-6962\">أَبِي عُمَرَ </a>(^٢)،",
+   "number": 5737,
+   "item": "تغيرت الكنية",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 8292,
+   "find": "يَحْيَى [بْنِ] </a>(^١)<a href=\"inr://man-6962\"> أَبِي عُمَرَ",
+   "replace": "يَحْيَى </a>(^١)<a href=\"inr://man-6962\"> أَبِي عُمَرَ",
+   "number": 5739,
+   "item": "«بن» زائدة، وهي كنيته كما في التقريب",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 8312,
+   "find": "وَزُبَيْرٌ",
+   "replace": "وَزُبَيْدٌ",
+   "number": 5757,
+   "item": "راء مكان الدال",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 102,
+   "find": "فَقَامَ عَلَيْهِ",
+   "replace": "فَقَامَ إِلَيْهِ",
+   "number": 53,
+   "item": "«عليه» مكان «إليه»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 156,
+   "find": "غَسَلَ يَدَيْهِ الْيُمْنَى",
+   "replace": "غَسَلَ يَدَهُ الْيُمْنَى",
+   "number": 84,
+   "item": "وُصفت بالمفرد",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 519,
+   "find": "قَالَ: وَلَكِنْ نُوَلِّيكَ",
+   "replace": "قَالَ: لَا، وَلَكِنْ نُوَلِّيكَ",
+   "number": 316,
+   "item": "سقطت «لا»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 579,
+   "find": "أَخْبَرَنِي عَنْ <a href=\"inr://man-6509\">نَافِعٍ",
+   "replace": "أَخْبَرَنِي <a href=\"inr://man-6509\">نَافِعٌ",
+   "number": 354,
+   "item": "«عن» زائدة، ونافع هو الفاعل",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 800,
+   "find": "فَقَالَ أَبِي يَسْأَلُ",
+   "replace": "فَقَالَ: سَمِعْتُ أَبِي يَسْأَلُ",
+   "number": 495,
+   "item": "سقطت «سمعت»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 941,
+   "find": "إِذَا عَجِلَهُ",
+   "replace": "إِذَا أَعْجَلَهُ",
+   "number": 592,
+   "item": "سقطت الهمزة، وهو المتعدي",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 996,
+   "find": "فَقَالَ: أَمَرْتُكَ",
+   "replace": "فَقَالَ: قَدْ أَمَرْتُكَ",
+   "number": 632,
+   "item": "سقطت «قد»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 1721,
+   "find": "رَبِّي اغْفِرْ لِي رَبِّي اغْفِرْ لِي",
+   "replace": "رَبِّ اغْفِرْ لِي رَبِّ اغْفِرْ لِي",
+   "number": 1069,
+   "item": "ياء زائدة في الموضعين",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 1836,
+   "find": "عَنْ <a href=\"inr://man-2779\">شُعْبَةَ </a>قَالَا: حَدَّثَنَا <a href=\"inr://man-2332\">سَعِيدٌ </a>،  عَنْ <a href=\"inr://man-5183\">قَتَادَةَ",
+   "replace": "قَالَا: حَدَّثَنَا <a href=\"inr://man-2779\">شُعْبَةُ </a>،  عَنْ <a href=\"inr://man-5183\">قَتَادَةَ",
+   "number": 1134,
+   "item": "انقلبت الجملة وتصحف «شعبة» إلى «سعيد». وفي الرسالة: «قالا: عن شعبة عن قتادة»",
+   "witnesses": [],
+   "note": "شاهده من الذخيرة",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 1894,
+   "find": "وَعَنْ <a href=\"inr://man-2170\">زَيْدِ",
+   "replace": "عَنْ <a href=\"inr://man-2170\">زَيْدِ",
+   "number": 1167,
+   "item": "واو زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 2857,
+   "find": "وَتَوَفَّنِي مَا كَانَتِ",
+   "replace": "وَتَوَفَّنِي إِذَا كَانَتِ",
+   "number": 1821,
+   "item": "سبق نظر إلى «ما كانت» قبلها",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 3156,
+   "find": "آدَمَ </a>قَالَ:",
+   "replace": "آدَمَ </a>قَالَا:",
+   "number": 2026,
+   "item": "القائل اثنان",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 3254,
+   "find": "تُذْكَرُ كَانَ إِذَا كَانَ",
+   "replace": "تُذْكَرُ، وَكَانَ إِذَا كَانَ",
+   "number": 2096,
+   "item": "سقطت واو العطف",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 3769,
+   "find": "أَدَّى إِلَيَّ مَا",
+   "replace": "أَدَّى إِلَيْكَ مَا",
+   "number": 2499,
+   "item": "سقطت الكاف، والخطاب للعامل",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 3830,
+   "find": "الْمُثَنَّى، </a>قَالَ:",
+   "replace": "الْمُثَنَّى، </a>قَالَا:",
+   "number": 2535,
+   "item": "القائل اثنان",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 3932,
+   "find": "قَالَ <a href=\"inr://man-5511\">مُحَمَّدُ بْنُ بِشْرٍ: </a>قَالَ:",
+   "replace": "قَالَ: حَدَّثَنَا <a href=\"inr://man-5511\">مُحَمَّدُ بْنُ بِشْرٍ </a>قَالَ:",
+   "number": 2599,
+   "item": "سقطت صيغة التحديث",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4038,
+   "find": "قَالَ: قَالَ: حَدَّثَنِي <a href=\"inr://man-4385\">عَطَاءٌ",
+   "replace": "قَالَ: حَدَّثَنِي <a href=\"inr://man-4385\">عَطَاءٌ",
+   "number": 2668,
+   "item": "«قال» مكررة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4061,
+   "find": "رَجُلٌ لَهُ نَعْلَانِ",
+   "replace": "رَجُلٌ لَيْسَ لَهُ نَعْلَانِ",
+   "number": 2681,
+   "item": "سقطت «ليس»، وبسقوطها ينقلب الحكم",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4085,
+   "find": "قَالَ: حَدَّثَنَا <a href=\"inr://man-4513\">عَلِيُّ بْنُ حُجْرٍ </a>قَالَ: حَدَّثَنَا <a href=\"inr://man-2478\">سُفْيَانُ",
+   "replace": "قَالَ: حَدَّثَنَا <a href=\"inr://man-2478\">سُفْيَانُ",
+   "number": 2702,
+   "item": "شيخ زائد في الإسناد",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4113,
+   "find": "قَالَ: قَالَ: سَمِعْتُ",
+   "replace": "قَالَ: سَمِعْتُ",
+   "number": 2723,
+   "item": "«قال» مكررة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4174,
+   "find": "بْنِ الْحَكَمِ </a>قَالَ:",
+   "replace": "بْنِ الْحَكَمِ </a>قَالَا:",
+   "number": 2771,
+   "item": "القائل اثنان",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4190,
+   "find": "[قَالَ: حَدَّثَنَا مُحَمَّدُ] (^١) قَالَ: حَدَّثَنَا",
+   "replace": "(^١) قَالَ: حَدَّثَنَا",
+   "number": 2782,
+   "item": "راو زائد في الإسناد",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4223,
+   "find": "فَقَدْ بَلَغَنِي",
+   "replace": "قَدْ بَلَغَنِي",
+   "number": 2805,
+   "item": "فاء زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 4942,
+   "find": "قَامَتْ فَقَالَ",
+   "replace": "قَامَتْ فَقَالَتْ",
+   "number": 3280,
+   "item": "القائلة امرأة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5036,
+   "find": "مَكْرُمَةً وَفِي الدُّنْيَا",
+   "replace": "مَكْرُمَةً فِي الدُّنْيَا",
+   "number": 3349,
+   "item": "واو زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5084,
+   "find": "فَقَالَ: اجْلِسْ",
+   "replace": "فَقَالَا: اجْلِسْ",
+   "number": 3383,
+   "item": "القائل اثنان",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5305,
+   "find": "وَلَا ثَوْبَ عَصْبٍ",
+   "replace": "إِلَّا ثَوْبَ عَصْبٍ",
+   "number": 3534,
+   "item": "«ولا» مكان «إلا»، وبها ينقلب الحكم",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5334,
+   "find": "بُكَيْرِ، عَنْ عَبْدِ اللهِ",
+   "replace": "بُكَيْرِ بْنِ عَبْدِ اللهِ",
+   "number": 3553,
+   "item": "«عن» مكان «بن»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5343,
+   "find": "ابْنِ عَبَّاسٍ </a>،  عَنِ <a href=\"inr://man-3807\">ابْنِ عُمَرَ",
+   "replace": "ابْنِ عَبَّاسٍ </a>،  عَنْ <a href=\"inr://man-4677\">عُمَرَ",
+   "number": 3560,
+   "item": "«ابن» زائدة، والحديث من مسند عمر",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5435,
+   "find": "الَّذِي هَاجَرَ",
+   "replace": "الَّتِي هَاجَرَ",
+   "number": 3628,
+   "item": "صفة لمؤنث",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5469,
+   "find": "عَنْ عِيسَى، قَالَ: حَدَّثَنَا <a href=\"inr://man-5027\">عِيسَى،",
+   "replace": "عَنْ <a href=\"inr://man-5027\">عِيسَى",
+   "number": 3657,
+   "item": "جملة مكررة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5495,
+   "find": "هِشَامِ [عن] </a>(^١)<a href=\"inr://man-6702\"> بْنِ عُرْوَةَ",
+   "replace": "هِشَامِ </a>(^١)<a href=\"inr://man-6702\"> بْنِ عُرْوَةَ",
+   "number": 3678,
+   "item": "«عن» زائدة",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 5973,
+   "find": "وَحَدَّثَنِي <a href=\"inr://man-1623\">حَمَّادُ بْنُ مَسْعَدَةَ، </a>قَالَا:",
+   "replace": "حَدَّثَنِي <a href=\"inr://man-1623\">حَمَّادُ بْنُ مَسْعَدَةَ، </a>قَالَ:",
+   "number": 4066,
+   "item": "حماد شيخ محمد بن بشار لا قرينه",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6331,
+   "find": "بَحِيرٍ، </a>[عَنْ يَحْيَى] (^١)،",
+   "replace": "بَحِيرٍ، </a>(^١)",
+   "number": 4326,
+   "item": "راو زائد في الإسناد",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6405,
+   "find": "إِلَّا عَضَبَ النِّصْفِ، وَأَكْثَرَ مِنْ ذَلِكَ",
+   "replace": "الْأَعْضَبُ النِّصْفُ، وَأَكْثَرُ مِنْ ذَلِكَ",
+   "number": 4377,
+   "item": "انقلبت «الأعضب» إلى «إلا عضب»",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6485,
+   "find": "ثُمَّ قَالَ: لَقَدْ رَأَيْتُ",
+   "replace": "ثُمَّ قَالَتْ: لَقَدْ رَأَيْتُ",
+   "number": 4432,
+   "item": "القائلة عائشة",
+   "witnesses": [
+    "shamela-1339"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 6943,
+   "find": "بْنُ مَسْعُودٍ </a>قَالَ:",
+   "replace": "بْنُ مَسْعُودٍ </a>قَالَا:",
+   "number": 4756,
+   "item": "القائل اثنان",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 7202,
+   "find": "عَنْ <a href=\"inr://man-0\">عَمَّةٍ لَهُ",
+   "replace": "عَنْ <a href=\"inr://man-0\">عَمٍّ لَهُ",
+   "number": 4970,
+   "item": "هو واسع بن حبان عم محمد بن يحيى",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 8181,
+   "find": "[وَالْمَزَادِ وَالْمَجْبُوبَةِ]",
+   "replace": "وَالْمَزَادَةِ الْمَجْبُوبَةِ",
+   "number": 5646,
+   "item": "انقلبت الهاء واوًا",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 8181,
+   "find": "سِقَائِكَ، أَوْكِهِ",
+   "replace": "سِقَائِكَ، وَأَوْكِهِ",
+   "number": 5646,
+   "item": "سقطت واو العطف",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 8290,
+   "find": "[أَخْبَرَنَا <a href=\"inr://man-2606\">أَبُو دَاوُدَ </a>[قَالَ: حَدَّثَنَا <a href=\"inr://man-0\">يَعْلَى] </a>(^١)<a href=\"inr://man-0\"> الْحَرَّانِيُّ",
+   "replace": "أَخْبَرَنَا <a href=\"inr://man-2606\">أَبُو دَاوُدَ </a>(^١)<a href=\"inr://man-0\"> الْحَرَّانِيُّ",
+   "number": 5737,
+   "item": "«قال: حدثنا يعلى» مقحمة بين الاسم ونسبته",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 1072,
+   "find": "حَجَّاجٌ </a>قَالَ: <a href=\"inr://man-4035\">ابْنُ جُرَيْجٍ </a>،  أَخْبَرَنِي",
+   "replace": "حَجَّاجٌ </a>قَالَ <a href=\"inr://man-4035\">ابْنُ جُرَيْجٍ: </a> أَخْبَرَنِي",
+   "number": 677,
+   "item": "القائل ابن جريج",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 1096,
+   "find": "مَسْجِدِ رَسُولِ اللهِ؟ فَإِنِّي",
+   "replace": "مَسْجِدِ رَسُولِ اللهِ، فَإِنِّي",
+   "number": 691,
+   "item": "لا استفهام هنا",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 2015,
+   "find": "فَقِيلَ لَهُ: فَقَالَ:",
+   "replace": "فَقِيلَ لَهُ، فَقَالَ:",
+   "number": 1256,
+   "item": "لا مقول بعد «فقيل له»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
+  },
+  {
+   "collection": "nasai",
+   "shamela": 829,
+   "entry": 2847,
+   "find": "فَقِيلَ لَهُ: فَقَالَ:",
+   "replace": "فَقِيلَ لَهُ، فَقَالَ:",
+   "number": 1812,
+   "item": "لا مقول بعد «فقيل له»",
+   "witnesses": [
+    "shamela-1339",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-22",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
+   }
   }
  ]
 }
