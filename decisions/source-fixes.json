@@ -13418,6 +13418,1586 @@
     "date": "2026-12-24",
     "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
    }
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 42,
+   "find": "فَقَالَ: عَبْدُ اللَّهِ بْنُ زَيْدِ بْنِ عَاصِمٍ: نَعَمْ",
+   "replace": "فَقَالَ عَبْدُ اللَّهِ بْنُ زَيْدِ بْنِ عَاصِمٍ: نَعَمْ",
+   "number": 1,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 2
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 159,
+   "find": "فَقَالَ: رَسُولُ اللَّهِ ﷺ، «لِتَشُدَّ",
+   "replace": "فَقَالَ رَسُولُ اللَّهِ ﷺ: «لِتَشُدَّ",
+   "number": 93,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 2
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 253,
+   "find": "فَقَالَ: عَبْدُ اللَّهِ بْنُ عُمَرَ «فَإِنِّي",
+   "replace": "فَقَالَ عَبْدُ اللَّهِ بْنُ عُمَرَ: «فَإِنِّي",
+   "number": 49,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 3
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 265,
+   "find": "وَقَالَ: أَبُو هُرَيْرَةَ الَّذِي يَرْفَعُ",
+   "replace": "وَقَالَ أَبُو هُرَيْرَةَ: الَّذِي يَرْفَعُ",
+   "number": 57,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 3
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 558,
+   "find": "يَقْرَأُ بِق وَالْقُرْآنِ",
+   "replace": "يَقْرَأُ بِ ق وَالْقُرْآنِ",
+   "number": 8,
+   "item": "الباء حرف جر و«ق» اسم السورة، فلا يلتصقان",
+   "witnesses": [
+    "shamela-28107",
+    "fawazahmed0"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 10
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 634,
+   "find": "فَيَأْتَمُّونَ بِهِ ٠ فَيَقْرَأُ",
+   "replace": "فَيَأْتَمُّونَ بِهِ. فَيَقْرَأُ",
+   "number": 16,
+   "item": "صفر مكان النقطة",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 15
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 787,
+   "find": "فِيمَا",
+   "replace": "فِيمَا ",
+   "number": 25,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "shamela-28107"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 17
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 806,
+   "find": "جُمِعَ عَلَيْهِ بَعْضُ",
+   "replace": "جُمِعَ عَلَيْهِ بَعْضُ ",
+   "number": 36,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "shamela-28107"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 17
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 818,
+   "find": "قَالَ: لِعُمَرَ بْنِ الْخَطَّابِ إِنَّ",
+   "replace": "قَالَ لِعُمَرَ بْنِ الْخَطَّابِ: إِنَّ",
+   "number": 44,
+   "item": "عمر مخاطَب لا قائل",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 17
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1021,
+   "find": "كَانَ لَهُ أَهْل /٦٠ٌ بِمَكَّةَ",
+   "replace": "كَانَ لَهُ أَهْلٌ بِمَكَّةَ",
+   "number": 64,
+   "item": "رقم دخيل",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 20
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1026,
+   "find": "#وَيَسْعَى@٣٤٨ بَيْنَ الصَّفَا",
+   "replace": "وَيَسْعَى بَيْنَ الصَّفَا",
+   "number": 68,
+   "item": "رمزان ورقم دخيل",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 20
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1071,
+   "find": "مِنْ أَهْل /٦٠ِ الْبَصْرَةِ",
+   "replace": "مِنْ أَهْلِ الْبَصْرَةِ",
+   "number": 102,
+   "item": "رقم دخيل",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 20
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1261,
+   "find": "الصَّيْدِ",
+   "replace": "الصَّيْدِ ",
+   "number": 241,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "shamela-28107"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 20
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1280,
+   "find": "رَضِيَ اللَّهُ تَعَالَى عَنْهَا ⦗٤٢٧⦘[٤٢٨]⦗٤٢٩⦘[٤٣٠]⦗٤٣١⦘[٤٣٢]⦗٤٣٣⦘[٤٣٤]⦗٤٣٥⦘[٤٣٦]⦗٤٣٧⦘[٤٣٨]⦗٤٣٩⦘[٤٤٠]⦗٤٤١⦘[٤٤٢]-",
+   "replace": "رَضِيَ اللَّهُ تَعَالَى عَنْهَا ⦗٤٢٧⦘⦗٤٢٩⦘⦗٤٣١⦘⦗٤٣٣⦘⦗٤٣٥⦘⦗٤٣٧⦘⦗٤٣٩⦘⦗٤٤١⦘",
+   "unnumbered": true,
+   "item": "أرقام صفحات دخيلة",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 20
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1328,
+   "find": "قَالَ: لِشُهَدَاءِ أُحُدٍ «هَؤُلَاءِ",
+   "replace": "قَالَ لِشُهَدَاءِ أُحُدٍ: «هَؤُلَاءِ",
+   "number": 32,
+   "item": "الشهداء مقول فيهم، وقوله بعدهم",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 21
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1485,
+   "find": "وَالْآخَرُ لَا. وَلَدَ لَهُ",
+   "replace": "وَالْآخَرُ لَا وَلَدَ لَهُ",
+   "number": 15,
+   "item": "نقطة قطعت الجملة",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 27
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1525,
+   "find": "فَقَالَ:: هَذَا",
+   "replace": "فَقَالَ: هَذَا",
+   "number": 26,
+   "item": "نقطتان مكررتان",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 28
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1546,
+   "find": "كَانَ يَقُولُ: ذَلِكَ تُحْصِنُ",
+   "replace": "كَانَ يَقُولُ ذَلِكَ: تُحْصِنُ",
+   "number": 40,
+   "item": "«ذلك» مفعول القول",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 28
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1783,
+   "find": "كَيْلُهُ مِنَ",
+   "replace": "كَيْلُهُ مِنَ ",
+   "number": 25,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "shamela-28107",
+    "fawazahmed0"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 31
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1786,
+   "find": "دِينَارًا",
+   "replace": "دِينَارًا ",
+   "number": 26,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "shamela-28107"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 31
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1787,
+   "find": "يَبْدَأُ",
+   "replace": "يَبْدَأُ ",
+   "number": 26,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "shamela-28107"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 31
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1785,
+   "find": "لِلْمُبْتَاعِ",
+   "replace": "لِلْمُبْتَاعِ ",
+   "number": 26,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [],
+   "note": "شاهده: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 31
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1928,
+   "find": "قَالَ: لِيَهُودِ خَيْبَرَ يَوْمَ افْتَتَحَ خَيْبَرَ: «أُقِرُّكُمْ",
+   "replace": "قَالَ لِيَهُودِ خَيْبَرَ يَوْمَ افْتَتَحَ خَيْبَرَ: «أُقِرُّكُمْ",
+   "number": 1,
+   "item": "نقطتان زائدتان، وقوله بعد ذلك",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 33
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 2020,
+   "find": "مَا لِي بِيَدِي",
+   "replace": "مَالِي بِيَدِي",
+   "number": 41,
+   "item": "هو المال مضافًا إلى الياء، لا «ما» و«لي»",
+   "witnesses": [
+    "shamela-28107",
+    "fawazahmed0"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 36
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 2112,
+   "find": "سَيِّدُهُمْ",
+   "replace": "سَيِّدُهُمْ ",
+   "number": 6,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "shamela-28107"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 39
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 2114,
+   "find": "بِحِصَّتِهِ",
+   "replace": "بِحِصَّتِهِ ",
+   "number": 7,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [
+    "shamela-28107"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 39
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 2191,
+   "find": "قَالَ: أَبُو بَكْرٍ: فَجَاءَتْنِي",
+   "replace": "قَالَ أَبُو بَكْرٍ: فَجَاءَتْنِي",
+   "number": 35,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 41
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 2364,
+   "find": "الْأَعْرَجِ،، عَنْ",
+   "replace": "الْأَعْرَجِ، عَنْ",
+   "number": 10,
+   "item": "فاصلة مكررة",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 48
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 2400,
+   "find": "وَحَدَّثَنِي مَالِكٌ ٦، عَنْ",
+   "replace": "وَحَدَّثَنِي مَالِكٌ، عَنْ",
+   "number": 15,
+   "item": "رقم دخيل",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 49
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 2500,
+   "find": "فَرَدَّ ﵇، ثُمَّ",
+   "replace": "فَرَدَّ عَلَيْهِ السَّلَامَ، ثُمَّ",
+   "number": 5,
+   "item": "حُوّل ردّ السلام إلى رمز «عليه السلام» الذي للأنبياء",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 53
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 2517,
+   "find": "فَقَالَ: لِعَبْدِ اللَّهِ بْنِ عَبَّاسٍ وَخَالِدِ بْنِ الْوَلِيدِ: «كُلَا»",
+   "replace": "فَقَالَ لِعَبْدِ اللَّهِ بْنِ عَبَّاسٍ وَخَالِدِ بْنِ الْوَلِيدِ: «كُلَا»",
+   "number": 9,
+   "item": "نقطتان زائدتان، وقوله «كلا»",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 54
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 2600,
+   "find": "وَيَسْخَطُ لَكُمْ» قِيلَ: وَقَالَ، «وَإِضَاعَةَ",
+   "replace": "وَيَسْخَطُ لَكُمْ قِيلَ وَقَالَ، وَإِضَاعَةَ",
+   "number": 20,
+   "item": "«قيل وقال» من لفظ الحديث، فُصل بالأقواس",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 56
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 790,
+   "find": "الصِّنْفِ الصِّنْفُ",
+   "replace": "الصِّنْفِ",
+   "number": 26,
+   "item": "كلمة مكررة",
+   "witnesses": [
+    "shamela-28107",
+    "fawazahmed0"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 17
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 759,
+   "find": "وَكِرَاءِ الْمَسَاكِينِ",
+   "replace": "وَكِرَاءِ الْمَسَاكِنِ",
+   "number": 7,
+   "item": "ياء زائدة، والكراء للمساكن",
+   "witnesses": [
+    "shamela-28107"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 17
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1040,
+   "find": "بِالْأُثَابَةِ",
+   "replace": "بِالْأُثَايَةِ",
+   "number": 79,
+   "item": "باء مكان الياء، وهو موضع ضبطه الزرقاني والوقشي (1/370) واليفرني (1/391) وعياض (1/157)",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 20
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1092,
+   "find": "لَا صَلَاةَ بِالطَّوَافِ",
+   "replace": "لَا صَلَاةَ لِطَوَافٍ",
+   "number": 116,
+   "item": "المراد ركعتا الطواف",
+   "witnesses": [
+    "shamela-28107",
+    "fawazahmed0"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 20
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1092,
+   "find": "يَنْقُضُ وُضُوئَهُ",
+   "replace": "يَنْقُضُ وُضُوءَهُ",
+   "number": 116,
+   "item": "الهمزة مرسومة للجر، والكلمة مفعول به",
+   "witnesses": [
+    "shamela-28107"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 20
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1137,
+   "find": "لِكَرِيمِةٍ",
+   "replace": "لِكَرِيمِهِ",
+   "unnumbered": true,
+   "item": "نقطتان زائدتان على الهاء",
+   "witnesses": [
+    "shamela-28107",
+    "fawazahmed0"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 20
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1153,
+   "find": "عَنْ أَبِيهِ، عَنْ عَلِيِّ بْنِ أَبِي طَالِبٍ كَانَ يَقُولُ",
+   "replace": "عَنْ أَبِيهِ، أَنَّ عَلِيَّ بْنَ أَبِي طَالِبٍ كَانَ يَقُولُ",
+   "number": 158,
+   "item": "لا يستقيم «عن علي كان يقول»",
+   "witnesses": [
+    "shamela-28107"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 20
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1246,
+   "find": "كَرَبَهَا",
+   "replace": "كَرِيَّهَا",
+   "number": 229,
+   "item": "باء مكان الياء، والكري المكاري",
+   "witnesses": [
+    "shamela-28107"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 20
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1416,
+   "find": "نَبَتَ شَعَرُهُ، فَإِذَا",
+   "replace": "وَنَبَتَ شَعْرُهُ، فَإِذَا",
+   "number": 8,
+   "item": "سقطت الواو",
+   "witnesses": [
+    "shamela-28107",
+    "fawazahmed0"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 24
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1466,
+   "find": "وَأَنْ يَكُونَ بِمَنْزِلَةِ",
+   "replace": "أَوْ يَكُونُ بِمَنْزِلَةِ",
+   "number": 3,
+   "item": "المعنى على التخيير بين أمور",
+   "witnesses": [
+    "shamela-28107",
+    "fawazahmed0"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 27
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1586,
+   "find": "بِفَاكِ الْحَجَرُ",
+   "replace": "بِفِيكِ الْحَجَرُ",
+   "number": 13,
+   "item": "حقه الياء للجر، وهو بالياء في أول الخبر",
+   "witnesses": [
+    "shamela-28107",
+    "fawazahmed0"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 29
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1590,
+   "find": "فَتَرُدُّ بِذَلِكَ",
+   "replace": "فَتَرُدُّ ذَلِكَ",
+   "number": 16,
+   "item": "باء زائدة",
+   "witnesses": [
+    "shamela-28107",
+    "fawazahmed0"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 29
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1771,
+   "find": "رَبِيعَةَ بْنِ عَبْدِ الرَّحْمَنِ",
+   "replace": "رَبِيعَةَ بْنِ أَبِي عَبْدِ الرَّحْمَنِ",
+   "number": 17,
+   "item": "سقطت «أبي»، وهو ربيعة شيخ مالك المشهور",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 31
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1800,
+   "find": "بِمَا يُؤْكَلُ",
+   "replace": "مِمَّا يُؤْكَلُ",
+   "number": 37,
+   "item": "باء مكان الميم",
+   "witnesses": [
+    "shamela-28107"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 31
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1811,
+   "find": "فَقَالَ: &quot; أَتُحِلُّ",
+   "replace": "فَقَالَا: &quot; أَتُحِلُّ",
+   "number": 44,
+   "item": "القائل اثنان: زيد بن ثابت ورجل",
+   "witnesses": [
+    "shamela-28107",
+    "fawazahmed0"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 31
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1811,
+   "find": "فقَالَ: هَذِهِ الصُّكُوكُ",
+   "replace": "فَقَالَا: هَذِهِ الصُّكُوكُ",
+   "number": 44,
+   "item": "القائل اثنان: زيد بن ثابت ورجل",
+   "witnesses": [
+    "shamela-28107",
+    "fawazahmed0"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 31
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1817,
+   "find": "ثَمَرِ التَّمْرِ",
+   "replace": "ثَمَنِ التَّمْرِ",
+   "unnumbered": true,
+   "item": "راء مكان النون",
+   "witnesses": [
+    "shamela-28107",
+    "fawazahmed0"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 31
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1827,
+   "find": "مِنَ السِّلَعِ. أَنَّهُ أَعْطَى",
+   "replace": "مِنَ السِّلَعِ. لِأَنَّهُ أَعْطَى",
+   "number": 55,
+   "item": "سقطت اللام، والجملة تعليل",
+   "witnesses": [
+    "shamela-28107",
+    "fawazahmed0"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 31
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1931,
+   "find": "لِيُسَاقِي",
+   "replace": "يُسَاقِي",
+   "number": 3,
+   "item": "لام زائدة",
+   "witnesses": [
+    "shamela-28107"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 33
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 2146,
+   "find": "إِنَّ الْآخِرَ زَنَى فَقَالَ لَهُ أَبُو بَكْرٍ",
+   "replace": "إِنَّ الْأَخِرَ زَنَى فَقَالَ لَهُ أَبُو بَكْرٍ",
+   "number": 2,
+   "item": "همزة بلا مد، ونص الزرقاني على كسر الخاء، وهو كذلك في آخر الخبر",
+   "witnesses": [
+    "shamela-28107"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 41
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 2324,
+   "find": "أَنَاهُ وَقَدَّرَهُ",
+   "replace": "إِنَاهُ وَقَدَرَهُ",
+   "number": 9,
+   "item": "بكسر الهمزة أي وقته، نص عليه الوقشي (2/312) واليفرني (2/433) وعياض (1/133)",
+   "witnesses": [],
+   "note": "شاهده: الوقشي واليفرني وعياض",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 46
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 24,
+   "find": "عَنْ دَاوُدَ بْنِ الْحُصَيْنِ",
+   "replace": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ دَاوُدَ بْنِ الْحُصَيْنِ",
+   "number": 20,
+   "item": "سقط أول الإسناد",
+   "witnesses": [
+    "shamela-28107",
+    "fawazahmed0"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 77,
+   "find": "وَحَدَّثَنِي عَنْ إِسْحَاقَ",
+   "replace": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ إِسْحَاقَ",
+   "number": 32,
+   "item": "سقط «مالك»",
+   "witnesses": [
+    "shamela-28107",
+    "fawazahmed0"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 2
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 236,
+   "find": "عَنِ الْعَلَاءِ بْنِ عَبْدِ الرَّحْمَنِ",
+   "replace": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنِ الْعَلَاءِ بْنِ عَبْدِ الرَّحْمَنِ",
+   "number": 37,
+   "item": "سقط أول الإسناد، وهو أول الباب",
+   "witnesses": [
+    "shamela-28107",
+    "fawazahmed0"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 3
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1286,
+   "find": "وحَدَّثَنِي عَنْ عَبْدِ اللَّهِ بْنِ عَبْدِ الرَّحْمَنِ",
+   "replace": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ عَبْدِ الرَّحْمَنِ",
+   "number": 4,
+   "item": "سقط «مالك»",
+   "witnesses": [
+    "shamela-28107"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 21
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1388,
+   "find": "عَنْ يحْيَى بْنِ سَعِيدٍ",
+   "replace": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ",
+   "number": 4,
+   "item": "سقط أول الإسناد، وهو أول الباب",
+   "witnesses": [
+    "shamela-28107",
+    "fawazahmed0"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 23
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1428,
+   "find": "أَنَّهُ سَمِعَ بَعْضَ",
+   "replace": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ سَمِعَ بَعْضَ",
+   "number": 8,
+   "item": "سقط أول الإسناد",
+   "witnesses": [
+    "shamela-28107"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 25
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1618,
+   "find": "حَدَّثَنِي يَحْيَى، مَالِكٍ",
+   "replace": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ",
+   "number": 34,
+   "item": "سقطت «عن»",
+   "witnesses": [
+    "shamela-28107",
+    "fawazahmed0"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 29
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1953,
+   "find": "وَحَدَّثَنِي مَالِكٌ، أَنَّ عُمَرَ",
+   "replace": "وَحَدَّثَنِي مَالِكٌ، أَنَّهُ بَلَغَهُ أَنَّ عُمَرَ",
+   "unnumbered": true,
+   "item": "سقط «أنه بلغه»، ومالك لم يدرك عمر",
+   "witnesses": [
+    "shamela-28107",
+    "fawazahmed0"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 36
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 2188,
+   "find": "عَنْ مَالِكٍ، وَحَدَّثَنِي يَحْيَى بْنِ سَعِيدٍ",
+   "replace": "عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ",
+   "number": 32,
+   "item": "«وحدثني» مكان «عن»، ويحيى شيخ مالك",
+   "witnesses": [
+    "shamela-28107",
+    "fawazahmed0"
+   ],
+   "note": "وشاهده أيضًا: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 41
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 2255,
+   "find": "ذَلِكَ»، عَنْ يَحْيَى بْنِ سَعِيدٍ مِثْلَ ذَلِكَ",
+   "replace": "ذَلِكَ» وَحَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ مِثْلَ ذَلِكَ",
+   "unnumbered": true,
+   "item": "إسناد ثانٍ سقط أوله",
+   "witnesses": [],
+   "note": "شاهده: الزرقاني، الاستذكار",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 43
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 49,
+   "find": "فَلْيَتَوَضَّأْ»",
+   "replace": "فَلْيَتَوَضَّأْ» ",
+   "number": 10,
+   "item": "سقط الفراغ بعد قوس الإغلاق",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 2
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 264,
+   "find": "شَيْطَانٍ»",
+   "replace": "شَيْطَانٍ» ",
+   "number": 57,
+   "item": "سقط الفراغ بعد قوس الإغلاق",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 3
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 552,
+   "find": "لَهُ»",
+   "replace": "لَهُ» ",
+   "number": 5,
+   "item": "سقط الفراغ بعد قوس الإغلاق",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 10
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 755,
+   "find": "الْحَوْلُ»",
+   "replace": "الْحَوْلُ» ",
+   "number": 4,
+   "item": "سقط الفراغ بعد قوس الإغلاق",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 17
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 859,
+   "find": "ﷺ»",
+   "replace": "ﷺ» ",
+   "number": 18,
+   "item": "سقط الفراغ بعد قوس الإغلاق",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 18
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 945,
+   "find": "الْوَرْسُ»",
+   "replace": "الْوَرْسُ» ",
+   "number": 8,
+   "item": "سقط الفراغ بعد قوس الإغلاق",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 20
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1073,
+   "find": "عَدُوٍّ»",
+   "replace": "عَدُوٍّ» ",
+   "unnumbered": true,
+   "item": "سقط الفراغ بعد قوس الإغلاق",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 20
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1413,
+   "find": "يَأْكُلَهَا»",
+   "replace": "يَأْكُلَهَا» ",
+   "number": 7,
+   "item": "سقط الفراغ بعد قوس الإغلاق",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 24
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1782,
+   "find": "بِذَلِكَ»",
+   "replace": "بِذَلِكَ» ",
+   "number": 25,
+   "item": "سقط الفراغ بعد قوس الإغلاق",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 31
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 2105,
+   "find": "وَمَوْلَاهُ»",
+   "replace": "وَمَوْلَاهُ» ",
+   "number": 3,
+   "item": "سقط الفراغ بعد قوس الإغلاق",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 39
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 2106,
+   "find": "عَلَيْهِمْ».",
+   "replace": "عَلَيْهِمْ». ",
+   "number": 3,
+   "item": "سقط الفراغ بعد قوس الإغلاق",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 39
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 2107,
+   "find": "دِرْهَمٍ»",
+   "replace": "دِرْهَمٍ» ",
+   "number": 3,
+   "item": "سقط الفراغ بعد قوس الإغلاق",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 39
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 2126,
+   "find": "ذَلِكَ»",
+   "replace": "ذَلِكَ» ",
+   "number": 15,
+   "item": "سقط الفراغ بعد قوس الإغلاق",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 39
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 2128,
+   "find": "كَثُرَ. فَهُوَ عَلَى هَذَا الْحِسَابِ»",
+   "replace": "كَثُرَ. فَهُوَ عَلَى هَذَا الْحِسَابِ» ",
+   "number": 15,
+   "item": "سقط الفراغ بعد قوس الإغلاق",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 39
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 12,
+   "find": "١١ -، ",
+   "replace": "١١ - ",
+   "number": 11,
+   "item": "فاصلة دخيلة في أول النص",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 186,
+   "find": "١١٤ -، ",
+   "replace": "١١٤ - ",
+   "number": 114,
+   "item": "فاصلة دخيلة في أول النص",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 2
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 211,
+   "find": "١٨ -، ",
+   "replace": "١٨ - ",
+   "number": 18,
+   "item": "فاصلة دخيلة في أول النص",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 3
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 228,
+   "find": "٣٢ -، ",
+   "replace": "٣٢ - ",
+   "number": 32,
+   "item": "فاصلة دخيلة في أول النص",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 3
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1698,
+   "find": "٩٢ -، ",
+   "replace": "٩٢ - ",
+   "number": 92,
+   "item": "فاصلة دخيلة في أول النص",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 29
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 1995,
+   "find": "٢٥ -، ",
+   "replace": "٢٥ - ",
+   "number": 25,
+   "item": "فاصلة دخيلة في أول النص",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 36
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 2028,
+   "find": "٤٥ -، ",
+   "replace": "٤٥ - ",
+   "number": 45,
+   "item": "فاصلة دخيلة في أول النص",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 36
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 2087,
+   "find": "١٦ -، ",
+   "replace": "١٦ - ",
+   "number": 16,
+   "item": "فاصلة دخيلة في أول النص",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 38
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 2090,
+   "find": "١٨ -، ",
+   "replace": "١٨ - ",
+   "number": 18,
+   "item": "فاصلة دخيلة في أول النص",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 38
+  },
+  {
+   "collection": "malik",
+   "shamela": 1699,
+   "entry": 2413,
+   "find": "٢٦ -، ",
+   "replace": "٢٦ - ",
+   "number": 26,
+   "item": "فاصلة دخيلة في أول النص",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
+   },
+   "kitab": 49
   }
  ]
 }

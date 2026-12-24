@@ -36,6 +36,17 @@ class AttachFixes(unittest.TestCase):
         run(fix("نض", "نص", number=7), [self.bab, self.hadith])
         self.assertEqual(self.hadith["corrections"][0]["from"], "نض")
 
+    def test_unnumbered_hadith_by_entry(self):
+        bare = {"type": "hadith", "numbers": {"printed": [], "unnumbered": True}, "source": {"entry": 5}, "text": "نص"}
+        run(fix("نض", "نص", unnumbered=True), [self.bab, self.hadith, bare])
+        self.assertEqual(len(bare["corrections"]), 1)
+        self.assertNotIn("corrections", self.hadith)
+
+    def test_edge_space_is_kept(self):
+        run(fix("فِيمَا", "فِيمَا ", number=7), [self.bab, self.hadith])
+        self.assertEqual(self.hadith["corrections"][0]["from"], "فِيمَا")
+        self.assertEqual(self.hadith["corrections"][0]["to"], "فِيمَا ")
+
     def test_unknown_title_stops(self):
         with self.assertRaises(SystemExit):
             run(fix("أ", "باب آخر", title=True), [self.bab, self.hadith])

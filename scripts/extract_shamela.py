@@ -1803,15 +1803,21 @@ def attach_fixes(ex, recs):
             title = clean(re.sub(r"<[^>]+>", "", m.group(1) if m else f["replace"]))
             cands = [r for r in recs if r["type"] == "bab" and r.get("title") == title]
         else:
-            cands = [r for r in recs if r["type"] == "hadith" and f["number"] in r["numbers"].get("printed", [])
+            # unnumbered: نص بلا رقم مطبوع (الموطأ)، يُعرف بالمدخل الذي يبدأ فيه
+            cands = [r for r in recs if r["type"] == "hadith"
+                     and (r["numbers"].get("unnumbered") and r["source"]["entry"] == f["entry"] if f.get("unnumbered")
+                          else f["number"] in r["numbers"].get("printed", []))
                      and r["source"]["entry"] <= f["entry"] and ("kitab" not in f or r["kitab"]["n"] == f["kitab"])
                      and ("sub" not in f or r["numbers"].get("sub") == f["sub"])]
             cands = [max(cands, key=lambda r: r["source"]["entry"])] if cands else []
         if len(cands) != 1:
             raise SystemExit(f"source fix target not found: {f['collection']} {f['item']} {f.get('number')}")
         r = cands[0]
+        old, new = clean(f["find"]), clean(f["replace"])
+        if f["replace"].rstrip() == f["find"]:  # إصلاح فراغ في طرف المدخل (كلمتان التصقتا عند فاصل الصفحات): clean يحذفه
+            old, new = f["find"], f["replace"]
         r.setdefault("corrections", []).append({
-            "item": f["item"], "from": clean(f["find"]), "to": clean(f["replace"]),
+            "item": f["item"], "from": old, "to": new,
             "source": "decisions/source-fixes.json", "witnesses": f["witnesses"], "decision": f["decision"]})
         if f.get("printed_as"):
             r["numbers"]["printed_as"] = [f["printed_as"]]
