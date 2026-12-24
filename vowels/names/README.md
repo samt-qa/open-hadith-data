@@ -1,10 +1,10 @@
 # معجم الرواة
 
-`bukhari.jsonl`: رواة صحيح البخاري، و`muslim.jsonl`: رواة صحيح مسلم، و`tirmidhi.jsonl`: رواة سنن الترمذي، و`nasai.jsonl`: رواة سنن النسائي، سطر JSON لكل راوٍ. و`id` هو نفسه في حقل `narrators` في بيانات الأحاديث، فبه يُربط الراوي بأحاديثه.
+`bukhari.jsonl`: رواة صحيح البخاري، و`muslim.jsonl`: رواة صحيح مسلم، و`tirmidhi.jsonl`: رواة سنن الترمذي، و`nasai.jsonl`: رواة سنن النسائي، و`malik.jsonl`: رواة موطأ مالك، و`abudawud.jsonl`: رواة سنن أبي داود، سطر JSON لكل راوٍ. و`id` في الكتب الأربعة الأولى هو نفسه في حقل `narrators` في بيانات الأحاديث، فبه يُربط الراوي بأحاديثه. أما الموطأ وأبو داود فلا وسم في نصهما، وربطهما في `links/`.
 
 | الحقل | المعنى |
 |---|---|
-| `id` | معرّف الراوي |
+| `id` | معرّف الراوي: عدد من المصدر، أو نص `taqrib-<الرقم>` (انظر أدناه) |
 | `mentions` | عدد مرات ذكره في أسانيد الكتاب |
 | `forms` | صور اسمه (حتى 8 صور): `text` بلا حركات، و`vowelled` مشكولة ما عدا آخر كل كلمة، لأن الإعراب يتغير |
 | `words` | ضبط كل كلمة: `vowelled`، و`basis`، و`source` (الكتاب والمرجع والنقل)، و`alternative` الوجه الثاني |
@@ -21,6 +21,24 @@
 
 قيم `basis`: `text` نص على الحركات، `letters` نص على الحروف فقط، `known` مشهور بلا نقل، `unsure` غير مجزوم به.
 
+## ملفات الربط `links/`
+
+`links/malik.jsonl` و`links/abudawud.jsonl`: سطر لكل حديث، فيه `id` معرّف الحديث، و`narrators` أسماء سنده بترتيبها. ولكل اسم:
+
+| الحقل | المعنى |
+|---|---|
+| `name` | الاسم كما هو في نص الحديث، بلا تشكيل |
+| `id` | معرّف الراوي في المعجم، أو `null` إن لم يُعيَّن |
+| `by` | سبب الربط: `شاهد` من وسم نسخة أخرى أو حاشيتها، و`اسم` بالاسم وحده، و`شيخ` بشيخه، و`تلميذ` بمن يروي عنه، و`مراجعة` عُيّن بعد القراءة |
+| `candidates` | المرشحون عند الاشتباه |
+| `witness_name` | الاسم في النسخة الشاهدة إن خالف الأساس |
+
+وما كان سببه غير `مراجعة` فهو آلي لم يُقرأ كله. ودقته المقيسة في سجل كل كتاب.
+
+**المعرّفات:**
+- `taqrib-<الرقم>`: راوٍ ليس في الكتب الموسومة، فلا معرّف له في المصدر. والرقم رقم ترجمته في تقريب التهذيب، مثل `taqrib-282`. ولا يلتبس بمعرّفات المصدر لأنها أعداد.
+- `0` للمبهم، مثل «رجل»، و`1` لجماعة مبهمين. فلا يدلان على شخص بعينه.
+
 **تنبيهان:**
 - ما كان `null` فلم يُستخرج، ونصه في `taqrib_text`.
 - `grade` حال الراوي عند ابن حجر، وليس حكمًا على الحديث.
@@ -31,4 +49,4 @@ rows = [json.loads(l) for l in open("vowels/names/bukhari.jsonl", encoding="utf-
 thiqat = [r for r in rows if (r.get("grade") or "").startswith("ثقة")]
 ```
 
-السجل: [Docs/changes/2026-12-22-names-bukhari.md](../../Docs/changes/2026-12-22-names-bukhari.md)، [Docs/changes/2026-12-22-names-muslim.md](../../Docs/changes/2026-12-22-names-muslim.md)، [Docs/changes/2026-12-24-names-tirmidhi-nasai.md](../../Docs/changes/2026-12-24-names-tirmidhi-nasai.md)
+السجل: [Docs/changes/2026-12-22-names-bukhari.md](../../Docs/changes/2026-12-22-names-bukhari.md)، [Docs/changes/2026-12-22-names-muslim.md](../../Docs/changes/2026-12-22-names-muslim.md)، [Docs/changes/2026-12-24-names-tirmidhi-nasai.md](../../Docs/changes/2026-12-24-names-tirmidhi-nasai.md)، [Docs/changes/2026-12-24-names-malik.md](../../Docs/changes/2026-12-24-names-malik.md)، [Docs/changes/2026-12-24-names-abudawud.md](../../Docs/changes/2026-12-24-names-abudawud.md)

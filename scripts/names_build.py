@@ -1,6 +1,6 @@
 """يبني معجم رواة كتاب من ناتج المراجعة: vowels/names/<الكتاب>.jsonl
 
-الاستعمال: python -I scripts/names_build.py [bukhari|muslim|tirmidhi|nasai]
+الاستعمال: python -I scripts/names_build.py [bukhari|muslim|tirmidhi|nasai|malik|abudawud]
 
 المدخل: {part,out}-*.jsonl (ناتج الضبط بمراجعه) و taqrib.jsonl في مجلد الكتاب (names_link.workdir).
 المخرج: سطر لكل راوٍ: ضبط كلمات اسمه بمرجعها، وصور اسمه في الأسانيد مشكولةً ما عدا آخر كل كلمة،
@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from names_link import prior, workdir  # noqa: E402
+from names_link import key, prior, workdir  # noqa: E402
 from names_tarjama import parse  # noqa: E402
 
 W = ROOT / "work" / "names"
@@ -49,7 +49,7 @@ def main(col="bukhari"):
     for i in links:
         if i not in parts and i in old:
             parts[i], outs[i] = links[i], {"words": {}, "taqrib_no": old[i]["taqrib_no"], "link_note": old[i]["link_note"]}
-    missing = sorted(set(links if old else parts) - set(outs))
+    missing = sorted(set(links if old else parts) - set(outs), key=key)
     if missing:
         sys.exit(f"ناقص: {len(missing)} راويًا، أولهم {missing[:5]}")
     taq = {}
@@ -65,7 +65,7 @@ def main(col="bukhari"):
         q = squeeze(quote)
         return [a for a, b in books[book] if q in b]
 
-    for i in sorted(parts):
+    for i in sorted(parts, key=key):
         p, o, fx = parts[i], outs[i], fixes.get(f"{col}:{i}") or fixes.get(str(i), {})
         words = {}
         for w in [w for f in links[i]["forms"] for w in WORD.findall(f)]:

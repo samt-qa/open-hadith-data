@@ -1,9 +1,9 @@
 """يربط رواة كتاب (معرّفات narrators في الإصدار) بتراجمهم في «تقريب التهذيب».
 
-الاستعمال: python -I scripts/names_link.py [bukhari|muslim|tirmidhi|nasai]   ->  links.jsonl و taqrib.jsonl
-في work/names للبخاري، و work/names/muslim لمسلم، و work/names2/<الكتاب> للترمذي والنسائي
+الاستعمال: python -I scripts/names_link.py [bukhari|muslim|tirmidhi|nasai|malik|abudawud]   ->  links.jsonl و taqrib.jsonl
+في work/names للبخاري، و work/names/muslim لمسلم، و work/names2/<الكتاب> للترمذي والنسائي، و work/names3/<الكتاب> للموطأ وأبي داود
 
-المدخل: build/release/jsonl/<الكتاب>.jsonl.gz، وكتب الضبط/8609/8609.json (مرجع محلي لا يُنشر).
+المدخل: build/release/jsonl/<الكتاب>.jsonl.gz (وللموطأ وأبي داود vowels/names/links/<الكتاب>.jsonl)، وكتب الضبط/8609/8609.json (مرجع محلي لا يُنشر).
 الطريقة: ترتيب المعرّفات هجائي كترتيب التقريب. فتُثبَّت أولًا الأسماء التي لا تطابق إلا ترجمة واحدة
 من رواة الكتاب، ثم يُستعمل موضعها لحصر المرشحين لما بينها. وما لم يتعين يبقى بمرشحيه للمراجعة.
 وفي غير البخاري يؤخذ ربط من سبق في معاجم الكتب التي قبله (PRIOR) كما هو، ويُثبَّت به الترتيب.
@@ -17,8 +17,10 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-BOOK_SYMS = {"bukhari": {"خ", "ع", "خت"}, "muslim": {"م", "ع", "مق"}, "tirmidhi": {"ت", "ع", "٤", "4"}, "nasai": {"س", "ع", "٤", "4"}}
-PRIOR = {"bukhari": [], "muslim": ["bukhari"], "tirmidhi": ["bukhari", "muslim"], "nasai": ["bukhari", "muslim", "tirmidhi"]}
+BOOK_SYMS = {"bukhari": {"خ", "ع", "خت"}, "muslim": {"م", "ع", "مق"}, "tirmidhi": {"ت", "ع", "٤", "4"}, "nasai": {"س", "ع", "٤", "4"},
+             "abudawud": {"د", "ع", "٤", "4"}}   # والموطأ ليس له رمز في التقريب، فمرشحوه كل التراجم
+PRIOR = {"bukhari": [], "muslim": ["bukhari"], "tirmidhi": ["bukhari", "muslim"], "nasai": ["bukhari", "muslim", "tirmidhi"],
+         "malik": ["bukhari", "muslim", "tirmidhi", "nasai"], "abudawud": ["bukhari", "muslim", "tirmidhi", "nasai", "malik"]}
 SYMS = {"خ", "خت", "بخ", "عخ", "ز", "ر", "م", "مق", "د", "مد", "قد", "خد", "ف", "فد", "ل", "كد", "كن", "صد",
         "ت", "تم", "س", "عس", "سي", "ص", "ق", "فق", "ع", "٤", "4", "تمييز"}
 MARKS = re.compile("[\u064b-\u0652\u0670\u0640]")
@@ -26,7 +28,8 @@ STOP = {"ابن", "ابي", "ابو", "ابا", "عبد", "ام", "مولي"}
 
 
 def workdir(col):
-    return ROOT / "work" / {"bukhari": "names", "muslim": "names/muslim"}.get(col, f"names2/{col}")
+    return ROOT / "work" / {"bukhari": "names", "muslim": "names/muslim", "malik": "names3/malik",
+                              "abudawud": "names3/abudawud"}.get(col, f"names2/{col}")
 
 
 def prior(col):
@@ -73,12 +76,19 @@ def taqrib():
     return out
 
 
+def key(i):
+    """ترتيب المعرّفات: معرّفات المصدر عددًا، ثم «taqrib-<الرقم>» برقم الترجمة."""
+    return (0, i) if isinstance(i, int) else (1, int(i.split("-")[1]))
+
+
 def narrators(col):
     n, ex = collections.defaultdict(collections.Counter), collections.defaultdict(list)
     nb = collections.defaultdict(collections.Counter)
-    for line in gzip.open(ROOT / f"build/release/jsonl/{col}.jsonl.gz", "rt", encoding="utf-8"):
+    linked = ROOT / f"vowels/names/links/{col}.jsonl"   # كتاب بلا وسم: رواته من ملف الربط
+    src = linked.open(encoding="utf-8") if linked.exists() else gzip.open(ROOT / f"build/release/jsonl/{col}.jsonl.gz", "rt", encoding="utf-8")
+    for line in src:
         r = json.loads(line)
-        ns = r.get("narrators") or []
+        ns = [{"id": x["id"], "name": MARKS.sub("", x["name"])} for x in r.get("narrators") or [] if x["id"] is not None]
         for k, x in enumerate(ns):
             name = x["name"].strip(" ،:.")
             n[x["id"]][name] += 1
@@ -95,11 +105,13 @@ def main(col="bukhari"):
     out.mkdir(parents=True, exist_ok=True)
     T = taqrib()
     for t in T:
-        t[col] = bool(BOOK_SYMS[col] & set(t["sym"]))
+        t[col] = col not in BOOK_SYMS or bool(BOOK_SYMS[col] & set(t["sym"]))
         t["n"] = norm(t["text"])[:28]
     B = [t for t in T if t[col]]
     N, ex, nb = narrators(col)
-    ids = sorted(N)
+    byno = {t["no"]: t for t in T}
+    direct = sorted((i for i in N if isinstance(i, str)), key=key)   # «taqrib-<الرقم>»: رقم ترجمته في معرّفه
+    ids = sorted(i for i in N if isinstance(i, int))
 
     KUN = {"ابي", "ابا", "ابو"}
     REL = {"ابي", "ابيه", "اباه", "ابوه", "جده", "عمه", "امه", "اخيه", "ابنه", "خالته", "ام", "المومنين", "رجل"}
@@ -157,7 +169,7 @@ def main(col="bukhari"):
     MEN = [t for t in B if t["no"] < 7900]
     wide = len(PRIOR[col]) > 1
     old = {i: r["taqrib_no"] for i, r in prior(col).items()}
-    known = {i: n for i, n in old.items() if i in N}
+    known = {i: n for i, n in old.items() if i in N and isinstance(i, int)}
     first = {i: n for i, n in (old if wide else known).items() if n and n < 7900}
     for i in ids:
         if i in known:
@@ -186,7 +198,6 @@ def main(col="bukhari"):
         print("بعد الجولة", len(anchor))
         if len(anchor) == before:
             break
-    byno = {t["no"]: t for t in T}
     ak = sorted(anchor)
     rows, stat = [], collections.Counter()
     for i in ids:
@@ -205,6 +216,12 @@ def main(col="bukhari"):
         stat[st] += 1
         rows.append({"id": i, "status": st, "mentions": sum(N[i].values()), "forms": [f for f, _ in N[i].most_common(8)],
                      "between": [lo, hi], "taqrib": [{"no": t["no"], "page": t["page"], "text": t["text"]} for t in c],
+                     "near": [f for f, _ in nb[i].most_common(6)], "examples": ex[i]})
+    for i in direct:
+        t = byno[key(i)[1]]
+        stat["direct"] += 1
+        rows.append({"id": i, "status": "direct", "mentions": sum(N[i].values()), "forms": [f for f, _ in N[i].most_common(8)],
+                     "between": None, "taqrib": [{"no": t["no"], "page": t["page"], "text": t["text"]}],
                      "near": [f for f, _ in nb[i].most_common(6)], "examples": ex[i]})
     print(dict(stat))
     for name, data in (("links.jsonl", rows), ("taqrib.jsonl", [{k: v for k, v in t.items() if k != "n"} for t in T])):
