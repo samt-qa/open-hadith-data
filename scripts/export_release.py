@@ -32,7 +32,10 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from hadith_ids import COLLECTIONS, load  # noqa: E402
 
-VERSION = "0.3.1"
+VERSION = "0.4.0"
+# معاجم الرواة المكتملة، وملفات ربط الكتب التي لا وسم في نصها
+NAME_BOOKS = ["bukhari", "muslim", "abudawud", "tirmidhi", "nasai", "malik"]
+LINK_BOOKS = ["abudawud", "malik"]
 EXPECTED_TOTAL = 251370
 FORBIDDEN = {"notes", "grades", "sharh", "meter", "colophon", "text_source", "editor_omitted", "from_margin"}
 
@@ -257,9 +260,16 @@ CREATE TABLE gradings (
   hadith_id TEXT NOT NULL, scholar TEXT NOT NULL, text TEXT NOT NULL, hadith TEXT, isnad TEXT, general TEXT,
   flaws TEXT, qualified INTEGER NOT NULL, truncated INTEGER NOT NULL);
 CREATE INDEX gradings_h ON gradings(hadith_id);
-CREATE TABLE narrators (  -- رواة صحيح البخاري (vowels/names/bukhari.jsonl)
-  id INTEGER PRIMARY KEY, name TEXT, name_vowelled TEXT, kunya TEXT, grade TEXT, tabaqa INTEGER, sahabi INTEGER,
-  death_year INTEGER, death_basis TEXT, taqrib_no INTEGER, taqrib_text TEXT);
+CREATE TABLE narrators (  -- vowels/names/<collection>.jsonl؛ المعرّف قد يدل في كتابين على شخصين، فالمفتاح مركّب
+  collection TEXT NOT NULL, id INTEGER NOT NULL,  -- عدد، أو نص taqrib-<رقم>
+  name TEXT, name_vowelled TEXT, kunya TEXT, grade TEXT, tabaqa INTEGER, sahabi INTEGER,
+  death_year INTEGER, death_basis TEXT, taqrib_no INTEGER, taqrib_text TEXT, same_as INTEGER,
+  PRIMARY KEY (collection, id));
+CREATE INDEX narrators_id ON narrators(id);
+CREATE TABLE narrator_links (  -- vowels/names/links/: ربط حسبه المشروع لكتاب لا وسم في نصه؛ method سببه
+  hadith_id TEXT NOT NULL, position INTEGER NOT NULL, name TEXT NOT NULL, narrator_id INTEGER, method TEXT, candidates TEXT,
+  PRIMARY KEY (hadith_id, position));
+CREATE INDEX narrator_links_nid ON narrator_links(narrator_id);
 CREATE VIRTUAL TABLE hadiths_fts USING fts5(
   text_plain, matn_plain, content='hadiths', content_rowid='rowid', tokenize='unicode61');
 """
@@ -388,14 +398,33 @@ def main():
                    [(k, g["by"], g["text"], g.get("hadith"), g.get("isnad"), g.get("general"),
                      j(g["flaws"]) if g.get("flaws") else None, int(g.get("qualified", False)), int(g.get("truncated", False)))
                     for k, L in gradings.items() if k in ids_seen for g in L])
-    src = (ROOT / "vowels" / "names" / "bukhari.jsonl").read_bytes()
-    (out / "narrators").mkdir()
-    with open(out / "narrators" / "bukhari.jsonl.gz", "wb") as raw, gzip.GzipFile(fileobj=raw, mode="wb", mtime=0) as z:
-        z.write(src)
-    db.executemany("INSERT INTO narrators VALUES (?,?,?,?,?,?,?,?,?,?,?)",
-                   [(n["id"], n["forms"][0]["text"] if n["forms"] else None, n["forms"][0]["vowelled"] if n["forms"] else None,
+    (out / "narrators" / "links").mkdir(parents=True)
+
+    def pack(rel):
+        """ينسخ ملفًّا من vowels/names مضغوطًا، ويعيد سطوره."""
+        src = (ROOT / "vowels" / "names" / rel).read_bytes()
+        with open(out / "narrators" / (rel + ".gz"), "wb") as raw, gzip.GzipFile(fileobj=raw, mode="wb", mtime=0) as z:
+            z.write(src)
+        return [json.loads(x) for x in src.decode("utf-8").splitlines()]
+
+    known = {}
+    for b in NAME_BOOKS:
+        ns = pack(f"{b}.jsonl")
+        known[b] = {n["id"] for n in ns}
+        db.executemany("INSERT INTO narrators VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                   [(b, n["id"], n["forms"][0]["text"] if n["forms"] else None, n["forms"][0]["vowelled"] if n["forms"] else None,
                      n.get("kunya"), n.get("grade"), n.get("tabaqa"), n.get("sahabi"), n.get("death_year"),
-                     n.get("death_basis"), n.get("taqrib_no"), n.get("taqrib_text")) for n in map(json.loads, src.decode("utf-8").splitlines())])
+                     n.get("death_basis"), n.get("taqrib_no"), n.get("taqrib_text"), n.get("same_as")) for n in ns])
+    for b in LINK_BOOKS:
+        ls = pack(f"links/{b}.jsonl")
+        if any(HARAKAT.search(x["name"]) for r in ls for x in r["narrators"]):
+            sys.exit(f"خطأ: أسماء مشكولة في ملف ربط {b}، وتشكيل الطبعة لا يُنشر")
+        if any(x["id"] is not None and x["id"] not in known[b] for r in ls for x in r["narrators"]) \
+                or (b in cols and {r["id"] for r in ls} - ids_seen):
+            sys.exit(f"خطأ: معرّف في ملف ربط {b} ليس في المعجم أو الأحاديث")
+        db.executemany("INSERT INTO narrator_links VALUES (?,?,?,?,?,?)",
+                       [(r["id"], pos, x["name"], x["id"], x["by"], j(x["candidates"]) if x.get("candidates") else None)
+                        for r in ls for pos, x in enumerate(r["narrators"], 1)])
     if not args.only and (len(lk) != len(links) or set(gradings) - ids_seen):
         sys.exit("خطأ: معرّفات في links أو gradings ليست في الأحاديث")
 

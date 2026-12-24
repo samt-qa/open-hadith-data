@@ -1,9 +1,9 @@
 """يربط رواة كتاب (معرّفات narrators في الإصدار) بتراجمهم في «تقريب التهذيب».
 
-الاستعمال: python -I scripts/names_link.py [bukhari|muslim|tirmidhi|nasai|malik|abudawud]   ->  links.jsonl و taqrib.jsonl
-في work/names للبخاري، و work/names/muslim لمسلم، و work/names2/<الكتاب> للترمذي والنسائي، و work/names3/<الكتاب> للموطأ وأبي داود
+الاستعمال: python -I scripts/names_link.py [bukhari|muslim|tirmidhi|nasai|malik|abudawud|ibnmajah|darimi]   ->  links.jsonl و taqrib.jsonl
+في work/names للبخاري، و work/names/muslim لمسلم، و work/names2/<الكتاب> للترمذي والنسائي، و work/names3/<الكتاب> للموطأ وأبي داود، و work/names4/<الكتاب> لابن ماجه والدارمي
 
-المدخل: build/release/jsonl/<الكتاب>.jsonl.gz (وللموطأ وأبي داود vowels/names/links/<الكتاب>.jsonl)، وكتب الضبط/8609/8609.json (مرجع محلي لا يُنشر).
+المدخل: build/release/jsonl/<الكتاب>.jsonl.gz (وللموطأ وأبي داود وابن ماجه والدارمي vowels/names/links/<الكتاب>.jsonl)، وكتب الضبط/8609/8609.json (مرجع محلي لا يُنشر).
 الطريقة: ترتيب المعرّفات هجائي كترتيب التقريب. فتُثبَّت أولًا الأسماء التي لا تطابق إلا ترجمة واحدة
 من رواة الكتاب، ثم يُستعمل موضعها لحصر المرشحين لما بينها. وما لم يتعين يبقى بمرشحيه للمراجعة.
 وفي غير البخاري يؤخذ ربط من سبق في معاجم الكتب التي قبله (PRIOR) كما هو، ويُثبَّت به الترتيب.
@@ -18,9 +18,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BOOK_SYMS = {"bukhari": {"خ", "ع", "خت"}, "muslim": {"م", "ع", "مق"}, "tirmidhi": {"ت", "ع", "٤", "4"}, "nasai": {"س", "ع", "٤", "4"},
-             "abudawud": {"د", "ع", "٤", "4"}}   # والموطأ ليس له رمز في التقريب، فمرشحوه كل التراجم
+             "abudawud": {"د", "ع", "٤", "4"}, "ibnmajah": {"ق", "ع", "٤", "4"}}   # والموطأ والدارمي ليس لهما رمز في التقريب، فمرشحوهما كل التراجم
 PRIOR = {"bukhari": [], "muslim": ["bukhari"], "tirmidhi": ["bukhari", "muslim"], "nasai": ["bukhari", "muslim", "tirmidhi"],
-         "malik": ["bukhari", "muslim", "tirmidhi", "nasai"], "abudawud": ["bukhari", "muslim", "tirmidhi", "nasai", "malik"]}
+         "malik": ["bukhari", "muslim", "tirmidhi", "nasai"], "abudawud": ["bukhari", "muslim", "tirmidhi", "nasai", "malik"],
+         "ibnmajah": ["bukhari", "muslim", "tirmidhi", "nasai", "malik", "abudawud"],
+         "darimi": ["bukhari", "muslim", "tirmidhi", "nasai", "malik", "abudawud"]}
 SYMS = {"خ", "خت", "بخ", "عخ", "ز", "ر", "م", "مق", "د", "مد", "قد", "خد", "ف", "فد", "ل", "كد", "كن", "صد",
         "ت", "تم", "س", "عس", "سي", "ص", "ق", "فق", "ع", "٤", "4", "تمييز"}
 MARKS = re.compile("[\u064b-\u0652\u0670\u0640]")
@@ -29,7 +31,8 @@ STOP = {"ابن", "ابي", "ابو", "ابا", "عبد", "ام", "مولي"}
 
 def workdir(col):
     return ROOT / "work" / {"bukhari": "names", "muslim": "names/muslim", "malik": "names3/malik",
-                              "abudawud": "names3/abudawud"}.get(col, f"names2/{col}")
+                              "abudawud": "names3/abudawud",
+                              "ibnmajah": "names4/ibnmajah", "darimi": "names4/darimi"}.get(col, f"names2/{col}")
 
 
 def prior(col):

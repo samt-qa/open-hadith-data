@@ -1,7 +1,7 @@
 # open-hadith-data — دليل البيانات / Data guide
 
-الإصدار 0.3.1 · 27 كتابًا · 251,370 حديثًا
-Release 0.3.1 · 27 collections · 251,370 hadith records
+الإصدار 0.4.0 · 27 كتابًا · 251,370 حديثًا
+Release 0.4.0 · 27 collections · 251,370 hadith records
 
 يُبنى الإصدار بالأمر `make release` (أو `python -I scripts/export_release.py`) في `build/release/`.
 The release is built with `make release` into `build/release/`.
@@ -15,11 +15,12 @@ The release is built with `make release` into `build/release/`.
 | `jsonl/<collection>.jsonl.gz` | سجل JSON لكل حديث، كامل الحقول / one JSON record per hadith, all fields |
 | `csv/<collection>.csv.gz` | الأعمدة البسيطة فقط / flat columns only |
 | `open-hadith-data.sqlite` | كل الكتب في قاعدة واحدة مع بحث FTS5 / everything in one SQLite DB with FTS5 search |
-| `narrators/bukhari.jsonl.gz` | رواة صحيح البخاري: أسماؤهم مشكولة، وتراجمهم / narrators of al-Bukhari, vowelled names and biographies |
+| `narrators/<collection>.jsonl.gz` | رواة ستة كتب: البخاري ومسلم وأبي داود والترمذي والنسائي والموطأ. أسماؤهم مشكولة، وتراجمهم (القسم 7) / narrators of six books, vowelled names and biographies (section 7) |
+| `narrators/links/<collection>.jsonl.gz` | ربط أسماء السند برواتها في أبي داود والموطأ (القسم 7) / name-to-narrator links for Abu Dawud and the Muwatta (section 7) |
 | `manifest.json` | الإصدار، والتاريخ، والأعداد، والطبعات، وsha256 كل ملف وحجمه / version, date, counts, editions, sha256 + size of every file |
 | `README_DATA.md` | هذا الملف / this file |
 | `LICENSE-DATA.md` | الرخصة / license |
-| `open-hadith-data-0.3.1.zip` | الحزمة كاملة / the whole bundle |
+| `open-hadith-data-0.4.0.zip` | الحزمة كاملة / the whole bundle |
 
 الترميز UTF-8 في كل الملفات. ترتيب السجلات ترتيب الطبعة.
 All files are UTF-8. Records follow the order of the printed edition.
@@ -142,9 +143,25 @@ Records are built from a whitelist and every record is checked automatically; th
 | `hadith_books` | hadith_id, books (JSON), book_count, agreed_upon |
 | `hadith_links` | hadith_id, other_id, relation (same / unknown / shahid), score |
 | `gradings` | hadith_id, scholar, text, hadith, isnad, general, flaws (JSON), qualified, truncated |
-| `narrators` | id, name, name_vowelled, kunya, grade, tabaqa, sahabi, death_year, death_basis, taqrib_no, taqrib_text |
+| `narrators` | collection, id, name, name_vowelled, kunya, grade, tabaqa, sahabi, death_year, death_basis, taqrib_no, taqrib_text, same_as |
+| `narrator_links` | hadith_id, position, name, narrator_id, method, candidates (JSON) |
 | `hadiths_fts` | FTS5 على / over `text_plain`, `matn_plain` (external content = `hadiths`) |
 | `meta` | key, value |
+
+### الرواة / Narrators
+
+- **تغيّر في 0.4.0:** مفتاح جدول `narrators` صار (`collection`, `id`) بعد أن كان `id` وحده، لأن 18 معرّفًا تدل في كتابين على ترجمتين مختلفتين. فاربط بالعمودين معًا، وإلا تكررت الصفوف.
+- **`id`:** عدد من الشاملة، أو نص `taqrib-<رقم>` لمن لا معرّف له فيها، والرقم رقم ترجمته في تقريب التهذيب. و`0` و`1` للمبهمين.
+- **أبو داود والموطأ:** لا وسم لرواتهما في النص، فلا يوجد الحقل `narrators` في سجلاتهما. وربطهما من عمل المشروع في `narrators/links/` وجدول `narrator_links`.
+- **`method` (وفي الملف `by`):** `شاهد` من نسخة أخرى أو حاشيتها، و`اسم` بالاسم وحده، و`شيخ` بشيخه، و`تلميذ` بمن يروي عنه، و`مراجعة` بعد القراءة.
+- **الدقة:** أكثر الربط في أبي داود آلي لم يُقرأ كله. وقيست طريقته على الترمذي والنسائي فأصابت في نحو 99.5% مما ربطته. وما لم يُعيَّن (227 في أبي داود، و4 في الموطأ) فمعرّفه `null`.
+- **ضبط الأسماء** لم يراجعه إنسان. ولكل كلمة مرجعها في `words`، والشرح في `vowels/names/README.md`.
+
+- **Changed in 0.4.0:** the key of `narrators` is now (`collection`, `id`), not `id` alone, because 18 ids denote different biographies in different books. Join on both columns.
+- **`id`** is an integer from Shamela, or the string `taqrib-<n>` (entry number in Taqrib al-Tahdhib) for narrators without one. `0` and `1` are unnamed persons.
+- **Abu Dawud and the Muwatta** carry no narrator tags in the source, so their records have no `narrators` field. This project's own links are in `narrators/links/` and the `narrator_links` table; `method` (`by` in the file) gives the reason: `شاهد` another edition, `اسم` name alone, `شيخ` teacher, `تلميذ` student, `مراجعة` reviewed.
+- **Accuracy:** most Abu Dawud links are automatic and not all were read. The method scored about 99.5% precision on al-Tirmidhi and al-Nasa'i. Unresolved names (227 and 4) have a null id.
+- The vowelling of names has not been reviewed by a human.
 
 ---
 
@@ -177,6 +194,11 @@ WHERE hadiths_fts MATCH 'matn_plain : "الدين النصيحه"';
 
 -- أحاديث راوٍ معيّن / hadiths of a narrator
 SELECT hadith_id, position FROM hadith_narrators WHERE narrator_id = 2478;
+
+-- أسانيد أبي داود بتراجم رواتها / a chain of Abu Dawud with its narrators
+SELECT l.position, l.name, n.name_vowelled, n.grade, l.method
+FROM narrator_links l LEFT JOIN narrators n ON n.id = l.narrator_id AND n.collection = 'abudawud'
+WHERE l.hadith_id = 'abudawud:1' ORDER BY l.position;
 
 -- المتفق عليه مما في البخاري / agreed upon
 SELECT h.id FROM hadiths h JOIN hadith_books b ON b.hadith_id = h.id

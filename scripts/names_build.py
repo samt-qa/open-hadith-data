@@ -1,6 +1,6 @@
 """يبني معجم رواة كتاب من ناتج المراجعة: vowels/names/<الكتاب>.jsonl
 
-الاستعمال: python -I scripts/names_build.py [bukhari|muslim|tirmidhi|nasai|malik|abudawud]
+الاستعمال: python -I scripts/names_build.py [bukhari|muslim|tirmidhi|nasai|malik|abudawud|ibnmajah|darimi]
 
 المدخل: {part,out}-*.jsonl (ناتج الضبط بمراجعه) و taqrib.jsonl في مجلد الكتاب (names_link.workdir).
 المخرج: سطر لكل راوٍ: ضبط كلمات اسمه بمرجعها، وصور اسمه في الأسانيد مشكولةً ما عدا آخر كل كلمة،
