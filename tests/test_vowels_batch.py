@@ -59,6 +59,8 @@ class Batch(unittest.TestCase):
     def test_sharh_sources_of_nasai(self):
         row = sharh_rows("x", ["1 | 1 | وجهان | رَجُلٌ | لغة | ذ 2/533، س 1/72، ز 6/166، ج 1/99\n"])[0]
         self.assertEqual(row[-1], "ذخيرة العقبى 2/533؛ حاشية السندي 1/72؛ حاشية السيوطي 6/166؛ شروق أنوار المنن 1/99")
+        row = sharh_rows("x", ["1 | 1 | وجهان | رَجُلٌ | لغة | ح 2/533، ك 1/72، غ 6/166، ث 1/99\n"])[0]
+        self.assertEqual(row[6], "مرشد ذوي الحجا 2/533؛ شرح السيوطي وغيره 1/72؛ شرح مغلطاي 6/166؛ مشارق الأنوار الوهاجة 1/99")
 
     def test_names_by_text(self):
         known = [{"forms": [{"text": "أبي الزبير", "vowelled": "أَبِي الزُّبَيْر"}],
