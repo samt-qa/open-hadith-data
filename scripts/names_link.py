@@ -173,7 +173,7 @@ def main(col="bukhari"):
     wide = len(PRIOR[col]) > 1
     old = {i: r["taqrib_no"] for i, r in prior(col).items()}
     known = {i: n for i, n in old.items() if i in N and isinstance(i, int)}
-    first = {i: n for i, n in (old if wide else known).items() if n and n < 7900}
+    first = {i: n for i, n in (old if wide else known).items() if isinstance(i, int) and n and n < 7900}
     for i in ids:
         if i in known:
             continue

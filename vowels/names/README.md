@@ -1,6 +1,6 @@
 # معجم الرواة
 
-`bukhari.jsonl`: رواة صحيح البخاري، و`muslim.jsonl`: رواة صحيح مسلم، و`tirmidhi.jsonl`: رواة سنن الترمذي، و`nasai.jsonl`: رواة سنن النسائي، و`malik.jsonl`: رواة موطأ مالك، و`abudawud.jsonl`: رواة سنن أبي داود، سطر JSON لكل راوٍ. و`id` في الكتب الأربعة الأولى هو نفسه في حقل `narrators` في بيانات الأحاديث، فبه يُربط الراوي بأحاديثه. أما الموطأ وأبو داود فلا وسم في نصهما، وربطهما في `links/`.
+`bukhari.jsonl`: رواة صحيح البخاري، و`muslim.jsonl`: رواة صحيح مسلم، و`tirmidhi.jsonl`: رواة سنن الترمذي، و`nasai.jsonl`: رواة سنن النسائي، و`malik.jsonl`: رواة موطأ مالك، و`abudawud.jsonl`: رواة سنن أبي داود، و`ibnmajah.jsonl`: رواة سنن ابن ماجه، سطر JSON لكل راوٍ. و`id` في الكتب الأربعة الأولى هو نفسه في حقل `narrators` في بيانات الأحاديث، فبه يُربط الراوي بأحاديثه. أما الموطأ وأبو داود وابن ماجه فلا وسم في نصها، وربطها في `links/`.
 
 | الحقل | المعنى |
 |---|---|
@@ -23,7 +23,7 @@
 
 ## ملفات الربط `links/`
 
-`links/malik.jsonl` و`links/abudawud.jsonl`: سطر لكل حديث، فيه `id` معرّف الحديث، و`narrators` أسماء سنده بترتيبها. ولكل اسم:
+`links/malik.jsonl` و`links/abudawud.jsonl` و`links/ibnmajah.jsonl`: سطر لكل حديث، فيه `id` معرّف الحديث، و`narrators` أسماء سنده بترتيبها. ولكل اسم:
 
 | الحقل | المعنى |
 |---|---|
@@ -49,4 +49,4 @@ rows = [json.loads(l) for l in open("vowels/names/bukhari.jsonl", encoding="utf-
 thiqat = [r for r in rows if (r.get("grade") or "").startswith("ثقة")]
 ```
 
-السجل: [Docs/changes/2026-12-22-names-bukhari.md](../../Docs/changes/2026-12-22-names-bukhari.md)، [Docs/changes/2026-12-22-names-muslim.md](../../Docs/changes/2026-12-22-names-muslim.md)، [Docs/changes/2026-12-24-names-tirmidhi-nasai.md](../../Docs/changes/2026-12-24-names-tirmidhi-nasai.md)، [Docs/changes/2026-12-24-names-malik.md](../../Docs/changes/2026-12-24-names-malik.md)، [Docs/changes/2026-12-24-names-abudawud.md](../../Docs/changes/2026-12-24-names-abudawud.md)
+السجل: [Docs/changes/2026-12-22-names-bukhari.md](../../Docs/changes/2026-12-22-names-bukhari.md)، [Docs/changes/2026-12-22-names-muslim.md](../../Docs/changes/2026-12-22-names-muslim.md)، [Docs/changes/2026-12-24-names-tirmidhi-nasai.md](../../Docs/changes/2026-12-24-names-tirmidhi-nasai.md)، [Docs/changes/2026-12-24-names-malik.md](../../Docs/changes/2026-12-24-names-malik.md)، [Docs/changes/2026-12-24-names-abudawud.md](../../Docs/changes/2026-12-24-names-abudawud.md)، [Docs/changes/2026-12-24-names-ibnmajah.md](../../Docs/changes/2026-12-24-names-ibnmajah.md)

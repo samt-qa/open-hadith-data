@@ -332,5 +332,220 @@
  },
  "abudawud:taqrib-2196": {
   "same_as": 2226
+ },
+ "ibnmajah:4387": {
+  "taqrib_no": 4600,
+  "link_note": "عطاء بن أبي مسلم الخراساني"
+ },
+ "ibnmajah:792": {
+  "taqrib_no": 8767,
+  "link_note": "والدة محمد بن عبد الرحمن بن ثوبان"
+ },
+ "ibnmajah:2226": {
+  "taqrib_no": 2196,
+  "link_note": "السائب بن خلاد، والد خلاد"
+ },
+ "ibnmajah:2411": {
+  "taqrib_no": 2376,
+  "link_note": "أبو فاختة سعيد بن علاقة، والد ثوير"
+ },
+ "ibnmajah:1691": {
+  "taqrib_no": 1595,
+  "link_note": "حيان بن بسطام الهذلي، والد سليم"
+ },
+ "ibnmajah:391": {
+  "taqrib_no": 8453,
+  "link_note": "أبو يزيد المكي، والد عبيد الله"
+ },
+ "ibnmajah:1039": {
+  "taqrib_no": 836,
+  "link_note": "ثابت الأنصاري، والد عدي"
+ },
+ "ibnmajah:1042": {
+  "taqrib_no": 811,
+  "link_note": "ثابت بن ثوبان، والد عبد الرحمن"
+ },
+ "ibnmajah:1532": {
+  "taqrib_no": 7961,
+  "link_note": "أبو بصير العبدي، والد عبد الله"
+ },
+ "ibnmajah:1732": {
+  "taqrib_no": 1637,
+  "link_note": "خالد بن سارة، والد جعفر"
+ },
+ "ibnmajah:2042": {
+  "taqrib_no": 1983,
+  "link_note": "زائدة بن نشيط، والد عمران"
+ },
+ "ibnmajah:2283": {
+  "taqrib_no": 8071,
+  "link_note": "أبو خالد الأحمسي، والد إسماعيل"
+ },
+ "ibnmajah:2512": {
+  "taqrib_no": 2517,
+  "link_note": "سلمة الأنصاري، والد عبد الحميد"
+ },
+ "ibnmajah:2584": {
+  "taqrib_no": 2542,
+  "link_note": "سليمان بن جنادة، والد عبد الله"
+ },
+ "ibnmajah:3267": {
+  "taqrib_no": 3830,
+  "link_note": "عبد الرحمن بن جوشن، والد عيينة"
+ },
+ "ibnmajah:3464": {
+  "taqrib_no": 4086,
+  "link_note": "عبد العزيز بن أبي بكرة، والد بكار"
+ },
+ "ibnmajah:3544": {
+  "taqrib_no": 3310,
+  "link_note": "عبد الله بن أبي ربيعة، جد إسماعيل بن إبراهيم"
+ },
+ "ibnmajah:3569": {
+  "taqrib_no": 3213,
+  "link_note": "عبد الله بن أقرم، والد عبيد الله"
+ },
+ "ibnmajah:3637": {
+  "taqrib_no": 3292,
+  "link_note": "عبد الله بن خبيب، والد معاذ"
+ },
+ "ibnmajah:3821": {
+  "taqrib_no": 3503,
+  "link_note": "عبد الله بن عمرو بن عوف، والد كثير"
+ },
+ "ibnmajah:3878": {
+  "taqrib_no": 3574,
+  "link_note": "عبيد الله بن محصن، والد سلمة"
+ },
+ "ibnmajah:3941": {
+  "taqrib_no": 3644,
+  "link_note": "عبد الله بن المهاجر الشعيثي، والد محمد"
+ },
+ "ibnmajah:4178": {
+  "taqrib_no": 4311,
+  "link_note": "عبيد الله بن عبد الله بن موهب، والد يحيى"
+ },
+ "ibnmajah:4606": {
+  "taqrib_no": 4815,
+  "link_note": "علي بن يزيد بن ركانة، والد عبد الله"
+ },
+ "ibnmajah:4793": {
+  "taqrib_no": 4986,
+  "link_note": "عمرو بن الأحوص، والد سليمان"
+ },
+ "ibnmajah:4868": {
+  "taqrib_no": 5080,
+  "link_note": "عمرو بن علقمة، والد محمد"
+ },
+ "ibnmajah:4874": {
+  "taqrib_no": 5086,
+  "link_note": "عمرو بن عوف المزني، جد كثير بن عبد الله"
+ },
+ "ibnmajah:5185": {
+  "taqrib_no": 5520,
+  "link_note": "قتادة بن ملحان، والد عبد الملك"
+ },
+ "ibnmajah:5199": {
+  "taqrib_no": 5537,
+  "link_note": "قرة بن إياس، والد معاوية"
+ },
+ "ibnmajah:5294": {
+  "taqrib_no": 5632,
+  "link_note": "كثير بن المطلب، والد كثير"
+ },
+ "ibnmajah:5324": {
+  "taqrib_no": 5660,
+  "link_note": "كليب بن شهاب، والد عاصم"
+ },
+ "ibnmajah:5385": {
+  "taqrib_no": 6453,
+  "link_note": "مالك بن نضلة، والد أبي الأحوص"
+ },
+ "ibnmajah:5458": {
+  "taqrib_no": 5764,
+  "link_note": "محمد بن أبي بكر الصديق، والد القاسم"
+ },
+ "ibnmajah:6204": {
+  "taqrib_no": 6724,
+  "link_note": "معاذ بن أنس الجهني، والد سهل"
+ },
+ "ibnmajah:6233": {
+  "taqrib_no": 6755,
+  "link_note": "معاوية بن حيدة، جد بهز بن حكيم"
+ },
+ "ibnmajah:6515": {
+  "taqrib_no": 7095,
+  "link_note": "نبيط بن شريط، والد سلمة"
+ },
+ "ibnmajah:6520": {
+  "taqrib_no": 7102,
+  "link_note": "نجي الحضرمي، والد عبد الله"
+ },
+ "ibnmajah:6602": {
+  "taqrib_no": 7193,
+  "link_note": "نمير الخزاعي، والد مالك"
+ },
+ "ibnmajah:6734": {
+  "taqrib_no": 7315,
+  "link_note": "هلب الطائي، والد قبيصة"
+ },
+ "ibnmajah:7008": {
+  "taqrib_no": 7653,
+  "link_note": "يحيى بن المقدام، والد صالح"
+ },
+ "ibnmajah:795": {
+  "taqrib_no": 8770,
+  "link_note": "أم مساور الحميرية"
+ },
+ "ibnmajah:582": {
+  "taqrib_no": 366,
+  "link_note": "إسحاق بن عبد الله بن كنانة، والد هشام"
+ },
+ "ibnmajah:3714": {
+  "taqrib_no": 3388,
+  "link_note": "أبو صالح كاتب الليث، كما في جامع الترمذي"
+ },
+ "ibnmajah:6697": {
+  "taqrib_no": 7296,
+  "link_note": "هشام بن سليمان المخزومي، كما في صحيح مسلم"
+ },
+ "ibnmajah:791": {
+  "taqrib_no": 8766,
+  "link_note": "والدة محمد بن السائب بن بركة"
+ },
+ "ibnmajah:6045": {
+  "taqrib_no": 6546,
+  "link_note": "مرثد بن عبد الله الزماني، والد مالك"
+ },
+ "ibnmajah:taqrib-7924": {
+  "forms": {
+   "أبا أبي بن أم حرام": "أَبَا أُبَيّ بْن أُمّ حَرَام",
+   "أبي أبي ابن امرأة عبادة بن الصامت": "أَبِي أُبَيّ ابْن امْرَأَة عُبَادَة بْن الصَّامِت"
+  }
+ },
+ "ibnmajah:taqrib-282": {
+  "words": {
+   "أبي": {
+    "v": "أُبَيّ",
+    "basis": "known"
+   }
+  }
+ },
+ "abudawud:3714": {
+  "taqrib_no": 3388,
+  "same_as": null,
+  "link_note": "كاتب الليث: يروي في الحديث 4396 عن الليث، ويروي عنه الذهلي. وفي معجم البخاري رُبط بعبد الله بن يوسف (3721) لموضع مهمل فيه"
+ },
+ "abudawud:taqrib-366": {
+  "same_as": 582
+ },
+ "abudawud:taqrib-6453": {
+  "same_as": 5385
+ },
+ "abudawud:taqrib-6755": {
+  "same_as": 6233
+ },
+ "abudawud:taqrib-7095": {
+  "same_as": 6515
  }
 }
