@@ -67,6 +67,16 @@ class Batch(unittest.TestCase):
         self.assertEqual(row[6], "شرح الزرقاني 2/533؛ المنتقى 1/72؛ الاستذكار 6/166؛ التعليق على الموطأ للوقشي 1/99؛ "
                                  "الاقتضاب 2/3؛ مشكلات موطأ مالك 1/73؛ تنوير الحوالك 1/144")
 
+    def test_sharh_sources_of_darimi(self):
+        line = ["1 | 1 | وجهان | رَجُلٌ | لغة | ل 2/533، ن 1/72، ه 3/74\n"]
+        self.assertEqual(sharh_rows("darimi", line)[0][6], "شرح مسند الدارمي 2/533؛ إرواء الظمي 1/72؛ النهاية 3/74")
+        self.assertEqual(sharh_rows("malik", line)[0][6], "شرح الزرقاني 2/533؛ شرح النووي على مسلم 1/72؛ النهاية 3/74")
+
+    def test_bare_symbols(self):
+        for w in ("ص:", "(كهيعص)", "[ظ]", "هـ)"):
+            self.assertFalse(bare_letters(w), w)
+        self.assertTrue(bare_letters("ألم"))   # قد تكون «أَلَمْ»
+
     def test_names_by_text(self):
         known = [{"forms": [{"text": "أبي الزبير", "vowelled": "أَبِي الزُّبَيْر"}],
                   "words": {"الزبير": {"vowelled": "الزُّبَيْر", "basis": "taqrib"}}}]
