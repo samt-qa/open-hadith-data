@@ -1798,7 +1798,9 @@ def attach_fixes(ex, recs):
         raise SystemExit(f"source fixes applied {len(ex.fixes_applied)} of {n_fix}")
     for f in ex.fixes_applied:
         if f.get("title"):
-            title = clean(re.sub(r"<[^>]+>", "", f["replace"]))
+            # العنوان ما في وسم العنوان إن وُجد (ابن ماجه: عنوان يُضاف قبل رقم الحديث)، وإلا فالنص كله
+            m = TITLE.search(f["replace"])
+            title = clean(re.sub(r"<[^>]+>", "", m.group(1) if m else f["replace"]))
             cands = [r for r in recs if r["type"] == "bab" and r.get("title") == title]
         else:
             cands = [r for r in recs if r["type"] == "hadith" and f["number"] in r["numbers"].get("printed", [])

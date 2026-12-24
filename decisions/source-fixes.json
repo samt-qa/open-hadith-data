@@ -10161,6 +10161,3263 @@
     "date": "2026-12-22",
     "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ223 (Docs/changes/2026-12-22-text-fixes-nasai.md)"
    }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 60,
+   "find": "وَمَنْ حَسَّنَ خُلُقَةُ، بُنِيَ",
+   "replace": "وَمَنْ حَسَّنَ خُلُقَهُ، بُنِيَ",
+   "number": 51,
+   "item": "نقطتان زائدتان على الهاء، وهو من «حسن الخلق»",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 414,
+   "find": "حَتَّى أَنِّي آوِي",
+   "replace": "حَتَّى إِنِّي آوِي",
+   "number": 341,
+   "item": "«إن» بعد «حتى» الابتدائية مكسورة",
+   "witnesses": [
+    "shamela-98138"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 550,
+   "find": "يَحْيَي الْحُلْوَانِيُّ",
+   "replace": "يَحْيَى الْحُلْوَانِيُّ",
+   "number": 446,
+   "item": "ياء مكان الألف المقصورة",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 2735,
+   "find": "ناجيه",
+   "replace": "ناحية",
+   "number": 2051,
+   "item": "جيم مكان الحاء، وهاء مكان التاء",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 2827,
+   "find": "الْوُحَاظِىُّ",
+   "replace": "الْوُحَاظِيُّ",
+   "number": 2114,
+   "item": "ألف مقصورة مكان ياء النسب",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3476,
+   "find": "عَبْدُ الْعَزِيرِ",
+   "replace": "عَبْدُ الْعَزِيزِ",
+   "number": 2561,
+   "item": "راء مكان الزاي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3552,
+   "find": "لَا أُوتِي بِرَجُلٍ",
+   "replace": "لَا أُوتَى بِرَجُلٍ",
+   "number": 2612,
+   "item": "ياء مكان الألف المقصورة، وهو مضارع مبني للمجهول",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3667,
+   "find": "السَّرِىِّ",
+   "replace": "السَّرِيِّ",
+   "number": 2691,
+   "item": "ألف مقصورة مكان الياء",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3676,
+   "find": "٢٧٠٨ - قَالَ مَالِكٌ",
+   "replace": "قَالَ مَالِكٌ",
+   "number": 2696,
+   "item": "رقم دخيل",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3721,
+   "find": "بْنُ أَبِى شَيْبَةَ",
+   "replace": "بْنُ أَبِي شَيْبَةَ",
+   "number": 2727,
+   "item": "ألف مقصورة مكان الياء",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3841,
+   "find": "حَرْمَلَهُ",
+   "replace": "حَرْمَلَةُ",
+   "number": 2814,
+   "item": "سقطت نقطتا التاء",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4526,
+   "find": "فَإِنْ أَبِي،",
+   "replace": "فَإِنْ أَبَى،",
+   "number": 3289,
+   "item": "ياء مكان الألف المقصورة، وهو من الإباء",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4781,
+   "find": "كَانَ السَّنَي، وَالسَّنَي",
+   "replace": "كَانَ السَّنَى، وَالسَّنَى",
+   "number": 3461,
+   "item": "ياء مكان الألف المقصورة، وقد كتبها قبله «بالسنى»",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4804,
+   "find": "قَالَ::",
+   "replace": "قَالَ:",
+   "number": 3476,
+   "item": "نقطتان مكررتان",
+   "witnesses": [],
+   "note": "شاهده من شرح الهرري",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5253,
+   "find": "لَا شَرِيكَ، لَهُ لَهُ الْمُلْكُ",
+   "replace": "لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ",
+   "number": 3798,
+   "item": "الفاصلة في غير موضعها",
+   "witnesses": [],
+   "note": "شاهده من شرح الهرري",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5590,
+   "find": "حَتَّى أَنَّ أَهْلَ",
+   "replace": "حَتَّى إِنَّ أَهْلَ",
+   "number": 4066,
+   "item": "مكسورة بعد «حتى» الابتدائية",
+   "witnesses": [
+    "shamela-98138"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5605,
+   "find": "حَتَّى أَنَّهُمْ لَيَمُرُّونَ",
+   "replace": "حَتَّى إِنَّهُمْ لَيَمُرُّونَ",
+   "number": 4079,
+   "item": "مكسورة، وبعدها لام الابتداء",
+   "witnesses": [
+    "shamela-98138"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5887,
+   "find": "قَالَ::",
+   "replace": "قَالَ:",
+   "number": 4320,
+   "item": "نقطتان مكررتان",
+   "witnesses": [],
+   "note": "شاهده من شرح الهرري",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 228,
+   "find": "الْأَنْصَارِيُّ الْحِزَامِيُّ",
+   "replace": "الْأَنْصَارِيُّ الْحَرَامِيُّ",
+   "number": 190,
+   "item": "زاي مكان الراء، وضبطه التقريب «بفتح المهملة والراء»",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 290,
+   "find": "حَازِمُ بْنُ يَحْيَى",
+   "replace": "خَازِمُ بْنُ يَحْيَى",
+   "number": 244,
+   "item": "حاء مكان الخاء، وهو «خازم» في 84 و257 و446",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 304,
+   "find": "حَازِمُ بْنُ يَحْيَى",
+   "replace": "خَازِمُ بْنُ يَحْيَى",
+   "number": 256,
+   "item": "حاء مكان الخاء، وهو «خازم» في 84 و257 و446",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 388,
+   "find": "بْنُ إِبْراهِيمَ بْنِ يَحْيَى الْبَصْرِيُّ",
+   "replace": "بْنُ إِبْرَاهِيمَ أَبُو يَحْيَى الْبَصْرِيُّ",
+   "number": 321,
+   "item": "«بن» مكان «أبو»",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 458,
+   "find": "وَأَبُو عُثْمَانَ الْمُحَارِبِيُّ",
+   "replace": "وَأَبُو عُثْمَانَ الْبُخَارِيُّ",
+   "number": 374,
+   "item": "نسبة مكان نسبة",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 491,
+   "find": "عِيسَى - عُبَيْسُ - بْنُ مَرْحُومٍ",
+   "replace": "عُبَيْسُ بْنُ مَرْحُومٍ",
+   "number": 400,
+   "item": "جمع بين لفظ نسختين",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 843,
+   "find": "حَامِلَ الْحَسَنَ بْنَ عَلِيٍّ",
+   "replace": "حَامِلَ الْحُسَيْنِ بْنِ عَلِيٍّ",
+   "number": 658,
+   "item": "الحديث في الحسين",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 852,
+   "find": "عَنْ مُحَمَّدِ بْنِ عَبْدِ اللَّهِ",
+   "replace": "عَنْ مُحَمَّدِ بْنِ عُبَيْدِ اللَّهِ",
+   "number": 664,
+   "item": "سقطت الياء",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 1016,
+   "find": "رُسْتَةُ",
+   "replace": "رُسْتَهْ",
+   "number": 789,
+   "item": "لقب آخره هاء لا تاء",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 1390,
+   "find": "أَبُو خَبَّابٍ",
+   "replace": "أَبُو جَنَّابٍ",
+   "number": 1081,
+   "item": "ضبطه التقريب «بفتح الجيم ثم نون»",
+   "witnesses": [],
+   "note": "شاهده من شرح الهرري",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 1527,
+   "find": "أَبُو عَمْرٍو حَفْصُ",
+   "replace": "أَبُو عُمَرَ حَفْصُ",
+   "number": 1179,
+   "item": "واو زائدة في الكنية",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 1678,
+   "find": "إِسْمَاعِيلُ بْنُ مُسْلِمٍ الْخَوْلَانِيُّ",
+   "replace": "إِسْمَاعِيلُ بْنُ مُسْلِمٍ",
+   "number": 1289,
+   "item": "نسبة زائدة، وهو المكي عند الشارح",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 1828,
+   "find": "السُّلَيْكِ",
+   "replace": "السَّلِيلِ",
+   "number": 1403,
+   "item": "كاف مكان اللام، وهو في التقريب «ابن أبي السليل»",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 2085,
+   "find": "عَنْ مُوسَى الْأَشْعَرِيِّ",
+   "replace": "عَنْ مُوسَى بْنِ أَبِي مُوسَى الْأَشْعَرِيِّ",
+   "number": 1594,
+   "item": "سقط «بن أبي موسى»",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 2349,
+   "find": "مُحَمَّدٍ الصَّبَّاحُ",
+   "replace": "مُحَمَّدِ بْنِ الصَّبَّاحِ",
+   "number": 1780,
+   "item": "سقطت «بن»",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 2353,
+   "find": "حَمُّويَةَ",
+   "replace": "حَمَّوَيْهِ",
+   "number": 1782,
+   "item": "آخره هاء لا تاء",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 2519,
+   "find": "اسْمُهُ الْمَدَنِيُّ",
+   "replace": "اسْمُهُ خَالِدٌ الْمَدَنِيُّ",
+   "number": 1897,
+   "item": "سقط الاسم بعد «اسمه»",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 2623,
+   "find": "حَدَّثَنَا عَمْرُو بْنُ عَلِيٍّ",
+   "replace": "حَدَّثَنَا عُمَرُ بْنُ عَلِيٍّ",
+   "number": 1974,
+   "item": "واو زائدة، وهو عند الشارح عمر بن علي بن عطاء",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4774,
+   "find": "بْنِ سَرْحٍ الْفِرْيَابِيُّ",
+   "replace": "بْنِ سَرْجٍ الْفِرْيَابِيُّ",
+   "number": 3457,
+   "item": "حاء مكان الجيم، وضبطه التقريب «بالجيم»",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4881,
+   "find": "عُبَيْدِ بْنِ عَبْدِ الرَّحْمَنِ",
+   "replace": "عُبَيْدِ بْنِ عُتْبَةَ بْنِ عَبْدِ الرَّحْمَنِ",
+   "number": 3533,
+   "item": "سقط «بن عتبة»، وهو في التقريب",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5008,
+   "find": "الْأَسْوَدِ الدِّيلَمِيِّ",
+   "replace": "الْأَسْوَدِ الدِّيلِيِّ",
+   "number": 3622,
+   "item": "ميم زائدة، وضبطه التقريب «الديلي»",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5419,
+   "find": "أَبُو عَاصِمٍ",
+   "replace": "أَبُو عَامِرٍ",
+   "number": 3924,
+   "item": "كنية مكان كنية",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5466,
+   "find": "حُرْدَانَ",
+   "replace": "جُرْدَانَ",
+   "number": 3960,
+   "item": "حاء مكان الجيم",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5478,
+   "find": "أَبُو يُوسُفَ بْنُ الصَّيْدَلَانِيُّ",
+   "replace": "أَبُو يُوسُفَ الصَّيْدَلَانِيُّ",
+   "number": 3970,
+   "item": "«بن» زائدة",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5843,
+   "find": "بْنِ عَبْدِ بْنِ الْعُتْوَارِيِّ",
+   "replace": "بْنِ عَبْدٍ الْعُتْوَارِيِّ",
+   "number": 4280,
+   "item": "«بن» زائدة، والعتواري نسبته",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 11,
+   "find": "ظَاهِرِينَ عَلَى النَّاسِ",
+   "replace": "ظَاهِرُونَ عَلَى النَّاسِ",
+   "number": 9,
+   "item": "هو خبر «طائفة»، فحقه الرفع",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 243,
+   "find": "عَنْ أَبِيهِ قَالَ: حَدَّثَنِي أَبِي،",
+   "replace": "قَالَ: حَدَّثَنِي أَبِي،",
+   "number": 204,
+   "item": "الأب مذكور مرتين",
+   "witnesses": [],
+   "note": "شاهده من شرح الهرري",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 314,
+   "find": "أَمْرِ النَّاسِ أَمْرِ الدِّينِ",
+   "replace": "أَمْرِ النَّاسِ فِي الدِّينِ",
+   "number": 265,
+   "item": "كلمة «أمر» مكررة مكان «في»",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 566,
+   "find": "فَالصَّلَاةُ الْمَكْتُوبَاتُ",
+   "replace": "فَالصَّلَوَاتُ الْمَكْتُوبَاتُ",
+   "number": 459,
+   "item": "وُصفت بالجمع",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 570,
+   "find": "أَبُو حَاتِمٍ ح وَحَدَّثَنَا عَبْدُ اللَّهِ",
+   "replace": "أَبُو حَاتِمٍ قَالَ: حَدَّثَنَا عَبْدُ اللَّهِ",
+   "number": 462,
+   "item": "تحويل مقحم بين الراوي وشيخه",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 598,
+   "find": "جِذْيَةٌ",
+   "replace": "حِذْيَةٌ",
+   "number": 484,
+   "item": "جيم مكان الحاء، وفسرها السندي بالقطعة من اللحم",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 943,
+   "find": "يَمِيسُ",
+   "replace": "يَمْشِي",
+   "number": 733,
+   "item": "سين مكان الشين مع قلب",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 1005,
+   "find": "فِي الظُّلَمِ، بِنُورٍ",
+   "replace": "فِي الظُّلَمِ إِلَى الْمَسَاجِدِ، بِنُورٍ",
+   "number": 780,
+   "item": "سقط «إلى المساجد»",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 1187,
+   "find": "بْنُ زِيَادٍ، قَالَ: حَدَّثَنَا",
+   "replace": "بْنُ زِيَادٍ، قَالَا: حَدَّثَنَا",
+   "number": 924,
+   "item": "القائل اثنان",
+   "witnesses": [
+    "shamela-98138"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 1279,
+   "find": "بْنُ جَعْفَرٍ، قَالَ حَدَّثَنَا",
+   "replace": "بْنُ جَعْفَرٍ، قَالَا: حَدَّثَنَا",
+   "number": 997,
+   "item": "القائل اثنان",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 1538,
+   "find": "بْنُ جَعْفَرٍ، قَالَ: حَدَّثَنَا",
+   "replace": "بْنُ جَعْفَرٍ، قَالَا: حَدَّثَنَا",
+   "number": 1186,
+   "item": "القائل اثنان",
+   "witnesses": [
+    "shamela-98138"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 1580,
+   "find": "الْجَحْدَرِيُّ قَالَ: حَدَّثَنَا",
+   "replace": "الْجَحْدَرِيُّ قَالَا: حَدَّثَنَا",
+   "number": 1215,
+   "item": "القائل اثنان",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 1697,
+   "find": "ح وَحَدَّثَنَا إِسْرَائِيلُ",
+   "replace": "ح وَحَدَّثَنَا إِبْرَاهِيمُ بْنُ نَصْرٍ قَالَ: حَدَّثَنَا إِسْرَائِيلُ",
+   "number": 1303,
+   "item": "سقط شيخ أبي الحسن، وهو مذكور في الإسناد الذي بعده",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 2449,
+   "find": "لَمْ نَرَ - يُرَ - لِلْمُتَحَابَّيْنِ",
+   "replace": "لَمْ نَرَ لِلْمُتَحَابَّيْنِ",
+   "number": 1847,
+   "item": "جمع بين لفظ نسختين",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 2758,
+   "find": "رَسُولُ اللَّهِ ﷺ السَّائِلَ",
+   "replace": "رَسُولُ اللَّهِ ﷺ الْمَسَائِلَ",
+   "number": 2066,
+   "item": "سقطت الميم، والمكروه كثرة السؤال",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3044,
+   "find": "تَمْرَ حَائِطِهِ",
+   "replace": "ثَمَرَ حَائِطِهِ",
+   "number": 2265,
+   "item": "تاء مكان الثاء، والمبيع ما على الشجر",
+   "witnesses": [
+    "shamela-98138"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3090,
+   "find": "بْنُ جَعْفَرٍ قَالَ: حَدَّثَنَا",
+   "replace": "بْنُ جَعْفَرٍ قَالَا: حَدَّثَنَا",
+   "number": 2298,
+   "item": "القائل اثنان",
+   "witnesses": [
+    "shamela-98138"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3133,
+   "find": "أَنْشَدْتُكُمَا",
+   "replace": "نَشَدْتُكُمَا",
+   "number": 2328,
+   "item": "همزة زائدة",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3434,
+   "find": "عَبْدِ الْمَجِيدِ قَالَ: حَدَّثَنَا",
+   "replace": "عَبْدِ الْمَجِيدِ قَالَا: حَدَّثَنَا",
+   "number": 2532,
+   "item": "القائل اثنان",
+   "witnesses": [
+    "shamela-98138"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3527,
+   "find": "مِنَ الْجِرَانِ",
+   "replace": "مِنَ الْجَرِينِ",
+   "number": 2596,
+   "item": "انقلبت الياء ألفًا، والجرين موضع تجفيف التمر",
+   "witnesses": [],
+   "note": "شاهده من شرح الهرري",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3543,
+   "find": "يَتَتَابَعَ",
+   "replace": "يَتَتَايَعَ",
+   "number": 2606,
+   "item": "باء مكان الياء، والتتايع التهافت في الشر",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3587,
+   "find": "الْوَاسِطِيُّ قَالَ: حَدَّثَنَا",
+   "replace": "الْوَاسِطِيُّ قَالَا: حَدَّثَنَا",
+   "number": 2636,
+   "item": "القائل اثنان",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3650,
+   "find": "أَخْصَى غُلَامًا",
+   "replace": "خَصَى غُلَامًا",
+   "number": 2679,
+   "item": "همزة زائدة",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3658,
+   "find": "دِمَاؤُهُمْ وَأَمْوَالُهُمْ",
+   "replace": "دِمَاؤُهُمْ",
+   "number": 2685,
+   "item": "لفظ زائد، والتكافؤ في الدماء",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3826,
+   "find": "مِنَ الْقَرْصَةِ",
+   "replace": "مَسَّ الْقَرْصَةِ",
+   "number": 2802,
+   "item": "نون مكان السين",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4045,
+   "find": "عَشَرَةُ دَرَجَاتٍ",
+   "replace": "عَشْرُ دَرَجَاتٍ",
+   "number": 2957,
+   "item": "المعدود مؤنث",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4104,
+   "find": "فَأَحْلَلْتُ بِعُمْرَةٍ",
+   "replace": "فَأَهْلَلْتُ بِعُمْرَةٍ",
+   "number": 3000,
+   "item": "حاء مكان الهاء، والمراد الإحرام بها",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4471,
+   "find": "سُلَيْمَانُ بْنُ مُوسَى قَالَ: حَدَّثَنَا",
+   "replace": "سُلَيْمَانُ بْنُ مُوسَى حَدَّثَنَا",
+   "number": 3252,
+   "item": "«قال» مكررة، وقبلها «قال: سليمان»",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4774,
+   "find": "أَنْ يَتَقَرَّدَا",
+   "replace": "أَنْ يُقَرَّدَا",
+   "number": 3457,
+   "item": "تاء زائدة ينكسر بها الوزن",
+   "witnesses": [
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5509,
+   "find": "امْتَلَأَتِ امْتَدَّتْ",
+   "replace": "امْتَلَأَتْ",
+   "number": 3995,
+   "item": "جمع بين لفظ روايتين",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5754,
+   "find": "بْنُ مَنْصُورٍ قَالَ: حَدَّثَنَا",
+   "replace": "بْنُ مَنْصُورٍ قَالُوا: حَدَّثَنَا",
+   "number": 4203,
+   "item": "القائلون ثلاثة",
+   "witnesses": [
+    "shamela-98138"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 854,
+   "find": "وُضُوءَكَ»\nحَدَّثَنَا",
+   "replace": "وُضُوءَكَ»",
+   "number": 665,
+   "item": "صيغة الرواية في آخره من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 855,
+   "find": "٦٦٦ - حَرْمَلَةُ",
+   "replace": "٦٦٦ - حَدَّثَنَا حَرْمَلَةُ",
+   "number": 666,
+   "item": "سقطت صيغة الرواية من أوله، وكانت في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 1792,
+   "find": "نَحْوَهُ\nحَدَّثَنَا",
+   "replace": "نَحْوَهُ",
+   "number": 1375,
+   "item": "صيغة الرواية في آخره من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 1793,
+   "find": "١٣٧٦ - مُحَمَّدُ",
+   "replace": "١٣٧٦ - حَدَّثَنَا مُحَمَّدُ",
+   "number": 1376,
+   "item": "سقطت صيغة الرواية من أوله، وكانت في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 2433,
+   "find": "مَنَعُوهُ»\nحَدَّثَنَا",
+   "replace": "مَنَعُوهُ»",
+   "number": 1836,
+   "item": "صيغة الرواية في آخره من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 2434,
+   "find": "١٨٣٧ - عَلِيُّ",
+   "replace": "١٨٣٧ - حَدَّثَنَا عَلِيُّ",
+   "number": 1837,
+   "item": "سقطت صيغة الرواية من أوله، وكانت في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3714,
+   "find": "سُدُسًا»\nقَالَ\nأَبُو\nالْحَسَنِ\nالْقَطَّانُ",
+   "replace": "سُدُسًا»",
+   "number": 2722,
+   "item": "اسم أبي الحسن القطان في آخره من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3715,
+   "find": "٢٧٢٣ -: حَدَّثَنَا",
+   "replace": "٢٧٢٣ - قَالَ أَبُو الْحَسَنِ الْقَطَّانُ: حَدَّثَنَا",
+   "number": 2723,
+   "item": "سقط أوله «قال أبو الحسن القطان»، وكان في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3980,
+   "find": "بِالْبَيْتِ»\nحَدَّثَنَا",
+   "replace": "بِالْبَيْتِ»",
+   "number": 2912,
+   "item": "صيغة الرواية في آخره من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3981,
+   "find": "٢٩١٣ - عَلِيُّ",
+   "replace": "٢٩١٣ - حَدَّثَنَا عَلِيُّ",
+   "number": 2913,
+   "item": "سقطت صيغة الرواية من أوله، وكانت في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4058,
+   "find": "الْحَجَّ»\nحَدَّثَنَا",
+   "replace": "الْحَجَّ»",
+   "number": 2965,
+   "item": "صيغة الرواية في آخره من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4059,
+   "find": "٢٩٦٦ - هِشَامُ",
+   "replace": "٢٩٦٦ - حَدَّثَنَا هِشَامُ",
+   "number": 2966,
+   "item": "سقطت صيغة الرواية من أوله، وكانت في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4567,
+   "find": "الْخَلُّ»\nحَدَّثَنَا",
+   "replace": "الْخَلُّ»",
+   "number": 3316,
+   "item": "صيغة الرواية في آخره من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4568,
+   "find": "٣٣١٧ - جُبَارَةُ",
+   "replace": "٣٣١٧ - حَدَّثَنَا جُبَارَةُ",
+   "number": 3317,
+   "item": "سقطت صيغة الرواية من أوله، وكانت في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5486,
+   "find": "خَيْرٍ»\nحَدَّثَنَا",
+   "replace": "خَيْرٍ»",
+   "number": 3977,
+   "item": "صيغة الرواية في آخره من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5487,
+   "find": "٣٩٧٨ - هِشَامُ",
+   "replace": "٣٩٧٨ - حَدَّثَنَا هِشَامُ",
+   "number": 3978,
+   "item": "سقطت صيغة الرواية من أوله، وكانت في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5548,
+   "find": "سِرًّا\nحَدَّثَنَا",
+   "replace": "سِرًّا",
+   "number": 4029,
+   "item": "صيغة الرواية في آخره من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5549,
+   "find": "٤٠٣٠ - هِشَامُ",
+   "replace": "٤٠٣٠ - حَدَّثَنَا هِشَامُ",
+   "number": 4030,
+   "item": "سقطت صيغة الرواية من أوله، وكانت في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5601,
+   "find": "&quot;\nحَدَّثَنَا",
+   "replace": "&quot;",
+   "number": 4075,
+   "item": "صيغة الرواية في آخره من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5602,
+   "find": "٤٠٧٦ - هِشَامُ",
+   "replace": "٤٠٧٦ - حَدَّثَنَا هِشَامُ",
+   "number": 4076,
+   "item": "سقطت صيغة الرواية من أوله، وكانت في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5613,
+   "find": "فَاطِمَةَ»\nحَدَّثَنَا",
+   "replace": "فَاطِمَةَ»",
+   "number": 4086,
+   "item": "صيغة الرواية في آخره من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5614,
+   "find": "٤٠٨٧ - هَدِيَّةُ",
+   "replace": "٤٠٨٧ - حَدَّثَنَا هَدِيَّةُ",
+   "number": 4087,
+   "item": "سقطت صيغة الرواية من أوله، وكانت في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5619,
+   "find": "الرُّومُ\nحَدَّثَنَا",
+   "replace": "الرُّومُ",
+   "number": 4091,
+   "item": "صيغة الرواية في آخره من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5620,
+   "find": "٤٠٩٢ - هِشَامُ",
+   "replace": "٤٠٩٢ - حَدَّثَنَا هِشَامُ",
+   "number": 4092,
+   "item": "سقطت صيغة الرواية من أوله، وكانت في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5631,
+   "find": "&quot;\nحَدَّثَنَا",
+   "replace": "&quot;",
+   "number": 4100,
+   "item": "صيغة الرواية في آخره من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5632,
+   "find": "٤١٠١ - هِشَامُ",
+   "replace": "٤١٠١ - حَدَّثَنَا هِشَامُ",
+   "number": 4101,
+   "item": "سقطت صيغة الرواية من أوله، وكانت في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5642,
+   "find": "وَتَرَكَهَا»\nحَدَّثَنَا",
+   "replace": "وَتَرَكَهَا»",
+   "number": 4109,
+   "item": "صيغة الرواية في آخره من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5643,
+   "find": "٤١١٠ - هِشَامُ",
+   "replace": "٤١١٠ - حَدَّثَنَا هِشَامُ",
+   "number": 4110,
+   "item": "سقطت صيغة الرواية من أوله، وكانت في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5651,
+   "find": "بَوَاكِيهِ»\nحَدَّثَنَا",
+   "replace": "بَوَاكِيهِ»",
+   "number": 4117,
+   "item": "صيغة الرواية في آخره من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5652,
+   "find": "٤١١٨ - كَثِيرُ",
+   "replace": "٤١١٨ - حَدَّثَنَا كَثِيرُ",
+   "number": 4118,
+   "item": "سقطت صيغة الرواية من أوله، وكانت في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5670,
+   "find": "دَيْنٍ»\nحَدَّثَنَا",
+   "replace": "دَيْنٍ»",
+   "number": 4132,
+   "item": "صيغة الرواية في آخره من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5671,
+   "find": "٤١٣٣ - هِشَامُ",
+   "replace": "٤١٣٣ - حَدَّثَنَا هِشَامُ",
+   "number": 4133,
+   "item": "سقطت صيغة الرواية من أوله، وكانت في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5681,
+   "find": "عَلَيْكُمْ\nحَدَّثَنَا",
+   "replace": "عَلَيْكُمْ",
+   "number": 4142,
+   "item": "صيغة الرواية في آخره من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5682,
+   "find": "٤١٤٣ - أَحْمَدُ",
+   "replace": "٤١٤٣ - حَدَّثَنَا أَحْمَدُ",
+   "number": 4143,
+   "item": "سقطت صيغة الرواية من أوله، وكانت في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5749,
+   "find": "أَعْلَاهُ»\nحَدَّثَنَا",
+   "replace": "أَعْلَاهُ»",
+   "number": 4199,
+   "item": "صيغة الرواية في آخره من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5750,
+   "find": "٤٢٠٠ - كَثِيرُ",
+   "replace": "٤٢٠٠ - حَدَّثَنَا كَثِيرُ",
+   "number": 4200,
+   "item": "سقطت صيغة الرواية من أوله، وكانت في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5769,
+   "find": "الْبَأْسُ»\nحَدَّثَنَا",
+   "replace": "الْبَأْسُ»",
+   "number": 4215,
+   "item": "صيغة الرواية في آخره من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5770,
+   "find": "٤٢١٦ - هِشَامُ",
+   "replace": "٤٢١٦ - حَدَّثَنَا هِشَامُ",
+   "number": 4216,
+   "item": "سقطت صيغة الرواية من أوله، وكانت في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5770,
+   "find": "حَسَدَ»\nحَدَّثَنَا",
+   "replace": "حَسَدَ»",
+   "number": 4216,
+   "item": "صيغة الرواية في آخره من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5771,
+   "find": "٤٢١٧ - عَلِيُّ",
+   "replace": "٤٢١٧ - حَدَّثَنَا عَلِيُّ",
+   "number": 4217,
+   "item": "سقطت صيغة الرواية من أوله، وكانت في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5784,
+   "find": "نَحْوَهُ\nحَدَّثَنَا",
+   "replace": "نَحْوَهُ",
+   "number": 4228,
+   "item": "صيغة الرواية في آخره من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5785,
+   "find": "٤٢٢٩ - أَحْمَدُ",
+   "replace": "٤٢٢٩ - حَدَّثَنَا أَحْمَدُ",
+   "number": 4229,
+   "item": "سقطت صيغة الرواية من أوله، وكانت في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5790,
+   "find": "&quot;\nحَدَّثَنَا",
+   "replace": "&quot;",
+   "number": 4233,
+   "item": "صيغة الرواية في آخره من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5791,
+   "find": "٤٢٣٤ - بِشْرُ",
+   "replace": "٤٢٣٤ - حَدَّثَنَا بِشْرُ",
+   "number": 4234,
+   "item": "سقطت صيغة الرواية من أوله، وكانت في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5802,
+   "find": "طَالِبًا»\nحَدَّثَنَا",
+   "replace": "طَالِبًا»",
+   "number": 4243,
+   "item": "صيغة الرواية في آخره من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5803,
+   "find": "٤٢٤٤ - هِشَامُ",
+   "replace": "٤٢٤٤ - حَدَّثَنَا هِشَامُ",
+   "number": 4244,
+   "item": "سقطت صيغة الرواية من أوله، وكانت في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5811,
+   "find": "التَّوَّابُونَ»\nحَدَّثَنَا",
+   "replace": "التَّوَّابُونَ»",
+   "number": 4251,
+   "item": "صيغة الرواية في آخره من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5812,
+   "find": "٤٢٥٢ - هِشَامُ",
+   "replace": "٤٢٥٢ - حَدَّثَنَا هِشَامُ",
+   "number": 4252,
+   "item": "سقطت صيغة الرواية من أوله، وكانت في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 963,
+   "find": "بَابُ مَا يُكْرَهُ فِي الْمَسَاجِدِ\nحَدَّثَنَا",
+   "replace": "بَابُ مَا يُكْرَهُ فِي الْمَسَاجِدِ",
+   "number": 748,
+   "item": "صيغة الرواية تحت عنوان الباب من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "title": true,
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 964,
+   "find": "٧٤٨ - يَحْيَى",
+   "replace": "٧٤٨ - حَدَّثَنَا يَحْيَى",
+   "number": 748,
+   "item": "سقطت صيغة الرواية من أوله، وكانت تحت عنوان الباب",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 1681,
+   "find": "بَابُ مَا جَاءَ فِي الصَّلَاةِ قَبْلَ صَلَاةِ الْعِيدِ وَبَعْدَهَا\nحَدَّثَنَا",
+   "replace": "بَابُ مَا جَاءَ فِي الصَّلَاةِ قَبْلَ صَلَاةِ الْعِيدِ وَبَعْدَهَا",
+   "number": 1291,
+   "item": "صيغة الرواية تحت عنوان الباب من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "title": true,
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 1682,
+   "find": "١٢٩١ - مُحَمَّدُ",
+   "replace": "١٢٩١ - حَدَّثَنَا مُحَمَّدُ",
+   "number": 1291,
+   "item": "سقطت صيغة الرواية من أوله، وكانت تحت عنوان الباب",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 1717,
+   "find": "بَابٌ فِي وَقْتِ صَلَاةِ الْعِيدَيْنِ\nحَدَّثَنَا",
+   "replace": "بَابٌ فِي وَقْتِ صَلَاةِ الْعِيدَيْنِ",
+   "number": 1317,
+   "item": "صيغة الرواية تحت عنوان الباب من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "title": true,
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 1718,
+   "find": "١٣١٧ - عَبْدُ",
+   "replace": "١٣١٧ - حَدَّثَنَا عَبْدُ",
+   "number": 1317,
+   "item": "سقطت صيغة الرواية من أوله، وكانت تحت عنوان الباب",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 2375,
+   "find": "بَابُ مَا يُقَالُ عِنْدَ إِخْرَاجِ الزَّكَاةِ\nحَدَّثَنَا",
+   "replace": "بَابُ مَا يُقَالُ عِنْدَ إِخْرَاجِ الزَّكَاةِ",
+   "number": 1796,
+   "item": "صيغة الرواية تحت عنوان الباب من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "title": true,
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 2376,
+   "find": "١٧٩٦ - عَلِيُّ",
+   "replace": "١٧٩٦ - حَدَّثَنَا عَلِيُّ",
+   "number": 1796,
+   "item": "سقطت صيغة الرواية من أوله، وكانت تحت عنوان الباب",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3976,
+   "find": "بَابُ حَجِّ الصَّبِيِّ\nحَدَّثَنَا",
+   "replace": "بَابُ حَجِّ الصَّبِيِّ",
+   "number": 2910,
+   "item": "صيغة الرواية تحت عنوان الباب من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "title": true,
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3977,
+   "find": "٢٩١٠ - عَلِيُّ",
+   "replace": "٢٩١٠ - حَدَّثَنَا عَلِيُّ",
+   "number": 2910,
+   "item": "سقطت صيغة الرواية من أوله، وكانت تحت عنوان الباب",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4794,
+   "find": "بَابُ الْحُمَّى\nحَدَّثَنَا",
+   "replace": "بَابُ الْحُمَّى",
+   "number": 3469,
+   "item": "صيغة الرواية تحت عنوان الباب من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "title": true,
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4795,
+   "find": "٣٤٦٩ - أَبُو",
+   "replace": "٣٤٦٩ - حَدَّثَنَا أَبُو",
+   "number": 3469,
+   "item": "سقطت صيغة الرواية من أوله، وكانت تحت عنوان الباب",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5530,
+   "find": "بَابُ قَوْلِهِ تَعَالَى: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا عَلَيْكُمْ أَنْفُسَكُمْ﴾ [المائدة: ١٠٥]\nحَدَّثَنَا",
+   "replace": "بَابُ قَوْلِهِ تَعَالَى: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا عَلَيْكُمْ أَنْفُسَكُمْ﴾ [المائدة: ١٠٥]",
+   "number": 4014,
+   "item": "صيغة الرواية تحت عنوان الباب من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "title": true,
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5531,
+   "find": "٤٠١٤ - هِشَامُ",
+   "replace": "٤٠١٤ - حَدَّثَنَا هِشَامُ",
+   "number": 4014,
+   "item": "سقطت صيغة الرواية من أوله، وكانت تحت عنوان الباب",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5648,
+   "find": "بَابُ مَنْ لَا يُؤْبَهُ لَهُ\nحَدَّثَنَا",
+   "replace": "بَابُ مَنْ لَا يُؤْبَهُ لَهُ",
+   "number": 4115,
+   "item": "صيغة الرواية تحت عنوان الباب من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "title": true,
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5649,
+   "find": "٤١١٥ - هِشَامُ",
+   "replace": "٤١١٥ - حَدَّثَنَا هِشَامُ",
+   "number": 4115,
+   "item": "سقطت صيغة الرواية من أوله، وكانت تحت عنوان الباب",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5775,
+   "find": "بَابُ الثَّنَاءِ الْحَسَنِ\nحَدَّثَنَا",
+   "replace": "بَابُ الثَّنَاءِ الْحَسَنِ",
+   "number": 4221,
+   "item": "صيغة الرواية تحت عنوان الباب من أول الحديث التالي",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "title": true,
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5776,
+   "find": "٤٢٢١ - أَبُو",
+   "replace": "٤٢٢١ - حَدَّثَنَا أَبُو",
+   "number": 4221,
+   "item": "سقطت صيغة الرواية من أوله، وكانت تحت عنوان الباب",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3326,
+   "find": "بِالْوَرِقِ»\nبَابُ\nمَا\nيُكْرَهُ\nمِنَ\nالْمُزَارَعَةِ",
+   "replace": "بِالْوَرِقِ»",
+   "number": 2458,
+   "item": "عنوان الباب التالي داخل في آخر الحديث",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3327,
+   "find": "٢٤٥٩ -",
+   "replace": "<span data-type=\"title\" data-num=\"١٠\">بَابُ مَا يُكْرَهُ مِنَ الْمُزَارَعَةِ</span>\n٢٤٥٩ -",
+   "number": 2459,
+   "item": "عنوان باب كان في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "title": true,
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3425,
+   "find": "عَاشَ»\nبَابُ\nمَنْ\nأَعْتَقَ\nشِرْكًا\nلَهُ\nفِي\nعَبْدٍ",
+   "replace": "عَاشَ»",
+   "number": 2526,
+   "item": "عنوان الباب التالي داخل في آخر الحديث",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3426,
+   "find": "٢٥٢٧ -",
+   "replace": "<span data-type=\"title\" data-num=\"٧\">بَابُ مَنْ أَعْتَقَ شِرْكًا لَهُ فِي عَبْدٍ</span>\n٢٥٢٧ -",
+   "number": 2527,
+   "item": "عنوان باب كان في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "title": true,
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4461,
+   "find": "تَدْمَى»\nبَابُ\nالطَّافِي\n، مِنْ\nصَيْدِ\nالْبَحْرِ",
+   "replace": "تَدْمَى»",
+   "number": 3245,
+   "item": "عنوان الباب التالي داخل في آخر الحديث",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4462,
+   "find": "٣٢٤٦ -",
+   "replace": "<span data-type=\"title\" data-num=\"١٨\">بَابُ الطَّافِي مِنْ صَيْدِ الْبَحْرِ</span>\n٣٢٤٦ -",
+   "number": 3246,
+   "item": "عنوان باب كان في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "title": true,
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4463,
+   "find": "تَأْكُلُوهُ»\nبَابُ\nالْغُرَابِ",
+   "replace": "تَأْكُلُوهُ»",
+   "number": 3247,
+   "item": "عنوان الباب التالي داخل في آخر الحديث",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4464,
+   "find": "٣٢٤٨ -",
+   "replace": "<span data-type=\"title\" data-num=\"١٩\">بَابُ الْغُرَابِ</span>\n٣٢٤٨ -",
+   "number": 3248,
+   "item": "عنوان باب كان في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "title": true,
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4572,
+   "find": "مُبَارَكٌ»\nبَابُ\nاللَّبَنِ",
+   "replace": "مُبَارَكٌ»",
+   "number": 3320,
+   "item": "عنوان الباب التالي داخل في آخر الحديث",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4573,
+   "find": "٣٣٢١ -",
+   "replace": "<span data-type=\"title\" data-num=\"٣٥\">بَابُ اللَّبَنِ</span>\n٣٣٢١ -",
+   "number": 3321,
+   "item": "عنوان باب كان في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "title": true,
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4849,
+   "find": "خَلْفِهِ\nبَابُ\nمَنِ\nاسْتَرْقَى\nمِنَ\nالْعَيْنِ",
+   "replace": "خَلْفِهِ",
+   "number": 3509,
+   "item": "عنوان الباب التالي داخل في آخر الحديث",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4850,
+   "find": "٣٥١٠ -",
+   "replace": "<span data-type=\"title\" data-num=\"٣٣\">بَابُ مَنِ اسْتَرْقَى مِنَ الْعَيْنِ</span>\n٣٥١٠ -",
+   "number": 3510,
+   "item": "عنوان باب كان في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "title": true,
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5221,
+   "find": "الْحَاجَاتِ»\nبَابُ\nرُكُوبِ\nثَلَاثَةٍ\nعَلَى\nدَابَّةٍ",
+   "replace": "الْحَاجَاتِ»",
+   "number": 3772,
+   "item": "عنوان الباب التالي داخل في آخر الحديث",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5222,
+   "find": "٣٧٧٣ -",
+   "replace": "<span data-type=\"title\" data-num=\"٤٨\">بَابُ رُكُوبِ ثَلَاثَةٍ عَلَى دَابَّةٍ</span>\n٣٧٧٣ -",
+   "number": 3773,
+   "item": "عنوان باب كان في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "title": true,
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5553,
+   "find": "شَرٍّ»\nبَابُ\nشِدَّةِ\nالزَّمَانِ",
+   "replace": "شَرٍّ»",
+   "number": 4034,
+   "item": "عنوان الباب التالي داخل في آخر الحديث",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5554,
+   "find": "٤٠٣٥ -",
+   "replace": "<span data-type=\"title\" data-num=\"٢٤\">بَابُ شِدَّةِ الزَّمَانِ</span>\n٤٠٣٥ -",
+   "number": 4035,
+   "item": "عنوان باب كان في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "title": true,
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5573,
+   "find": "«الْقَتْلُ»\nبَابُ\nذَهَابِ\nالْأَمَانَةِ",
+   "replace": "«الْقَتْلُ»",
+   "number": 4052,
+   "item": "عنوان الباب التالي داخل في آخر الحديث",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5574,
+   "find": "٤٠٥٣ -",
+   "replace": "<span data-type=\"title\" data-num=\"٢٧\">بَابُ ذَهَابِ الْأَمَانَةِ</span>\n٤٠٥٣ -",
+   "number": 4053,
+   "item": "عنوان باب كان في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "title": true,
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5589,
+   "find": "نِيَّاتِهِمْ»\nبَابُ دَابَّةِ الْأَرْضِ",
+   "replace": "نِيَّاتِهِمْ»",
+   "number": 4065,
+   "item": "عنوان الباب التالي داخل في آخر الحديث",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5590,
+   "find": "٤٠٦٦ -",
+   "replace": "<span data-type=\"title\" data-num=\"٣١\">بَابُ دَابَّةِ الْأَرْضِ</span>\n٤٠٦٦ -",
+   "number": 4066,
+   "item": "عنوان باب كان في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "title": true,
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5884,
+   "find": "مُسْلِمٍ»\nبَابُ\nصِفَةِ\nالنَّارِ",
+   "replace": "مُسْلِمٍ»",
+   "number": 4317,
+   "item": "عنوان الباب التالي داخل في آخر الحديث",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5885,
+   "find": "٤٣١٨ -",
+   "replace": "<span data-type=\"title\" data-num=\"٣٨\">بَابُ صِفَةِ النَّارِ</span>\n٤٣١٨ -",
+   "number": 4318,
+   "item": "عنوان باب كان في آخر الحديث قبله",
+   "witnesses": [
+    "shamela-98138",
+    "fawazahmed0"
+   ],
+   "title": true,
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 366,
+   "find": "مَاجَةَ",
+   "replace": "مَاجَهْ",
+   "number": 304,
+   "item": "هاء «ماجه» ساكنة، والنقطتان زائدتان عليها",
+   "witnesses": [],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 458,
+   "find": "مَاجَةَ",
+   "replace": "مَاجَهْ",
+   "number": 374,
+   "item": "هاء «ماجه» ساكنة، والنقطتان زائدتان عليها",
+   "witnesses": [],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 468,
+   "find": "مَاجَةَ",
+   "replace": "مَاجَهْ",
+   "number": 382,
+   "item": "هاء «ماجه» ساكنة، والنقطتان زائدتان عليها",
+   "witnesses": [],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 886,
+   "find": "مَاجَةَ",
+   "replace": "مَاجَهْ",
+   "number": 689,
+   "item": "هاء «ماجه» ساكنة، والنقطتان زائدتان عليها",
+   "witnesses": [],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 975,
+   "find": "مَاجَةَ",
+   "replace": "مَاجَهْ",
+   "number": 756,
+   "item": "هاء «ماجه» ساكنة، والنقطتان زائدتان عليها",
+   "witnesses": [],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 1131,
+   "find": "مَاجَةَ",
+   "replace": "مَاجَهْ",
+   "number": 881,
+   "item": "هاء «ماجه» ساكنة، والنقطتان زائدتان عليها",
+   "witnesses": [],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 1984,
+   "find": "مَاجَةَ",
+   "replace": "مَاجَهْ",
+   "number": 1518,
+   "item": "هاء «ماجه» ساكنة، والنقطتان زائدتان عليها",
+   "witnesses": [],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 2239,
+   "find": "مَاجَةَ",
+   "replace": "مَاجَهْ",
+   "number": 1707,
+   "item": "هاء «ماجه» ساكنة، والنقطتان زائدتان عليها",
+   "witnesses": [],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 2535,
+   "find": "مَاجَةَ",
+   "replace": "مَاجَهْ",
+   "number": 1910,
+   "item": "هاء «ماجه» ساكنة، والنقطتان زائدتان عليها",
+   "witnesses": [],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 2654,
+   "find": "مَاجَةَ",
+   "replace": "مَاجَهْ",
+   "number": 1997,
+   "item": "هاء «ماجه» ساكنة، والنقطتان زائدتان عليها",
+   "witnesses": [],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 2735,
+   "find": "مَاجَةَ",
+   "replace": "مَاجَهْ",
+   "number": 2051,
+   "item": "هاء «ماجه» ساكنة، والنقطتان زائدتان عليها",
+   "witnesses": [],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 2735,
+   "find": "ماجة",
+   "replace": "ماجه",
+   "number": 2051,
+   "item": "هاء «ماجه» ساكنة، والنقطتان زائدتان عليها",
+   "witnesses": [],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 2897,
+   "find": "مَاجَةَ",
+   "replace": "مَاجَهْ",
+   "number": 2162,
+   "item": "هاء «ماجه» ساكنة، والنقطتان زائدتان عليها",
+   "witnesses": [],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3408,
+   "find": "مَاجَةَ",
+   "replace": "مَاجَهْ",
+   "number": 2514,
+   "item": "هاء «ماجه» ساكنة، والنقطتان زائدتان عليها",
+   "witnesses": [],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3590,
+   "find": "مَاجَةَ",
+   "replace": "مَاجَهْ",
+   "number": 2638,
+   "item": "هاء «ماجه» ساكنة، والنقطتان زائدتان عليها",
+   "witnesses": [],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3667,
+   "find": "مَاجَةَ",
+   "replace": "مَاجَهْ",
+   "number": 2691,
+   "item": "هاء «ماجه» ساكنة، والنقطتان زائدتان عليها",
+   "witnesses": [],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3779,
+   "find": "مَاجَةَ",
+   "replace": "مَاجَهْ",
+   "number": 2765,
+   "item": "هاء «ماجه» ساكنة، والنقطتان زائدتان عليها",
+   "witnesses": [],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 3801,
+   "find": "مَاجَةَ",
+   "replace": "مَاجَهْ",
+   "number": 2781,
+   "item": "هاء «ماجه» ساكنة، والنقطتان زائدتان عليها",
+   "witnesses": [],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4047,
+   "find": "مَاجَةَ",
+   "replace": "مَاجَهْ",
+   "number": 2958,
+   "item": "هاء «ماجه» ساكنة، والنقطتان زائدتان عليها",
+   "witnesses": [],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4051,
+   "find": "مَاجَةَ",
+   "replace": "مَاجَهْ",
+   "number": 2961,
+   "item": "هاء «ماجه» ساكنة، والنقطتان زائدتان عليها",
+   "witnesses": [],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4354,
+   "find": "مَاجَةَ",
+   "replace": "مَاجَهْ",
+   "number": 3169,
+   "item": "هاء «ماجه» ساكنة، والنقطتان زائدتان عليها",
+   "witnesses": [],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4410,
+   "find": "مَاجَةَ",
+   "replace": "مَاجَهْ",
+   "number": 3208,
+   "item": "هاء «ماجه» ساكنة، والنقطتان زائدتان عليها",
+   "witnesses": [],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 4677,
+   "find": "مَاجَةَ",
+   "replace": "مَاجَهْ",
+   "number": 3388,
+   "item": "هاء «ماجه» ساكنة، والنقطتان زائدتان عليها",
+   "witnesses": [],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
+  },
+  {
+   "collection": "ibnmajah",
+   "shamela": 1198,
+   "entry": 5289,
+   "find": "مَاجَةَ",
+   "replace": "مَاجَهْ",
+   "number": 3827,
+   "item": "هاء «ماجه» ساكنة، والنقطتان زائدتان عليها",
+   "witnesses": [],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ142 (Docs/changes/2026-12-24-text-fixes-ibnmajah.md)"
+   }
   }
  ]
 }

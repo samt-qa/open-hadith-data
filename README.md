@@ -10,7 +10,7 @@
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA.md)
 ![Collections](https://img.shields.io/badge/collections-27-green.svg)
 ![Hadith](https://img.shields.io/badge/hadith-251%2C348-green.svg)
-![Documented fixes](https://img.shields.io/badge/source%20fixes-66-orange.svg)
+![Documented fixes](https://img.shields.io/badge/source%20fixes-761-orange.svg)
 
 [الكتب](#الكتب--collections) · [بنية السجل](#بنية-السجل--record-format) · [البناء](#البناء--build) · [المساهمة](CONTRIBUTING.md) · [الرخصة](#الرخصة--license)
 
