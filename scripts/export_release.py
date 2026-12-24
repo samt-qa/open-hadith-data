@@ -32,7 +32,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from hadith_ids import COLLECTIONS, load  # noqa: E402
 
-VERSION = "0.2.0"
+VERSION = "0.3.0"
 EXPECTED_TOTAL = 251348
 FORBIDDEN = {"notes", "grades", "sharh", "meter", "colophon", "text_source", "editor_omitted", "from_margin"}
 
