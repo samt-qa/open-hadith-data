@@ -2,6 +2,7 @@
 
 المعرّف: "<collection>:<n>" حيث n أول رقم مطبوع للحديث.
 - إن تكرر الرقم نفسه في الكتاب: الأول "<col>:<n>"، والتالي "<col>:<n>.2" ثم ".3"…
+- إن كان في ملحق المسند: "ahmad:m<رقمه في الملحق>"، فلا يتأثر بترتيب السجلات.
 - إن لم يكن للحديث رقم: "<col>:u<seq>".
 الترتيب ترتيب الملف (seq)، فالمعرّف ثابت ما دام الاستخراج ثابتًا (يحرسه tests/regression.sh).
 """
@@ -27,7 +28,8 @@ def assign_ids(records, collection):
             continue
         printed = (r.get("numbers") or {}).get("printed") or []
         if not printed:
-            r["id"] = f"{collection}:u{r['seq']}"
+            extra = (r.get("numbers") or {}).get("mulhaq")
+            r["id"] = f"{collection}:m{extra}" if extra else f"{collection}:u{r['seq']}"
             continue
         n = printed[0]
         seen[n] += 1

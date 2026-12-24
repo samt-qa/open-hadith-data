@@ -6,6 +6,7 @@ import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "scripts"))
 from extract_shamela import Extractor, attach_fixes  # noqa: E402
+from hadith_ids import assign_ids  # noqa: E402
 
 
 def fix(find, replace, **kw):
@@ -68,6 +69,16 @@ class AhmadEntries(unittest.TestCase):
             ex.entry(i, {"vol": "1", "page": i + 1, "text": t})
         ex.finish()
         return [r for r in ex.records if r["type"] == "hadith"]
+
+    def test_far_sub_number_at_line_start_splits(self):
+        recs = self.extract([f"{n} - حدثنا زيد\n" for n in "١٢٣٤"] + ["٥ - حدثنا عمرو\n٢ م - حدثنا وكيع\n"])
+        self.assertEqual([(r["numbers"]["printed"][0], r["numbers"].get("sub")) for r in recs[-2:]], [(5, None), (2, "م")])
+        self.assertEqual(recs[-2]["text"], "حدثنا عمرو")
+
+    def test_mulhaq_id_does_not_follow_seq(self):
+        recs = [{"type": "hadith", "seq": 90, "numbers": {"printed": [], "mulhaq": 14}},
+                {"type": "hadith", "seq": 91, "numbers": {"printed": []}}]
+        self.assertEqual([r["id"] for r in assign_ids(recs, "ahmad")], ["ahmad:m14", "ahmad:u91"])
 
     def test_two_marks_before_number(self):
         a, b = self.extract(["١ - حدثنا زيد، قال: نعم\n", "° * ٢ - وجدت في كتاب أبي\n"])

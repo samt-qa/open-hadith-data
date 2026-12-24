@@ -10,7 +10,7 @@
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA.md)
 ![Collections](https://img.shields.io/badge/collections-27-green.svg)
 ![Hadith](https://img.shields.io/badge/hadith-251%2C348-green.svg)
-![Documented fixes](https://img.shields.io/badge/source%20fixes-1735-orange.svg)
+![Documented fixes](https://img.shields.io/badge/source%20fixes-1757-orange.svg)
 
 [الكتب](#الكتب--collections) · [بنية السجل](#بنية-السجل--record-format) · [البناء](#البناء--build) · [المساهمة](CONTRIBUTING.md) · [الرخصة](#الرخصة--license)
 
@@ -42,7 +42,7 @@
 | `ibnmajah` | سنن ابن ماجه | 4,341 |
 | `malik` | موطأ مالك | 1,903 |
 | `darimi` | مسند الدارمي | 3,545 |
-| `ahmad` | مسند أحمد | 27,768 |
+| `ahmad` | مسند أحمد | 27,790 |
 | `tabaranikabir` / `tabaraniawsat` / `tabaranisaghir` | معاجم الطبراني | 21,922 / 9,477 / 1,192 |
 | `tayalisi` | مسند الطيالسي | 2,891 |
 | `humaydi` | مسند الحميدي | 1,332 |

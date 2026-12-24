@@ -2967,7 +2967,8 @@
 {"id":"ahmad:3075","by":"arnaout","text":"إسناده قوي على شرط مسلم","isnad":"jayyid"}
 {"id":"ahmad:3076","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:3077","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
-{"id":"ahmad:3078","by":"arnaout","text":"صحيح، وهذا إسناد ضعيف لضعف جابر الجعفي","hadith":"sahih","isnad":"daif"}
+{"id":"ahmad:3078","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
+{"id":"ahmad:3078.2","by":"arnaout","text":"صحيح، وهذا إسناد ضعيف لضعف جابر الجعفي","hadith":"sahih","isnad":"daif"}
 {"id":"ahmad:3080","by":"arnaout","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
 {"id":"ahmad:3081","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ahmad:3082","by":"arnaout","text":"إسناده حسن كسابقه","isnad":"hasan"}
@@ -3000,7 +3001,7 @@
 {"id":"ahmad:3110","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:3111","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:3112","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
-{"id":"ahmad:3114","by":"arnaout","text":"حديث صحيح، وهذا إسناد ضعيف لانقطاعه","hadith":"sahih","isnad":"daif","flaws":["munqati"]}
+{"id":"ahmad:3114.2","by":"arnaout","text":"حديث صحيح، وهذا إسناد ضعيف لانقطاعه","hadith":"sahih","isnad":"daif","flaws":["munqati"]}
 {"id":"ahmad:3115","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:3116","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:3117","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
@@ -3415,7 +3416,8 @@
 {"id":"ahmad:3531","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ahmad:3532","by":"arnaout","text":"إسناده صحيح على شرط الشيخين من طريق روح بن عبادة","isnad":"sahih"}
 {"id":"ahmad:3533","by":"arnaout","text":"إسناده قوي على شرط مسلم","isnad":"jayyid"}
-{"id":"ahmad:3534","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
+{"id":"ahmad:3534","by":"arnaout","text":"إسناده قوي على شرط مسلم","isnad":"jayyid"}
+{"id":"ahmad:3534.2","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
 {"id":"ahmad:3535","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
 {"id":"ahmad:3536","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ahmad:3537","by":"arnaout","text":"صحيح دون قوله: \"وكان أشد بياضًا","hadith":"sahih","qualified":true}
@@ -5185,7 +5187,8 @@
 {"id":"ahmad:5408","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:5409","by":"arnaout","text":"إسناده ضعيف لضعف فرقد السبخي","isnad":"daif"}
 {"id":"ahmad:5410","by":"arnaout","text":"صحيح، وهذا إسناد جيد","hadith":"sahih","isnad":"jayyid"}
-{"id":"ahmad:5411","by":"arnaout","text":"حديث صحيح كسابقه، وهذا إسناد ضعيف لِإبهام الراوي عن ابن عمر","hadith":"sahih","isnad":"daif"}
+{"id":"ahmad:5411","by":"arnaout","text":"حديث صحيح بطرقه وشواهده، وهذا إسناد ضعيف","hadith":"sahih","isnad":"daif"}
+{"id":"ahmad:5411.2","by":"arnaout","text":"حديث صحيح كسابقه، وهذا إسناد ضعيف لِإبهام الراوي عن ابن عمر","hadith":"sahih","isnad":"daif"}
 {"id":"ahmad:5412","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ahmad:5413","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:5414","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
@@ -8294,7 +8297,8 @@
 {"id":"ahmad:8601","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
 {"id":"ahmad:8602","by":"arnaout","text":"حديث صحيح دون قوله: \"من بني إسرائيل","hadith":"sahih","qualified":true}
 {"id":"ahmad:8603","by":"arnaout","text":"حديث ضعيف","hadith":"daif"}
-{"id":"ahmad:8604","by":"arnaout","text":"إسناده ضعيف من أجل ابن لهيعة","isnad":"daif"}
+{"id":"ahmad:8604","by":"arnaout","text":"حديث حسن","hadith":"hasan"}
+{"id":"ahmad:8604.2","by":"arnaout","text":"إسناده ضعيف من أجل ابن لهيعة","isnad":"daif"}
 {"id":"ahmad:8605","by":"arnaout","text":"حديث صحيح، وهذا إسناد ضعيف لسوء حفظ ابن لهيعة","hadith":"sahih","isnad":"daif"}
 {"id":"ahmad:8606","by":"arnaout","text":"حديث صحيح، وهذا إسناد ضعيف لسوء حفظ ابن لهيعة","hadith":"sahih","isnad":"daif"}
 {"id":"ahmad:8607","by":"arnaout","text":"حديث صحيح دون قوله: \"إلا أن يكون قد وثق بعمله","hadith":"sahih","qualified":true}
@@ -9157,8 +9161,9 @@
 {"id":"ahmad:9475","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
 {"id":"ahmad:9476","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ahmad:9477","by":"arnaout","text":"إسناده صحيح كسابقه","isnad":"sahih"}
-{"id":"ahmad:9478","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
-{"id":"ahmad:9478.3","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
+{"id":"ahmad:9478","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
+{"id":"ahmad:9478.2","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
+{"id":"ahmad:9478.4","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:9479","by":"arnaout","text":"حديث صحيح، وهذا إسناد حسن من أجل محمد بن عمرو -وهو ابن علقمة الليثي-","hadith":"sahih","isnad":"hasan"}
 {"id":"ahmad:9480","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:9481","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
@@ -9938,8 +9943,9 @@
 {"id":"ahmad:10263","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ahmad:10264","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ahmad:10265","by":"arnaout","text":"حديث صحيح، وهذا إسناد ضعيف لجهالة عمر بن العلاء الثقفي وأبيه","hadith":"sahih","isnad":"daif","flaws":["majhul"]}
-{"id":"ahmad:10266","by":"arnaout","text":"حديث صحيح، وإسناده حسن إسناد سابقه","hadith":"sahih"}
-{"id":"ahmad:10266.2","by":"arnaout","text":"حديث صحيح، وإسناده حسن كسابقه","hadith":"sahih"}
+{"id":"ahmad:10266","by":"arnaout","text":"صحيح لغيره، وهذا إسناد حسن","hadith":"sahih","isnad":"hasan"}
+{"id":"ahmad:10266.2","by":"arnaout","text":"حديث صحيح، وإسناده حسن إسناد سابقه","hadith":"sahih"}
+{"id":"ahmad:10266.3","by":"arnaout","text":"حديث صحيح، وإسناده حسن كسابقه","hadith":"sahih"}
 {"id":"ahmad:10267","by":"arnaout","text":"حديث صحيح، وهذا إسناد حسن من أجل فليح بن سليمان","hadith":"sahih","isnad":"hasan"}
 {"id":"ahmad:10268","by":"arnaout","text":"حديث قوي، وهذا إسناد ضعيف لضعف عبد الله بن عمر- وهو ابن حفصن بن عاصم العمري-","hadith":"jayyid","isnad":"daif"}
 {"id":"ahmad:10269","by":"arnaout","text":"إسناده ضعيف لضعف أبي معشر: وهو نجيح بن عبد الرحمن السندي","isnad":"daif"}
@@ -13180,7 +13186,8 @@
 {"id":"ahmad:13545","by":"arnaout","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
 {"id":"ahmad:13546","by":"arnaout","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
 {"id":"ahmad:13547","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
-{"id":"ahmad:13548","by":"arnaout","text":"إسناده ضعيف لضعف سهيل بن أبي حزم","isnad":"daif"}
+{"id":"ahmad:13548","by":"arnaout","text":"حديث صحيح، وهذا إسناد حسن","hadith":"sahih","isnad":"hasan"}
+{"id":"ahmad:13549","by":"arnaout","text":"إسناده ضعيف لضعف سهيل بن أبي حزم","isnad":"daif"}
 {"id":"ahmad:13550","by":"arnaout","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
 {"id":"ahmad:13551","by":"arnaout","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
 {"id":"ahmad:13552","by":"arnaout","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
@@ -15026,7 +15033,8 @@
 {"id":"ahmad:15411","by":"arnaout","text":"إسناده حسن كسابقه","isnad":"hasan"}
 {"id":"ahmad:15412","by":"arnaout","text":"إسناده حسن كسابقه","isnad":"hasan"}
 {"id":"ahmad:15413","by":"arnaout","text":"إسناده حسن كسابقه","isnad":"hasan"}
-{"id":"ahmad:15414","by":"arnaout","text":"إسناده حسن كسابقه","isnad":"hasan"}
+{"id":"ahmad:15414","by":"arnaout","text":"إسناده حسن من أجل أيمن: وهو ابن نابل","isnad":"hasan"}
+{"id":"ahmad:15414.2","by":"arnaout","text":"إسناده حسن كسابقه","isnad":"hasan"}
 {"id":"ahmad:15415","by":"arnaout","text":"إسناده حسن كسابقه","isnad":"hasan"}
 {"id":"ahmad:15416","by":"arnaout","text":"إسناده صحيح على شرط الشيخين غير أن صحابيه لم يخرج له البخاري","isnad":"sahih","qualified":true}
 {"id":"ahmad:15417","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
@@ -15092,7 +15100,8 @@
 {"id":"ahmad:15479","by":"arnaout","text":"إسناده ضعيف لضعف جابر: وهو ابن يزيد الجُعْفي","isnad":"daif"}
 {"id":"ahmad:15480","by":"arnaout","text":"حسن لغيره، وهذا إسناد ضعيف","hadith":"hasan","isnad":"daif"}
 {"id":"ahmad:15481","by":"arnaout","text":"حسن لغيره دون قوله: \"فإنها ثلث خمر العالم\"، وهذا إسناد ضعيف","hadith":"hasan","isnad":"daif","qualified":true}
-{"id":"ahmad:15482","by":"arnaout","text":"صحيح لغيره","hadith":"sahih"}
+{"id":"ahmad:15482","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف لضعف ابن لهيعة: وهو عبد الله","hadith":"sahih","isnad":"daif"}
+{"id":"ahmad:15482.2","by":"arnaout","text":"صحيح لغيره","hadith":"sahih"}
 {"id":"ahmad:15483","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ahmad:15484","by":"arnaout","text":"إسناده صحيح رجاله ثقات رجال الشيخين","isnad":"sahih"}
 {"id":"ahmad:15485","by":"arnaout","text":"حديث حسن لغيره وهذا إسناد ضعيف","hadith":"hasan","isnad":"daif"}
@@ -15931,7 +15940,8 @@
 {"id":"ahmad:16343","by":"arnaout","text":"حديث صحيح لغيره، وهذا إسناده ضعيف لجهالة حال ابن عمر بن أبي سلمة","hadith":"sahih","isnad":"daif","flaws":["majhul"]}
 {"id":"ahmad:16344","by":"arnaout","text":"رجاله ثقات إلا أن المطلب- وهو ابن عبد الله بن حنطب- روايته عن الصحابة مرسلة","qualified":true}
 {"id":"ahmad:16345","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
-{"id":"ahmad:16346","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
+{"id":"ahmad:16346","by":"arnaout","text":"حديث صحيح لغيره، وهذا إسناد ضعيف لضعف حجاج: وهو ابن أرطاة","hadith":"sahih","isnad":"daif"}
+{"id":"ahmad:16346.2","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:16347","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:16348","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ahmad:16349","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
@@ -16242,6 +16252,7 @@
 {"id":"ahmad:16659","by":"arnaout","text":"حديث صحيح دون قوله: أن رسول الله ﷺ حمى النقيع","hadith":"sahih","qualified":true}
 {"id":"ahmad:16660","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ahmad:16661","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
+{"id":"ahmad:16662","by":"arnaout","text":"رجاله ثقات رجال الشيخين غير عبد الله بن أحمد"}
 {"id":"ahmad:16663","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
 {"id":"ahmad:16664","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
 {"id":"ahmad:16665","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
@@ -17562,7 +17573,8 @@
 {"id":"ahmad:18023","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ahmad:18024","by":"arnaout","text":"حديث حسن","hadith":"hasan"}
 {"id":"ahmad:18025","by":"arnaout","text":"إسناده كسابقه رجاله ثقات رجال الشيخين غير صحابيه أبي كبشة"}
-{"id":"ahmad:18027","by":"arnaout","text":"صحيح لغيره، وهذا إسناد حسن","hadith":"sahih","isnad":"hasan"}
+{"id":"ahmad:18027","by":"arnaout","text":"رجاله ثقات رجال الشيخين"}
+{"id":"ahmad:18028","by":"arnaout","text":"صحيح لغيره، وهذا إسناد حسن","hadith":"sahih","isnad":"hasan"}
 {"id":"ahmad:18029","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ahmad:18030","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ahmad:18031","by":"arnaout","text":"حديث حسن","hadith":"hasan"}
@@ -22071,7 +22083,8 @@
 {"id":"ahmad:22666","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ahmad:22667","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:22668","by":"arnaout","text":"حديث صحيح، وهذا إسناد رجاله ثقات رجال الصحيح","hadith":"sahih"}
-{"id":"ahmad:22669","by":"arnaout","text":"إسناده صحيح على شرط مسلم كسابقه","isnad":"sahih"}
+{"id":"ahmad:22669","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
+{"id":"ahmad:22670","by":"arnaout","text":"إسناده صحيح على شرط مسلم كسابقه","isnad":"sahih"}
 {"id":"ahmad:22671","by":"arnaout","text":"صحيح لغيره، وهذا إسناد حسن من أجل محمد بن إسحاق","hadith":"sahih","isnad":"hasan"}
 {"id":"ahmad:22672","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:22673","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
@@ -22189,7 +22202,8 @@
 {"id":"ahmad:22788","by":"arnaout","text":"حسن لغيره، وهذا إسناد ضعيف","hadith":"hasan","isnad":"daif"}
 {"id":"ahmad:22789","by":"arnaout","text":"المرفوع منه صحيح لغيره، وهذا إسناد ضعيف","hadith":"sahih","isnad":"daif"}
 {"id":"ahmad:22791","by":"arnaout","text":"إسناده ضعيف لإبهام الراوي عن عبادة","isnad":"daif"}
-{"id":"ahmad:22792","by":"arnaout","text":"إسناده ضعيف لضعف رشدين بن سعد","isnad":"daif"}
+{"id":"ahmad:22792","by":"arnaout","text":"صحيح بشواهده، وهذا إسناد رجاله ثقات رجال الصحيح","hadith":"sahih"}
+{"id":"ahmad:22793","by":"arnaout","text":"إسناده ضعيف لضعف رشدين بن سعد","isnad":"daif"}
 {"id":"ahmad:22794","by":"arnaout","text":"صحيح بشواهده، وهذا إسناد رجاله ثقات رجال الصحيح","hadith":"sahih"}
 {"id":"ahmad:22795","by":"arnaout","text":"حديث حسن، وهذا إسناد ضعيف","hadith":"hasan","isnad":"daif"}
 {"id":"ahmad:22796","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
@@ -22390,7 +22404,8 @@
 {"id":"ahmad:22996","by":"arnaout","text":"صحيح لغيره، وهذا إسناد قوي كسابقه","hadith":"sahih","isnad":"jayyid"}
 {"id":"ahmad:22997","by":"arnaout","text":"إسناده قوي كسابقه","isnad":"jayyid"}
 {"id":"ahmad:22998","by":"arnaout","text":"صحيح لغيره، وهذا إسناد قوي من أجل حسين -وهو ابن واقد المروزي- فقد روى له البخاري تعليقًا وفي \"الأدب المفرد\" ومسلم متابعة وأصحاب السنن","hadith":"sahih","isnad":"jayyid"}
-{"id":"ahmad:22999","by":"arnaout","text":"حسن لغيره، وهذا إسناد ضعيف","hadith":"hasan","isnad":"daif"}
+{"id":"ahmad:22999","by":"arnaout","text":"صحيح لغيره، وهذا إسناده قوي كسابقه","hadith":"sahih","isnad":"jayyid"}
+{"id":"ahmad:23000","by":"arnaout","text":"حسن لغيره، وهذا إسناد ضعيف","hadith":"hasan","isnad":"daif"}
 {"id":"ahmad:23001","by":"arnaout","text":"صحيح لغيره، وهذا إسناد قوي من أجل حسين بن واقد المروزي","hadith":"sahih","isnad":"jayyid"}
 {"id":"ahmad:23002","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ahmad:23003","by":"arnaout","text":"إسناده صحيح على شرط الشيخين من جهة الحسن بن موسى -وهو الأشْيب البغدادي-","isnad":"sahih"}
@@ -23381,98 +23396,99 @@
 {"id":"ahmad:24005","by":"arnaout","text":"حديث صحيح، وهذا إسناد حسنٌ من أجل صالح بن أبي عَرِيب","hadith":"sahih","isnad":"hasan"}
 {"id":"ahmad:24006","by":"arnaout","text":"حسن لغيره إن شاء الله، وهذا إسناد ضعيف لضعف النَّهَّاس -وهو ابن قَهْم- ولانقطاعه بين شداد أبي عمار وعوف بن مالك","hadith":"hasan","isnad":"daif"}
 {"id":"ahmad:24007","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف لضعف النَّهاس -وهو ابن قَهم- ولانقطاعه","hadith":"sahih","isnad":"daif"}
-{"id":"ahmad:24008","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
-{"id":"ahmad:24009","by":"arnaout","text":"إسناده ضعيف لجهالة يحيى بن عمران -وهو ابن عثمان بن الأرقم","isnad":"daif","flaws":["majhul"]}
-{"id":"ahmad:u25195","by":"arnaout","text":"إسناده ضعيف تكلمنا عليه في الرواية السابقة","isnad":"daif"}
-{"id":"ahmad:u25197","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
-{"id":"ahmad:u25199","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
-{"id":"ahmad:u25201","by":"arnaout","text":"حديث حسن على اختلاف في إسناده على أبي إسحاق -وهو عمرو بن عبد الله السَّبيعي- كما بيناه عند الرواية (٢٣٨٠٧)","hadith":"hasan"}
-{"id":"ahmad:u25202","by":"arnaout","text":"حديث حسن كسابقه","hadith":"hasan"}
-{"id":"ahmad:u25203","by":"arnaout","text":"حديث حسن كسابقه","hadith":"hasan"}
-{"id":"ahmad:u25205","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف","hadith":"sahih","isnad":"daif"}
-{"id":"ahmad:u25206","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف كسابقه","hadith":"sahih","isnad":"daif"}
-{"id":"ahmad:u25207","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف سلف الكلام عليه في الرواية رقم (٩)","hadith":"sahih","isnad":"daif"}
-{"id":"ahmad:u25209","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
-{"id":"ahmad:u25211","by":"arnaout","text":"حسن لغيره، وهذا إسناد ضعيف","hadith":"hasan","isnad":"daif"}
-{"id":"ahmad:u25213","by":"arnaout","text":"حسن لغيره، وهذا إسناد ضعيف لضعف أبي معشر -وهو نجيح بن عبد الرحمن السندي المدني- ولجهالة عبد الوهاب","hadith":"hasan","isnad":"daif"}
-{"id":"ahmad:u25214","by":"arnaout","text":"حديث صحيح كما سلف بيانه برقم (٢١٩٣٥)","hadith":"sahih"}
-{"id":"ahmad:u25216","by":"arnaout","text":"صحيح لغيره، وهذا إسناد حسن","hadith":"sahih","isnad":"hasan"}
-{"id":"ahmad:u25218","by":"arnaout","text":"حديث حسن، وهذا إسناد ضعيف لضعف محمد بن جابر الحَنَفي -وهو ابن سَيار اليمامي-","hadith":"hasan","isnad":"daif"}
-{"id":"ahmad:u25219","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف لضعف أيوب بن عتبة اليَمَامي القاضي","hadith":"sahih","isnad":"daif"}
-{"id":"ahmad:u25220","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف لضعف أيوب بن عتبة اليَمَامي القاضي","hadith":"sahih","isnad":"daif"}
-{"id":"ahmad:u25221","by":"arnaout","text":"حديث حسن، وهذا إسناد ضعيف لضعف أيوب بن عتبة -وهو اليَمَامي القاضي-","hadith":"hasan","isnad":"daif"}
-{"id":"ahmad:u25222","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف من أجل أيوب بن عتبة اليَمَامي القاضي","hadith":"sahih","isnad":"daif"}
-{"id":"ahmad:u25223","by":"arnaout","text":"حديث حسن، وهذا إسناد ضعيف لضعف أيوب بن عتبة اليَمَامي القاضي","hadith":"hasan","isnad":"daif"}
-{"id":"ahmad:u25224","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف من أجل أيوب -وهو ابن عتبة اليَمامي القاضي-","hadith":"sahih","isnad":"daif"}
-{"id":"ahmad:u25225","by":"arnaout","text":"حديث حسن، وهذا إسناد ضعيف لضعف أيوب -وهو ابن عتبة اليَمَامي القاضي-","hadith":"hasan","isnad":"daif"}
-{"id":"ahmad:u25226","by":"arnaout","text":"حديث حسن، وهذا إسناد ضعيف لضعف محمد بن جابر -وهو ابن سَيَّار الحَنَفي-","hadith":"hasan","isnad":"daif"}
-{"id":"ahmad:u25227","by":"arnaout","text":"صحيح لغيره، وهذا إسناد حسن","hadith":"sahih","isnad":"hasan"}
-{"id":"ahmad:u25228","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
-{"id":"ahmad:u25229","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
-{"id":"ahmad:u25230","by":"arnaout","text":"صحيح لغيره، وهذا إسناد حسن سلف الكلام عليه في الرواية رقم (٢٥)","hadith":"sahih","isnad":"hasan"}
-{"id":"ahmad:u25231","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
-{"id":"ahmad:u25232","by":"arnaout","text":"صحيح لغيره، وهذا إسناد حسن سلف الكلام عليه في الرواية (١٦٢٨٧)","hadith":"sahih","isnad":"hasan"}
-{"id":"ahmad:u25233","by":"arnaout","text":"حديث حسن، وهذا إسناد ضعيف لضعف أيوب بن عتبة اليَمامي","hadith":"hasan","isnad":"daif"}
-{"id":"ahmad:u25234","by":"arnaout","text":"المرفوع منه صحيح لغيره، وهذا إسناد حسن","hadith":"sahih","isnad":"hasan"}
-{"id":"ahmad:u25236","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف","hadith":"sahih","isnad":"daif"}
-{"id":"ahmad:u25237","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف كسابقه","hadith":"sahih","isnad":"daif"}
-{"id":"ahmad:u25238","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف كسابقه","hadith":"sahih","isnad":"daif"}
-{"id":"ahmad:u25239","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف كسابقه","hadith":"sahih","isnad":"daif"}
-{"id":"ahmad:u25241","by":"arnaout","text":"حديث صحيح لغيره، وهذا إسناد ضعيف لاضطرابه كما بينَّاه في الرواية السالفة برقم (٢٢٤٦٠)","hadith":"sahih","isnad":"daif","flaws":["mudtarib"]}
-{"id":"ahmad:u25242","by":"arnaout","text":"حديث صحيح دون قوله: \"ولا يؤذيك\" فقد تفرَّد بها ابن لهيعة -وهو عبد الله- وهو سيىء الحفظ","hadith":"sahih","qualified":true}
-{"id":"ahmad:u25244","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
-{"id":"ahmad:u25245","by":"arnaout","text":"حديث صحيح، وهذا إسناد ضعيف سلف الكلام عليه في الرواية رقم (٣٨)","hadith":"sahih","isnad":"daif"}
-{"id":"ahmad:u25246","by":"arnaout","text":"حديث صحيح رجاله ثقات","hadith":"sahih"}
-{"id":"ahmad:u25247","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
-{"id":"ahmad:u25248","by":"arnaout","text":"حديث صحيح، وهذا إسناد ضعيف لجهالة النَّضْر بن عبد الله -ويقال: عبد الله بن النَّضْر- السَّلَمي","hadith":"sahih","isnad":"daif","flaws":["majhul"]}
-{"id":"ahmad:u25250","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
-{"id":"ahmad:u25252","by":"arnaout","text":"حديث حسن من أجل سماك بن حرب","hadith":"hasan"}
-{"id":"ahmad:u25254","by":"arnaout","text":"حديث صحيح مرفوعًا","hadith":"sahih"}
-{"id":"ahmad:u25255","by":"arnaout","text":"حديث صحيح، وهذا إسناد سلف الكلام عليه في الرواية (٢٣٦٤٢)","hadith":"sahih"}
-{"id":"ahmad:u25256","by":"arnaout","text":"حديث صحيح، وهذا إسناد ضعيف من أجل فزارة بن عمر","hadith":"sahih","isnad":"daif"}
-{"id":"ahmad:u25258","by":"arnaout","text":"حديث حسن على اختلاف في إسناده على أبي إسحاق -وهو عمرو بن عبد الله السَّبيعي- كما بيَّناه عند الرواية السالفة برقم (٢٣٨٠٧)","hadith":"hasan"}
-{"id":"ahmad:u25259","by":"arnaout","text":"حديث حسن كسابقه","hadith":"hasan"}
-{"id":"ahmad:u25260","by":"arnaout","text":"حديث حسن","hadith":"hasan"}
-{"id":"ahmad:u25261","by":"arnaout","text":"حديث حسن","hadith":"hasan"}
-{"id":"ahmad:u25262","by":"arnaout","text":"حديث حسن","hadith":"hasan"}
-{"id":"ahmad:u25264","by":"arnaout","text":"إسناده ضعيف لجهالة هند بنت الوازع","isnad":"daif","flaws":["majhul"]}
-{"id":"ahmad:u25266","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
-{"id":"ahmad:u25267","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
-{"id":"ahmad:u25269","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
-{"id":"ahmad:u25271","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
-{"id":"ahmad:u25272","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
-{"id":"ahmad:u25273","by":"arnaout","text":"حديث صحيح، وهذا إسناد حسن من أجل محمد بن إسحاق -هو ابن يسار المدني- فهو صدوق حسن الحديث","hadith":"sahih","isnad":"hasan"}
-{"id":"ahmad:u25275","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
-{"id":"ahmad:u25276","by":"arnaout","text":"إسناده صحيح كسابقه","isnad":"sahih"}
-{"id":"ahmad:u25278","by":"arnaout","text":"حديث صحيح، وهذا إسناد محتمل للتحسين","hadith":"sahih","isnad":"hasan"}
-{"id":"ahmad:u25280","by":"arnaout","text":"صحيح لغيره، وهذا الإسناد رجاله ثقات غير عمّ عبد الله بن كعب فلم نتبيَّنه","hadith":"sahih"}
-{"id":"ahmad:u25281","by":"arnaout","text":"صحيح لغيره، وإسناده إسناد سابقه","hadith":"sahih"}
-{"id":"ahmad:u25282","by":"arnaout","text":"صحيح لغيره، وهذا الإسناد قد اختلف فيه على الزهري كما بيناه في الحديث السابق","hadith":"sahih"}
-{"id":"ahmad:u25284","by":"arnaout","text":"إسناده ضعيف لجهالة حال ابن التلب -واسمه مِلْقام","isnad":"daif","flaws":["majhul"]}
-{"id":"ahmad:u25286","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
-{"id":"ahmad:u25288","by":"arnaout","text":"حديث حسن","hadith":"hasan"}
-{"id":"ahmad:u25289","by":"arnaout","text":"إسناده حسن من أجل أبي مسلم الجَذَمي","isnad":"hasan"}
-{"id":"ahmad:u25291","by":"arnaout","text":"مرفوعه صحيح لغيره دون قوله: \"وفتنًا كقطع الدخان يموت فيها قلب الرجل كما يموت بدنه\"، وهذا إسناد ضعيف لضعف علي بن زيد: وهو ابن جُدْعان","hadith":"sahih","isnad":"daif","qualified":true}
-{"id":"ahmad:u25293","by":"arnaout","text":"رجاله ثقات غير زهير بن قيس البلوي"}
-{"id":"ahmad:u25295","by":"arnaout","text":"حديث صحيح، وهذا إسناد ضعيف لضعف أيوب بن عتبة -وهو اليَمَامي أبو يحيى القاضي- لكنه قد توبع","hadith":"sahih","isnad":"daif"}
-{"id":"ahmad:u25296","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
-{"id":"ahmad:u25297","by":"arnaout","text":"حديث صحيح، وهذا إسناد حسن","hadith":"sahih","isnad":"hasan"}
-{"id":"ahmad:u25299","by":"arnaout","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
-{"id":"ahmad:u25300","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
-{"id":"ahmad:u25302","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
-{"id":"ahmad:u25303","by":"arnaout","text":"إسناد ضعيف كسابقه","isnad":"daif"}
-{"id":"ahmad:u25304","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
-{"id":"ahmad:u25305","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف لجهالة أبي الحسن: وهو الجزري","hadith":"sahih","isnad":"daif","flaws":["majhul"]}
-{"id":"ahmad:u25307","by":"arnaout","text":"حديث صحيح، وهذا إسناد ضعيف","hadith":"sahih","isnad":"daif"}
-{"id":"ahmad:u25308","by":"arnaout","text":"حديث حسن، وهذا إسناد ضعيف","hadith":"hasan","isnad":"daif"}
-{"id":"ahmad:u25309","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
-{"id":"ahmad:u25311","by":"arnaout","text":"إسناده ضعيف لضعف مجالد -وهو ابن سعيد الهمداني- وباقي رجاله ثقات رجال الشيخين غير صحابيه","isnad":"daif"}
-{"id":"ahmad:u25312","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
-{"id":"ahmad:u25313","by":"arnaout","text":"حديث حسن، وهذا إسناد ضعيف من أجل أبي جناب الكلبي","hadith":"hasan","isnad":"daif"}
-{"id":"ahmad:u25314","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
-{"id":"ahmad:u25315","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
-{"id":"ahmad:u25317","by":"arnaout","text":"حديث محتمل للتحسين، وهذا إسناد ضعيف لضعف الزُّبير بن سعيد الهاشمي","hadith":"hasan","isnad":"daif"}
-{"id":"ahmad:u25318","by":"arnaout","text":"إسناده ضعيف كسابقه","isnad":"daif"}
+{"id":"ahmad:24008","by":"arnaout","text":"حسن لغيره إن شاء الله، وهذا إسناد ضعيف","hadith":"hasan","isnad":"daif"}
+{"id":"ahmad:24009","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ahmad:m1","by":"arnaout","text":"إسناده ضعيف لجهالة يحيى بن عمران -وهو ابن عثمان بن الأرقم","isnad":"daif","flaws":["majhul"]}
+{"id":"ahmad:m2","by":"arnaout","text":"إسناده ضعيف تكلمنا عليه في الرواية السابقة","isnad":"daif"}
+{"id":"ahmad:m3","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"ahmad:m4","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"ahmad:m5","by":"arnaout","text":"حديث حسن على اختلاف في إسناده على أبي إسحاق -وهو عمرو بن عبد الله السَّبيعي- كما بيناه عند الرواية (٢٣٨٠٧)","hadith":"hasan"}
+{"id":"ahmad:m6","by":"arnaout","text":"حديث حسن كسابقه","hadith":"hasan"}
+{"id":"ahmad:m7","by":"arnaout","text":"حديث حسن كسابقه","hadith":"hasan"}
+{"id":"ahmad:m8","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف","hadith":"sahih","isnad":"daif"}
+{"id":"ahmad:m9","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف كسابقه","hadith":"sahih","isnad":"daif"}
+{"id":"ahmad:m10","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف سلف الكلام عليه في الرواية رقم (٩)","hadith":"sahih","isnad":"daif"}
+{"id":"ahmad:m11","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
+{"id":"ahmad:m12","by":"arnaout","text":"حسن لغيره، وهذا إسناد ضعيف","hadith":"hasan","isnad":"daif"}
+{"id":"ahmad:m13","by":"arnaout","text":"حسن لغيره، وهذا إسناد ضعيف لضعف أبي معشر -وهو نجيح بن عبد الرحمن السندي المدني- ولجهالة عبد الوهاب","hadith":"hasan","isnad":"daif"}
+{"id":"ahmad:m14","by":"arnaout","text":"حديث صحيح كما سلف بيانه برقم (٢١٩٣٥)","hadith":"sahih"}
+{"id":"ahmad:m15","by":"arnaout","text":"صحيح لغيره، وهذا إسناد حسن","hadith":"sahih","isnad":"hasan"}
+{"id":"ahmad:m16","by":"arnaout","text":"حديث حسن، وهذا إسناد ضعيف لضعف محمد بن جابر الحَنَفي -وهو ابن سَيار اليمامي-","hadith":"hasan","isnad":"daif"}
+{"id":"ahmad:m17","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف لضعف أيوب بن عتبة اليَمَامي القاضي","hadith":"sahih","isnad":"daif"}
+{"id":"ahmad:m18","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف لضعف أيوب بن عتبة اليَمَامي القاضي","hadith":"sahih","isnad":"daif"}
+{"id":"ahmad:m19","by":"arnaout","text":"حديث حسن، وهذا إسناد ضعيف لضعف أيوب بن عتبة -وهو اليَمَامي القاضي-","hadith":"hasan","isnad":"daif"}
+{"id":"ahmad:m20","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف من أجل أيوب بن عتبة اليَمَامي القاضي","hadith":"sahih","isnad":"daif"}
+{"id":"ahmad:m21","by":"arnaout","text":"حديث حسن، وهذا إسناد ضعيف لضعف أيوب بن عتبة اليَمَامي القاضي","hadith":"hasan","isnad":"daif"}
+{"id":"ahmad:m22","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف من أجل أيوب -وهو ابن عتبة اليَمامي القاضي-","hadith":"sahih","isnad":"daif"}
+{"id":"ahmad:m23","by":"arnaout","text":"حديث حسن، وهذا إسناد ضعيف لضعف أيوب -وهو ابن عتبة اليَمَامي القاضي-","hadith":"hasan","isnad":"daif"}
+{"id":"ahmad:m24","by":"arnaout","text":"حديث حسن، وهذا إسناد ضعيف لضعف محمد بن جابر -وهو ابن سَيَّار الحَنَفي-","hadith":"hasan","isnad":"daif"}
+{"id":"ahmad:m25","by":"arnaout","text":"صحيح لغيره، وهذا إسناد حسن","hadith":"sahih","isnad":"hasan"}
+{"id":"ahmad:m26","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
+{"id":"ahmad:m27","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
+{"id":"ahmad:m28","by":"arnaout","text":"صحيح لغيره، وهذا إسناد حسن سلف الكلام عليه في الرواية رقم (٢٥)","hadith":"sahih","isnad":"hasan"}
+{"id":"ahmad:m29","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
+{"id":"ahmad:m30","by":"arnaout","text":"صحيح لغيره، وهذا إسناد حسن سلف الكلام عليه في الرواية (١٦٢٨٧)","hadith":"sahih","isnad":"hasan"}
+{"id":"ahmad:m31","by":"arnaout","text":"حديث حسن، وهذا إسناد ضعيف لضعف أيوب بن عتبة اليَمامي","hadith":"hasan","isnad":"daif"}
+{"id":"ahmad:m32","by":"arnaout","text":"المرفوع منه صحيح لغيره، وهذا إسناد حسن","hadith":"sahih","isnad":"hasan"}
+{"id":"ahmad:m33","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف","hadith":"sahih","isnad":"daif"}
+{"id":"ahmad:m34","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف كسابقه","hadith":"sahih","isnad":"daif"}
+{"id":"ahmad:m35","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف كسابقه","hadith":"sahih","isnad":"daif"}
+{"id":"ahmad:m36","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف كسابقه","hadith":"sahih","isnad":"daif"}
+{"id":"ahmad:m37","by":"arnaout","text":"حديث صحيح لغيره، وهذا إسناد ضعيف لاضطرابه كما بينَّاه في الرواية السالفة برقم (٢٢٤٦٠)","hadith":"sahih","isnad":"daif","flaws":["mudtarib"]}
+{"id":"ahmad:m38","by":"arnaout","text":"حديث صحيح دون قوله: \"ولا يؤذيك\" فقد تفرَّد بها ابن لهيعة -وهو عبد الله- وهو سيىء الحفظ","hadith":"sahih","qualified":true}
+{"id":"ahmad:m39","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ahmad:m40","by":"arnaout","text":"حديث صحيح، وهذا إسناد ضعيف سلف الكلام عليه في الرواية رقم (٣٨)","hadith":"sahih","isnad":"daif"}
+{"id":"ahmad:m41","by":"arnaout","text":"حديث صحيح رجاله ثقات","hadith":"sahih"}
+{"id":"ahmad:m42","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ahmad:m43","by":"arnaout","text":"حديث صحيح، وهذا إسناد ضعيف لجهالة النَّضْر بن عبد الله -ويقال: عبد الله بن النَّضْر- السَّلَمي","hadith":"sahih","isnad":"daif","flaws":["majhul"]}
+{"id":"ahmad:m44","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
+{"id":"ahmad:m45","by":"arnaout","text":"حديث حسن من أجل سماك بن حرب","hadith":"hasan"}
+{"id":"ahmad:m46","by":"arnaout","text":"حديث صحيح مرفوعًا","hadith":"sahih"}
+{"id":"ahmad:m47","by":"arnaout","text":"حديث صحيح، وهذا إسناد سلف الكلام عليه في الرواية (٢٣٦٤٢)","hadith":"sahih"}
+{"id":"ahmad:m48","by":"arnaout","text":"حديث صحيح، وهذا إسناد ضعيف من أجل فزارة بن عمر","hadith":"sahih","isnad":"daif"}
+{"id":"ahmad:m49","by":"arnaout","text":"حديث حسن على اختلاف في إسناده على أبي إسحاق -وهو عمرو بن عبد الله السَّبيعي- كما بيَّناه عند الرواية السالفة برقم (٢٣٨٠٧)","hadith":"hasan"}
+{"id":"ahmad:m50","by":"arnaout","text":"حديث حسن كسابقه","hadith":"hasan"}
+{"id":"ahmad:m51","by":"arnaout","text":"حديث حسن","hadith":"hasan"}
+{"id":"ahmad:m52","by":"arnaout","text":"حديث حسن","hadith":"hasan"}
+{"id":"ahmad:m53","by":"arnaout","text":"حديث حسن","hadith":"hasan"}
+{"id":"ahmad:m54","by":"arnaout","text":"إسناده ضعيف لجهالة هند بنت الوازع","isnad":"daif","flaws":["majhul"]}
+{"id":"ahmad:m55","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
+{"id":"ahmad:m56","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ahmad:m58","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
+{"id":"ahmad:m59","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
+{"id":"ahmad:m60","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
+{"id":"ahmad:m61","by":"arnaout","text":"حديث صحيح، وهذا إسناد حسن من أجل محمد بن إسحاق -هو ابن يسار المدني- فهو صدوق حسن الحديث","hadith":"sahih","isnad":"hasan"}
+{"id":"ahmad:m62","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
+{"id":"ahmad:m63","by":"arnaout","text":"إسناده صحيح كسابقه","isnad":"sahih"}
+{"id":"ahmad:m64","by":"arnaout","text":"حديث صحيح، وهذا إسناد محتمل للتحسين","hadith":"sahih","isnad":"hasan"}
+{"id":"ahmad:m65","by":"arnaout","text":"صحيح لغيره، وهذا الإسناد رجاله ثقات غير عمّ عبد الله بن كعب فلم نتبيَّنه","hadith":"sahih"}
+{"id":"ahmad:m66","by":"arnaout","text":"صحيح لغيره، وإسناده إسناد سابقه","hadith":"sahih"}
+{"id":"ahmad:m67","by":"arnaout","text":"صحيح لغيره، وهذا الإسناد قد اختلف فيه على الزهري كما بيناه في الحديث السابق","hadith":"sahih"}
+{"id":"ahmad:m68","by":"arnaout","text":"إسناده ضعيف لجهالة حال ابن التلب -واسمه مِلْقام","isnad":"daif","flaws":["majhul"]}
+{"id":"ahmad:m69","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ahmad:m70","by":"arnaout","text":"حديث حسن","hadith":"hasan"}
+{"id":"ahmad:m71","by":"arnaout","text":"إسناده حسن من أجل أبي مسلم الجَذَمي","isnad":"hasan"}
+{"id":"ahmad:m72","by":"arnaout","text":"مرفوعه صحيح لغيره دون قوله: \"وفتنًا كقطع الدخان يموت فيها قلب الرجل كما يموت بدنه\"، وهذا إسناد ضعيف لضعف علي بن زيد: وهو ابن جُدْعان","hadith":"sahih","isnad":"daif","qualified":true}
+{"id":"ahmad:m73","by":"arnaout","text":"رجاله ثقات غير زهير بن قيس البلوي"}
+{"id":"ahmad:m74","by":"arnaout","text":"حديث صحيح، وهذا إسناد ضعيف لضعف أيوب بن عتبة -وهو اليَمَامي أبو يحيى القاضي- لكنه قد توبع","hadith":"sahih","isnad":"daif"}
+{"id":"ahmad:m75","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ahmad:m76","by":"arnaout","text":"حديث صحيح، وهذا إسناد حسن","hadith":"sahih","isnad":"hasan"}
+{"id":"ahmad:m77","by":"arnaout","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
+{"id":"ahmad:m78","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ahmad:m79","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"ahmad:m80","by":"arnaout","text":"إسناد ضعيف كسابقه","isnad":"daif"}
+{"id":"ahmad:m81","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
+{"id":"ahmad:m82","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف لجهالة أبي الحسن: وهو الجزري","hadith":"sahih","isnad":"daif","flaws":["majhul"]}
+{"id":"ahmad:m83","by":"arnaout","text":"حديث صحيح، وهذا إسناد ضعيف","hadith":"sahih","isnad":"daif"}
+{"id":"ahmad:m84","by":"arnaout","text":"حديث حسن، وهذا إسناد ضعيف","hadith":"hasan","isnad":"daif"}
+{"id":"ahmad:m85","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
+{"id":"ahmad:m86","by":"arnaout","text":"إسناده ضعيف لضعف مجالد -وهو ابن سعيد الهمداني- وباقي رجاله ثقات رجال الشيخين غير صحابيه","isnad":"daif"}
+{"id":"ahmad:m87","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
+{"id":"ahmad:m88","by":"arnaout","text":"حديث حسن، وهذا إسناد ضعيف من أجل أبي جناب الكلبي","hadith":"hasan","isnad":"daif"}
+{"id":"ahmad:m89","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
+{"id":"ahmad:m90","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
+{"id":"ahmad:m91","by":"arnaout","text":"حديث محتمل للتحسين، وهذا إسناد ضعيف لضعف الزُّبير بن سعيد الهاشمي","hadith":"hasan","isnad":"daif"}
+{"id":"ahmad:m92","by":"arnaout","text":"إسناده ضعيف كسابقه","isnad":"daif"}
 {"id":"ahmad:24010","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ahmad:24011","by":"arnaout","text":"إسناده صحيح على شرط مسلم كسابقه","isnad":"sahih"}
 {"id":"ahmad:24012","by":"arnaout","text":"حديث غير محفوظ بهذه السياقة"}
@@ -25169,7 +25185,8 @@
 {"id":"ahmad:25750","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:25751","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:25752","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
-{"id":"ahmad:25753","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
+{"id":"ahmad:25753","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ahmad:25754","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:25755","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
 {"id":"ahmad:25756","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:25757","by":"arnaout","text":"رجاله ثقات رجال الشيخين غير صالح بن سعيد فقد روى عنه نافع ابن عمر الجمحي"}

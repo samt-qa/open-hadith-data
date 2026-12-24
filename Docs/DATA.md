@@ -1,7 +1,7 @@
 # open-hadith-data — دليل البيانات / Data guide
 
-الإصدار 0.3.0 · 27 كتابًا · 251,348 حديثًا
-Release 0.3.0 · 27 collections · 251,348 hadith records
+الإصدار 0.3.1 · 27 كتابًا · 251,370 حديثًا
+Release 0.3.1 · 27 collections · 251,370 hadith records
 
 يُبنى الإصدار بالأمر `make release` (أو `python -I scripts/export_release.py`) في `build/release/`.
 The release is built with `make release` into `build/release/`.
@@ -19,7 +19,7 @@ The release is built with `make release` into `build/release/`.
 | `manifest.json` | الإصدار، والتاريخ، والأعداد، والطبعات، وsha256 كل ملف وحجمه / version, date, counts, editions, sha256 + size of every file |
 | `README_DATA.md` | هذا الملف / this file |
 | `LICENSE-DATA.md` | الرخصة / license |
-| `open-hadith-data-0.3.0.zip` | الحزمة كاملة / the whole bundle |
+| `open-hadith-data-0.3.1.zip` | الحزمة كاملة / the whole bundle |
 
 الترميز UTF-8 في كل الملفات. ترتيب السجلات ترتيب الطبعة.
 All files are UTF-8. Records follow the order of the printed edition.
@@ -67,12 +67,15 @@ Full schema: `Docs/record.schema.json`.
 
 - الصيغة `<collection>:<n>`، وn أول رقم مطبوع للحديث: `bukhari:1`.
 - إن تكرر الرقم نفسه في الكتاب: الأول `muslim:5`، والتالي `muslim:5.2`، ثم `.3`.
+- أحاديث «الملحق المستدرك» في مسند أحمد: `ahmad:m<n>`، وn رقمه في الملحق (في الطبعة `24009/n`).
 - الحديث بلا رقم: `<collection>:u<seq>`، وseq ترتيبه في ملف الاستخراج.
 - المعرّف ثابت ما دامت الطبعة ثابتة واستخراجها ثابتًا، ويحرسه فحص الانحدار (`make test`). لن يتغير معرّف في الإصدارات 0.x إلا بتغيير الطبعة، ويُذكر ذلك في سجل التغييرات.
+- **استثناء في 0.3.1:** فُصلت في مسند أحمد أحاديث كانت مدموجة، فتغيّر 96 معرّفًا: 91 في الملحق (`u…` صارت `m…`)، و`24009` ← `m1`، و`16663` ← `16662`، و`9478.2` ← `9478.3`، و`9478.3` ← `9478.4`، و`10266.2` ← `10266.3`. والمعرّفات `24009` و`16663` و`9478.2` و`9478.3` و`10266.2` صارت لأحاديث أخرى. الجدول في `Docs/changes/2026-12-24-split-ahmad.md`.
 
 - Format `<collection>:<n>` where n is the first printed number.
-- Repeated numbers get `.2`, `.3`… in file order; unnumbered records get `u<seq>`.
+- Repeated numbers get `.2`, `.3`… in file order; unnumbered records get `u<seq>`; the appendix of Musnad Ahmad gets `ahmad:m<n>`.
 - Ids are stable as long as the edition and the extraction are unchanged (guarded by the regression test). An id changes only if the base edition changes, and that will be announced.
+- **Exception in 0.3.1:** merged hadiths of Musnad Ahmad were split, which changed 96 ids: 91 in the appendix (`u…` became `m…`), plus `24009` → `m1`, `16663` → `16662`, `9478.2` → `9478.3`, `9478.3` → `9478.4`, `10266.2` → `10266.3`. The ids `24009`, `16663`, `9478.2`, `9478.3` and `10266.2` now name other hadiths. Table: `Docs/changes/2026-12-24-split-ahmad.md`.
 
 ---
 

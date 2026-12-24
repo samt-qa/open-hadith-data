@@ -248,6 +248,9 @@ class Extractor:
                 continue
             if sub:
                 ok = n == self.last_num or at_start
+                # مسند أحمد 25794: «٣٦٦٦ م - » حديث زاده المحققون في غير موضع رقمه، في أول السطر ← رقم فرعي للرقم المستعمل قبله
+                if self.book_id == 25794 and n in self.used and re.search(r"(?:^|\n)[^\S\n]*$", html[:m.start(1)]):
+                    ok = True
             elif self.last_num < n <= self.last_num + 5:
                 ok = True
             else:
