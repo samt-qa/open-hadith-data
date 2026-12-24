@@ -124,6 +124,8 @@ def check_word(word, i):
         t = [m for m in vs if m in TANWIN]
         if t and k != letters[-1]:
             tail = "".join(clusters[j][0] for j in letters if j > k)
+            if "»" in (b for b, _ in clusters[k + 1:next(j for j in letters if j > k)]):
+                continue   # «عدو»وقد»: سقطت المسافة بعد القوس، فالكلمة منتهية عنده
             if not _tanwin_tail_ok(t[0], tail, bare):
                 errs.append((R_TANWIN, where))
     return errs
