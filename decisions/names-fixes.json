@@ -333,6 +333,122 @@
  "abudawud:taqrib-2196": {
   "same_as": 2226
  },
+ "darimi:2653": {
+  "taqrib_no": 2633,
+  "link_note": "سمعان أبو يحيى الأسلمي، والد أنيس"
+ },
+ "darimi:1042": {
+  "taqrib_no": 811,
+  "link_note": "ثابت بن ثوبان، والد عبد الرحمن"
+ },
+ "darimi:4947": {
+  "taqrib_no": 5209,
+  "link_note": "عنترة بن عبد الرحمن، والد هارون"
+ },
+ "darimi:5324": {
+  "taqrib_no": 5660,
+  "link_note": "كليب بن شهاب، والد عاصم"
+ },
+ "darimi:541": {
+  "taqrib_no": 319,
+  "link_note": "أسامة بن عمير، والد أبي المليح"
+ },
+ "darimi:4387": {
+  "taqrib_no": 4600,
+  "link_note": "عطاء بن أبي مسلم الخراساني"
+ },
+ "darimi:1039": {
+  "taqrib_no": 836,
+  "link_note": "ثابت الأنصاري، والد عدي"
+ },
+ "darimi:592": {
+  "taqrib_no": 380,
+  "link_note": "إسحاق بن كعب بن عجرة، والد سعد"
+ },
+ "darimi:1532": {
+  "taqrib_no": 7961,
+  "link_note": "أبو بصير العبدي، والد عبد الله"
+ },
+ "darimi:7049": {
+  "taqrib_no": 7685,
+  "link_note": "يزيد بن الأسود، والد جابر"
+ },
+ "darimi:6113": {
+  "taqrib_no": 6620,
+  "link_note": "مسلم بن جندب: مسمّى في الدارمي"
+ },
+ "darimi:5854": {
+  "taqrib_no": 6182,
+  "link_note": "محمد بن عمرو بن حزم، والد أبي بكر"
+ },
+ "darimi:6233": {
+  "taqrib_no": 6755,
+  "link_note": "معاوية بن حيدة، جد بهز بن حكيم"
+ },
+ "darimi:6942": {
+  "taqrib_no": 7572,
+  "link_note": "يحيى بن طلحة بن عبيد الله، والد بلال"
+ },
+ "darimi:6195": {
+  "taqrib_no": 6714,
+  "link_note": "المطوس، والد ابن المطوس"
+ },
+ "darimi:5199": {
+  "taqrib_no": 5537,
+  "link_note": "قرة بن إياس، والد معاوية"
+ },
+ "darimi:2226": {
+  "taqrib_no": 2196,
+  "link_note": "السائب بن خلاد، والد خلاد"
+ },
+ "darimi:7209": {
+  "taqrib_no": 7870,
+  "link_note": "يوسف بن عبد الله بن سلام: مسمّى في الدارمي"
+ },
+ "darimi:792": {
+  "taqrib_no": 8767,
+  "link_note": "والدة محمد بن عبد الرحمن بن ثوبان"
+ },
+ "darimi:391": {
+  "taqrib_no": 8453,
+  "link_note": "أبو يزيد المكي، والد عبيد الله"
+ },
+ "darimi:2283": {
+  "taqrib_no": 8071,
+  "link_note": "أبو خالد الأحمسي، والد إسماعيل"
+ },
+ "darimi:1320": {
+  "taqrib_no": 1134,
+  "link_note": "حجاج بن مالك الأسلمي، والد حجاج"
+ },
+ "darimi:3821": {
+  "taqrib_no": 3503,
+  "link_note": "عبد الله بن عمرو بن عوف، والد كثير"
+ },
+ "darimi:4874": {
+  "taqrib_no": 5086,
+  "link_note": "عمرو بن عوف المزني، جد كثير بن عبد الله"
+ },
+ "darimi:3267": {
+  "taqrib_no": 3830,
+  "link_note": "عبد الرحمن بن جوشن، والد عيينة"
+ },
+ "darimi:6204": {
+  "taqrib_no": 6724,
+  "link_note": "معاذ بن أنس الجهني، والد سهل"
+ },
+ "darimi:5502": {
+  "taqrib_no": 5742,
+  "link_note": "محمد بن الأشعث: مسمّى في الدارمي"
+ },
+ "darimi:2352": {
+  "taqrib_no": 2289,
+  "link_note": "سعيد بن حيان التيمي، والد أبي حيان"
+ },
+ "darimi:6621": {
+  "taqrib_no": 7218,
+  "link_note": "نوفل الأشجعي، والد فروة"
+ },
  "ibnmajah:4387": {
   "taqrib_no": 4600,
   "link_note": "عطاء بن أبي مسلم الخراساني"
@@ -547,5 +663,227 @@
  },
  "abudawud:taqrib-7095": {
   "same_as": 6515
+ },
+ "abudawud:3026": {
+  "words": {
+   "زوج": {
+    "v": "زَوْج",
+    "basis": "known",
+    "src": null,
+    "alt": null,
+    "note": null
+   }
+  }
+ },
+ "abudawud:3127": {
+  "words": {
+   "العباس": {
+    "v": "الْعَبَّاس",
+    "basis": "known",
+    "src": null,
+    "alt": null,
+    "note": null
+   },
+   "جليد": {
+    "v": "جُلَيْد",
+    "basis": "text",
+    "src": {
+     "book": "taqrib",
+     "quote": "جليد بجيم مصغر"
+    },
+    "alt": null,
+    "note": null
+   }
+  }
+ },
+ "abudawud:4178": {
+  "words": {
+   "عبيد": {
+    "v": "عُبَيْد",
+    "basis": "text",
+    "src": {
+     "book": "qastallani",
+     "ref": "epub:1100",
+     "quote": "(حدثنا عبيد الله) بتصغير عبد"
+    },
+    "alt": null,
+    "note": "النص في غيره ممن له الاسم أو النسبة نفسها"
+   },
+   "التيمي": {
+    "v": "التَّيْمِيّ",
+    "basis": "text",
+    "src": {
+     "book": "qastallani",
+     "ref": "epub:2424",
+     "quote": "(التيمي) بفتح الفوقية وسكون التحتية ونسبه إلى جده الأعلى تيم، فهو"
+    },
+    "alt": null,
+    "note": "النص في غيره ممن له الاسم أو النسبة نفسها"
+   }
+  }
+ },
+ "abudawud:4955": {
+  "words": {
+   "الحبيب": {
+    "v": "الْحَبِيب",
+    "basis": "known",
+    "src": null,
+    "alt": null,
+    "note": null
+   },
+   "الأمين": {
+    "v": "الْأَمِين",
+    "basis": "known",
+    "src": null,
+    "alt": null,
+    "note": null
+   }
+  }
+ },
+ "abudawud:5048": {
+  "words": {
+   "الهذلي": {
+    "v": "الْهُذَلِيّ",
+    "basis": "text",
+    "src": {
+     "book": "qastallani",
+     "ref": "epub:1120",
+     "quote": "(الهذلي) بضم الهاء وفتح الذال المعجمة نسبة إلى هذيل"
+    },
+    "alt": null,
+    "note": "النص في غيره ممن له الاسم أو النسبة نفسها"
+   }
+  }
+ },
+ "ibnmajah:2554": {
+  "words": {
+   "جدتي": {
+    "v": "جَدَّتِي",
+    "basis": "known",
+    "src": null,
+    "alt": null,
+    "note": null
+   }
+  }
+ },
+ "ibnmajah:3026": {
+  "words": {
+   "زوج": {
+    "v": "زَوْج",
+    "basis": "known",
+    "src": null,
+    "alt": null,
+    "note": null
+   }
+  }
+ },
+ "ibnmajah:4077": {
+  "words": {
+   "عبيدة": {
+    "v": "عُبَيْدَة",
+    "basis": "known",
+    "src": null,
+    "alt": null,
+    "note": null
+   }
+  }
+ },
+ "ibnmajah:6342": {
+  "words": {
+   "المنذر": {
+    "v": "الْمُنْذِر",
+    "basis": "known",
+    "src": null,
+    "alt": null,
+    "note": null
+   }
+  }
+ },
+ "ibnmajah:10083": {
+  "words": {
+   "الزبير": {
+    "v": "الزُّبَيْر",
+    "basis": "known",
+    "src": null,
+    "alt": null,
+    "note": null
+   },
+   "الساعدي": {
+    "v": "السَّاعِدِيّ",
+    "basis": "known",
+    "src": null,
+    "alt": null,
+    "note": null
+   }
+  }
+ },
+ "darimi:taqrib-252": {
+  "same_as": 114
+ },
+ "darimi:taqrib-290": {
+  "same_as": 516
+ },
+ "ibnmajah:taqrib-319": {
+  "same_as": 541
+ },
+ "darimi:taqrib-366": {
+  "same_as": 582
+ },
+ "darimi:taqrib-589": {
+  "same_as": 847
+ },
+ "darimi:taqrib-1139": {
+  "same_as": 1323
+ },
+ "darimi:taqrib-1948": {
+  "same_as": 2009
+ },
+ "darimi:taqrib-2384": {
+  "same_as": 2333
+ },
+ "darimi:taqrib-3310": {
+  "same_as": 3544
+ },
+ "darimi:taqrib-3388": {
+  "same_as": 3714
+ },
+ "darimi:taqrib-4424": {
+  "same_as": 4230
+ },
+ "darimi:taqrib-4815": {
+  "same_as": 4606
+ },
+ "darimi:taqrib-5080": {
+  "same_as": 4868
+ },
+ "darimi:taqrib-5893": {
+  "same_as": 5619
+ },
+ "darimi:taqrib-6546": {
+  "same_as": 6045
+ },
+ "ibnmajah:taqrib-6714": {
+  "same_as": 6195
+ },
+ "darimi:taqrib-6946": {
+  "same_as": 6405
+ },
+ "darimi:taqrib-7095": {
+  "same_as": 6515
+ },
+ "darimi:taqrib-7359": {
+  "same_as": 7385
+ },
+ "ibnmajah:taqrib-7572": {
+  "same_as": 6942
+ },
+ "darimi:taqrib-8002": {
+  "same_as": 2551
+ },
+ "darimi:taqrib-8229": {
+  "same_as": 319
+ },
+ "darimi:taqrib-8328": {
+  "same_as": 3727
  }
 }
