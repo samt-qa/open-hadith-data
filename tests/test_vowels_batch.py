@@ -72,6 +72,11 @@ class Batch(unittest.TestCase):
         self.assertEqual(sharh_rows("darimi", line)[0][6], "شرح مسند الدارمي 2/533؛ إرواء الظمي 1/72؛ النهاية 3/74")
         self.assertEqual(sharh_rows("malik", line)[0][6], "شرح الزرقاني 2/533؛ شرح النووي على مسلم 1/72؛ النهاية 3/74")
 
+    def test_sharh_sources_of_ahmad(self):
+        line = ["1 | 1 | وجهان | رَجُلٌ | لغة | ح 2/533، ف 1/72، ع 1/72، ه 3/74، م 2/10\n"]
+        self.assertEqual(sharh_rows("ahmad", line)[0][6],
+                         "حاشية مسند أحمد (ط الرسالة) 2/533؛ الفتح الرباني 1/72؛ عقود الزبرجد 1/72؛ النهاية 3/74؛ مشارق الأنوار 2/10")
+
     def test_bare_symbols(self):
         for w in ("ص:", "(كهيعص)", "[ظ]", "هـ)", "وَ(ظ", "وَق", "ج"):
             self.assertFalse(bare_letters(w), w)
