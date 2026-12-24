@@ -104,6 +104,9 @@ class Reject(unittest.TestCase):
         self.assertEqual(reasons("عدو»وقد", vc.canonical("عَدُوٍّ»وَقَدْ")), set())
         self.assertIn(vc.R_TANWIN, reasons("عدو»وقد", vc.canonical("عَدٌوِّ»وَقَدْ")))
 
+    def test_tanwin_before_glued_punctuation(self):
+        self.assertEqual(reasons("بخير،ثم", vc.canonical("بِخَيْرٍ،ثُمَّ")), set())
+
     def test_tanwin_mid_word(self):
         self.assertIn(vc.R_TANWIN, reasons("كتاب", "كًتَابٌ"))
         self.assertIn(vc.R_TANWIN, reasons("كتابا", "كِتَابٍا"))  # تنوين الكسر قبل الألف

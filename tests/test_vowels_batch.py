@@ -73,8 +73,9 @@ class Batch(unittest.TestCase):
         self.assertEqual(sharh_rows("malik", line)[0][6], "شرح الزرقاني 2/533؛ شرح النووي على مسلم 1/72؛ النهاية 3/74")
 
     def test_bare_symbols(self):
-        for w in ("ص:", "(كهيعص)", "[ظ]", "هـ)"):
+        for w in ("ص:", "(كهيعص)", "[ظ]", "هـ)", "وَ(ظ", "وَق", "ج"):
             self.assertFalse(bare_letters(w), w)
+        self.assertTrue(bare_letters("وَقد"))
         self.assertTrue(bare_letters("ألم"))   # قد تكون «أَلَمْ»
 
     def test_names_by_text(self):
