@@ -14998,6 +14998,1800 @@
     "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ87 (Docs/changes/2026-12-24-text-fixes-malik.md)"
    },
    "kitab": 49
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 34,
+   "find": "فَقَالَ: رَسُولُ اللَّهِ ﷺ: «اطْلُبُوا",
+   "replace": "فَقَالَ رَسُولُ اللَّهِ ﷺ: «اطْلُبُوا",
+   "number": 29,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 311,
+   "find": "أَقُولُ قَالَ: عَبْدُ اللَّهِ، قَالَ عَلْقَمَةُ",
+   "replace": "أَقُولُ: قَالَ عَبْدُ اللَّهِ، قَالَ عَلْقَمَةُ",
+   "number": 275,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 325,
+   "find": "قَالَ: قَالَ: عَبْدُ اللَّهِ ﵁، \" قَالَ رَسُولُ",
+   "replace": "قَالَ: قَالَ عَبْدُ اللَّهِ ﵁: \" قَالَ رَسُولُ",
+   "number": 289,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 353,
+   "find": "قَالَ: قَالَ: عُمَرُ بْنُ عَبْدِ الْعَزِيزِ «إِذَا",
+   "replace": "قَالَ: قَالَ عُمَرُ بْنُ عَبْدِ الْعَزِيزِ: «إِذَا",
+   "number": 315,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 366,
+   "find": "فَقَالَ: ابْنُ عُمَرَ لَا، إِنَّمَا",
+   "replace": "فَقَالَ ابْنُ عُمَرَ: لَا، إِنَّمَا",
+   "number": 327,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 377,
+   "find": "قَالَ قَالَ: أَبُو الدَّرْدَاءِ ﵁، «تَعَلَّمُوا",
+   "replace": "قَالَ: قَالَ أَبُو الدَّرْدَاءِ ﵁: «تَعَلَّمُوا",
+   "number": 337,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 477,
+   "find": "قَالَ: ⦗٣٩٧⦘ قَالَ: مُحَمَّدُ بْنُ سِيرِينَ، «مَا",
+   "replace": "قَالَ: ⦗٣٩٧⦘ قَالَ مُحَمَّدُ بْنُ سِيرِينَ: «مَا",
+   "number": 431,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 485,
+   "find": "فَقَالَ: ابْنُ عَبَّاسٍ «أَعِدْ",
+   "replace": "فَقَالَ ابْنُ عَبَّاسٍ: «أَعِدْ",
+   "number": 440,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 494,
+   "find": "قَالَ: ابْنُ عَبَّاسٍ \" فَإِنَّهُ",
+   "replace": "قَالَ ابْنُ عَبَّاسٍ: \" فَإِنَّهُ",
+   "number": 448,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 495,
+   "find": "فَقَالَ: أَبُو بَكْرٍ رَحْمَةُ اللَّهِ عَلَيْهِ ثَكِلَتْكَ",
+   "replace": "فَقَالَ أَبُو بَكْرٍ رَحْمَةُ اللَّهِ عَلَيْهِ: ثَكِلَتْكَ",
+   "number": 449,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 550,
+   "find": "فَقَالَ: رَسُولُ اللَّهِ ﷺ - إِنْ كَانَ قَالَهُ - «عِ",
+   "replace": "فَقَالَ رَسُولُ اللَّهِ ﷺ - إِنْ كَانَ قَالَهُ -: «عِ",
+   "number": 502,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 551,
+   "find": "فَقَالَ: النَّبِيُّ ﷺ «لَا",
+   "replace": "فَقَالَ النَّبِيُّ ﷺ: «لَا",
+   "number": 503,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 646,
+   "find": "قَالَ: لِعَبْدِ اللَّهِ بْنِ سَلَامٍ",
+   "replace": "قَالَ لِعَبْدِ اللَّهِ بْنِ سَلَامٍ",
+   "number": 595,
+   "item": "ابن سلام مخاطَب لا قائل",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 738,
+   "find": "قَالَ: أَبُو حَازِمٍ يَا أَمِيرَ",
+   "replace": "قَالَ أَبُو حَازِمٍ: يَا أَمِيرَ",
+   "number": 673,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 738,
+   "find": "قَالَ: أَبُو حَازِمٍ «رَحْمَةَ",
+   "replace": "قَالَ أَبُو حَازِمٍ: «رَحْمَةَ",
+   "number": 673,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 834,
+   "find": "قَالَ: أَبُو الْقَاسِمِ: \" ﷺ: «وَيْلٌ",
+   "replace": "قَالَ أَبُو الْقَاسِمِ ﷺ: «وَيْلٌ",
+   "number": 734,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 2
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 873,
+   "find": "فَقَالَ: رَسُولُ اللَّهِ ﷺ «تَوَضَّئُوا",
+   "replace": "فَقَالَ رَسُولُ اللَّهِ ﷺ: «تَوَضَّئُوا",
+   "number": 755,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 2
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 899,
+   "find": "فَقَالَ: رَسُولُ اللَّهِ ﷺ «عَلَيْكَ",
+   "replace": "فَقَالَ رَسُولُ اللَّهِ ﷺ: «عَلَيْكَ",
+   "number": 770,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 2
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 1021,
+   "find": "قَالَ: أَبُو مُحَمَّدٍ هُوَ أَبُو سَعْدٍ",
+   "replace": "قَالَ أَبُو مُحَمَّدٍ: هُوَ أَبُو سَعْدٍ",
+   "number": 872,
+   "item": "القائل أبو محمد الدارمي، يعرّف شيخ شيخه",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 2
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 1035,
+   "find": "فَقَالَ: عَلِيٌّ لِشُرَيْحٍ «اقْضِ",
+   "replace": "فَقَالَ عَلِيٌّ لِشُرَيْحٍ: «اقْضِ",
+   "number": 883,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 2
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 1217,
+   "find": "فَقَالَتِ الْمَرْأَةُ: يُصِيبُ ثَوْبَهَا",
+   "replace": "فَقَالَتِ: الْمَرْأَةُ يُصِيبُ ثَوْبَهَا",
+   "number": 1060,
+   "item": "السؤال عن المرأة يصيب ثوبها الدم",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 2
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 1271,
+   "find": "قَالَ: «نَعَمْ وَتُسْنِدُهُ» قَالَ: لَا",
+   "replace": "قَالَ: «نَعَمْ» وَتُسْنِدُهُ؟ قَالَ: لَا",
+   "number": 1110,
+   "item": "«وتسنده؟» سؤال ثانٍ جوابه «لا»، وشرحه الدارمي في آخر النص",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 2
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 1272,
+   "find": "قَالَ: لَهَا: «نَاوِلِينِي",
+   "replace": "قَالَ لَهَا: «نَاوِلِينِي",
+   "number": 1111,
+   "item": "عائشة مخاطَبة لا قائلة",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 2
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 1468,
+   "find": "قَالَ: رَسُولُ اللَّهِ ﷺ: «لَيْسَ",
+   "replace": "قَالَ رَسُولُ اللَّهِ ﷺ: «لَيْسَ",
+   "number": 1269,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 3
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 1746,
+   "find": "فَقَالَ: أَبُو جُهَيْمٍ، قَالَ رَسُولُ",
+   "replace": "فَقَالَ أَبُو جُهَيْمٍ: قَالَ رَسُولُ",
+   "number": 1457,
+   "item": "النقطتان قبل القائل لا قبل قوله",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 3
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 2183,
+   "find": "هَلَكْتُ؟ فَقَالَ",
+   "replace": "هَلَكْتُ، فَقَالَ",
+   "number": 1757,
+   "item": "خبر لا سؤال",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 6
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 2345,
+   "find": "«كُلُوا وَهُمْ مُحْرِمُونَ»",
+   "replace": "«كُلُوا» وَهُمْ مُحْرِمُونَ",
+   "number": 1867,
+   "item": "«وهم محرمون» من كلام الراوي",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "note": "وشاهده أيضًا: النسائي 2824، البخاري 1821، المسند 22569، مسلم 59.13",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 7
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 2426,
+   "find": "قَالَ عَدِيُّ بْنُ ثَابِتٍ: أَنْبَأَنِي قَالَ",
+   "replace": "قَالَ: عَدِيُّ بْنُ ثَابِتٍ أَنْبَأَنِي قَالَ",
+   "number": 1925,
+   "item": "القائل شعبة، وعدي هو الذي أنبأه",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 7
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 2802,
+   "find": "قَالَ: لِرَجُلٍ رَآهُ يَشْرَبُ قَائِمًا قِئْ",
+   "replace": "قَالَ لِرَجُلٍ رَآهُ يَشْرَبُ قَائِمًا: قِئْ",
+   "number": 2174,
+   "item": "الرجل مخاطَب لا قائل",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 11
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 3008,
+   "find": "أَنَّ عُمَرَ، قَالَ: لِلنَّبِيِّ ﷺ",
+   "replace": "أَنَّ عُمَرَ قَالَ لِلنَّبِيِّ ﷺ",
+   "number": 2309,
+   "item": "النبي ﷺ مخاطَب لا قائل",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 14
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 3233,
+   "find": "مَالُكَ، قَالَ لِي: عَمَلِي، فَقُلْتُ: مَالُكَ قَالَ لِي: عَمَلِي",
+   "replace": "مَا لَكَ؟ قَالَ: لِي عَمَلِي، فَقُلْتُ: مَا لَكَ؟ قَالَ: لِي عَمَلِي",
+   "number": 2447,
+   "item": "سؤال وجوابه «لي عملي»",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "note": "وشاهده أيضًا: المسند 21413",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 18
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 4485,
+   "find": "قَالَ: ابْنُ الْمُبَارَكِ، حَدَّثَنَا، عَنْ مَعْمَرٍ",
+   "replace": "قَالَ: ابْنُ الْمُبَارَكِ حَدَّثَنَا، عَنْ مَعْمَرٍ",
+   "number": 3257,
+   "item": "الفاصلة تفصل المبتدأ عن خبره",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 24
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 106,
+   "find": "مَالِكٍ،: \"",
+   "replace": "مَالِكٍ: \"",
+   "number": 88,
+   "item": "فاصلة قبل النقطتين",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 202,
+   "find": "الْمُهَلَّبِ،: أَنَّ",
+   "replace": "الْمُهَلَّبِ: أَنَّ",
+   "number": 180,
+   "item": "فاصلة قبل النقطتين",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 233,
+   "find": "مُجَاهِدٍ،: \"",
+   "replace": "مُجَاهِدٍ: \"",
+   "number": 209,
+   "item": "فاصلة قبل النقطتين",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 415,
+   "find": "الْخَوْلَانِيُّ،: «",
+   "replace": "الْخَوْلَانِيُّ: «",
+   "number": 373,
+   "item": "فاصلة قبل النقطتين",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 439,
+   "find": "الْحَسَنُ،: \"",
+   "replace": "الْحَسَنُ: \"",
+   "number": 398,
+   "item": "فاصلة قبل النقطتين",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 440,
+   "find": "مُحَمَّدٌ،: «",
+   "replace": "مُحَمَّدٌ: «",
+   "number": 399,
+   "item": "فاصلة قبل النقطتين",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 534,
+   "find": "﵁،: أَلَا",
+   "replace": "﵁: أَلَا",
+   "number": 487,
+   "item": "فاصلة قبل النقطتين",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 732,
+   "find": "عليٌّ،: «",
+   "replace": "عليٌّ: «",
+   "number": 670,
+   "item": "فاصلة قبل النقطتين",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 768,
+   "find": "﵁،: أَنَّ",
+   "replace": "﵁: أَنَّ",
+   "number": 693,
+   "item": "فاصلة قبل النقطتين",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 2
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 1348,
+   "find": "﵄،: مَا",
+   "replace": "﵄: مَا",
+   "number": 1182,
+   "item": "فاصلة قبل النقطتين",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 2
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 1359,
+   "find": "إِبْرَاهِيمُ،: «",
+   "replace": "إِبْرَاهِيمُ: «",
+   "number": 1193,
+   "item": "فاصلة قبل النقطتين",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 2
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 1364,
+   "find": "حُذَيْفَةَ،: أَنَّهُ",
+   "replace": "حُذَيْفَةَ: أَنَّهُ",
+   "number": 1198,
+   "item": "فاصلة قبل النقطتين",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 2
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 4584,
+   "find": "بِالشَّامِ،، وَأَنَّهُمْ",
+   "replace": "بِالشَّامِ، وَأَنَّهُمْ",
+   "number": 3330,
+   "item": "فاصلتان",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 24
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 1718,
+   "find": "يَزِيدُ َ، عَنْ",
+   "replace": "يَزِيدُ، عَنْ",
+   "number": 1441,
+   "item": "فراغ قبل الفاصلة",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 3
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 2541,
+   "find": "وَائْتَّجِرُوا» ⦗١٢٤٦⦘، قَالَ",
+   "replace": "وَائْتَّجِرُوا»، ⦗١٢٤٦⦘ قَالَ",
+   "number": 2001,
+   "item": "فراغ قبل الفاصلة",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 8
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 446,
+   "find": "بَقِيَّهُ، سَمِعْتُ",
+   "replace": "بَقِيَّةُ، سَمِعْتُ",
+   "number": 404,
+   "item": "هاء مكان التاء المربوطة",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 1647,
+   "find": "للِمَلَائِكِهِ",
+   "replace": "لِلْمَلَائِكَةِ",
+   "number": 1395,
+   "item": "هاء مكان التاء المربوطة",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 3
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 1618,
+   "find": "يَصَلَّى بِهِمْ",
+   "replace": "يُصَلِّي بِهِمْ",
+   "number": 1375,
+   "item": "ألف مقصورة مكان الياء",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 3
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 1869,
+   "find": "النَّبِيِّ اللَّهُ عَلَيْهِ وَسَلَّمَ",
+   "replace": "النَّبِيِّ ﷺ",
+   "number": 1539,
+   "item": "سقطت «صلى» من الصلاة على النبي",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 3
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 1892,
+   "find": "يَصَلَّى الظُّهْرَ",
+   "replace": "يُصَلِّي الظُّهْرَ",
+   "number": 1556,
+   "item": "ألف مقصورة مكان الياء",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 3
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 1961,
+   "find": "يَقْرَأُ فِى يَوْمَ",
+   "replace": "يَقْرَأُ فِي يَوْمِ",
+   "number": 1607,
+   "item": "ألف مقصورة مكان الياء",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 3
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 2106,
+   "find": "مَا يَسْقِي بَعْلًا",
+   "replace": "مَا يُسْقَى بَعْلًا",
+   "number": 1709,
+   "item": "الفعل للمجهول",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 5
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 2427,
+   "find": "النَّبِيَّ اللَّهُ عَلَيْهِ وَسَلَّمَ",
+   "replace": "النَّبِيَّ ﷺ",
+   "number": 1926,
+   "item": "سقطت «صلى» من الصلاة على النبي",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 7
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 3139,
+   "find": "يَصْدُّ ⦗١٥١٥⦘ قَكَ",
+   "replace": "يُصَدِّقُكَ ⦗١٥١٥⦘",
+   "number": 2394,
+   "item": "فراغ داخل الكلمة",
+   "witnesses": [],
+   "note": "شاهده: ابن ماجه 2121، المسند 7119، مسلم 20.30",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 16
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 3184,
+   "find": "الْإِبِلِ» س",
+   "replace": "الْإِبِلِ»",
+   "number": 2420,
+   "item": "حرف زائد في آخر النص",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 17
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 3327,
+   "find": "أَبَاءَهُمْ",
+   "replace": "آبَاءَهُمْ",
+   "number": 2496,
+   "item": "الجمع بالمد",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 19
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 3374,
+   "find": "الْحُبُلِىِّ",
+   "replace": "الْحُبُلِيِّ",
+   "number": 2522,
+   "item": "نسبة أبي عبد الرحمن عبد الله بن يزيد",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "note": "وشاهده أيضًا: الترمذي 1283، المسند 23513، تقريب التهذيب (3712)",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 19
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 3621,
+   "find": "مَنْعُهُ؟ قَالَ: «إِنْ تَفْعَلِ الْخَيْرَ خَيْرٌ لَكَ». قَالَ",
+   "replace": "مَنْعُهُ؟ قَالَ: «أَنْ تَفْعَلَ الْخَيْرَ خَيْرٌ لَكَ». قَالَ",
+   "number": 2655,
+   "item": "«أن تفعل» مصدر مبتدأ خبره «خير لك»",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "note": "وشاهده أيضًا: أبو داود 1669",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 20
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 3621,
+   "find": "«إِنْ تَفْعَلِ الْخَيْرَ خَيْرٌ لَكَ» وَانْتَهَى",
+   "replace": "«أَنْ تَفْعَلَ الْخَيْرَ خَيْرٌ لَكَ» وَانْتَهَى",
+   "number": 2655,
+   "item": "مثل الذي قبله",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "note": "وشاهده أيضًا: أبو داود 1669",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 20
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 3680,
+   "find": "وَأَبُونُعَيْمٍ",
+   "replace": "وَأَبُو نُعَيْمٍ",
+   "number": 2685,
+   "item": "كلمتان ملتصقتان",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 21
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 3823,
+   "find": "عَ ⦗١٧٨٩⦘ نْ أَبِي",
+   "replace": "⦗١٧٨٩⦘ عَنْ أَبِي",
+   "number": 2762,
+   "item": "فراغ داخل الكلمة",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 22
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 3833,
+   "find": "ذَوَىْ عَدْلٍ",
+   "replace": "ذَوَيْ عَدْلٍ",
+   "number": 2767,
+   "item": "آية، ورسمها في المصحف بالياء",
+   "witnesses": [],
+   "note": "شاهده: المصحف",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 22
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 3833,
+   "find": "الْيَوْمِ الْأخِرِ",
+   "replace": "الْيَوْمِ الْآخِرِ",
+   "number": 2767,
+   "item": "لفظ الآية",
+   "witnesses": [],
+   "note": "شاهده: المصحف",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 22
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 3949,
+   "find": "عَلَي مَا كَانَ",
+   "replace": "عَلَى مَا كَانَ",
+   "number": 2830,
+   "item": "ياء مكان الألف المقصورة",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "note": "وشاهده أيضًا: المسند 21472",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 22
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 4069,
+   "find": "- إِنَّهُمَا حَدَّثَا",
+   "replace": "- أَنَّهُمَا حَدَّثَا",
+   "number": 2902,
+   "item": "معمول الرواية، فتفتح الهمزة",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 23
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 4698,
+   "find": "مُحَمَّدٍ صَلَّي اللَّهُ عَلَيْهِ وَسَلَّمَ",
+   "replace": "مُحَمَّدٍ ﷺ",
+   "number": 3424,
+   "item": "ياء في «صلى»، والمعتمد في نصنا الرمز",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 25
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 1398,
+   "find": "أعْلمْ مَا تُحَدِّثُ",
+   "replace": "اعْلَمْ مَا تُحَدِّثُ",
+   "number": 1223,
+   "item": "فعل أمر، والمخاطَب عروة",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "note": "وشاهده أيضًا: البخاري 521، الموطأ 1",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 3
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 1848,
+   "find": "إنِ النَّبِيِّ",
+   "replace": "أَنَّ النَّبِيَّ",
+   "number": 1523,
+   "item": "معمول «أخبره»",
+   "witnesses": [],
+   "note": "الدليل من الإملاء أو السياق وحده",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 3
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 21,
+   "find": "«أَمَّا لَا فَأَحْسِنُوا",
+   "replace": "«إِمَّا لَا فَأَحْسِنُوا",
+   "number": 17,
+   "item": "كذا ضبطها عياض، وهي في نصنا «إما لا» في 545",
+   "witnesses": [],
+   "note": "شاهده: المشارق 1/118",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 173,
+   "find": "«أَمَّا لَا»",
+   "replace": "«إِمَّا لَا»",
+   "number": 151,
+   "item": "مثل الذي قبله",
+   "witnesses": [],
+   "note": "شاهده: المشارق 1/118",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 11,
+   "find": "الْمِيثَمِيُّ",
+   "replace": "الْمَيْتَمِيُّ",
+   "number": 9,
+   "item": "بقية بن الوليد",
+   "witnesses": [],
+   "note": "شاهده: تقريب التهذيب (734)",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 330,
+   "find": "عابدُ بْنُ عَمْرٍو",
+   "replace": "عَائِذُ بْنُ عَمْرٍو",
+   "number": 294,
+   "item": "صحابي معروف",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 883,
+   "find": "أَخْبَرَنَا عَبْدُ اللَّهِ، عَنْ سُفْيَانَ",
+   "replace": "أَخْبَرَنَا عُبَيْدُ اللَّهِ، عَنْ سُفْيَانَ",
+   "number": 762,
+   "item": "شيخ الدارمي عبيد الله بن موسى، وهو على الصواب في 481 و3543",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 2
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 1746,
+   "find": "مَوْلَى عُمَروَ بْنِ عُبَيْدِ اللَّهِ",
+   "replace": "مَوْلَى عُمَرَ بْنِ عُبَيْدِ اللَّهِ",
+   "number": 1457,
+   "item": "أبو النضر مولى عمر بن عبيد الله",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "note": "وشاهده أيضًا: البخاري 510، أبو داود 701، الترمذي 336، الموطأ 34.4، المسند 17051",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 3
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 1763,
+   "find": "مُحَمَّدُ بْنُ كُنَانةَ",
+   "replace": "مُحَمَّدُ بْنُ كُنَاسَةَ",
+   "number": 1467,
+   "item": "شيخ الدارمي، وهو على الصواب في 3232",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "note": "وشاهده أيضًا: تقريب التهذيب (6027)",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 3
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 2203,
+   "find": "عَبْدِ اللَّهِ بْنِ ⦗١٠٨٠⦘ يَزِيدَ",
+   "replace": "عَبْدِ اللَّهِ بْنِ ⦗١٠٨٠⦘ زَيْدٍ",
+   "number": 1771,
+   "item": "هو أبو قلابة الجرمي",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "note": "وشاهده أيضًا: المسند 17119",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 6
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 2993,
+   "find": "عَمْرُو بْنُ سَعِيدِ بْنِ أَبِي حُسَيْنٍ",
+   "replace": "عُمَرُ بْنُ سَعِيدِ بْنِ أَبِي حُسَيْنٍ",
+   "number": 2301,
+   "item": "شيخ أبي عاصم",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "note": "وشاهده أيضًا: البخاري 2660، تقريب التهذيب (4905)",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 13
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 3108,
+   "find": "يُنْبَزُ فُرْفُورًا",
+   "replace": "يُنْبَزُ قُرْقُورًا",
+   "number": 2374,
+   "item": "فاء مكان القاف",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "note": "وشاهده أيضًا: المسند 18425",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 15
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 51,
+   "find": "أَمْلَأَ مَا كَانَا",
+   "replace": "أَمْلَأَ مِمَّا كَانَا",
+   "number": 43,
+   "item": "لا يستقيم التفضيل بلا «من»",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 99,
+   "find": "قَالَ: فَأَقْعَدْنَاهُ",
+   "replace": "قَالَتْ: فَأَقْعَدْنَاهُ",
+   "number": 82,
+   "item": "القائلة عائشة",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 102,
+   "find": "الْعِضَاةَ",
+   "replace": "الْعِضَاهَ",
+   "number": 84,
+   "item": "شجر الشوك، بالهاء",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 434,
+   "find": "قَوْمًا لا يَذْكُرُونَ اللَّهَ، فَاجْلِسْ",
+   "replace": "قَوْمًا يَذْكُرُونَ اللَّهَ، فَاجْلِسْ",
+   "number": 393,
+   "item": "«لا» تقلب المعنى، وبعده الأمر بالجلوس معهم",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 742,
+   "find": "يَسْتَفْطِمَ بَعْضُكُمْ",
+   "replace": "يَسْتَطْعِمَ بَعْضُكُمْ",
+   "number": 675,
+   "item": "لا معنى لـ«يستفطم» هنا",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 756,
+   "find": "أَرَأَيْتَ تَوَضُّأَ ابْنِ عُمَرَ",
+   "replace": "أَرَأَيْتَ تَوَضُّؤَ ابْنِ عُمَرَ",
+   "number": 684,
+   "item": "مصدر لا فعل",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "note": "وشاهده أيضًا: أبو داود 48",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 2
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 918,
+   "find": "أَحَبَّ مَا اسْتَتَرَ النَّبِيُّ",
+   "replace": "أَحَبَّ مَا اسْتَتَرَ بِهِ النَّبِيُّ",
+   "number": 782,
+   "item": "سقطت «به»، وهي في 690",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "note": "وشاهده أيضًا: مسلم 79.3، أبو داود 2549، ابن ماجه 340، المسند 1745",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 2
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 950,
+   "find": "وَإِنَّ الدَّمَ فَوْقَهُ لَغَالبُهُ",
+   "replace": "وَإِنَّ الدَّمَ فَوْقَهُ لَعَالِيهِ",
+   "number": 802,
+   "item": "تصحيف",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "note": "وشاهده أيضًا: المسند 26005",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 2
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 959,
+   "find": "اسْتحَاضَتْ",
+   "replace": "اسْتُحِيضَتْ",
+   "number": 812,
+   "item": "لا يقال إلا بالبناء للمجهول",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "note": "وشاهده أيضًا: المسند 24879، أبو داود 295",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 2
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 1839,
+   "find": "هَذِهِ الشِّيعَتَيْنِ",
+   "replace": "هَاتَيْنِ الشِّيعَتَيْنِ",
+   "number": 1516,
+   "item": "اسم الإشارة مثنى",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "note": "وشاهده أيضًا: النسائي 1601",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 3
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 2542,
+   "find": "لِيَنُثُّوا لُحُومَهَا",
+   "replace": "لِيَبُثُّوا لُحُومَهَا",
+   "number": 2002,
+   "item": "تصحيف",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 8
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 2771,
+   "find": "انْقَعُوا فِي الشِّنَانِ",
+   "replace": "انْقَعُوهُ فِي الشِّنَانِ",
+   "number": 2154,
+   "item": "سقطت الهاء، وبعده «انقعوه على غدائكم»",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 11
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 3310,
+   "find": "ﷺ، أَمَّرَ رَجُلًا",
+   "replace": "ﷺ، إِذَا أَمَّرَ رَجُلًا",
+   "number": 2486,
+   "item": "سقطت «إذا»، ولا جواب لـ«أوصاه» بدونها",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "note": "وشاهده أيضًا: مسلم 3.36، ابن ماجه 2858، المسند 23030",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 19
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 3414,
+   "find": "لَمْ يَكُنْ عُمَرُ الْجِزْيَةَ",
+   "replace": "لَمْ يَكُنْ عُمَرُ أَخَذَ الْجِزْيَةَ",
+   "number": 2543,
+   "item": "سقطت «أخذ»",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "note": "وشاهده أيضًا: المسند 1657",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 19
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 3648,
+   "find": "يُنْظَرُ بِهَا",
+   "replace": "يُنْتَظَرُ بِهَا",
+   "number": 2669,
+   "item": "سقطت التاء",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "note": "وشاهده أيضًا: أبو داود 3518، المسند 14253، ابن ماجه 2494",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 20
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 3688,
+   "find": "﴿مَا آتَاكُمُ",
+   "replace": "﴿وَمَا آتَاكُمُ",
+   "number": 2689,
+   "item": "لفظ الآية",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "note": "وشاهده أيضًا: البخاري 4886، ابن ماجه 1989، المسند 4129، مسلم 120.19، أبو داود 4169، المصحف",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 21
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 4139,
+   "find": "مَتَى يَكُونَ سَادِسًا",
+   "replace": "حَتَّى يَكُونَ سَادِسًا",
+   "number": 2962,
+   "item": "تصحيف",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 23
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 4280,
+   "find": "عُمَرَ بْنَ عَبْدِ الْعَزِيزِ، كَتَبَ",
+   "replace": "أَنَّ عُمَرَ بْنَ عَبْدِ الْعَزِيزِ، كَتَبَ",
+   "number": 3081,
+   "item": "سقطت «أن»",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 23
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 4448,
+   "find": "أَنْ ﴿اتَّقُوا اللَّهَ",
+   "replace": "أَنْ ﴿فَاتَّقُوا اللَّهَ",
+   "number": 3226,
+   "item": "لفظ الآية",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "note": "وشاهده أيضًا: المصحف",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 24
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 495,
+   "find": "وَبِمُحَمَّدٍ نَبِيًّا. فَقَالَ رَسُولُ اللَّهِ ﷺ رَضِينَا بِاللَّهِ رَبًّا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ نَبِيًّا. فَقَالَ",
+   "replace": "وَبِمُحَمَّدٍ نَبِيًّا. فَقَالَ",
+   "number": 449,
+   "item": "تكررت جملة عمر، ونُسبت في التكرار إلى النبي ﷺ",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 1
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 1851,
+   "find": "وَالْجَنَّةُ حَقٌّ، وَالْجَنَّةُ حَقٌّ",
+   "replace": "وَالْجَنَّةُ حَقٌّ",
+   "number": 1527,
+   "item": "تكررت الجملة",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "note": "وشاهده أيضًا: البخاري 1120، النسائي 1619، ابن ماجه 1355، المسند 2710، مسلم 199.4، أبو داود 771، الترمذي 3418، الموطأ 34.5",
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 3
+  },
+  {
+   "collection": "darimi",
+   "shamela": 21795,
+   "entry": 1998,
+   "find": "فَذَكَرَ مِثْلَهُ، فَذَكَرَ مِثْلَهُ",
+   "replace": "فَذَكَرَ مِثْلَهُ",
+   "number": 1633,
+   "item": "تكررت الجملة",
+   "witnesses": [
+    "shamela-36114"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-24",
+    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ103 (Docs/changes/2026-12-24-text-fixes-darimi.md)"
+   },
+   "kitab": 3
   }
  ]
 }
