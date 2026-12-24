@@ -5,7 +5,7 @@ import types
 import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "scripts"))
-from extract_shamela import attach_fixes  # noqa: E402
+from extract_shamela import Extractor, attach_fixes  # noqa: E402
 
 
 def fix(find, replace, **kw):
@@ -47,9 +47,42 @@ class AttachFixes(unittest.TestCase):
         self.assertEqual(self.hadith["corrections"][0]["from"], "فِيمَا")
         self.assertEqual(self.hadith["corrections"][0]["to"], "فِيمَا ")
 
+    def test_mulhaq_by_its_number(self):
+        a, b = ({"type": "hadith", "numbers": {"printed": [], "mulhaq": n}, "source": {"entry": 5}} for n in (28, 29))
+        run(fix("نض", "نص", mulhaq=28), [a, b])
+        self.assertEqual(len(a["corrections"]), 1)
+        self.assertNotIn("corrections", b)
+
     def test_unknown_title_stops(self):
         with self.assertRaises(SystemExit):
             run(fix("أ", "باب آخر", title=True), [self.bab, self.hadith])
+
+
+class AhmadEntries(unittest.TestCase):
+    def extract(self, texts, fixes=()):
+        ex = Extractor("ahmad", "25794")
+        ex.body_start = 0
+        for f in fixes:
+            ex.fixes.setdefault(f["entry"], []).append(f)
+        for i, t in enumerate(texts):
+            ex.entry(i, {"vol": "1", "page": i + 1, "text": t})
+        ex.finish()
+        return [r for r in ex.records if r["type"] == "hadith"]
+
+    def test_two_marks_before_number(self):
+        a, b = self.extract(["١ - حدثنا زيد، قال: نعم\n", "° * ٢ - وجدت في كتاب أبي\n"])
+        self.assertEqual(a["text"], "حدثنا زيد، قال: نعم")
+        self.assertEqual(b["abdullah_mark"], "wijadat_abdullah")
+        self.assertEqual(b["abdullah_marks"], ["wijadat_abdullah", "abdullah_from_father_or_shaykh"])
+
+    def test_dropped_entry(self):
+        page = fix("الجزء الثاني", "الجزء الثاني", number=1, drop_entry=True)
+        page["entry"] = 1
+        a, b = self.extract(["١ - حدثنا زيد، قال: نعم\n", "الجزء الثاني\nمؤسسة\n", "٢ - حدثنا عمرو\n"], [page])
+        self.assertEqual(a["text"], "حدثنا زيد، قال: نعم")
+        self.assertEqual(b["numbers"]["printed"], [2])
+        run(page, [a, b])
+        self.assertEqual(a["corrections"][0]["to"], "")
 
 
 if __name__ == "__main__":

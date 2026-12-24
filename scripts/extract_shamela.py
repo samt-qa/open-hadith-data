@@ -590,6 +590,9 @@ class Extractor:
                 raise SystemExit(f"source fix not applicable: {f['collection']} entry {idx}: {f['item']}")
             raw_text = raw_text.replace(f["find"], f["replace"])
             self.fixes_applied.append(f)
+            if f.get("drop_entry"):
+                # صفحة للناشر أو المحقق (غلاف الجزء، وصف النسخ، ترجمة) وقعت بين حديثين ← لا تُستخرج
+                return
         html = EMPTY_SPAN.sub("", raw_text)
         if self.collection in TABARANI:
             if self.book_id == 1733:
@@ -1005,9 +1008,10 @@ class Extractor:
             # رموز الطبعة قبل الرقم (مقدمة المحققين): • زيادات عبد الله، ° وجاداته، * ما رواه عن أبيه وعن شيخ أبيه أو غيره
             # ← تُحفظ في حقل abdullah_mark وتُحذف من موضع الرقم
             def mark(m):
-                self.ahmad_marks[int(m.group(3).translate(AR))] = AHMAD_MARKS[m.group(2)]
+                # «° * ١٤٣٢٤ -» رمزان (10876، 10878، 1122، 22542) ← الأول في abdullah_mark، وكلاهما في abdullah_marks
+                self.ahmad_marks[int(m.group(3).translate(AR))] = [AHMAD_MARKS[c] for c in re.findall(r"[•°*]", m.group(2))]
                 return m.group(1) + m.group(3)
-            html = re.sub(r"(^|\n)\s*([•°*])\s*([٠-٩]+)", mark, html)
+            html = re.sub(r"(^|\n)\s*([•°*](?: ?[•°*])?)\s*([٠-٩]+)", mark, html)
             # بعد حذف الرمز: «٦٨٨٥ (١) - » إحالة بين الرقم والشرطة (القاعدة العامة أعلاه سبقت الحذف)
             html = re.sub(r"(^|\n)([٠-٩]+)\s*(\([٠-٩]+\))\s*-\s*", r"\1\2 - \3 ", html)
             # «٨٥٧١/١ - » و«١١٠٧٣/ أ - »: أول الأجزاء هو الرقم، والباقي رقم فرعي «(م K)»
@@ -1596,7 +1600,9 @@ class Extractor:
                 if r["type"] == "hadith" and "sub" not in r["numbers"] and r["numbers"]["printed"]:
                     mk = self.ahmad_marks.get(r["numbers"]["printed"][0])
                     if mk:
-                        r["abdullah_mark"] = mk
+                        r["abdullah_mark"] = mk[0]
+                        if len(mk) > 1:
+                            r["abdullah_marks"] = mk
                 # إحالات الحواشي «(١)» في النص ← تُحذف (الحاشية في notes)
                 last_ref = (re.findall(r"\(([٠-٩]+|\*)\)", TAG.sub("", raw)) or [None])[-1]
                 raw = re.sub(r"\s*\((?:[٠-٩]+|\*)\)", "", raw)
@@ -1803,9 +1809,10 @@ def attach_fixes(ex, recs):
             title = clean(re.sub(r"<[^>]+>", "", m.group(1) if m else f["replace"]))
             cands = [r for r in recs if r["type"] == "bab" and r.get("title") == title]
         else:
-            # unnumbered: نص بلا رقم مطبوع (الموطأ)، يُعرف بالمدخل الذي يبدأ فيه
+            # unnumbered: نص بلا رقم مطبوع (الموطأ)، يُعرف بالمدخل الذي يبدأ فيه؛ mulhaq: ملحق مسند أحمد، يُعرف برقمه فيه
             cands = [r for r in recs if r["type"] == "hadith"
                      and (r["numbers"].get("unnumbered") and r["source"]["entry"] == f["entry"] if f.get("unnumbered")
+                          else r["numbers"].get("mulhaq") == f["mulhaq"] if "mulhaq" in f
                           else f["number"] in r["numbers"].get("printed", []))
                      and r["source"]["entry"] <= f["entry"] and ("kitab" not in f or r["kitab"]["n"] == f["kitab"])
                      and ("sub" not in f or r["numbers"].get("sub") == f["sub"])]
@@ -1813,8 +1820,8 @@ def attach_fixes(ex, recs):
         if len(cands) != 1:
             raise SystemExit(f"source fix target not found: {f['collection']} {f['item']} {f.get('number')}")
         r = cands[0]
-        old, new = clean(f["find"]), clean(f["replace"])
-        if f["replace"].rstrip() == f["find"]:  # إصلاح فراغ في طرف المدخل (كلمتان التصقتا عند فاصل الصفحات): clean يحذفه
+        old, new = clean(f["find"]), "" if f.get("drop_entry") else clean(f["replace"])
+        if f["replace"].rstrip() == f["find"] and not f.get("drop_entry"):  # إصلاح فراغ في طرف المدخل (كلمتان التصقتا عند فاصل الصفحات): clean يحذفه
             old, new = f["find"], f["replace"]
         r.setdefault("corrections", []).append({
             "item": f["item"], "from": old, "to": new,
