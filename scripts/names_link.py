@@ -1,11 +1,13 @@
 """يربط رواة كتاب (معرّفات narrators في الإصدار) بتراجمهم في «تقريب التهذيب».
 
-الاستعمال: python -I scripts/names_link.py [bukhari|muslim]   ->  links.jsonl و taqrib.jsonl في work/names (وفي work/names/<الكتاب> لغير البخاري)
+الاستعمال: python -I scripts/names_link.py [bukhari|muslim|tirmidhi|nasai]   ->  links.jsonl و taqrib.jsonl
+في work/names للبخاري، و work/names/muslim لمسلم، و work/names2/<الكتاب> للترمذي والنسائي
 
 المدخل: build/release/jsonl/<الكتاب>.jsonl.gz، وكتب الضبط/8609/8609.json (مرجع محلي لا يُنشر).
 الطريقة: ترتيب المعرّفات هجائي كترتيب التقريب. فتُثبَّت أولًا الأسماء التي لا تطابق إلا ترجمة واحدة
 من رواة الكتاب، ثم يُستعمل موضعها لحصر المرشحين لما بينها. وما لم يتعين يبقى بمرشحيه للمراجعة.
-وفي غير البخاري يؤخذ ربط من سبق في vowels/names/bukhari.jsonl كما هو، ويُثبَّت به الترتيب.
+وفي غير البخاري يؤخذ ربط من سبق في معاجم الكتب التي قبله (PRIOR) كما هو، ويُثبَّت به الترتيب.
+وفي الترمذي والنسائي يُثبَّت الترتيب بكل من سبق ربطه، ولو لم يكن من رواة الكتاب.
 """
 import bisect
 import collections
@@ -15,12 +17,29 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "work" / "names"
-BOOK_SYMS = {"bukhari": {"خ", "ع", "خت"}, "muslim": {"م", "ع", "مق"}}
+BOOK_SYMS = {"bukhari": {"خ", "ع", "خت"}, "muslim": {"م", "ع", "مق"}, "tirmidhi": {"ت", "ع", "٤", "4"}, "nasai": {"س", "ع", "٤", "4"}}
+PRIOR = {"bukhari": [], "muslim": ["bukhari"], "tirmidhi": ["bukhari", "muslim"], "nasai": ["bukhari", "muslim", "tirmidhi"]}
 SYMS = {"خ", "خت", "بخ", "عخ", "ز", "ر", "م", "مق", "د", "مد", "قد", "خد", "ف", "فد", "ل", "كد", "كن", "صد",
         "ت", "تم", "س", "عس", "سي", "ص", "ق", "فق", "ع", "٤", "4", "تمييز"}
 MARKS = re.compile("[\u064b-\u0652\u0670\u0640]")
 STOP = {"ابن", "ابي", "ابو", "ابا", "عبد", "ام", "مولي"}
+
+
+def workdir(col):
+    return ROOT / "work" / {"bukhari": "names", "muslim": "names/muslim"}.get(col, f"names2/{col}")
+
+
+def prior(col):
+    """الرواة المضبوطون في معاجم الكتب التي قبل هذا الكتاب، والمقدَّم أولها عند التكرار."""
+    old = {}
+    for b in PRIOR[col]:
+        p = ROOT / f"vowels/names/{b}.jsonl"
+        if p.exists():
+            for r in map(json.loads, p.open(encoding="utf-8")):
+                w = old.setdefault(r["id"], r)["words"]
+                for k, x in r["words"].items():   # وكلماته التي لم تأت إلا في المعجم اللاحق
+                    w.setdefault(k, x)
+    return old
 
 
 def norm(s):
@@ -72,7 +91,7 @@ def narrators(col):
 
 
 def main(col="bukhari"):
-    out = OUT if col == "bukhari" else OUT / col
+    out = workdir(col)
     out.mkdir(parents=True, exist_ok=True)
     T = taqrib()
     for t in T:
@@ -136,12 +155,10 @@ def main(col="bukhari"):
         return out
 
     MEN = [t for t in B if t["no"] < 7900]
-    known = {}
-    if col != "bukhari":
-        for r in map(json.loads, open(ROOT / "vowels/names/bukhari.jsonl", encoding="utf-8")):
-            if r["id"] in N:
-                known[r["id"]] = r["taqrib_no"]
-    first = {i: n for i, n in known.items() if n and n < 7900}
+    wide = len(PRIOR[col]) > 1
+    old = {i: r["taqrib_no"] for i, r in prior(col).items()}
+    known = {i: n for i, n in old.items() if i in N}
+    first = {i: n for i, n in (old if wide else known).items() if n and n < 7900}
     for i in ids:
         if i in known:
             continue

@@ -1,8 +1,8 @@
 """يبني معجم رواة كتاب من ناتج المراجعة: vowels/names/<الكتاب>.jsonl
 
-الاستعمال: python -I scripts/names_build.py [bukhari|muslim]
+الاستعمال: python -I scripts/names_build.py [bukhari|muslim|tirmidhi|nasai]
 
-المدخل: work/names/{part,out}-*.jsonl (ناتج الضبط بمراجعه)، و work/names/taqrib.jsonl.
+المدخل: {part,out}-*.jsonl (ناتج الضبط بمراجعه) و taqrib.jsonl في مجلد الكتاب (names_link.workdir).
 المخرج: سطر لكل راوٍ: ضبط كلمات اسمه بمرجعها، وصور اسمه في الأسانيد مشكولةً ما عدا آخر كل كلمة،
 وترجمته من تقريب التهذيب مقسَّمة إلى حقول (scripts/names_tarjama.py).
 يفشل إن تغيّر حرف، أو كان النقل غير موجود في كتابه.
@@ -15,6 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
+from names_link import prior, workdir  # noqa: E402
 from names_tarjama import parse  # noqa: E402
 
 W = ROOT / "work" / "names"
@@ -34,9 +35,9 @@ def rows(name, d=W):
 
 
 def main(col="bukhari"):
-    d = W if col == "bukhari" else W / col
-    # رواة سبق ضبطهم في معجم البخاري: تؤخذ كلماتهم وتراجمهم كما هي، ولا يُضبط إلا ما جدّ من صور أسمائهم
-    old = {} if col == "bukhari" else {r["id"]: r for r in rows("bukhari.jsonl", NAMES)}
+    d = workdir(col)
+    # رواة سبق ضبطهم في معاجم الكتب السابقة: تؤخذ كلماتهم وتراجمهم كما هي، ولا يُضبط إلا ما جدّ من صور أسمائهم
+    old = prior(col)
     sys.stdout.reconfigure(encoding="utf-8")
     fixes = json.loads((ROOT / "decisions/names-fixes.json").read_text(encoding="utf-8"))
     common = json.loads((d / "common.json").read_text(encoding="utf-8"))
@@ -71,9 +72,10 @@ def main(col="bukhari"):
             if w in words:
                 continue
             was = old[i]["words"] if i in old else {}
-            if w in was:
+            own = fixes.get(f"{col}:{i}", {}).get("words", {})   # قيد بمفتاح الكتاب نفسه يُقدَّم على المعجم السابق
+            if w in was and w not in own:
                 words[w] = was[w]
-                stat["من معجم البخاري"] += 1
+                stat["من معجم سابق"] += 1
                 continue
             if w[0] == "و" and w not in o["words"] and w not in common:   # «وأيوب»: ضبط «أيوب» بعد واو العطف
                 x = words.get(w[1:]) or was.get(w[1:]) or o["words"].get(w[1:]) or {"v": common.get(w[1:]), "basis": "known"}
@@ -106,6 +108,12 @@ def main(col="bukhari"):
         no = fx.get("taqrib_no", o["taqrib_no"])
         forms = [{"text": f, "vowelled": WORD.sub(lambda m: words[m.group(0)]["vowelled"] or m.group(0), f)}
                  for f in links[i]["forms"] if f]
+        for f in forms:   # كلمة لها ضبطان في صورتين، مثل «مِن» و«مَن»: تُضبط الصورة كلها بقيد
+            v = fx.get("forms", {}).get(f["text"])
+            if v:
+                if MARKS.sub("", v) != f["text"]:
+                    sys.exit(f"{i}: تغيّرت حروف الصورة {f['text']}")
+                f["vowelled"] = v
         r = {"id": i, "mentions": p["mentions"], "forms": forms, "words": words, "taqrib_no": no, "taqrib_page": None,
              "link_note": fx.get("link_note", o.get("link_note"))}
         if no:
@@ -119,7 +127,7 @@ def main(col="bukhari"):
         if fx.get("data_issue"):
             r["data_issue"] = fx["data_issue"]
         for k in ("same_as", "data_issue"):
-            if i in old and k in old[i]:
+            if i in old and k in old[i] and k not in fixes.get(f"{col}:{i}", {}):   # قيد الكتاب نفسه يُقدَّم
                 r[k] = old[i][k]
         res.append(r)
     (NAMES / f"{col}.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in res), encoding="utf-8", newline="\n")
