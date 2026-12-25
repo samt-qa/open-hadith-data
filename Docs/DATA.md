@@ -1,7 +1,7 @@
 # open-hadith-data — دليل البيانات / Data guide
 
-الإصدار 0.7.1-dev (لم يُنشر) · 27 كتابًا · 251,400 حديث
-Release 0.7.1-dev (unreleased) · 27 collections · 251,400 hadith records
+الإصدار 0.8.0 · 27 كتابًا · 251,400 حديث
+Release 0.8.0 · 27 collections · 251,400 hadith records
 
 يُبنى الإصدار بالأمر `make release` (أو `python -I scripts/export_release.py`) في `build/release/`.
 The release is built with `make release` into `build/release/`.
@@ -21,8 +21,8 @@ The release is built with `make release` into `build/release/`.
 | `manifest.json` | الإصدار، والتاريخ، والأعداد، والطبعات، وsha256 كل ملف وحجمه / version, date, counts, editions, sha256 + size of every file |
 | `README_DATA.md` | هذا الملف / this file |
 | `LICENSE-DATA.md` | الرخصة / license |
-| `open-hadith-data-0.7.1-dev.zip` | الحزمة كاملة / the whole bundle |
-| `external.zip` | حزمة منفصلة، ليست داخل الحزمة الكاملة: شروح وتخريج وأحكام وأقوال من قاعدة خارجية. **لا تشملها رخصة المشروع.** دليلها `external/README.md` / separate download, not in the bundle: commentaries, takhrij, rulings and sayings from an external database. **Not covered by the project licence** |
+| `open-hadith-data-0.8.0.zip` | الحزمة كاملة / the whole bundle |
+| `external.zip` | حزمة منفصلة، ليست داخل الحزمة الكاملة: شروح وتخريج وأحكام وأقوال من قاعدة خارجية، ومعها من 0.8.0 نص الكتب التسعة بتشكيله وعناوين أبوابه كما في تلك القاعدة، وهو غير نصنا المعتمد. **لا تشملها رخصة المشروع.** دليلها `external/README.md` / separate download, not in the bundle: commentaries, takhrij, rulings and sayings from an external database and, since 0.8.0, its own vowelled text and chapter titles of the Nine Books, which is not our reference text. **Not covered by the project licence** |
 
 الترميز UTF-8 في كل الملفات. ترتيب السجلات ترتيب الطبعة.
 All files are UTF-8. Records follow the order of the printed edition.
