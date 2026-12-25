@@ -313,7 +313,7 @@ CREATE TABLE gradings (
   flaws TEXT, qualified INTEGER NOT NULL, truncated INTEGER NOT NULL);
 CREATE INDEX gradings_h ON gradings(hadith_id);
 CREATE TABLE narrators (  -- vowels/names/<collection>.jsonl؛ المعرّف قد يدل في كتابين على شخصين، فالمفتاح مركّب
-  collection TEXT NOT NULL, id INTEGER NOT NULL,  -- عدد، أو نص taqrib-<رقم>
+  collection TEXT NOT NULL, id INTEGER NOT NULL,  -- عدد، أو نص taqrib-<رقم> أو ext-<رقم>
   name TEXT, name_vowelled TEXT, kunya TEXT, grade TEXT, tabaqa INTEGER, sahabi INTEGER,
   death_year INTEGER, death_basis TEXT, taqrib_no INTEGER, taqrib_text TEXT, same_as INTEGER,
   PRIMARY KEY (collection, id));

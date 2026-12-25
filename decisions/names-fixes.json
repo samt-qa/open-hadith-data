@@ -2489,5 +2489,221 @@
     "basis": "known"
    }
   }
+ },
+ "6060": {
+  "set": {
+   "death_year": 65,
+   "death_basis": "review",
+   "death_uncertain": false,
+   "death_conflict": false
+  },
+  "review_note": "نص التقريب «ولي الخلافة في آخر سنة أربع وستين ومات سنة خمس»، أي سنة خمس وستين. وكانت 105 بخطأ في الاستخراج"
+ },
+ "6792": {
+  "set": {
+   "death_year": 196,
+   "death_basis": "review",
+   "death_uncertain": true,
+   "death_conflict": false
+  },
+  "review_note": "نص التقريب «مات في آخر سنة ست و أول سنة سبع وتسعين»، أي 196 أو 197. وكانت 206 بخطأ في الاستخراج"
+ },
+ "3044": {
+  "set": {
+   "death_year": 221,
+   "death_basis": "review",
+   "death_uncertain": false,
+   "death_conflict": false
+  },
+  "review_note": "في نص التقريب «إحدى وعسرين» بخطأ طباعة، والصواب وعشرين، أي 221. وكانت 201"
+ },
+ "6333": {
+  "set": {
+   "death_year": 215,
+   "death_basis": "review",
+   "death_uncertain": false,
+   "death_conflict": false
+  },
+  "review_note": "في نص التقريب «خمس عشرة ومائة»، والصواب ومائتين، لأنه من الطبقة التاسعة. وكانت 115. وقيل 214"
+ },
+ "2181": {
+  "set": {
+   "death_year": 203,
+   "death_basis": "review",
+   "death_uncertain": false,
+   "death_conflict": false,
+   "taqrib_death_year": 230
+  },
+  "review_note": "في نص التقريب «ثلاثين ومائتين»، والمذكور في وفاته 203، وقيل 204 (إكمال تهذيب الكمال 5/144)"
+ },
+ "659": {
+  "set": {
+   "death_year": 173,
+   "death_basis": "review",
+   "death_uncertain": true,
+   "death_conflict": false,
+   "taqrib_death_year": 194
+  },
+  "review_note": "المذكور في وفاته 173، وقيل 174 (الكاشف وغيره). وفي التقريب 194"
+ },
+ "2630": {
+  "set": {
+   "death_year": 163,
+   "death_basis": "review",
+   "death_uncertain": false,
+   "death_conflict": false,
+   "taqrib_death_year": 133
+  },
+  "review_note": "163 في تهذيب الكمال وسير أعلام النبلاء. وفي التقريب 133، وهو قول ابن حبان"
+ },
+ "3133": {
+  "set": {
+   "death_year": 246,
+   "death_basis": "review",
+   "death_uncertain": false,
+   "death_conflict": false,
+   "taqrib_death_year": 240
+  },
+  "review_note": "قال النسائي: مات في رمضان سنة ست وأربعين ومائتين (إكمال تهذيب الكمال 7/202). وفي التقريب 240"
+ },
+ "3581": {
+  "set": {
+   "death_year": 115,
+   "death_basis": "review",
+   "death_uncertain": true,
+   "death_conflict": false,
+   "taqrib_death_year": 105
+  },
+  "review_note": "ولد سنة 15 وله مائة سنة، فهي 115، وهو القول الثاني في التقريب. وقدّم التقريب 105"
+ },
+ "5360": {
+  "set": {
+   "death_year": 219,
+   "death_basis": "review",
+   "death_uncertain": false,
+   "death_conflict": false,
+   "taqrib_death_year": 217
+  },
+  "review_note": "قال ابن سعد: مات سنة تسع عشرة ومائتين، وفيها أرخه غير واحد (تهذيب الكمال، وإكماله 11/5). وفي التقريب 217"
+ },
+ "5638": {
+  "set": {
+   "death_year": 225,
+   "death_basis": "review",
+   "death_uncertain": false,
+   "death_conflict": false,
+   "taqrib_death_year": 227
+  },
+  "review_note": "225 في «التوضيح» لابن الملقن و«مجمع البحرين» وغيرهما. وفي التقريب 227"
+ },
+ "6832": {
+  "set": {
+   "death_year": 203,
+   "death_basis": "review",
+   "death_uncertain": true,
+   "death_conflict": false,
+   "taqrib_death_year": 183
+  },
+  "review_note": "203 عن ابنه العباس، وعليه توضيح المشتبه. وقيل 207. وفي التقريب 183"
+ },
+ "6978": {
+  "set": {
+   "death_year": 210,
+   "death_basis": "review",
+   "death_uncertain": true,
+   "death_conflict": false,
+   "taqrib_death_year": 220
+  },
+  "review_note": "قال ابن سعد وأحمد بن عبد الله: مات سنة عشر ومائتين (تهذيب التهذيب 4/381). وقيل 213. وفي التقريب «سنة عشرين على الصحيح»"
+ },
+ "7252": {
+  "set": {
+   "death_year": 53,
+   "death_basis": "review",
+   "death_uncertain": true,
+   "death_conflict": false,
+   "taqrib_death_year": 58
+  },
+  "review_note": "قال المدائني وغير واحد: سنة ثلاث وخمسين. وفي التقريب 58، وقيل قبلها"
+ },
+ "10": {
+  "set": {
+   "death_uncertain": true
+  },
+  "review_note": "في سنة الوفاة خلاف لم يترجح: السنة هنا من التقريب، وقيل 141"
+ },
+ "2149": {
+  "set": {
+   "death_uncertain": true
+  },
+  "review_note": "في سنة الوفاة خلاف لم يترجح: السنة هنا من التقريب، وقيل 125"
+ },
+ "2561": {
+  "set": {
+   "death_uncertain": true
+  },
+  "review_note": "في سنة الوفاة خلاف لم يترجح: السنة هنا من التقريب، وقيل 82، وقيل 85"
+ },
+ "5527": {
+  "set": {
+   "death_uncertain": true
+  },
+  "review_note": "في سنة الوفاة خلاف لم يترجح: السنة هنا من التقريب، وقيل 265، وقيل 285"
+ },
+ "taqrib-7408": {
+  "set": {
+   "death_uncertain": true
+  },
+  "review_note": "في سنة الوفاة خلاف لم يترجح: السنة هنا من التقريب، وقيل 149، وقيل 147"
+ },
+ "taqrib-4195": {
+  "set": {
+   "death_uncertain": true
+  },
+  "review_note": "في سنة الوفاة خلاف لم يترجح: السنة هنا من التقريب، وقيل 212، وقيل 214"
+ },
+ "taqrib-8816": {
+  "set": {
+   "sahabi": false
+  },
+  "review_note": "الصحابية في نص التقريب هي المرأة التي تروي عنها، لا صاحبة الترجمة"
+ },
+ "1746": {
+  "taqrib_no": 1656
+ },
+ "275": {
+  "taqrib_no": 8117
+ },
+ "152": {
+  "taqrib_no": 8483
+ },
+ "6537": {
+  "taqrib_no": null,
+  "link_note": "هو نصر بن عبد الرحمن القرشي المكي (الطبقة 4)، ولا ترجمة له في نسخة التقريب عندنا. وليس الكناني الشامي 7116"
+ },
+ "ext-8525": {
+  "link_note": "أبو لاس الخزاعي، صحابي. ذكره التقريب في الكنى بلا رقم، وقال: «قيل هو عبد الله ابن عنمة والصواب أنه غيره»",
+  "set": {
+   "sahabi": true
+  }
+ },
+ "ext-24376": {
+  "link_note": "عبد الله بن عبيد الديلي البصري، الراوي عن عديسة. ليس الحميري 3771، كما في تهذيب التهذيب (2/380). ولا ترجمة له في التقريب"
+ },
+ "ext-9721": {
+  "link_note": "في القاعدة: عبيد الله بن رواحة البصري. وفي النص عبد الله. وليس الصحابي المستشهد بمؤتة، لأنه يحدّث عن أنس ويروي عنه أبان بن خالد"
+ },
+ "ext-16431": {
+  "link_note": "إبراهيم بن عيسى اليشكري البصري، كما في «إرواء الظمي بتراجم رجال سنن الدارمي» و«شرح مسند الدارمي». وليس الطالقاني 26، فهو متأخر"
+ },
+ "4000": {
+  "set": {
+   "death_year": 226,
+   "death_basis": "review",
+   "death_uncertain": false,
+   "death_conflict": false,
+   "taqrib_death_year": 222
+  },
+  "review_note": "226 في «مقاصد التنقيح» وصفحة الراوي في الشاملة. وفي التقريب 222"
  }
 }
