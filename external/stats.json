@@ -1,0 +1,241 @@
+{
+ "source": "external-db",
+ "fields": {
+  "hadiths": {
+   "records": 62535,
+   "linked": 62534,
+   "unlinked": 1
+  },
+  "chapters": {
+   "records": 17465,
+   "linked": 68,
+   "unlinked": 17397
+  },
+  "hadiths.raised": {
+   "records": 62521,
+   "linked": 62520,
+   "unlinked": 1
+  },
+  "hadiths.chapters": {
+   "records": 62535,
+   "linked": 62534,
+   "unlinked": 1
+  },
+  "hadiths.companion": {
+   "records": 62469,
+   "linked": 62468,
+   "unlinked": 1
+  },
+  "hadiths.volume_page": {
+   "records": 80000
+  },
+  "sharh/nasai": {
+   "records": 3017,
+   "linked": 2970,
+   "unlinked": 47,
+   "attribution": {
+    "verified": 2615,
+    "partial": 324,
+    "unverified": 78
+   }
+  },
+  "sharh/ibnmajah": {
+   "records": 3714,
+   "linked": 3674,
+   "unlinked": 40,
+   "attribution": {
+    "verified": 3516,
+    "unverified": 29,
+    "partial": 169
+   }
+  },
+  "sharh/tirmidhi": {
+   "records": 4551,
+   "linked": 3796,
+   "unlinked": 755,
+   "attribution": {
+    "verified": 4431,
+    "unverified": 42,
+    "partial": 78
+   }
+  },
+  "sharh/muslim": {
+   "records": 4257,
+   "linked": 3980,
+   "unlinked": 277,
+   "attribution": {
+    "verified": 3130,
+    "partial": 550,
+    "unverified": 577
+   }
+  },
+  "sharh/abudawud": {
+   "records": 6477,
+   "linked": 4569,
+   "unlinked": 1908,
+   "attribution": {
+    "unverified": 619,
+    "verified": 5511,
+    "partial": 347
+   }
+  },
+  "sharh/bukhari": {
+   "records": 10233,
+   "linked": 6209,
+   "unlinked": 4024,
+   "attribution": {
+    "verified": 9269,
+    "partial": 863,
+    "unverified": 101
+   }
+  },
+  "sharh/malik": {
+   "records": 1806,
+   "linked": 1740,
+   "unlinked": 66,
+   "attribution": {
+    "verified": 1784,
+    "unverified": 21,
+    "partial": 1
+   }
+  },
+  "sharh/ahmad": {
+   "records": 7077,
+   "linked": 6483,
+   "unlinked": 594,
+   "attribution": {
+    "partial": 1240,
+    "unverified": 5039,
+    "verified": 798
+   }
+  },
+  "takhrij": {
+   "records": 2668124,
+   "linked": 2668117,
+   "unlinked": 7,
+   "hadiths": 58741,
+   "target_not_found": 0
+  },
+  "rulings": {
+   "records": 64093,
+   "compared": {
+    "albani": {
+     "conflict": 102,
+     "new": 9742,
+     "other_wording": 56,
+     "same": 9207,
+     "same_grade": 147
+    },
+    "arnaout": {
+     "conflict": 20,
+     "new": 635,
+     "other_wording": 263,
+     "same": 25850,
+     "same_grade": 435
+    },
+    "busiri": {
+     "new": 507
+    },
+    "husayn_asad": {
+     "conflict": 10,
+     "new": 127,
+     "other_wording": 119,
+     "same": 3194,
+     "same_grade": 74
+    },
+    "ibnhajar": {
+     "new": 545
+    },
+    "iraqi": {
+     "new": 1760
+    },
+    "nawawi": {
+     "new": 2133
+    },
+    "suyuti": {
+     "new": 9167
+    }
+   }
+  },
+  "rulings-unattributed": {
+   "records": 1982
+  },
+  "narrators": {
+   "records": 9060,
+   "linked": 6998,
+   "unlinked": 2062
+  },
+  "narrators.kunya": {
+   "records": 4991
+  },
+  "narrators.nasab": {
+   "records": 8241
+  },
+  "narrators.laqab": {
+   "records": 474
+  },
+  "narrators.known_as": {
+   "records": 807
+  },
+  "narrators.tabaqa": {
+   "records": 7334
+  },
+  "narrators.places": {
+   "records": 6276
+  },
+  "narrators.birth": {
+   "records": 613
+  },
+  "narrators.death": {
+   "records": 3520
+  },
+  "narrators.death_place": {
+   "records": 1468
+  },
+  "narrators.birth_place": {
+   "records": 132
+  },
+  "narrators.notes": {
+   "records": 4162
+  },
+  "narrators.ibn_hajar": {
+   "records": 7370
+  },
+  "narrators.short_name": {
+   "records": 8899
+  },
+  "narrator-sayings": {
+   "records": 54520,
+   "linked": 49568,
+   "unlinked": 4952
+  },
+  "narrator-sources": {
+   "records": 86501,
+   "linked": 76323,
+   "unlinked": 10178
+  },
+  "subjects": {
+   "records": 12083
+  },
+  "subject-links": {
+   "records": 12257
+  },
+  "subject-hadiths": {
+   "records": 199826,
+   "linked": 199825,
+   "unlinked": 1
+  },
+  "gharib": {
+   "records": 5809,
+   "linked": 5809,
+   "unlinked": 0,
+   "places": 32149,
+   "places_without_meaning": 0
+  },
+  "notes": {
+   "records": 1202,
+   "linked": 1202,
+   "unlinked": 0
+  }
+ }
+}

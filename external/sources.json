@@ -1,0 +1,137 @@
+{
+ "id": "external-db",
+ "name": "قاعدة بيانات خارجية قدّمها المالك",
+ "provided": "2026-12-25",
+ "rights": "قال المالك: «لا يوجد حقوق هي تجميع طلاب علم للكتب». لم يُتحقق من ذلك استقلالًا، ورخصة المشروع CC BY 4.0 لا تشمل هذا المجلد.",
+ "method": "نُسب الشرح إلى كتابه بمطابقة خماسيات كلماته بنسخة مستقلة من الكتاب: verified نسبة 0.8 فأكثر، وpartial من 0.5 إلى 0.8، وunverified دون ذلك أو نص قصير لا يُقاس.",
+ "sharh": {
+  "bukhari": {
+   "book": "فتح الباري شرح صحيح البخاري",
+   "author": "ابن حجر العسقلاني",
+   "death_hijri": 852,
+   "status": "verified",
+   "records": 10233,
+   "verified": 9269,
+   "partial": 863,
+   "unverified": 101
+  },
+  "muslim": {
+   "book": "المنهاج شرح صحيح مسلم بن الحجاج",
+   "author": "النووي",
+   "death_hijri": 676,
+   "status": "verified",
+   "records": 4257,
+   "verified": 3130,
+   "partial": 550,
+   "unverified": 577
+  },
+  "tirmidhi": {
+   "book": "تحفة الأحوذي بشرح جامع الترمذي",
+   "author": "المباركفوري",
+   "death_hijri": 1353,
+   "status": "verified",
+   "records": 4551,
+   "verified": 4431,
+   "unverified": 42,
+   "partial": 78
+  },
+  "abudawud": {
+   "book": "عون المعبود شرح سنن أبي داود",
+   "author": "العظيم آبادي",
+   "death_hijri": 1329,
+   "status": "verified",
+   "records": 6477,
+   "unverified": 619,
+   "verified": 5511,
+   "partial": 347
+  },
+  "nasai": {
+   "book": "حاشية السندي على سنن النسائي",
+   "author": "السندي",
+   "death_hijri": 1138,
+   "status": "verified",
+   "records": 3017,
+   "verified": 2615,
+   "partial": 324,
+   "unverified": 78
+  },
+  "ibnmajah": {
+   "book": "حاشية السندي على سنن ابن ماجه",
+   "author": "السندي",
+   "death_hijri": 1138,
+   "status": "verified",
+   "records": 3714,
+   "verified": 3516,
+   "unverified": 29,
+   "partial": 169
+  },
+  "malik": {
+   "book": "المنتقى شرح الموطأ",
+   "author": "الباجي",
+   "death_hijri": 474,
+   "status": "verified",
+   "records": 1806,
+   "verified": 1784,
+   "unverified": 21,
+   "partial": 1
+  },
+  "ahmad": {
+   "book": "حاشية السندي على مسند أحمد",
+   "author": "السندي",
+   "death_hijri": 1138,
+   "status": "partly_verified",
+   "records": 7077,
+   "partial": 1240,
+   "unverified": 5039,
+   "verified": 798,
+   "note": "ثبتت النسبة في 798 موضعًا، وجزئيًا في 1240. وأسلوب الباقي أسلوب الحاشية نفسها، ولم يُتحقق منه."
+  }
+ },
+ "scholars": {
+  "suyuti": {
+   "name": "السيوطي",
+   "death_hijri": 911,
+   "modern": false
+  },
+  "nawawi": {
+   "name": "النووي",
+   "death_hijri": 676,
+   "modern": false
+  },
+  "iraqi": {
+   "name": "زين الدين العراقي",
+   "death_hijri": 806,
+   "modern": false
+  },
+  "ibnhajar": {
+   "name": "ابن حجر العسقلاني",
+   "death_hijri": 852,
+   "modern": false
+  },
+  "busiri": {
+   "name": "البوصيري",
+   "death_hijri": 840,
+   "modern": false
+  },
+  "arnaout": {
+   "name": "شعيب الأرنؤوط",
+   "death_hijri": 1438,
+   "modern": true
+  },
+  "albani": {
+   "name": "الألباني",
+   "death_hijri": 1420,
+   "modern": true
+  },
+  "husayn_asad": {
+   "name": "حسين سليم أسد",
+   "death_hijri": null,
+   "modern": true
+  }
+ },
+ "takhrij_types": {
+  "type1": "غالبه الحديث عن الصحابي نفسه (نحو 90% في العينة)",
+  "type2": "مختلط، ولم يُتحقق من معناه",
+  "type3": "عن صحابي آخر (شواهد)"
+ }
+}

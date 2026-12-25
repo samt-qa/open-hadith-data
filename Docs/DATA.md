@@ -1,7 +1,7 @@
 # open-hadith-data — دليل البيانات / Data guide
 
-الإصدار 0.6.1 · 27 كتابًا · 251,370 حديثًا
-Release 0.6.1 · 27 collections · 251,370 hadith records
+الإصدار 0.7.0-dev (لم يُنشر) · 27 كتابًا · 251,400 حديث
+Release 0.7.0-dev (unreleased) · 27 collections · 251,400 hadith records
 
 يُبنى الإصدار بالأمر `make release` (أو `python -I scripts/export_release.py`) في `build/release/`.
 The release is built with `make release` into `build/release/`.
@@ -17,10 +17,11 @@ The release is built with `make release` into `build/release/`.
 | `open-hadith-data.sqlite` | كل الكتب في قاعدة واحدة مع بحث FTS5 / everything in one SQLite DB with FTS5 search |
 | `narrators/<collection>.jsonl.gz` | رواة الكتب التسعة: البخاري ومسلم وأبي داود والترمذي والنسائي وابن ماجه والموطأ والدارمي ومسند أحمد. أسماؤهم مشكولة، وتراجمهم (القسم 7) / narrators of the nine books, vowelled names and biographies (section 7) |
 | `narrators/links/<collection>.jsonl.gz` | ربط أسماء السند برواتها في أبي داود وابن ماجه والموطأ والدارمي ومسند أحمد (القسم 7) / name-to-narrator links for Abu Dawud, Ibn Majah, the Muwatta, al-Darimi and Musnad Ahmad (section 7) |
+| `extras/<collection>.jsonl.gz` | نصوص في الكتب التسعة ليست أحاديث معدودة: المعلقات، وأقوال مالك والأئمة، ومقدمة مسلم. الحقول في القسم 2 / texts of the nine books that are not counted hadiths: suspended reports, sayings of Malik and other imams, Muslim's introduction |
 | `manifest.json` | الإصدار، والتاريخ، والأعداد، والطبعات، وsha256 كل ملف وحجمه / version, date, counts, editions, sha256 + size of every file |
 | `README_DATA.md` | هذا الملف / this file |
 | `LICENSE-DATA.md` | الرخصة / license |
-| `open-hadith-data-0.6.1.zip` | الحزمة كاملة / the whole bundle |
+| `open-hadith-data-0.7.0-dev.zip` | الحزمة كاملة / the whole bundle |
 
 الترميز UTF-8 في كل الملفات. ترتيب السجلات ترتيب الطبعة.
 All files are UTF-8. Records follow the order of the printed edition.
@@ -45,10 +46,15 @@ All files are UTF-8. Records follow the order of the printed edition.
 | `matn` | string \| null | المتن | body text |
 | `matn_confidence` | string \| null | ثقة الفصل بين السند والمتن (القسم 5) | confidence of the isnad/matn split |
 | `matn_method` | string \| null | الطريقة التي فُصل بها | how the split was made |
+| `taraf` | string | طرف الحديث: أول عشر كلمات من المتن بعد حذف «قال رسول الله ﷺ» ونحوها. لا يظهر إن لم يُفصل المتن | opening words of the matn (up to ten); absent when the matn is not split |
+| `companion` | {id, name} | الكتب التسعة وحدها: الصحابي راوي الحديث، بمعرّفه واسمه كما في السند. لا يظهر إلا إن وافق فيه مصدرٌ آخر. وغيابه يعني أنه لم يُحسم | Nine Books only: the Companion who narrates it, id and name as in the isnad. Present only when a second source agrees |
 | `narrators` | [{id, name}] | الرواة بترتيبهم في السند، في الكتب التي فيها ذلك فقط. المعرّف من الشاملة، وما ثبت خطؤه صُحّح في `decisions/narrator-fixes.json` | narrators in chain order (only where the source tags them); ids from Shamela, with documented corrections in `decisions/narrator-fixes.json` |
 | `refs` | object | رقم الحديث في ترقيمات أخرى: `{"نظام": قيمة}` | numbers of this hadith in other numbering systems |
 | `links` | object | الكتب التسعة وحدها. `books`: الكتب التي وُجد فيها الحديث نفسه، و`agreed_upon`: في الصحيحين معًا، و`same` و`unknown` و`shahid`: المعرّفات المرتبطة. ربط آلي، وغيابه ليس دليلًا على العدم. الشرح: `links/README.md` | Nine Books only: computed links to the same hadith elsewhere. `agreed_upon` = found in both al-Bukhari and Muslim. A missing link is not proof of absence |
 | `gradings` | [object] | أحكام العلماء منسوبة إليهم: `by` و`text`، وتصنيفها في `hadith` (على الحديث) و`isnad` (على الإسناد وحده) و`general`. الشرح: `gradings/README.md` | rulings attributed to the named scholar: verbatim `text`, plus an automatic class for the hadith, for this isnad only, or unspecified |
+| `disputes` | [object] | الكتب التسعة وحدها: مواضع فيها قول آخر غير ما اعتمدناه، في اللفظ أو الضبط أو الراوي، لتُعرض حاشيةً. لا تغيّر النص. الحقول ومعنى `verdict` في `disputes/README.md`. **وفي نوع `vowel` كلمات مشكولة من ضبط المشروع** | Nine Books only: places where another reading, vocalisation or narrator identification exists, for use as footnotes; never alters the text. See `disputes/README.md`. The `vowel` kind contains vocalised words, vocalised by this project |
+| `spelling` | [{from, to, in}] | كلمات وُحّد رسمها (المئات و«الزنا») وأصلها في الطبعة. و`in` إن كانت في عنوان الكتاب أو الباب | words whose spelling was unified, with the printed form; `in` marks a title |
+| `added` | object | الحديث ليس في نسخة الأساس فأُضيف: مصدره وشواهده وموضعه. و`disputed` إن حذفه المحقق عمدًا | the hadith was missing from the base copy and was added: source, witnesses, place; `disputed` when the editor left it out on purpose |
 | `verse_refs` | [string] | الآيات المحال إليها، مثل `"التوبة: ١٠٨"` | Quran verses referenced |
 | `taqasim` | [string] | ابن حبان وحده: موضعه في «التقاسيم والأنواع» | Ibn Hibban only: position in al-Taqasim |
 | `abdullah_mark` | string | أحمد وحده: من زيادات ابنه عبد الله | Ahmad only: addition by his son Abdullah |
@@ -56,8 +62,11 @@ All files are UTF-8. Records follow the order of the printed edition.
 | `corrected` | bool | هل صُحّح النص عن ملف الشاملة | whether the text was corrected |
 | `corrections` | [{item, witnesses}] | البند المصحَّح والشهود عليه | the correction and its witnesses |
 
-الحقول الثلاثة `taqasim` و`abdullah_mark` و`duplicate_fragment` لا تظهر إلا حيث وُجدت، وكذلك `narrators` و`links` و`gradings`.
-`taqasim`, `abdullah_mark`, `duplicate_fragment`, `narrators`, `links` and `gradings` appear only where present.
+الحقول `taqasim` و`abdullah_mark` و`duplicate_fragment` و`narrators` و`links` و`gradings` و`disputes` و`spelling` و`added` و`taraf` و`companion` لا تظهر إلا حيث وُجدت.
+The fields `taqasim`, `abdullah_mark`, `duplicate_fragment`, `narrators`, `links`, `gradings`, `disputes`, `spelling`, `added`, `taraf` and `companion` appear only where present.
+
+**`extras/`:** `id` و`collection` و`kind` (`bab` نص تحت الباب، و`other` غيره) و`after` (الحديث الذي قبله) و`kitab` و`bab` و`loc` و`edition` و`counted_as` (رقمه عند من عدّه حديثًا) و`text` و`text_plain`. وهي خارج عدد الأحاديث.
+**`extras/`** records are outside the hadith count; `after` is the preceding hadith id and `counted_as` its number in collections that count it.
 
 المخطط الكامل: `Docs/record.schema.json` (JSON Schema 2020-12).
 Full schema: `Docs/record.schema.json`.
@@ -69,11 +78,13 @@ Full schema: `Docs/record.schema.json`.
 - الصيغة `<collection>:<n>`، وn أول رقم مطبوع للحديث: `bukhari:1`.
 - إن تكرر الرقم نفسه في الكتاب: الأول `muslim:5`، والتالي `muslim:5.2`، ثم `.3`.
 - أحاديث «الملحق المستدرك» في مسند أحمد: `ahmad:m<n>`، وn رقمه في الملحق (في الطبعة `24009/n`).
+- الحديث المضاف وليس في نسخة الأساس: معرّف ما قبله وبعده `m`، مثل `ahmad:381m`، ثم `m2` و`m3`. ومنه ما له رقم في الطبعة فيأخذه، مثل `bukhari:7123`.
 - الحديث بلا رقم: `<collection>:u<seq>`، وseq ترتيبه في ملف الاستخراج.
 - المعرّف ثابت ما دامت الطبعة ثابتة واستخراجها ثابتًا، ويحرسه فحص الانحدار (`make test`). لن يتغير معرّف في الإصدارات 0.x إلا بتغيير الطبعة، ويُذكر ذلك في سجل التغييرات.
 - **استثناء في 0.3.1:** فُصلت في مسند أحمد أحاديث كانت مدموجة، فتغيّر 96 معرّفًا: 91 في الملحق (`u…` صارت `m…`)، و`24009` ← `m1`، و`16663` ← `16662`، و`9478.2` ← `9478.3`، و`9478.3` ← `9478.4`، و`10266.2` ← `10266.3`. والمعرّفات `24009` و`16663` و`9478.2` و`9478.3` و`10266.2` صارت لأحاديث أخرى. الجدول في `Docs/changes/2026-12-24-split-ahmad.md`.
 
 - Format `<collection>:<n>` where n is the first printed number.
+- Added hadiths missing from the base copy get the preceding id plus `m` (`ahmad:381m`, then `m2`…), or their own printed number where the edition has one (`bukhari:7123`).
 - Repeated numbers get `.2`, `.3`… in file order; unnumbered records get `u<seq>`; the appendix of Musnad Ahmad gets `ahmad:m<n>`.
 - Ids are stable as long as the edition and the extraction are unchanged (guarded by the regression test). An id changes only if the base edition changes, and that will be announced.
 - **Exception in 0.3.1:** merged hadiths of Musnad Ahmad were split, which changed 96 ids: 91 in the appendix (`u…` became `m…`), plus `24009` → `m1`, `16663` → `16662`, `9478.2` → `9478.3`, `9478.3` → `9478.4`, `10266.2` → `10266.3`. The ids `24009`, `16663`, `9478.2`, `9478.3` and `10266.2` now name other hadiths. Table: `Docs/changes/2026-12-24-split-ahmad.md`.
@@ -135,7 +146,7 @@ Records are built from a whitelist and every record is checked automatically; th
 | الجدول / Table | الأعمدة / Columns |
 |---|---|
 | `collections` | key, name_ar, edition_id, edition_name, hadith_count, ord |
-| `hadiths` | rowid, id, collection, ord, number, numbers (JSON), kitab_n, kitab_title, bab_n, bab_title, juz, page, loc (JSON), edition_id, text, text_plain, isnad, matn, matn_plain, matn_confidence, matn_method, narrators (JSON), refs (JSON), verse_refs (JSON), extra (JSON: taqasim / abdullah_mark / duplicate_fragment), corrected, corrections (JSON) |
+| `hadiths` | rowid, id, collection, ord, number, numbers (JSON), kitab_n, kitab_title, bab_n, bab_title, juz, page, loc (JSON), edition_id, text, text_plain, isnad, matn, matn_plain, matn_confidence, matn_method, narrators (JSON), refs (JSON), verse_refs (JSON), extra (JSON: taqasim / abdullah_mark / duplicate_fragment / spelling / added), corrected, corrections (JSON), taraf, companion_id, companion |
 | `kutub` | collection, n, title, hadith_count, first_id |
 | `abwab` | collection, kitab_n, n, title, hadith_count, first_id |
 | `hadith_narrators` | hadith_id, narrator_id, name, position |
@@ -143,6 +154,8 @@ Records are built from a whitelist and every record is checked automatically; th
 | `hadith_books` | hadith_id, books (JSON), book_count, agreed_upon |
 | `hadith_links` | hadith_id, other_id, relation (same / unknown / shahid), score |
 | `gradings` | hadith_id, scholar, text, hadith, isnad, general, flaws (JSON), qualified, truncated |
+| `disputes` | hadith_id, kind, quote, occurrence, verdict, reviewed, adopted (JSON), others (JSON), note |
+| `extras` | id, collection, kind, after_id, kitab_n, kitab_title, bab_n, bab_title, loc (JSON), edition_id, counted_as, text, text_plain |
 | `narrators` | collection, id, name, name_vowelled, kunya, grade, tabaqa, sahabi, death_year, death_basis, taqrib_no, taqrib_text, same_as |
 | `narrator_links` | hadith_id, position, name, narrator_id, method, candidates (JSON) |
 | `hadiths_fts` | FTS5 على / over `text_plain`, `matn_plain` (external content = `hadiths`) |

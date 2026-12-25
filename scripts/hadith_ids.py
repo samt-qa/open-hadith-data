@@ -4,9 +4,13 @@
 - إن تكرر الرقم نفسه في الكتاب: الأول "<col>:<n>"، والتالي "<col>:<n>.2" ثم ".3"…
 - إن كان في ملحق المسند: "ahmad:m<رقمه في الملحق>"، فلا يتأثر بترتيب السجلات.
 - إن لم يكن للحديث رقم: "<col>:u<seq>".
+- المضاف من نسخة أخرى (decisions/added-hadiths.json): معرّفه مكتوب في قيده، مثل "ahmad:381m"، ويُدرج
+  بعد تعيين المعرّفات، فلا يغيّر معرّف سجل قبله ولا بعده.
 الترتيب ترتيب الملف (seq)، فالمعرّف ثابت ما دام الاستخراج ثابتًا (يحرسه tests/regression.sh).
 """
 import json
+import re
+import sys
 from collections import Counter
 from pathlib import Path
 
@@ -37,9 +41,89 @@ def assign_ids(records, collection):
     return records
 
 
+def added_entries(collection, root=ROOT):
+    data = json.loads((Path(root) / "decisions" / "added-hadiths.json").read_text(encoding="utf-8"))
+    return [e for e in data["added"] if e["collection"] == collection]
+
+
+def merge_added(records, collection, root=ROOT):
+    """يدرج الأحاديث المضافة بقيد (decisions/added-hadiths.json): سجلًّا جديدًا بعد `after`، أو نصًّا لسجل فارغ (`fill`)."""
+    entries = added_entries(collection, root)
+    if not entries:
+        return records
+    pos = {r["id"]: i for i, r in enumerate(records) if "id" in r}
+    after = {}
+    for e in entries:
+        new = {"text": e["text"], "source": e["source"],
+               "added": {k: e[k] for k in ("mode", "reason", "place", "witnesses", "disputed") if k in e}}
+        if e.get("loc"):
+            new["loc"] = e["loc"]
+        if e.get("narrators"):
+            new["narrators"] = e["narrators"]
+        if e.get("abdullah_mark"):
+            new["abdullah_mark"] = e["abdullah_mark"]
+        if e["mode"] == "fill":
+            r = records[pos[e["fill"]]]
+            if r["text"].strip():
+                sys.exit(f"خطأ: {e['id']} له نص، فلا يُملأ")
+            r.update(new)
+            continue
+        if e["id"] in pos:
+            sys.exit(f"خطأ: المعرّف المضاف {e['id']} موجود")
+        # القيد المتأخر قد يلي قيدًا مضافًا قبله (381m ثم 381m2)
+        anchor = e["after"] if e["after"] in pos else after[e["after"]]
+        base = records[pos[anchor]]
+        after[e["id"]] = anchor
+        rec = {"seq": None, "type": "hadith", "collection": collection, "numbers": e["numbers"],
+               "kitab": dict(base["kitab"]), "bab": dict(base["bab"]), "id": e["id"], **new}
+        rec.setdefault("loc", list(base.get("loc") or []))
+        base.setdefault("_after", []).append(rec)
+    out = []
+    for r in records:
+        extra = r.pop("_after", [])
+        out.append(r)
+        out += extra
+    return out
+
+
 def load(collection, root=ROOT):
-    """يقرأ text/<col>/<col>.jsonl ويعيد السجلات كلها (لا الأحاديث وحدها) مع المعرّفات."""
+    """يقرأ text/<col>/<col>.jsonl ويعيد السجلات كلها (لا الأحاديث وحدها) مع المعرّفات.
+
+    ويدرج الأحاديث المضافة، ويوحّد الرسم الذي قرره المالك (scripts/spelling.py).
+    """
+    from spelling import apply
     path = Path(root) / "text" / collection / f"{collection}.jsonl"
     with open(path, encoding="utf-8") as f:
         recs = [json.loads(line) for line in f]
-    return assign_ids(recs, collection)
+    return apply(merge_added(assign_ids(recs, collection), collection, root), collection)
+
+
+def load_extras(collection, root=ROOT):
+    """نصوص الأبواب والمعلقات وأقوال الأئمة التي ليست أحاديث معدودة (decisions/extras.json).
+
+    المعرّف "<collection>:x<seq>"، و`after` معرّف آخر حديث قبلها في الكتاب.
+    """
+    conf = json.loads((Path(root) / "decisions" / "extras.json").read_text(encoding="utf-8"))
+    ruled = conf["ruled"].get(collection)
+    if not ruled:
+        return []
+    numbers = conf["numbers"].get(collection, {})
+    out, last = [], None
+    for r in load(collection, root):
+        if r["type"] == "hadith":
+            last = r["id"]
+            continue
+        text = (r.get("text") or "").strip()
+        if ruled == "all":
+            if r["type"] not in ("bab", "other", "kitab") or len(re.findall("[\u0621-\u064a][\u0621-\u0652]*", text)) < 3:
+                continue
+        elif r["seq"] not in ruled:
+            continue
+        kind = {"bab": "chapter_text", "kitab": "book_text", "other": "unnumbered"}[r["type"]]
+        e = {"id": f"{collection}:x{r['seq']}", "collection": collection, "kind": kind,
+             "after": last, "kitab": r["kitab"], "bab": r.get("bab") or {"n": None, "title": None},
+             "loc": r.get("loc") or [], "source": r["source"], "text": text}
+        if str(r["seq"]) in numbers:
+            e["counted_as"] = numbers[str(r["seq"])]
+        out.append(e)
+    return out
