@@ -27,3 +27,5 @@ __pycache__/
 /Books/
 *.pyc
 /build/
+# ملفات مراجعة التشكيل المحلية وقرارات المالك (scripts/vowels_review.py)
+/مراجعة التشكيل/
