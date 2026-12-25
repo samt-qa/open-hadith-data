@@ -33,6 +33,8 @@ _NUM = "|".join(_w(x) for x in ("ثلاث", "أربع", "خمس", "ست", "سب�
 # الكسر «خُمُس، سُبُع، تُسُع» مضموم الأول، فليس عددًا مركبًا
 MIAT = re.compile(f"{_START}(?P<a>{_PRE}(?!(?:[خست]\u064f))(?:{_NUM}))[ \u00a0\n]*(?:(?<=[ \u00a0\n])|(?=م{H}ئ))(?P<m>م{H})ا?{H}(?P<e>ئ{H}ة{H}){_END}")
 ZINA = re.compile(f"{_START}(?P<a>(?:[وف]{H})?(?:(?:[بلك]{H})?{_w('ال')}|{_w('لل')}|[بك]{H})ز{H}ن{H})ى(?P<e>{H}){_END}")
+# «ثلثمائة» الموصولة وحدها. أما «ثلث مائة» المفصولة فقد تكون كسرًا
+THULTH = re.compile(f"{_START}(?P<a>{_PRE}ث{H}ل{H})(?P<b>ث{H}م{H})ا?{H}(?P<e>ئ{H}ة{H}){_END}")
 AYA = re.compile("(﴿[^﴾]*﴾)")
 # آية بلا قوسين في عناوين الأبواب: ﴿ولا تقربوا الزنى﴾
 VERSE = re.compile(f"{_w('تقربوا')} $")
@@ -59,6 +61,7 @@ def unify(text):
         return g
 
     for i in range(0, len(parts), 2):
+        parts[i] = THULTH.sub(sub(lambda m: f"{m['a']}ا{m['b']}ا{m['e']}"), parts[i])
         parts[i] = MIAT.sub(sub(_miat), parts[i])
         parts[i] = ZINA.sub(sub(lambda m: f"{m['a']}ا{m['e']}", VERSE), parts[i])
     return "".join(parts), changes
