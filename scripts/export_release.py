@@ -32,7 +32,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from hadith_ids import COLLECTIONS, load  # noqa: E402
 
-VERSION = "0.6.0"
+VERSION = "0.6.1"
 # معاجم الرواة المكتملة، وملفات ربط الكتب التي لا وسم في نصها
 NAME_BOOKS = ["bukhari", "muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah", "malik", "darimi", "ahmad"]
 LINK_BOOKS = ["abudawud", "ibnmajah", "malik", "darimi", "ahmad"]
