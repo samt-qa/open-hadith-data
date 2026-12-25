@@ -22,6 +22,7 @@ The release is built with `make release` into `build/release/`.
 | `README_DATA.md` | هذا الملف / this file |
 | `LICENSE-DATA.md` | الرخصة / license |
 | `open-hadith-data-0.7.0.zip` | الحزمة كاملة / the whole bundle |
+| `external.zip` | حزمة منفصلة، ليست داخل الحزمة الكاملة: شروح وتخريج وأحكام وأقوال من قاعدة خارجية. **لا تشملها رخصة المشروع.** دليلها `external/README.md` / separate download, not in the bundle: commentaries, takhrij, rulings and sayings from an external database. **Not covered by the project licence** |
 
 الترميز UTF-8 في كل الملفات. ترتيب السجلات ترتيب الطبعة.
 All files are UTF-8. Records follow the order of the printed edition.
@@ -167,6 +168,7 @@ Records are built from a whitelist and every record is checked automatically; th
 - **زاد في 0.5.0:** معجما ابن ماجه والدارمي وربط أسانيدهما، وأسماء كانت ناقصة في ربط أبي داود (382) والموطأ (3) في 0.4.0.
 - **زاد في 0.6.0:** معجم مسند أحمد وربط أسانيده. وصُحّح ربط 21 اسمًا في أبي داود و6 في ابن ماجه، أكثرها رواة رُبطوا بمن يشبههم في الاسم. فمن يستعمل ربط إصدار سابق فليأخذ هذا.
 - **صُحّح في 0.6.1:** 42 اسمًا كانت مربوطة بغير أصحابها، و23 وسمًا خاطئًا في المصدر في البخاري ومسلم والترمذي والنسائي. وعُيّن 63 اسمًا، وأضيفت تراجم 128 راويًا مذكورين بلفظ «أبيه» ونحوه.
+- **صُحّح في 0.7.0:** 111 اسمًا في الكتب التسعة كانت معيَّنة بغير أصحابها، وعُيّن 22 اسمًا كانت مبهمة. وما بقي فيه قول آخر مذكور في `disputes` بنوع `narrator`.
 - **`id`:** عدد من الشاملة، أو نص `taqrib-<رقم>` لمن لا معرّف له فيها، والرقم رقم ترجمته في تقريب التهذيب. و`0` و`1` و`2` للمبهمين.
 - **`same_as`:** معرّف آخر للراوي نفسه. وقد يكون في معجم كتاب آخر، فابحث عنه في كل الكتب لا في كتاب الصف وحده. فإن كان في الصفين رقما ترجمة (`taqrib_no`) مختلفان فليسا شخصًا واحدًا.
 - **أبو داود وابن ماجه والموطأ والدارمي ومسند أحمد:** لا وسم لرواتها في النص، فلا يوجد الحقل `narrators` في سجلاتها. وربطها من عمل المشروع في `narrators/links/` وجدول `narrator_links`.
@@ -178,6 +180,7 @@ Records are built from a whitelist and every record is checked automatically; th
 - **Added in 0.5.0:** dictionaries and links for Ibn Majah and al-Darimi, and names missing from the 0.4.0 links of Abu Dawud (382) and the Muwatta (3).
 - **Added in 0.6.0:** the dictionary and links of Musnad Ahmad. 21 links in Abu Dawud and 6 in Ibn Majah were corrected, mostly narrators confused with a namesake. If you use the links of an earlier release, please update.
 - **Corrected in 0.6.1:** 42 links that pointed to the wrong narrator, and 23 wrong narrator tags in the source of al-Bukhari, Muslim, al-Tirmidhi and al-Nasa'i. 63 names were resolved, and biographies were added for 128 narrators mentioned only as "his father" and the like.
+- **Corrected in 0.7.0:** 111 names in the Nine Books that pointed to the wrong narrator, and 22 unnamed narrators were identified. Remaining differences of opinion are in `disputes` with kind `narrator`.
 - **`id`** is an integer from Shamela, or the string `taqrib-<n>` (entry number in Taqrib al-Tahdhib) for narrators without one. `0`, `1` and `2` are unnamed persons.
 - **`same_as`** is another id of the same narrator. It may belong to another book's dictionary, so look it up across all collections, not only the row's own. If both rows have a `taqrib_no` and the numbers differ, they are not the same person.
 - **Abu Dawud, Ibn Majah, the Muwatta, al-Darimi and Musnad Ahmad** carry no narrator tags in the source, so their records have no `narrators` field. This project's own links are in `narrators/links/` and the `narrator_links` table; `method` (`by` in the file) gives the reason: `شاهد` another edition, `اسم` name alone, `شيخ` teacher, `تلميذ` student, `مراجعة` reviewed.
