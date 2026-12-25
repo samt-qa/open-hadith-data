@@ -61,12 +61,13 @@
 | 2026-12-25 | [2026-12-25-names-namesakes.md](2026-12-25-names-namesakes.md) | فحص التباس الراوي بسَمِيّه في المعاجم الثمانية: تصحيح ربط 20 اسمًا في أبي داود، و6 في ابن ماجه، واثنين في المسند |
 | 2026-12-25 | [2026-12-25-release-0.6.0.md](2026-12-25-release-0.6.0.md) | نشر الإصدار 0.6.0: معجم مسند أحمد وتصحيح الربط |
 | 2026-12-25 | [2026-12-25-names-described.md](2026-12-25-names-described.md) | إضافة ترجمة 128 راويًا مذكورين بلفظ «أبيه» ونحوه في خمسة معاجم، وتصحيح ربط أبي داود 2059 |
+| 2026-12-25 | [2026-12-25-text-fixes-pending.md](2026-12-25-text-fixes-pending.md) | تصحيح 3 مواضع في مسند أحمد (24360، 25856، 18561) واثنين في الدارمي (448، 1722) من القائمة المعلّقة، بموافقة المالك |
 
 **ما قبل هذا السجل:** التصحيحات السابقة (نوفمبر 2026) موثقة في `decisions/source-fixes.json`، وشرحها في `Docs/hadith-pilot-spec.md` و`reports/`.
 
 ## ملفات متصلة
 
-- [pending-text-decisions.md](../../vowels/pending-text-decisions.md): مواضع في المسند والدارمي تنتظر قرار المالك، ومعها الطبعة والجزء والصفحة.
+- [pending-text-decisions.md](../../vowels/pending-text-decisions.md): مواضع في المسند والدارمي عُرضت على المالك فقرّرها في 2026-12-25، وبقي منها أحمد 24535. ومعها الطبعة والجزء والصفحة.
 - [text-suspects.md](../../vowels/gold/text-suspects.md): كل المواضع التي يُشك في حروفها، وحالة كل منها.
 - [text-fixes-proposed.md](../../vowels/gold/text-fixes-proposed.md): قائمة الـ25 كما عُرضت على المالك.
 - [dev-review.md](../../vowels/gold/dev-review.md) و[test-review.md](../../vowels/gold/test-review.md): العينة المشكولة وقرارات المراجعة.
