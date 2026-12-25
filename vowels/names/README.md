@@ -23,7 +23,7 @@
 
 ## ملفات الربط `links/`
 
-`links/malik.jsonl` و`links/abudawud.jsonl` و`links/ibnmajah.jsonl`: سطر لكل حديث، فيه `id` معرّف الحديث، و`narrators` أسماء سنده بترتيبها. ولكل اسم:
+`links/malik.jsonl` و`links/abudawud.jsonl` و`links/ibnmajah.jsonl` و`links/darimi.jsonl`: سطر لكل حديث، فيه `id` معرّف الحديث، و`narrators` أسماء سنده بترتيبها. ولكل اسم:
 
 | الحقل | المعنى |
 |---|---|
@@ -39,7 +39,8 @@
 - `taqrib-<الرقم>`: راوٍ ليس في الكتب الموسومة، فلا معرّف له في المصدر. والرقم رقم ترجمته في تقريب التهذيب، مثل `taqrib-282`. ولا يلتبس بمعرّفات المصدر لأنها أعداد.
 - `0` للمبهم، مثل «رجل»، و`1` لجماعة مبهمين. فلا يدلان على شخص بعينه.
 
-**تنبيهان:**
+**تنبيهات:**
+- `same_as` قد يشير إلى معرّف في معجم كتاب آخر، لا في الملف نفسه.
 - ما كان `null` فلم يُستخرج، ونصه في `taqrib_text`.
 - `grade` حال الراوي عند ابن حجر، وليس حكمًا على الحديث.
 
@@ -49,4 +50,4 @@ rows = [json.loads(l) for l in open("vowels/names/bukhari.jsonl", encoding="utf-
 thiqat = [r for r in rows if (r.get("grade") or "").startswith("ثقة")]
 ```
 
-السجل: [Docs/changes/2026-12-22-names-bukhari.md](../../Docs/changes/2026-12-22-names-bukhari.md)، [Docs/changes/2026-12-22-names-muslim.md](../../Docs/changes/2026-12-22-names-muslim.md)، [Docs/changes/2026-12-24-names-tirmidhi-nasai.md](../../Docs/changes/2026-12-24-names-tirmidhi-nasai.md)، [Docs/changes/2026-12-24-names-malik.md](../../Docs/changes/2026-12-24-names-malik.md)، [Docs/changes/2026-12-24-names-abudawud.md](../../Docs/changes/2026-12-24-names-abudawud.md)، [Docs/changes/2026-12-24-names-ibnmajah.md](../../Docs/changes/2026-12-24-names-ibnmajah.md)
+السجل: [Docs/changes/2026-12-22-names-bukhari.md](../../Docs/changes/2026-12-22-names-bukhari.md)، [Docs/changes/2026-12-22-names-muslim.md](../../Docs/changes/2026-12-22-names-muslim.md)، [Docs/changes/2026-12-24-names-tirmidhi-nasai.md](../../Docs/changes/2026-12-24-names-tirmidhi-nasai.md)، [Docs/changes/2026-12-24-names-malik.md](../../Docs/changes/2026-12-24-names-malik.md)، [Docs/changes/2026-12-24-names-abudawud.md](../../Docs/changes/2026-12-24-names-abudawud.md)، [Docs/changes/2026-12-24-names-ibnmajah.md](../../Docs/changes/2026-12-24-names-ibnmajah.md)، [Docs/changes/2026-12-24-names-darimi.md](../../Docs/changes/2026-12-24-names-darimi.md)، [Docs/changes/2026-12-25-names-missed.md](../../Docs/changes/2026-12-25-names-missed.md)

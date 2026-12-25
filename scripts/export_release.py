@@ -32,10 +32,10 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from hadith_ids import COLLECTIONS, load  # noqa: E402
 
-VERSION = "0.4.0"
+VERSION = "0.5.0"
 # معاجم الرواة المكتملة، وملفات ربط الكتب التي لا وسم في نصها
-NAME_BOOKS = ["bukhari", "muslim", "abudawud", "tirmidhi", "nasai", "malik"]
-LINK_BOOKS = ["abudawud", "malik"]
+NAME_BOOKS = ["bukhari", "muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah", "malik", "darimi"]
+LINK_BOOKS = ["abudawud", "ibnmajah", "malik", "darimi"]
 EXPECTED_TOTAL = 251370
 FORBIDDEN = {"notes", "grades", "sharh", "meter", "colophon", "text_source", "editor_omitted", "from_margin"}
 
@@ -407,14 +407,17 @@ def main():
             z.write(src)
         return [json.loads(x) for x in src.decode("utf-8").splitlines()]
 
-    known = {}
+    known, same = {}, set()
     for b in NAME_BOOKS:
         ns = pack(f"{b}.jsonl")
         known[b] = {n["id"] for n in ns}
+        same |= {n["same_as"] for n in ns if n.get("same_as") is not None}
         db.executemany("INSERT INTO narrators VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
                    [(b, n["id"], n["forms"][0]["text"] if n["forms"] else None, n["forms"][0]["vowelled"] if n["forms"] else None,
                      n.get("kunya"), n.get("grade"), n.get("tabaqa"), n.get("sahabi"), n.get("death_year"),
                      n.get("death_basis"), n.get("taqrib_no"), n.get("taqrib_text"), n.get("same_as")) for n in ns])
+    if same - set().union(*known.values()):   # قد يكون المقصود في معجم كتاب آخر
+        sys.exit("خطأ: same_as يشير إلى معرّف ليس في أي معجم")
     for b in LINK_BOOKS:
         ls = pack(f"links/{b}.jsonl")
         if any(HARAKAT.search(x["name"]) for r in ls for x in r["narrators"]):

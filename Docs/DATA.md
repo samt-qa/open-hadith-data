@@ -1,7 +1,7 @@
 # open-hadith-data — دليل البيانات / Data guide
 
-الإصدار 0.4.0 · 27 كتابًا · 251,370 حديثًا
-Release 0.4.0 · 27 collections · 251,370 hadith records
+الإصدار 0.5.0 · 27 كتابًا · 251,370 حديثًا
+Release 0.5.0 · 27 collections · 251,370 hadith records
 
 يُبنى الإصدار بالأمر `make release` (أو `python -I scripts/export_release.py`) في `build/release/`.
 The release is built with `make release` into `build/release/`.
@@ -15,12 +15,12 @@ The release is built with `make release` into `build/release/`.
 | `jsonl/<collection>.jsonl.gz` | سجل JSON لكل حديث، كامل الحقول / one JSON record per hadith, all fields |
 | `csv/<collection>.csv.gz` | الأعمدة البسيطة فقط / flat columns only |
 | `open-hadith-data.sqlite` | كل الكتب في قاعدة واحدة مع بحث FTS5 / everything in one SQLite DB with FTS5 search |
-| `narrators/<collection>.jsonl.gz` | رواة ستة كتب: البخاري ومسلم وأبي داود والترمذي والنسائي والموطأ. أسماؤهم مشكولة، وتراجمهم (القسم 7) / narrators of six books, vowelled names and biographies (section 7) |
-| `narrators/links/<collection>.jsonl.gz` | ربط أسماء السند برواتها في أبي داود والموطأ (القسم 7) / name-to-narrator links for Abu Dawud and the Muwatta (section 7) |
+| `narrators/<collection>.jsonl.gz` | رواة ثمانية كتب: البخاري ومسلم وأبي داود والترمذي والنسائي وابن ماجه والموطأ والدارمي. أسماؤهم مشكولة، وتراجمهم (القسم 7) / narrators of eight books, vowelled names and biographies (section 7) |
+| `narrators/links/<collection>.jsonl.gz` | ربط أسماء السند برواتها في أبي داود وابن ماجه والموطأ والدارمي (القسم 7) / name-to-narrator links for Abu Dawud, Ibn Majah, the Muwatta and al-Darimi (section 7) |
 | `manifest.json` | الإصدار، والتاريخ، والأعداد، والطبعات، وsha256 كل ملف وحجمه / version, date, counts, editions, sha256 + size of every file |
 | `README_DATA.md` | هذا الملف / this file |
 | `LICENSE-DATA.md` | الرخصة / license |
-| `open-hadith-data-0.4.0.zip` | الحزمة كاملة / the whole bundle |
+| `open-hadith-data-0.5.0.zip` | الحزمة كاملة / the whole bundle |
 
 الترميز UTF-8 في كل الملفات. ترتيب السجلات ترتيب الطبعة.
 All files are UTF-8. Records follow the order of the printed edition.
@@ -150,17 +150,21 @@ Records are built from a whitelist and every record is checked automatically; th
 
 ### الرواة / Narrators
 
-- **تغيّر في 0.4.0:** مفتاح جدول `narrators` صار (`collection`, `id`) بعد أن كان `id` وحده، لأن 18 معرّفًا تدل في كتابين على ترجمتين مختلفتين. فاربط بالعمودين معًا، وإلا تكررت الصفوف.
+- **تغيّر في 0.4.0:** مفتاح جدول `narrators` صار (`collection`, `id`) بعد أن كان `id` وحده، لأن المعرّف الواحد قد تختلف ترجمته من كتاب إلى كتاب: 4 معرّفات لها ترجمتان مختلفتان، و63 لها ترجمة في كتاب دون آخر. فاربط بالعمودين معًا، وإلا تكررت الصفوف.
+- **زاد في 0.5.0:** معجما ابن ماجه والدارمي وربط أسانيدهما، وأسماء كانت ناقصة في ربط أبي داود (382) والموطأ (3) في 0.4.0.
 - **`id`:** عدد من الشاملة، أو نص `taqrib-<رقم>` لمن لا معرّف له فيها، والرقم رقم ترجمته في تقريب التهذيب. و`0` و`1` للمبهمين.
-- **أبو داود والموطأ:** لا وسم لرواتهما في النص، فلا يوجد الحقل `narrators` في سجلاتهما. وربطهما من عمل المشروع في `narrators/links/` وجدول `narrator_links`.
+- **`same_as`:** معرّف آخر للراوي نفسه. وقد يكون في معجم كتاب آخر، فابحث عنه في كل الكتب لا في كتاب الصف وحده. فإن اختلف رقم الترجمة (`taqrib_no`) في الصفين فليسا شخصًا واحدًا.
+- **أبو داود وابن ماجه والموطأ والدارمي:** لا وسم لرواتها في النص، فلا يوجد الحقل `narrators` في سجلاتها. وربطها من عمل المشروع في `narrators/links/` وجدول `narrator_links`.
 - **`method` (وفي الملف `by`):** `شاهد` من نسخة أخرى أو حاشيتها، و`اسم` بالاسم وحده، و`شيخ` بشيخه، و`تلميذ` بمن يروي عنه، و`مراجعة` بعد القراءة.
-- **الدقة:** أكثر الربط في أبي داود آلي لم يُقرأ كله. وقيست طريقته على الترمذي والنسائي فأصابت في نحو 99.5% مما ربطته. وما لم يُعيَّن (227 في أبي داود، و4 في الموطأ) فمعرّفه `null`.
+- **الدقة:** أكثر الربط في أبي داود وابن ماجه والدارمي آلي لم يُقرأ كله. وقيست طريقته على كتب موسومة أُخفي وسمها، فأصابت في 99.2% إلى 99.8% مما ربطته. وقد تكون الدقة في الدارمي أقل، لأن فيه آثارًا كثيرة ليست أسانيدها في تلك الكتب. وما لم يُعيَّن فمعرّفه `null`: ‏238 في أبي داود، و75 في ابن ماجه، و4 في الموطأ، و342 في الدارمي.
 - **ضبط الأسماء** لم يراجعه إنسان. ولكل كلمة مرجعها في `words`، والشرح في `vowels/names/README.md`.
 
-- **Changed in 0.4.0:** the key of `narrators` is now (`collection`, `id`), not `id` alone, because 18 ids denote different biographies in different books. Join on both columns.
+- **Changed in 0.4.0:** the key of `narrators` is now (`collection`, `id`), not `id` alone, because the biography attached to an id can vary by book: 4 ids have two different biographies, and 63 have one in some books only. Join on both columns.
+- **Added in 0.5.0:** dictionaries and links for Ibn Majah and al-Darimi, and names missing from the 0.4.0 links of Abu Dawud (382) and the Muwatta (3).
 - **`id`** is an integer from Shamela, or the string `taqrib-<n>` (entry number in Taqrib al-Tahdhib) for narrators without one. `0` and `1` are unnamed persons.
-- **Abu Dawud and the Muwatta** carry no narrator tags in the source, so their records have no `narrators` field. This project's own links are in `narrators/links/` and the `narrator_links` table; `method` (`by` in the file) gives the reason: `شاهد` another edition, `اسم` name alone, `شيخ` teacher, `تلميذ` student, `مراجعة` reviewed.
-- **Accuracy:** most Abu Dawud links are automatic and not all were read. The method scored about 99.5% precision on al-Tirmidhi and al-Nasa'i. Unresolved names (227 and 4) have a null id.
+- **`same_as`** is another id of the same narrator. It may belong to another book's dictionary, so look it up across all collections, not only the row's own. If `taqrib_no` differs between the two rows, they are not the same person.
+- **Abu Dawud, Ibn Majah, the Muwatta and al-Darimi** carry no narrator tags in the source, so their records have no `narrators` field. This project's own links are in `narrators/links/` and the `narrator_links` table; `method` (`by` in the file) gives the reason: `شاهد` another edition, `اسم` name alone, `شيخ` teacher, `تلميذ` student, `مراجعة` reviewed.
+- **Accuracy:** most links in Abu Dawud, Ibn Majah and al-Darimi are automatic and not all were read. The method scored 99.2% to 99.8% precision on tagged books with their tags hidden. Al-Darimi may be lower, because many of its reports have chains not found in those books. Unresolved names have a null id: 238 in Abu Dawud, 75 in Ibn Majah, 4 in the Muwatta and 342 in al-Darimi.
 - The vowelling of names has not been reviewed by a human.
 
 ---
