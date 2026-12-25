@@ -24,8 +24,8 @@ The code (`scripts/`, `tests/`, `Makefile`) is under the MIT license in `LICENSE
   **تقريب التهذيب** لابن حجر (`taqrib_text`) تراث ملك عام.
 - **Modern editors' work** — footnotes (`notes`), the raw `grades` field, and an edition's own vocalisation and numbering — belongs to those editors and publishers. This license grants no rights over it.
   **عمل المحققين المعاصرين**: حواشيهم وتشكيل طبعاتهم وترقيمها، حقٌّ لأصحابه، ولا تمنح هذه الرخصة فيه شيئًا.
-- **`external/`** holds commentaries, takhrij, rulings and biographical sayings from an external database supplied by the project owner. The owner states that no rights attach to it; this has not been independently verified. This license does not cover it, nor the text and vocalisation of the 27 hadiths marked as taken from that database in `decisions/added-hadiths.json`, nor `disputes/wording.jsonl`. If you hold rights and object, open an issue and they will be removed.
-  **`external/`** شروح وتخريج وأحكام وأقوال من قاعدة بيانات خارجية قدّمها المالك. أفاد المالك بأنه لا حقوق فيها، ولم يُتحقق من ذلك استقلالًا. ولا تشملها هذه الرخصة، ولا نص الأحاديث الـ27 المأخوذة منها وتشكيلها (`decisions/added-hadiths.json`)، ولا `disputes/wording.jsonl`. ومن له حق ويعترض فليفتح بلاغًا، وتُزال.
+- **`external/`** holds commentaries, takhrij, rulings and biographical sayings from an external database supplied by the project owner. The owner states that no rights attach to it; this has not been independently verified. This license does not cover it. If you hold rights and object, open an issue and they will be removed.
+  **`external/`** شروح وتخريج وأحكام وأقوال من قاعدة بيانات خارجية قدّمها المالك. أفاد المالك بأنه لا حقوق فيها، ولم يُتحقق من ذلك استقلالًا. ولا تشملها هذه الرخصة. ومن له حق ويعترض فليفتح بلاغًا، وتُزال.
 - **Source files** from al-Maktaba al-Shamela / turath are not redistributed here; see `PROVENANCE.md`.
   **ملفات الشاملة/تراث** الأصلية لا تُوزَّع هنا.
 

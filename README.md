@@ -9,8 +9,8 @@
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA.md)
 ![Collections](https://img.shields.io/badge/collections-27-green.svg)
-![Hadith](https://img.shields.io/badge/hadith-251%2C348-green.svg)
-![Documented fixes](https://img.shields.io/badge/source%20fixes-1761-orange.svg)
+![Hadith](https://img.shields.io/badge/hadith-251%2C400-green.svg)
+![Documented fixes](https://img.shields.io/badge/source%20fixes-1821-orange.svg)
 
 [الكتب](#الكتب--collections) · [بنية السجل](#بنية-السجل--record-format) · [البناء](#البناء--build) · [المساهمة](CONTRIBUTING.md) · [الرخصة](#الرخصة--license)
 
@@ -28,21 +28,23 @@
 - **الحديث في الكتب الأخرى / Cross-book links:** في [`links/`](links/README.md) ربط الحديث الواحد بين الكتب التسعة، ومنه المتفق عليه. الربط آلي، ومقاييسه منشورة.
 - **أحكام العلماء / Attributed gradings:** في [`gradings/`](gradings/README.md) 88 ألف حكم، كل منها منسوب إلى صاحبه، وحكم الإسناد مفصول عن حكم الحديث.
 - **معجم الرواة / Narrators:** في [`vowels/names/`](vowels/names/README.md) رواة البخاري ومسلم والترمذي والنسائي والموطأ وأبي داود وابن ماجه والدارمي ومسند أحمد بأسماء مشكولة وتراجم منظَّمة.
+- **الخلاف / Disputes:** في [`disputes/`](disputes/README.md) مواضع فيها قول آخر في اللفظ أو الضبط أو تعيين الراوي، ولكل منها حاشية جاهزة للعرض. وأكثرها مقابلة آلية لم تُراجع، وعلامة المراجَع `reviewed`.
+- **شروح وتخريج / Commentaries and takhrij:** في [`external/`](external/README.md) محتوى من قاعدة بيانات خارجية، منفصل عن نصوصنا. **لا تشمله رخصة المشروع.**
 - **التشكيل / Vowelling (draft):** في [`vowels/bukhari.jsonl`](vowels/bukhari.jsonl) و[`vowels/muslim.jsonl`](vowels/muslim.jsonl) و[`vowels/abudawud.jsonl`](vowels/abudawud.jsonl) و[`vowels/tirmidhi.jsonl`](vowels/tirmidhi.jsonl) و[`vowels/nasai.jsonl`](vowels/nasai.jsonl) و[`vowels/ibnmajah.jsonl`](vowels/ibnmajah.jsonl) الكتب الستة مشكولة كاملة: صحيحا البخاري ومسلم وسنن أبي داود وجامع الترمذي وسنن النسائي وسنن ابن ماجه، ومعها موطأ مالك في [`vowels/malik.jsonl`](vowels/malik.jsonl) وسنن الدارمي في [`vowels/darimi.jsonl`](vowels/darimi.jsonl) ومسند أحمد في [`vowels/ahmad.jsonl`](vowels/ahmad.jsonl)، وبه تمت الكتب التسعة. مسودة آلية لم يراجعها إنسان، وتشكيل الآيات من المصحف (تنزيل). التفصيل: [البخاري](Docs/changes/2026-12-22-vowels-bukhari.md) و[مسلم](Docs/changes/2026-12-22-vowels-muslim.md) و[أبو داود](Docs/changes/2026-12-22-vowels-abudawud.md) و[الترمذي](Docs/changes/2026-12-22-vowels-tirmidhi.md) و[النسائي](Docs/changes/2026-12-22-vowels-nasai.md) و[ابن ماجه](Docs/changes/2026-12-24-vowels-ibnmajah.md) و[الموطأ](Docs/changes/2026-12-24-vowels-malik.md) و[الدارمي](Docs/changes/2026-12-24-vowels-darimi.md) و[المسند](Docs/changes/2026-12-24-vowels-ahmad.md).
 
 ## الكتب / Collections
 
 | المفتاح | الكتاب | الأحاديث |
 |---|---|---:|
-| `bukhari` | صحيح البخاري | 7,481 |
+| `bukhari` | صحيح البخاري | 7,483 |
 | `muslim` | صحيح مسلم | 7,733 |
 | `abudawud` | سنن أبي داود | 5,274 |
-| `tirmidhi` | سنن الترمذي | 4,344 |
+| `tirmidhi` | سنن الترمذي | 4,345 |
 | `nasai` | سنن النسائي (المجتبى) | 5,765 |
 | `ibnmajah` | سنن ابن ماجه | 4,341 |
 | `malik` | موطأ مالك | 1,903 |
 | `darimi` | مسند الدارمي | 3,545 |
-| `ahmad` | مسند أحمد | 27,790 |
+| `ahmad` | مسند أحمد | 27,817 |
 | `tabaranikabir` / `tabaraniawsat` / `tabaranisaghir` | معاجم الطبراني | 21,922 / 9,477 / 1,192 |
 | `tayalisi` | مسند الطيالسي | 2,891 |
 | `humaydi` | مسند الحميدي | 1,332 |
@@ -69,8 +71,10 @@
 - `jsonl/<book>.jsonl.gz`: سجل لكل حديث، ومعه السند والمتن مفصولين، وأرقامه في الترقيمات الأخرى.
 - `open-hadith-data.sqlite`: قاعدة جاهزة للتطبيقات، فيها بحث نصي عربي (FTS5).
 - `csv/<book>.csv.gz`: للتحليل في الجداول.
+- `extras/<book>.jsonl.gz`: المعلقات والأقوال التي لا تُعدّ أحاديث مستقلة.
+- `external.zip`: حزمة منفصلة فيها الشروح والتخريج والأقوال. لا تشملها رخصة المشروع.
 
-دليل الحقول والأمثلة في [`Docs/DATA.md`](Docs/DATA.md). نص الإصدار بلا تشكيل، وبلا حواشي المحققين. وفيه من الإصدار 0.2.0 الروابط بين الكتب، والأحكام منسوبة إلى أصحابها، ومعجم رواة البخاري. وزاد الإصدار 0.4.0 معاجم رواة مسلم وأبي داود والترمذي والنسائي والموطأ، وربط أسانيد أبي داود والموطأ برواتها. وزاد الإصدار 0.5.0 معجمي ابن ماجه والدارمي وربط أسانيدهما، وأكمل أسماء كانت ناقصة في ربط أبي داود والموطأ. وزاد الإصدار 0.6.0 معجم مسند أحمد وربط أسانيده، وصحّح رواة التبسوا بأسمائهم في سنن أبي داود وابن ماجه. وصحّح الإصدار 0.6.1 أخطاء أخرى في تعيين الرواة وستة نصوص في مسند أحمد وسنن الدارمي.
+دليل الحقول والأمثلة في [`Docs/DATA.md`](Docs/DATA.md). نص الإصدار بلا تشكيل، وبلا حواشي المحققين. وفيه من الإصدار 0.2.0 الروابط بين الكتب، والأحكام منسوبة إلى أصحابها، ومعجم رواة البخاري. وزاد الإصدار 0.4.0 معاجم رواة مسلم وأبي داود والترمذي والنسائي والموطأ، وربط أسانيد أبي داود والموطأ برواتها. وزاد الإصدار 0.5.0 معجمي ابن ماجه والدارمي وربط أسانيدهما، وأكمل أسماء كانت ناقصة في ربط أبي داود والموطأ. وزاد الإصدار 0.6.0 معجم مسند أحمد وربط أسانيده، وصحّح رواة التبسوا بأسمائهم في سنن أبي داود وابن ماجه. وصحّح الإصدار 0.6.1 أخطاء أخرى في تعيين الرواة وستة نصوص في مسند أحمد وسنن الدارمي. وزاد الإصدار 0.7.0 ثلاثين حديثًا، وحقل الخلاف، والمعلقات والأقوال في `extras/`، ووحّد رسم المئات و«الزنا»، وصحّح 60 موضعًا.
 
 ## بنية السجل / Record format
 
@@ -117,6 +121,7 @@ make test                               # فحص الانحدار
 
 - **الكود** (`scripts/`، `tests/`، `Makefile`): رخصة [MIT](LICENSE).
 - **البيانات والقرارات والتوثيق:** رخصة [CC BY 4.0](LICENSE-DATA.md). استعملها كما شئت بشرط ذكر المشروع.
+- **`external/`** (الشروح والتخريج والأقوال): من قاعدة بيانات خارجية، ولا تشمله الرخصة.
 - **متون الأحاديث:** ملك عام. **وعمل المحققين المعاصرين:** حقٌّ لأصحابه. التفصيل في [`LICENSE-DATA.md`](LICENSE-DATA.md).
 
 للاستشهاد بالمشروع انظر [`CITATION.cff`](CITATION.cff). وللإبلاغ عن خطأ في نص استعمل [قالب البلاغ](../../issues/new/choose).
