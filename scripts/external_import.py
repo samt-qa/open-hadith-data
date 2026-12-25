@@ -4,7 +4,7 @@
     python -X utf8 -I scripts/external_import.py --check                 # يفحص external/ بلا قاعدة
     python -X utf8 -I scripts/external_import.py --package               # build/external.zip، حزمة منفصلة عن الإصدار
 
-لا يُنقل نص الحديث ولا طرفه من القاعدة: النص نصنا وحده. وما يُنقل تُحذف منه علامات البرنامج (HTML، أرقام R وL،
+نص الأحاديث والأبواب عندهم في external/text/ وحده، منفصلًا بتشكيله: لا يدخل نصنا ولا الإصدار. وما يُنقل تُحذف منه علامات البرنامج (HTML، أرقام R وL،
 @@، المحارف الخفية) ولا تتغير كلماته. والربط بمعرّفاتنا من external/links/: ناتج محاذاة النصوص، لا مطابقة الأرقام.
 وما لم يُربط يبقى بمعرّفه الأصلي وقائمة ids فيه فارغة.
 """
@@ -44,6 +44,70 @@ def clean(s):
     s = re.sub(r"(?<!\S)[RL]\d+(?=\s|$)", "", s)
     s = re.sub(r"\+{2,}|\|", "", s)
     return re.sub(r" *\n\s*", "\n", re.sub(r"[ \t]+", " ", s)).strip()
+
+
+UNIT = re.compile(r"\s*/66 ((?:R\d+ )+)/66")
+MARK = re.compile(r"/(80|69|66|40|21|20|[1-79])(?!\d)")
+SPANS = {"1": "narrators", "9": "narrators", "3": "matn", "20": "verses", "21": "verses", "40": "gharib"}
+
+
+def parse(raw):
+    """نص الحديث أو الباب بلا علامات البرنامج، ومواضع ما كانت تعلّمه: [بداية، نهاية(، رقم الراوي أو الغريب)].
+
+    العلامة تُفتح وتُغلق بالرقم نفسه. ولا تتغير كلمة ولا حركة. وحكم الحديث المكتوب بعده في rulings*/، لا هنا.
+    """
+    s = re.sub(r"<div class='albany'>.*?</div>", "", raw or "", flags=re.S)
+    s = HIDDEN.sub("", re.sub(r"</?[A-Za-z][^>]*>", "", s)).replace("\r\n", "\n").replace("\r", "\n").replace("\xa0", " ").replace("\u200c", "")
+    out = {}
+    m = re.match(r"\s*/80 (.*?) ?/80", s, re.S)
+    if m:
+        out["label"], s = " ".join(m[1].split()), s[m.end():]
+    s = re.sub(r"# \d+ : \d+ # ?", "", s)            # الجزء والصفحة، وهما في hadiths/
+    text, start, spans, pos = "", {}, collections.defaultdict(list), 0
+
+    def add(t):
+        nonlocal text
+        t = re.sub(r" *\n\s*", "\n", re.sub(r"[ \t]+", " ", t))
+        if not text or text[-1] in " \n":
+            t = t.lstrip()
+        text += t
+
+    while pos < len(s):
+        m = MARK.search(s, pos)
+        if not m:
+            add(s[pos:])
+            break
+        note = UNIT.match(s, m.start())
+        code, head = m[1], s[pos:m.start()]
+        if code == "66" and note:
+            add(head)
+            text = text.rstrip(" ")
+            spans["notes"] += [[len(text), int(n)] for n in re.findall(r"\d+", note[1])]
+            pos = note.end()
+        elif code in start:                       # إغلاق
+            add(head)
+            text = text.rstrip(" ")
+            a, ref = start.pop(code)
+            if code in SPANS and len(text) > a:
+                spans[SPANS[code]].append([a, len(text), *ref])
+            pos = m.end()
+        elif code in SPANS or code == "69":       # فتح
+            add(head)
+            if text and text[-1] not in " \n(\"«[" and s[m.end():m.end() + 1] == " ":
+                text += " "
+            ref = re.compile(r" ?((?:[LR]\d+ ?)*)").match(s, m.end())
+            start[code] = (len(text), [int(n) for n in re.findall(r"R(\d+)", ref[1])])
+            pos = ref.end()
+        else:                                     # /4 /5 /6 /7: نوع الحديث، وهو في الحقل raised
+            add(head)
+            pos = m.end()
+    end = len(text.rstrip())
+    for code, (a, ref) in start.items():
+        if code in SPANS and end > a:
+            spans[SPANS[code]].append([a, end, *ref])
+    out["text"] = text.rstrip()
+    out.update({k: sorted(v) for k, v in sorted(spans.items())})
+    return out
 
 
 def write(path, rows):
@@ -88,7 +152,7 @@ def build(db):
 
     # الأحاديث والأبواب: حقولها الصغيرة، وسلسلة رواتها بمعرّفاتهم
     by_auto, by_org, rows, notes, gharib = {}, {}, collections.defaultdict(list), collections.defaultdict(list), collections.defaultdict(list)
-    sharh, shown = collections.defaultdict(list), {}
+    sharh, shown, texts = collections.defaultdict(list), {}, collections.defaultdict(list)
     q = con.execute("select AutoID,HadethID,BookID,ParentID,Text,HadethNumbers,SharhText,Type,FolderNum,PageNum,HadethType,"
                     "OrgID,TabweebPath,RawyAlaa from Hadeths order by BookID,HadethID")
     for auto, hid, book, parent, text, nums, sh, typ, vol, page, kind, org, path, comp in q:
@@ -104,6 +168,7 @@ def build(db):
             r.update(raised=clean(kind) or None, chapters=clean(path) or None, companion=clean(comp) or None,
                      narrators=[int(n) for n in re.findall(r"/[19] L\d+ R(\d+)", text)])
         rows[b].append(r)
+        texts[b].append({"ext": x, "type": r["type"], "ids": r["ids"], **parse(text)})
         for n, w in re.findall(r"/40 R(\d+) (.*?) ?/40", text, re.S):
             gharib[int(n)].append((x, clean(w)))
         for n in re.findall(r"/66 ((?:R\d+ )+)/66", text):
@@ -126,6 +191,9 @@ def build(db):
         v = [r for r in had if r[f]]
         count(f"hadiths.{f}", len(v), sum(bool(r["ids"]) for r in v))
     count("hadiths.volume_page", sum(r["volume"] is not None for r in allr))
+    for b, v in texts.items():
+        write(EXT / f"text/{b}.jsonl.gz", v)
+        count(f"text/{b}", len(v), sum(bool(r["ids"]) for r in v))
     for b, v in sharh.items():
         write(EXT / f"sharh/{b}.jsonl.gz", v)
         count(f"sharh/{b}", len(v), sum(bool(r["ids"]) for r in v))
@@ -190,8 +258,9 @@ def build(db):
             else:
                 st = "other_wording"
         cmp[code, st] += 1
-        if st in ("same", "same_grade"):
+        if any(words(t) == words(text) for t in mine):
             continue
+        st = "same_grade" if st == "same" else st       # بداية العبارة واحدة، وإحداهما أطول
         r = {"ext": x, "ids": ids.get(x, []), "by": code, "text": text}
         if clean(src):
             r["ref"] = clean(src)
@@ -285,6 +354,11 @@ def check():
             got = list(r.get("ids") or []) + [i for a in r.get("at", []) for i in a["ids"]]
             got += [i for k in ("refs", "type1", "type2", "type3") for i in r.get(k, []) if not i.startswith("ext:")]
             bad += [f"{rel}: معرّف غير موجود {i}" for i in got if i not in have]
+            if rel.startswith("text/"):
+                size = len(r["text"])
+                bad += [f"{rel} {r['ext']}: موضع خارج النص في {k}" for k in ("narrators", "matn", "verses", "gharib")
+                        for a in r.get(k, []) if not 0 <= a[0] < a[1] <= size]
+                bad += [f"{rel} {r['ext']}: موضع خارج النص في notes" for a in r.get("notes", []) if not 0 <= a[0] <= size]
             for k, s in r.items():
                 if isinstance(s, str) and mark.search(s):
                     bad.append(f"{rel} {r.get('ext') or r.get('node')}: علامة باقية في {k}")

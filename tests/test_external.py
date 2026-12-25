@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from external_import import EXT, LIMIT, SOURCE, check, clean, files, read  # noqa: E402
+from external_import import EXT, LIMIT, SOURCE, check, clean, files, parse, read  # noqa: E402
 
 
 class External(unittest.TestCase):
@@ -28,7 +28,18 @@ class External(unittest.TestCase):
             for p in (EXT / folder).glob("*.jsonl.gz"):
                 self.assertTrue(all(who[r["by"]]["modern"] is modern for r in read(p)), p.name)
 
-    def test_hadith_text_is_not_copied(self):
+    def test_parse_keeps_words_and_marks_places(self):
+        r = parse("/80 5 ( م ) /80 # 1 : 6 # /4 حَدَّثَنَا /1 L1 R12 زَيْدٌ /1، قَالَ :/69 /3 \" لَا /40 R7 تَفْعَلْ /40 /66 R3 /66، \". /3 /69"
+                  " <div class='albany'>حكم الحديث: صحيح</div>")
+        t = r["text"]
+        self.assertEqual(t, 'حَدَّثَنَا زَيْدٌ، قَالَ : " لَا تَفْعَلْ، ".')
+        self.assertEqual(r["label"], "5 ( م )")
+        self.assertEqual([(t[a:b], n) for a, b, n in r["narrators"]], [("زَيْدٌ", 12)])
+        self.assertEqual([(t[a:b], n) for a, b, n in r["gharib"]], [("تَفْعَلْ", 7)])
+        self.assertEqual([t[a:b] for a, b in r["matn"]], ['" لَا تَفْعَلْ، ".'])
+        self.assertEqual([(t[:a][-3:], n) for a, n in r["notes"]], [("عَلْ"[-3:], 3)])
+
+    def test_external_text_is_only_in_its_folder(self):
         for p in (EXT / "hadiths").glob("*.jsonl.gz"):
             self.assertFalse({"text", "brief", "search_text"} & set(next(iter(read(p)))), p.name)
 

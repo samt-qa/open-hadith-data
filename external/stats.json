@@ -3,8 +3,8 @@
  "fields": {
   "hadiths": {
    "records": 62535,
-   "linked": 62534,
-   "unlinked": 1
+   "linked": 62535,
+   "unlinked": 0
   },
   "chapters": {
    "records": 17465,
@@ -13,21 +13,66 @@
   },
   "hadiths.raised": {
    "records": 62521,
-   "linked": 62520,
-   "unlinked": 1
+   "linked": 62521,
+   "unlinked": 0
   },
   "hadiths.chapters": {
    "records": 62535,
-   "linked": 62534,
-   "unlinked": 1
+   "linked": 62535,
+   "unlinked": 0
   },
   "hadiths.companion": {
    "records": 62469,
-   "linked": 62468,
-   "unlinked": 1
+   "linked": 62469,
+   "unlinked": 0
   },
   "hadiths.volume_page": {
    "records": 80000
+  },
+  "text/nasai": {
+   "records": 8238,
+   "linked": 5665,
+   "unlinked": 2573
+  },
+  "text/ibnmajah": {
+   "records": 5907,
+   "linked": 4331,
+   "unlinked": 1576
+  },
+  "text/tirmidhi": {
+   "records": 6253,
+   "linked": 3888,
+   "unlinked": 2365
+  },
+  "text/muslim": {
+   "records": 6836,
+   "linked": 5445,
+   "unlinked": 1391
+  },
+  "text/abudawud": {
+   "records": 6529,
+   "linked": 4601,
+   "unlinked": 1928
+  },
+  "text/bukhari": {
+   "records": 11263,
+   "linked": 7112,
+   "unlinked": 4151
+  },
+  "text/darimi": {
+   "records": 4766,
+   "linked": 3368,
+   "unlinked": 1398
+  },
+  "text/malik": {
+   "records": 2491,
+   "linked": 1815,
+   "unlinked": 676
+  },
+  "text/ahmad": {
+   "records": 27717,
+   "linked": 26378,
+   "unlinked": 1339
   },
   "sharh/nasai": {
    "records": 3017,
@@ -111,8 +156,8 @@
   },
   "takhrij": {
    "records": 2668124,
-   "linked": 2668117,
-   "unlinked": 7,
+   "linked": 2668124,
+   "unlinked": 0,
    "hadiths": 58741,
    "target_not_found": 0
   },
@@ -222,8 +267,8 @@
   },
   "subject-hadiths": {
    "records": 199826,
-   "linked": 199825,
-   "unlinked": 1
+   "linked": 199826,
+   "unlinked": 0
   },
   "gharib": {
    "records": 5809,
