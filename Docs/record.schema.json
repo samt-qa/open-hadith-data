@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/samt-qa/open-hadith-data/Docs/record.schema.json",
   "title": "open-hadith-data record",
-  "description": "One hadith record in jsonl/<collection>.jsonl.gz (release 0.5.0). See Docs/DATA.md.",
+  "description": "One hadith record in jsonl/<collection>.jsonl.gz (release 0.6.0). See Docs/DATA.md.",
   "type": "object",
   "required": ["id", "collection", "number", "numbers", "kitab", "bab", "loc", "edition", "text", "text_plain",
                "isnad", "matn", "matn_confidence", "matn_method", "refs", "verse_refs", "corrected", "corrections"],
