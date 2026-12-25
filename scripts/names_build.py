@@ -123,6 +123,10 @@ def main(col="bukhari"):
             r["taqrib_page"] = t["page"]
             r.update(parse(t["text"], t["sym"]))
             stat["بترجمة"] += 1
+        gen = fixes.get(str(i), {})              # تصحيح حقل استُخرج من الترجمة، لكل الكتب. ونص الترجمة كما هو
+        r.update(gen.get("set", {}))
+        if gen.get("review_note"):
+            r["review_note"] = gen["review_note"]
         if fx.get("same_as"):
             r["same_as"] = fx["same_as"]
         if fx.get("data_issue"):

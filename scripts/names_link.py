@@ -81,8 +81,11 @@ def taqrib():
 
 
 def key(i):
-    """ترتيب المعرّفات: معرّفات المصدر عددًا، ثم «taqrib-<الرقم>» برقم الترجمة."""
-    return (0, i) if isinstance(i, int) else (1, int(i.split("-")[1]))
+    """ترتيب المعرّفات: معرّفات المصدر عددًا، ثم «taqrib-<الرقم>» برقم الترجمة، ثم «ext-<الرقم>» برقم السجل في external/narrators."""
+    if isinstance(i, int):
+        return (0, i)
+    kind, n = i.split("-")
+    return ({"taqrib": 1, "ext": 2}[kind], int(n))
 
 
 def narrators(col):
@@ -222,10 +225,10 @@ def main(col="bukhari"):
                      "between": [lo, hi], "taqrib": [{"no": t["no"], "page": t["page"], "text": t["text"]} for t in c],
                      "near": [f for f, _ in nb[i].most_common(6)], "examples": ex[i]})
     for i in direct:
-        t = byno[key(i)[1]]
+        t = byno[key(i)[1]] if i.startswith("taqrib-") else None   # «ext-<الرقم>»: لا ترجمة له في التقريب
         stat["direct"] += 1
         rows.append({"id": i, "status": "direct", "mentions": sum(N[i].values()), "forms": [f for f, _ in N[i].most_common(8)],
-                     "between": None, "taqrib": [{"no": t["no"], "page": t["page"], "text": t["text"]}],
+                     "between": None, "taqrib": [{"no": t["no"], "page": t["page"], "text": t["text"]}] if t else [],
                      "near": [f for f, _ in nb[i].most_common(6)], "examples": ex[i]})
     print(dict(stat))
     for name, data in (("links.jsonl", rows), ("taqrib.jsonl", [{k: v for k, v in t.items() if k != "n"} for t in T])):

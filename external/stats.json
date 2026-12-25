@@ -207,8 +207,8 @@
   },
   "narrators": {
    "records": 9060,
-   "linked": 6998,
-   "unlinked": 2062
+   "linked": 7130,
+   "unlinked": 1930
   },
   "narrators.kunya": {
    "records": 4991
@@ -251,13 +251,13 @@
   },
   "narrator-sayings": {
    "records": 54520,
-   "linked": 49568,
-   "unlinked": 4952
+   "linked": 50220,
+   "unlinked": 4300
   },
   "narrator-sources": {
    "records": 86501,
-   "linked": 76323,
-   "unlinked": 10178
+   "linked": 77430,
+   "unlinked": 9071
   },
   "subjects": {
    "records": 12083

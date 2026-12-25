@@ -23,28 +23,22 @@ from external_import import EXT, SOURCE, read, write  # noqa: E402
 OUT = EXT / "narrator-cards.jsonl.gz"
 BOOKS = ["bukhari", "muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah", "malik", "darimi", "ahmad"]
 UNNAMED = (None, 0, 1, 2)        # معرّفات المبهم وغير المعيّن في معاجمنا: ليست شخصًا
-OURS, ISNADS = "taqrib", "isnads"
+OURS, ISNADS, NAMES = "taqrib", "isnads", "names"
 
 # معرّف في معاجمنا جمع شخصين بين الكتب: سجل القاعدة لأيهما (رقم التقريب)
-SPLIT = {3395: 3388, 2008: 2004, 4610: 4600, 9056: None}
+SPLIT = {45: 45, 1142: 1139, 3395: 3388, 2008: 2004, 4610: 4600, 7315: 7296, 7689: 7669, 9056: None}
 
 # ربط في external/links/narrators لا يصح جعله بطاقة واحدة: السجلان لشخصين، أو لا دليل كافيًا أنهما واحد.
 # لا يُحذف الربط من ملفه، وتبقى البطاقتان منفصلتين، وفي كل منهما possible يشير إلى الأخرى مع السبب.
 APART = {
-    1229: "سجل القاعدة للحسن بن الحسن بن علي، وترجمة التقريب في معجمنا لابنه الحسن بن الحسن بن الحسن",
-    1660: "سجل القاعدة لخالد بن عرفطة الذي يروي عنه قتادة (الطبقة 6)، وترجمة التقريب في معجمنا لخالد بن عرفجة (الطبقة 3)",
     2968: "سجل القاعدة لصيفي بن صهيب، وترجمة التقريب في معجمنا لابنه زياد بن صيفي",
     5716: "سجل القاعدة لمحمد بن إبراهيم البزاز شيخ أبي داود، ولم يجزم التقريب من هو، وترجمة معجمنا للأسباطي",
     5745: "سجل القاعدة لابن أبي سمينة، والتقريب يذكره احتمالًا لا جزمًا",
-    7136: "سجل القاعدة لنصر بن عبد الرحمن القرشي المكي، وترجمة التقريب في معجمنا لنصر بن عبد الرحمن الكناني الشامي",
-    8138: "سجل القاعدة لأبي سعد الأزدي قارئ الأزد، وترجمة التقريب في معجمنا لأبي سعيد الأزدي، وهما ترجمتان في التقريب",
-    8504: "سجل القاعدة لابن عمر بن أبي سلمة شيخ ثابت البناني (الطبقة 6)، وترجمة معجمنا لمحمد بن عمر بن أبي سلمة (الطبقة 4)، وهما ترجمتان في التقريب",
-    8525: "سجل القاعدة لأبي لاس الخزاعي، وترجمة معجمنا لعبد الله بن عنمة، وقال التقريب في كونهما واحدًا: ولم يصح",
     14006: "سجل القاعدة لعبد الله بن عبد الله بن أنيس، وترجمة معجمنا لضمرة بن عبد الله بن أنيس",
     16596: "سجل القاعدة لأبي سعيد بن عمرو الأموي غير مسمى، وللقاعدة سجل آخر لخالد بن عمرو الأموي الذي في معجمنا",
     23945: "سجل القاعدة لعبد الحميد بن صيفي، وتجعله عمَّ عبد الحميد بن زياد بن صيفي الذي في معجمنا",
-    24376: "سجل القاعدة لعبد الله بن عبيد الديلي، وترجمة معجمنا لعبد الله بن عبيد الحميري",
     38858: "سجل القاعدة لعمّي رافع بن خديج معًا، ومعجمنا لظهير بن رافع وحده",
+    39409: "تفرد القاعدة أبا سعد الراوي عن عبد الله بن عمرو بسجل، وتجعل لأبي سعد الأزدي الكوفي سجلًا آخر، ومعجمنا يعدّهما واحدًا",
     44654: "سجل القاعدة لعم الأحنف بن قيس الراوي عن جارية بن قدامة، ومعجمنا لجارية نفسه",
 }
 KIND = {8988: "unnamed", 8992: "group", 38858: "group"}
@@ -185,7 +179,7 @@ def same_year(y, s):
 
 def near(r, s):
     """سنة معجمنا توافق نص القاعدة. وما قال فيه التقريب «بعد سنة كذا» أو «قبل» يوافقه ما بعده أو قبله."""
-    y, m = r["death_year"], re.search(r"مات[^.]{0,25}?\s(بعد|قبل)\s+(?:سنة|ال)", r.get("taqrib_text") or "")
+    y, m = r.get("taqrib_death_year") or r["death_year"], re.search(r"مات[^.]{0,25}?\s(بعد|قبل)\s+(?:سنة|ال)", r.get("taqrib_text") or "")
     if m and any(a >= y if m[1] == "بعد" else a <= y for a in years(s)[0]):
         return True
     return same_year(y, s)
@@ -291,11 +285,15 @@ def card(cid, rs, e, sayings, srcs, scholars):
             elif k == "tabaqa" and r.get("tabaqa") is not None:
                 fact(c, k, str(r["tabaqa"]), OURS)
             elif k == "death" and r.get("death_year"):
-                have = [h for h in c.get(k, []) if OURS in h["from"]]
-                if not any(h["years"] == [r["death_year"]] for h in have):
-                    c.setdefault(k, []).append({"text": f"{r['death_year']}هـ", "years": [r["death_year"]], "basis": r["death_basis"],
-                                                **({"uncertain": True} if r["death_uncertain"] else {}),
-                                                **({"conflict": True} if r["death_conflict"] else {}), "from": [OURS]})
+                who = NAMES if r["death_basis"] == "review" else OURS    # سنة صُحّحت بالمراجعة، وما في التقريب يُذكر بعدها
+                rows = [{"text": f"{r['death_year']}هـ", "years": [r["death_year"]], "basis": r["death_basis"],
+                         **({"uncertain": True} if r["death_uncertain"] else {}),
+                         **({"conflict": True} if r["death_conflict"] else {}), "from": [who]}]
+                if r.get("taqrib_death_year"):
+                    rows.append({"text": f"{r['taqrib_death_year']}هـ", "years": [r["taqrib_death_year"]], "from": [OURS]})
+                for h in rows:
+                    if not any(o["years"] == h["years"] and o["from"] == h["from"] for o in c.get(k, []) if "years" in o):
+                        c.setdefault(k, []).append(h)
     for k in ("sahabi", "ruya", "mukhadram"):
         if any(r.get(k) for _, r in rs):
             c[k] = True
@@ -311,9 +309,9 @@ def card(cid, rs, e, sayings, srcs, scholars):
         c["ibn_hajar"] = list(hajar.values())
     notes = [{"text": e["notes"], "from": SOURCE}] if e and e.get("notes") else []
     for b, r in rs:
-        for k in ("link_note", "data_issue"):
+        for k in ("link_note", "review_note", "data_issue"):
             if r.get(k) and r[k] not in [n["text"] for n in notes]:
-                notes.append({"text": r[k], "from": "names", "collection": b})
+                notes.append({"text": r[k], "from": NAMES, "collection": b})
     if notes:
         c["notes"] = notes
     c["opinions"], c["sources"] = opinions(sayings, scholars), sources(srcs)
@@ -369,7 +367,7 @@ def build(verbose=True):
 
     cards = {cid: card(cid, rs, db.get(of.get(cid)), say[of.get(cid)], src.get(of.get(cid), []), scholars) for cid, rs in groups.items()}
     for x, e in db.items():
-        if ext_home[x] == f"ext-{x}":
+        if ext_home[x] == f"ext-{x}" and f"ext-{x}" not in cards:   # وقد يكون «ext-<رقم>» معرّفًا في معاجمنا لمن لا ترجمة له في التقريب
             cards[f"ext-{x}"] = card(f"ext-{x}", [], e, say[x], src.get(x, []), scholars)
 
     def possible(x, i, why):
@@ -383,24 +381,12 @@ def build(verbose=True):
         if r["id"] is None and r.get("candidate") is not None:
             possible(x, r["candidate"], "مرشح من محاذاة الأسانيد، ولم يثبت الربط")
 
-    for r in read(EXT / "links/narrator-proposals.jsonl.gz"):      # ربط مقترح لم يُعتمد: يُذكر ولا يجمع البطاقتين
-        x, t = f"ext-{r['ext']}", r["card"]
-        if x not in cards or t not in cards or cards[t]["ext"] is not None:
-            sys.exit(f"خطأ: ربط مقترح لا محل له: {r}")
-        for a, z in ((x, t), (t, x)):
-            ps = cards[a].setdefault("possible", [])
-            if not any(p["card"] == z for p in ps):
-                ps.append({"card": z})
-            next(p for p in ps if p["card"] == z).update(
-                reason="ترجمتهما واحدة في «تقريب التهذيب» (الاسم والطبقة والحكم)، والربط مقترح لم يُعتمد", proposed=True)
-
     rank = {}                                               # الطبقة إن لم يُختلف فيها
     for cid, c in cards.items():
         got = [h["text"] for h in c.get("tabaqa", [])]
         if len(got) == 1 and got[0].isdigit():
             rank[cid] = int(got[0])
-    near_home = {**ext_home, **{r["ext"]: r["card"] for r in read(EXT / "links/narrator-proposals.jsonl.gz")}}
-    count, pairs, stat = isnads(home, near_home, rank)
+    count, pairs, stat = isnads(home, ext_home, rank)
     seen = collections.defaultdict(collections.Counter)     # أحاديث القاعدة بعددها هي
     for b in BOOKS:
         for r in read(EXT / f"hadiths/{b}.jsonl.gz"):

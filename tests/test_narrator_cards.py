@@ -35,7 +35,18 @@ class NarratorCards(unittest.TestCase):
     def test_disagreement_keeps_both(self):
         c = CARDS[2181]                                                          # زيد بن الحباب
         self.assertIn("death", c["differs"])
-        self.assertEqual({tuple(h["from"]) for h in c["death"]}, {(SOURCE,), ("taqrib",)})
+        self.assertEqual([(h["years"], h["from"]) for h in c["death"]], [([203], [SOURCE]), ([203], ["names"]), ([230], ["taqrib"])])
+
+    def test_misread_death_year_is_no_longer_a_disagreement(self):
+        c = CARDS[6060]                                                          # مروان بن الحكم
+        self.assertEqual([h["years"] for h in c["death"]], [[65], [65]])
+        self.assertNotIn("death", c.get("differs", []))
+
+    def test_narrator_without_taqrib_entry_has_the_external_id(self):
+        c = CARDS["ext-8525"]                                                    # أبو لاس الخزاعي
+        self.assertEqual((c["ext"], c["entries"]), (8525, [{"collection": "ahmad", "id": "ext-8525", "mentions": 3}]))
+        self.assertTrue(c["sahabi"])
+        self.assertEqual(CARDS["taqrib-3518"]["ext"], 3525)                      # عبد الله بن عنمة
 
     def test_years(self):
         self.assertEqual(years("179هـ ، وقيل : 178هـ .")[0], [179, 178])
