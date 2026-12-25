@@ -31922,6 +31922,24 @@
     "date": "2026-12-25",
     "rule": "ثلثمائة عدله إلى ثلاثمائة وعدل في البيهقي (Docs/changes/2026-12-25-spelling-thulth.md)"
    }
+  },
+  {
+   "collection": "bayhaqi",
+   "shamela": 148486,
+   "entry": 4570,
+   "find": "دِرهَمٌ مِائَه ألفٍ",
+   "replace": "دِرهَمٌ مِائَة ألفٍ",
+   "number": 7855,
+   "item": "هاء في موضع تاء مربوطة: مائه ← مائة",
+   "witnesses": [
+    "shamela-7861",
+    "الموضع التالي في الطبعة نفسها"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-25",
+    "rule": "نعم، صحّحها (Docs/changes/2026-12-25-spelling-thulth.md)"
+   }
   }
  ]
 }
