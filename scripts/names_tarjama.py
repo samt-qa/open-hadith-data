@@ -113,7 +113,7 @@ def parse(text, sym):
             lo, hi = SPAN[out["tabaqa"]]
             y = next((out["death_year"] + c for c in (0, 100, 200) if lo <= out["death_year"] + c <= hi), None)
             out["death_year"], out["death_basis"] = y, "tabaqa" if y else None
-    d = None if dg else re.search(r"(?<![\u0621-\u064a])(?:مات|ماتت|توفي|توفيت|قتل|استشهد|واستشهد|ومات)(?! النبي| رسول)[^.]*?(?<![\u0621-\u064a])سنة ((?:[\u0621-\u064a]+ ?){1,5})", t)
+    d = None if dg else re.search(r"(?<![\u0621-\u064a])(?:مات|ماتت|توفي|توفيت|قتل|استشهد|واستشهد|ومات)(?! النبي| رسول)[^.]*?(?<![\u0621-\u064a])سنة (?!واحدة )((?:[\u0621-\u064a]+ ?){1,5})", t)  # «وماتا في سنة واحدة» ليس تاريخًا
     if d:
         between = t[d.start():d.start(1)]
         ws = d.group(1).split()
