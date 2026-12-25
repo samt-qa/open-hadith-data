@@ -1,6 +1,6 @@
 # معجم الرواة
 
-`bukhari.jsonl`: رواة صحيح البخاري، و`muslim.jsonl`: رواة صحيح مسلم، و`tirmidhi.jsonl`: رواة سنن الترمذي، و`nasai.jsonl`: رواة سنن النسائي، و`malik.jsonl`: رواة موطأ مالك، و`abudawud.jsonl`: رواة سنن أبي داود، و`ibnmajah.jsonl`: رواة سنن ابن ماجه، و`darimi.jsonl`: رواة مسند الدارمي، سطر JSON لكل راوٍ. و`id` في الكتب الأربعة الأولى هو نفسه في حقل `narrators` في بيانات الأحاديث، فبه يُربط الراوي بأحاديثه. أما الموطأ وأبو داود وابن ماجه والدارمي فلا وسم في نصها، وربطها في `links/`.
+`bukhari.jsonl`: رواة صحيح البخاري، و`muslim.jsonl`: رواة صحيح مسلم، و`tirmidhi.jsonl`: رواة سنن الترمذي، و`nasai.jsonl`: رواة سنن النسائي، و`malik.jsonl`: رواة موطأ مالك، و`abudawud.jsonl`: رواة سنن أبي داود، و`ibnmajah.jsonl`: رواة سنن ابن ماجه، و`darimi.jsonl`: رواة مسند الدارمي، و`ahmad.jsonl`: رواة مسند أحمد، سطر JSON لكل راوٍ. و`id` في الكتب الأربعة الأولى هو نفسه في حقل `narrators` في بيانات الأحاديث، فبه يُربط الراوي بأحاديثه. أما الموطأ وأبو داود وابن ماجه والدارمي ومسند أحمد فلا وسم في نصها، وربطها في `links/`.
 
 | الحقل | المعنى |
 |---|---|
@@ -23,7 +23,7 @@
 
 ## ملفات الربط `links/`
 
-`links/malik.jsonl` و`links/abudawud.jsonl` و`links/ibnmajah.jsonl` و`links/darimi.jsonl`: سطر لكل حديث، فيه `id` معرّف الحديث، و`narrators` أسماء سنده بترتيبها. ولكل اسم:
+`links/malik.jsonl` و`links/abudawud.jsonl` و`links/ibnmajah.jsonl` و`links/darimi.jsonl` و`links/ahmad.jsonl`: سطر لكل حديث، فيه `id` معرّف الحديث، و`narrators` أسماء سنده بترتيبها. ولكل اسم:
 
 | الحقل | المعنى |
 |---|---|
@@ -40,6 +40,7 @@
 - `0` للمبهم، مثل «رجل»، و`1` لجماعة مبهمين. فلا يدلان على شخص بعينه.
 
 **تنبيهات:**
+- في مسند أحمد رواة ليسوا في الكتب الستة، ومظنة تراجمهم «تعجيل المنفعة»، وليس في مصادر المشروع. فأكثرهم بلا تعيين (`null`).
 - `same_as` قد يشير إلى معرّف في معجم كتاب آخر، لا في الملف نفسه.
 - ما كان `null` فلم يُستخرج، ونصه في `taqrib_text`.
 - `grade` حال الراوي عند ابن حجر، وليس حكمًا على الحديث.
@@ -50,4 +51,4 @@ rows = [json.loads(l) for l in open("vowels/names/bukhari.jsonl", encoding="utf-
 thiqat = [r for r in rows if (r.get("grade") or "").startswith("ثقة")]
 ```
 
-السجل: [Docs/changes/2026-12-22-names-bukhari.md](../../Docs/changes/2026-12-22-names-bukhari.md)، [Docs/changes/2026-12-22-names-muslim.md](../../Docs/changes/2026-12-22-names-muslim.md)، [Docs/changes/2026-12-24-names-tirmidhi-nasai.md](../../Docs/changes/2026-12-24-names-tirmidhi-nasai.md)، [Docs/changes/2026-12-24-names-malik.md](../../Docs/changes/2026-12-24-names-malik.md)، [Docs/changes/2026-12-24-names-abudawud.md](../../Docs/changes/2026-12-24-names-abudawud.md)، [Docs/changes/2026-12-24-names-ibnmajah.md](../../Docs/changes/2026-12-24-names-ibnmajah.md)، [Docs/changes/2026-12-24-names-darimi.md](../../Docs/changes/2026-12-24-names-darimi.md)، [Docs/changes/2026-12-25-names-missed.md](../../Docs/changes/2026-12-25-names-missed.md)
+السجل: [Docs/changes/2026-12-22-names-bukhari.md](../../Docs/changes/2026-12-22-names-bukhari.md)، [Docs/changes/2026-12-22-names-muslim.md](../../Docs/changes/2026-12-22-names-muslim.md)، [Docs/changes/2026-12-24-names-tirmidhi-nasai.md](../../Docs/changes/2026-12-24-names-tirmidhi-nasai.md)، [Docs/changes/2026-12-24-names-malik.md](../../Docs/changes/2026-12-24-names-malik.md)، [Docs/changes/2026-12-24-names-abudawud.md](../../Docs/changes/2026-12-24-names-abudawud.md)، [Docs/changes/2026-12-24-names-ibnmajah.md](../../Docs/changes/2026-12-24-names-ibnmajah.md)، [Docs/changes/2026-12-24-names-darimi.md](../../Docs/changes/2026-12-24-names-darimi.md)، [Docs/changes/2026-12-25-names-missed.md](../../Docs/changes/2026-12-25-names-missed.md)، [Docs/changes/2026-12-25-names-ahmad.md](../../Docs/changes/2026-12-25-names-ahmad.md)
