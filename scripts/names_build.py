@@ -52,6 +52,7 @@ def main(col="bukhari"):
     missing = sorted(set(links if old else parts) - set(outs), key=key)
     if missing:
         sys.exit(f"ناقص: {len(missing)} راويًا، أولهم {missing[:5]}")
+    parts = {i: p for i, p in parts.items() if i in links}   # راوٍ لم يبق له موضع بعد تصحيح الربط
     taq = {}
     for t in rows("taqrib.jsonl", d):
         taq.setdefault(t["no"], []).append(t)
@@ -66,7 +67,7 @@ def main(col="bukhari"):
         return [a for a, b in books[book] if q in b]
 
     for i in sorted(parts, key=key):
-        p, o, fx = parts[i], outs[i], fixes.get(f"{col}:{i}") or fixes.get(str(i), {})
+        o, fx = outs[i], fixes.get(f"{col}:{i}") or fixes.get(str(i), {})
         words = {}
         for w in [w for f in links[i]["forms"] for w in WORD.findall(f)]:
             if w in words:
@@ -114,7 +115,7 @@ def main(col="bukhari"):
                 if MARKS.sub("", v) != f["text"]:
                     sys.exit(f"{i}: تغيّرت حروف الصورة {f['text']}")
                 f["vowelled"] = v
-        r = {"id": i, "mentions": p["mentions"], "forms": forms, "words": words, "taqrib_no": no, "taqrib_page": None,
+        r = {"id": i, "mentions": links[i]["mentions"], "forms": forms, "words": words, "taqrib_no": no, "taqrib_page": None,
              "link_note": fx.get("link_note", o.get("link_note"))}
         if no:
             c = taq[no]

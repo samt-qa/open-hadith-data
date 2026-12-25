@@ -144,6 +144,28 @@ def load_edition_names():
     return names
 
 
+def load_narrator_fixes():
+    """تصحيح معرّفات رواة أخطأ فيها وسم المصدر (decisions/narrator-fixes.json)."""
+    out = {}
+    for f in json.loads((ROOT / "decisions" / "narrator-fixes.json").read_text(encoding="utf-8"))["fixes"]:
+        out.setdefault(f["id"], []).append(f)
+    return out
+
+
+NARRATOR_FIXES = load_narrator_fixes()
+
+
+def fix_narrators(r):
+    """رواة السجل بعد تصحيح الوسم. يفشل إن لم يطابق التصحيحُ السجل."""
+    ns = [dict(n) for n in r["narrators"]]
+    for f in NARRATOR_FIXES.get(r["id"], []):
+        n = ns[f["position"] - 1] if f["position"] <= len(ns) else {}
+        if n.get("id") != f["from"] or strip_vowels(n["name"]) != f["name"]:
+            sys.exit(f"خطأ: تصحيح الراوي لا يطابق السجل {r['id']}: {f['name']}")
+        n["id"] = f["to"]
+    return ns
+
+
 def build_record(r, col, editions, split, conc, links, gradings, keep_vowels, stats):
     v = (lambda s: s) if keep_vowels else strip_vowels
     printed = (r.get("numbers") or {}).get("printed") or []
@@ -181,7 +203,7 @@ def build_record(r, col, editions, split, conc, links, gradings, keep_vowels, st
     out["matn_confidence"] = conf
     out["matn_method"] = method
     if r.get("narrators"):
-        out["narrators"] = [{"id": n["id"], "name": v(n["name"])} for n in r["narrators"]]
+        out["narrators"] = [{"id": n["id"], "name": v(n["name"])} for n in fix_narrators(r)]
     out["refs"] = conc.get(r["id"], {})
     if r["id"] in links:
         out["links"] = links[r["id"]]

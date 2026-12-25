@@ -25587,23 +25587,6 @@
   {
    "collection": "ahmad",
    "shamela": 25794,
-   "entry": 20733,
-   "find": "عَنْ عَنْ",
-   "replace": "عَنْ",
-   "number": 24535,
-   "item": "كلمة سقطت أو تكررت",
-   "witnesses": [],
-   "note": "الدليل من الإملاء أو السياق وحده",
-   "decision": {
-    "by": "owner",
-    "date": "2026-12-24",
-    "rule": "خطأ ظاهر وافق المالك على تصحيحه من قائمة الـ766 (Docs/changes/2026-12-24-text-fixes-ahmad.md)"
-   },
-   "kitab": 15
-  },
-  {
-   "collection": "ahmad",
-   "shamela": 25794,
    "entry": 23216,
    "find": "ﷺ مُحَمَّدٍ",
    "replace": "مُحَمَّدٍ ﷺ",

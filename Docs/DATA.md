@@ -45,7 +45,7 @@ All files are UTF-8. Records follow the order of the printed edition.
 | `matn` | string \| null | المتن | body text |
 | `matn_confidence` | string \| null | ثقة الفصل بين السند والمتن (القسم 5) | confidence of the isnad/matn split |
 | `matn_method` | string \| null | الطريقة التي فُصل بها | how the split was made |
-| `narrators` | [{id, name}] | الرواة بترتيبهم في السند، في الكتب التي فيها ذلك فقط. المعرّف من الشاملة | narrators in chain order (only where the source tags them); ids from Shamela |
+| `narrators` | [{id, name}] | الرواة بترتيبهم في السند، في الكتب التي فيها ذلك فقط. المعرّف من الشاملة، وما ثبت خطؤه صُحّح في `decisions/narrator-fixes.json` | narrators in chain order (only where the source tags them); ids from Shamela, with documented corrections in `decisions/narrator-fixes.json` |
 | `refs` | object | رقم الحديث في ترقيمات أخرى: `{"نظام": قيمة}` | numbers of this hadith in other numbering systems |
 | `links` | object | الكتب التسعة وحدها. `books`: الكتب التي وُجد فيها الحديث نفسه، و`agreed_upon`: في الصحيحين معًا، و`same` و`unknown` و`shahid`: المعرّفات المرتبطة. ربط آلي، وغيابه ليس دليلًا على العدم. الشرح: `links/README.md` | Nine Books only: computed links to the same hadith elsewhere. `agreed_upon` = found in both al-Bukhari and Muslim. A missing link is not proof of absence |
 | `gradings` | [object] | أحكام العلماء منسوبة إليهم: `by` و`text`، وتصنيفها في `hadith` (على الحديث) و`isnad` (على الإسناد وحده) و`general`. الشرح: `gradings/README.md` | rulings attributed to the named scholar: verbatim `text`, plus an automatic class for the hadith, for this isnad only, or unspecified |
