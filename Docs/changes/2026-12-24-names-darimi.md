@@ -474,3 +474,7 @@
 ## التراجع
 
 يُحذف `vowels/names/darimi.jsonl` و`vowels/names/links/darimi.jsonl` وقيود `darimi:` من `decisions/names-fixes.json`، ولا يؤثر ذلك في غيرها.
+
+## تصحيح لاحق (2026-12-25): التباس الراوي بسَمِيّه
+
+فُحص المعجم، ولم يتغير ربطه، وأضيف `same_as` لراويين. والتفصيل في [سجل الفحص](2026-12-25-names-namesakes.md).

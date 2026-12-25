@@ -261,3 +261,7 @@
 ## التراجع
 
 يُحذف `vowels/names/ibnmajah.jsonl` و`vowels/names/links/ibnmajah.jsonl` وقيود `ibnmajah:` من `decisions/names-fixes.json`، ولا يؤثر ذلك في غيرها.
+
+## تصحيح لاحق (2026-12-25): التباس الراوي بسَمِيّه
+
+صُحّح ربط 6 أسماء في 6 أحاديث، وغير المعيّن 74. **والأخطاء في الإصدار 0.5.0.** والتفصيل في [سجل الفحص](2026-12-25-names-namesakes.md).
