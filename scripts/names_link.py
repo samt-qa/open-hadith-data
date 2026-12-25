@@ -58,11 +58,17 @@ def norm(s):
 
 def taqrib():
     pages = json.loads((ROOT / "كتب الضبط/8609/8609.json").read_text(encoding="utf-8"))["pages"]
-    out, sec = [], "رجال"
+    out, cut = [], ""                      # cut: رقم في آخر الصفحة، وترجمته في أول ما بعدها
     for p in pages:
         t = re.sub("<[^>]+>", "", p["text"]).split("_________")[0]
-        for line in re.split(r"\n|(?=\[\] )", t):
-            line = line.strip()
+        for line in re.split(r"\n|(?=\[\] )|(?<=\S) (?=[٠-٩]{3,4}\s*-\s)", t):
+            line = cut + line.strip()
+            cut = ""
+            if re.fullmatch(r"[٠-٩]+\s*-", line):
+                cut = line + " "
+                continue
+            if re.fullmatch(r"\[[٠-٩]+\s*-.+\]", line):      # ترجمة زادها المحقق بين قوسين
+                line = line[1:-1]
             m = re.match(r"([٠-٩]+)\s*-\s*(.+)", line)
             if m:
                 w = m.group(2).split()

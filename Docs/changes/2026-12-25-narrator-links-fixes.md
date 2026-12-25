@@ -107,3 +107,5 @@
 - `disputes/compared.jsonl`: معرّف أحمد 17640.
 - `scripts/names_build.py`: مفتاحا `set` و`review_note` في `decisions/names-fixes.json`. و`scripts/names_link.py` يقبل `ext-`. و`scripts/narrator_cards.py` يعرض السنة المصححة ومعها سنة التقريب.
 - هذه التصحيحات والبطاقات ليست في الإصدار المنشور 0.8.0.
+
+**استدراك (2026-12-25):** قولنا إن نصر بن عبد الرحمن القرشي المكي (`6537`) لا ترجمة له في نسخة التقريب عندنا خطأ. ترجمته برقم 7117، ولم تكن مستخرجة لأن المحقق وضعها بين قوسين. وصُحّح ذلك في [2026-12-25-narrator-shamela-audit.md](2026-12-25-narrator-shamela-audit.md).

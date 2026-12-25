@@ -13921,6 +13921,7 @@
 {"id": "tirmidhi:2143", "narrator": 3913, "name": "ابن مسعود"}
 {"id": "tirmidhi:2144", "narrator": 1091, "name": "جابر بن عبد الله"}
 {"id": "tirmidhi:2147", "narrator": 7142, "name": "أبي عزة"}
+{"id": "tirmidhi:2148", "narrator": 265, "name": "أبيه،"}
 {"id": "tirmidhi:2150", "narrator": 3706, "name": "أبيه،"}
 {"id": "tirmidhi:2151", "narrator": 2289, "name": "سعد"}
 {"id": "tirmidhi:2152", "narrator": 3807, "name": "ابن عمر"}
@@ -40213,6 +40214,7 @@
 {"id": "ahmad:15443", "narrator": 2885, "name": "صخر الغامدي"}
 {"id": "ahmad:15445", "narrator": "taqrib-5675", "name": "أبي"}
 {"id": "ahmad:15448", "narrator": 150, "name": "ابن عابس الجهني"}
+{"id": "ahmad:15449", "narrator": "taqrib-8278", "name": "أبي"}
 {"id": "ahmad:15450", "narrator": 4930, "name": "عمير بن سلمة الضمري"}
 {"id": "ahmad:15451", "narrator": 5546, "name": "محمد بن حاطب الجمحي"}
 {"id": "ahmad:15452", "narrator": 5546, "name": "محمد بن حاطب"}
@@ -40226,6 +40228,7 @@
 {"id": "ahmad:15467", "narrator": 5415, "name": "عمي مجمع ابن جارية"}
 {"id": "ahmad:15469", "narrator": 5415, "name": "مجمع ابن جارية"}
 {"id": "ahmad:15470", "narrator": 5415, "name": "عمه مجمع ابن جارية الأنصاري"}
+{"id": "ahmad:15472", "narrator": 265, "name": "أبيه"}
 {"id": "ahmad:15476", "narrator": 5247, "name": "قيس بن سعد"}
 {"id": "ahmad:15477", "narrator": 5247, "name": "قيس بن سعد"}
 {"id": "ahmad:15479", "narrator": 5247, "name": "قيس بن سعد بن عبادة"}
