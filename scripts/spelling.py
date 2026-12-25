@@ -1,4 +1,4 @@
-"""توحيد الرسم الذي قرره المالك للكتب التسعة (decisions/spelling.json).
+"""توحيد الرسم الذي قرره المالك للكتب كلها (decisions/spelling.json).
 
 الاستعمال:
     python -X utf8 -I scripts/spelling.py            # يعدّ المواضع في كل كتاب
@@ -29,8 +29,9 @@ _START = "(?<![\u0621-\u0652])"
 _END = "(?![\u0621-\u0652])"
 _PRE = f"(?:[وف]{H})?(?:[بلك]{H})?(?:{_w('ال')}|{_w('لل')})?"
 _NUM = "|".join(_w(x) for x in ("ثلاث", "أربع", "خمس", "ست", "سبع", "ثمان", "تسع"))
+# ويقبل الموصول بلا ألف «خمسمئة»، ومن قُطع بينهما السطر.
 # الكسر «خُمُس، سُبُع، تُسُع» مضموم الأول، فليس عددًا مركبًا
-MIAT = re.compile(f"{_START}(?P<a>{_PRE}(?!(?:[خست]\u064f))(?:{_NUM}))[ \u00a0]+(?P<m>م{H})ا?{H}(?P<e>ئ{H}ة{H}){_END}")
+MIAT = re.compile(f"{_START}(?P<a>{_PRE}(?!(?:[خست]\u064f))(?:{_NUM}))[ \u00a0\n]*(?:(?<=[ \u00a0\n])|(?=م{H}ئ))(?P<m>م{H})ا?{H}(?P<e>ئ{H}ة{H}){_END}")
 ZINA = re.compile(f"{_START}(?P<a>(?:[وف]{H})?(?:(?:[بلك]{H})?{_w('ال')}|{_w('لل')}|[بك]{H})ز{H}ن{H})ى(?P<e>{H}){_END}")
 AYA = re.compile("(﴿[^﴾]*﴾)")
 # آية بلا قوسين في عناوين الأبواب: ﴿ولا تقربوا الزنى﴾
@@ -88,6 +89,8 @@ def apply(records, collection):
 
 def apply_vowels(collection):
     path = ROOT / "vowels" / f"{collection}.jsonl"
+    if not path.exists():  # التشكيل للكتب التسعة وحدها
+        return 0
     out, n = [], 0
     for line in path.read_text(encoding="utf-8").splitlines():
         r = json.loads(line)

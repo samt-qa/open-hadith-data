@@ -1,7 +1,7 @@
 # open-hadith-data — دليل البيانات / Data guide
 
-الإصدار 0.7.0 · 27 كتابًا · 251,400 حديث
-Release 0.7.0 · 27 collections · 251,400 hadith records
+الإصدار 0.7.1-dev (لم يُنشر) · 27 كتابًا · 251,400 حديث
+Release 0.7.1-dev (unreleased) · 27 collections · 251,400 hadith records
 
 يُبنى الإصدار بالأمر `make release` (أو `python -I scripts/export_release.py`) في `build/release/`.
 The release is built with `make release` into `build/release/`.
@@ -21,7 +21,7 @@ The release is built with `make release` into `build/release/`.
 | `manifest.json` | الإصدار، والتاريخ، والأعداد، والطبعات، وsha256 كل ملف وحجمه / version, date, counts, editions, sha256 + size of every file |
 | `README_DATA.md` | هذا الملف / this file |
 | `LICENSE-DATA.md` | الرخصة / license |
-| `open-hadith-data-0.7.0.zip` | الحزمة كاملة / the whole bundle |
+| `open-hadith-data-0.7.1-dev.zip` | الحزمة كاملة / the whole bundle |
 | `external.zip` | حزمة منفصلة، ليست داخل الحزمة الكاملة: شروح وتخريج وأحكام وأقوال من قاعدة خارجية. **لا تشملها رخصة المشروع.** دليلها `external/README.md` / separate download, not in the bundle: commentaries, takhrij, rulings and sayings from an external database. **Not covered by the project licence** |
 
 الترميز UTF-8 في كل الملفات. ترتيب السجلات ترتيب الطبعة.
@@ -54,7 +54,7 @@ All files are UTF-8. Records follow the order of the printed edition.
 | `links` | object | الكتب التسعة وحدها. `books`: الكتب التي وُجد فيها الحديث نفسه، و`agreed_upon`: في الصحيحين معًا، و`same` و`unknown` و`shahid`: المعرّفات المرتبطة. ربط آلي، وغيابه ليس دليلًا على العدم. الشرح: `links/README.md` | Nine Books only: computed links to the same hadith elsewhere. `agreed_upon` = found in both al-Bukhari and Muslim. A missing link is not proof of absence |
 | `gradings` | [object] | أحكام العلماء منسوبة إليهم: `by` و`text`، وتصنيفها في `hadith` (على الحديث) و`isnad` (على الإسناد وحده) و`general`. الشرح: `gradings/README.md` | rulings attributed to the named scholar: verbatim `text`, plus an automatic class for the hadith, for this isnad only, or unspecified |
 | `disputes` | [object] | الكتب التسعة وحدها: مواضع فيها قول آخر غير ما اعتمدناه، في اللفظ أو الضبط أو الراوي، لتُعرض حاشيةً. لا تغيّر النص. الحقول ومعنى `verdict` في `disputes/README.md`. **وفي نوع `vowel` كلمات مشكولة من ضبط المشروع** | Nine Books only: places where another reading, vocalisation or narrator identification exists, for use as footnotes; never alters the text. See `disputes/README.md`. The `vowel` kind contains vocalised words, vocalised by this project |
-| `spelling` | [{from, to, in}] | كلمات وُحّد رسمها (المئات و«الزنا») وأصلها في الطبعة. و`in` إن كانت في عنوان الكتاب أو الباب | words whose spelling was unified, with the printed form; `in` marks a title |
+| `spelling` | [{from, to, in}] | كلمات وُحّد رسمها في الكتب كلها (المئات و«الزنا») وأصلها في الطبعة. و`in` إن كانت في عنوان الكتاب أو الباب | words whose spelling was unified in all books, with the printed form; `in` marks a title |
 | `added` | object | الحديث ليس في نسخة الأساس فأُضيف: مصدره وشواهده وموضعه. و`disputed` إن حذفه المحقق عمدًا | the hadith was missing from the base copy and was added: source, witnesses, place; `disputed` when the editor left it out on purpose |
 | `verse_refs` | [string] | الآيات المحال إليها، مثل `"التوبة: ١٠٨"` | Quran verses referenced |
 | `taqasim` | [string] | ابن حبان وحده: موضعه في «التقاسيم والأنواع» | Ibn Hibban only: position in al-Taqasim |
