@@ -62,6 +62,7 @@
 
 ## ملفات متصلة
 
+- [pending-text-decisions.md](../../vowels/pending-text-decisions.md): مواضع في المسند والدارمي تنتظر قرار المالك، ومعها الطبعة والجزء والصفحة.
 - [text-suspects.md](../../vowels/gold/text-suspects.md): كل المواضع التي يُشك في حروفها، وحالة كل منها.
 - [text-fixes-proposed.md](../../vowels/gold/text-fixes-proposed.md): قائمة الـ25 كما عُرضت على المالك.
 - [dev-review.md](../../vowels/gold/dev-review.md) و[test-review.md](../../vowels/gold/test-review.md): العينة المشكولة وقرارات المراجعة.
