@@ -27,3 +27,7 @@ print(len(SIX & set(r["books"])))          # في كم من الستة؟
 ```
 
 للبناء: `python -I scripts/parallels.py pairs` ثم `train` (يحتاج numpy) ثم `build`.
+
+## companions.jsonl
+
+صحابي الحديث في 48,832 حديثًا من الكتب التسعة: `id` الحديث، و`narrator` معرّف الصحابي في `vowels/names/`، و`name` اسمه كما في السند. يبنيه `scripts/companions.py`، ولا يُكتب إلا إن وافق سندُنا مصدرًا خارجيًا. وغياب الحديث منه يعني أن صحابيه لم يُحسم آليًا.

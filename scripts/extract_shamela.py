@@ -34,7 +34,7 @@ PAGE_MARK = re.compile(r"⦗([٠-٩]+)⦘")
 NARRATOR = re.compile(r'<a href="inr://man-(\d+)">(.*?)</a>', re.S)
 MATN = re.compile(r"<hadeeth-\d+>(.*?)<hadeeth>", re.S)
 TAG = re.compile(r"<[^>]+>")
-NOTE_REF = re.compile(r"\(\^[٠-٩0-9]+\)")
+NOTE_REF = re.compile(r"\(\^(?:[٠-٩0-9]+|\*)\)")
 SEP = "_________"
 # <hr> فاصل حواشٍ إن تلاه قوس («(تعليق الشاملة)»، «(^١)»)؛ وقد يسبق حديثًا من هامش المطبوع فلا يُقطع عنده
 # النسائي 829: «<hr> <span title>(تعليق الشاملة)</span>» عنوان فوق الحواشي لا كتاب
@@ -1685,13 +1685,14 @@ class Extractor:
                 if am and r["type"] == "hadith":
                     r["numbers"]["athar"] = int(am.group(1).translate(AR))
                 raw = re.sub(r"⁤[٠-٩]+⁤", "", raw)
-            if self.collection in ("nasaikubra", "tahawi", "adabmufrad"):
+            if self.collection in ("nasaikubra", "tahawi", "adabmufrad", "ibnmajah", "darimi", "ahmad"):
                 # إحالة آية سورة اسمها حرف واحد «[ص: ٣٥]»، «[ق: ١]» (لا يلتقطها VERSE_REF) ← verse_refs
                 one = re.findall(r"\s*\[([صقن]:\s*[٠-٩]+(?:\s*[-–،,]\s*[٠-٩]+)*)\]", raw)
                 if one:
                     r.setdefault("verse_refs", []).extend(one)
                     raw = re.sub(r"\s*\[[صقن]:\s*[٠-٩]+(?:\s*[-–،,]\s*[٠-٩]+)*\]", "", raw)
-            if (self.collection in ("ibnmajah", "malik", "adabmufrad", "nasaikubra", "tahawi", "abuyala", "bazzar")
+            if (self.collection in ("ibnmajah", "malik", "adabmufrad", "nasaikubra", "tahawi", "abuyala", "bazzar",
+                                    "ahmad", "abudawud", "darimi")
                     or self.collection in TABARANI):
                 # (وأبو يعلى 12520 والبزار 12981 كذلك)
                 # وسم بحر الشعر «[البحر الطويل]» من محقق الشاملة ← حقل meter (ليس من النص)
@@ -1735,7 +1736,7 @@ class Extractor:
                     r["cross_refs"] = [int(x) for g in xr for x in g.split(",") if x]
             refs = [clean(m.group(0))[1:-1] for m in VERSE_REF.finditer(raw)]
             if refs:
-                r["verse_refs"] = refs
+                r.setdefault("verse_refs", []).extend(refs)
                 raw = VERSE_REF.sub("", raw)
             r["text"] = clean(raw)
             if r["type"] == "hadith":
