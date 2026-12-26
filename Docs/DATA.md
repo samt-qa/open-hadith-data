@@ -80,12 +80,16 @@ Full schema: `Docs/record.schema.json`.
 - إن تكرر الرقم نفسه في الكتاب: الأول `muslim:5`، والتالي `muslim:5.2`، ثم `.3`.
 - أحاديث «الملحق المستدرك» في مسند أحمد: `ahmad:m<n>`، وn رقمه في الملحق (في الطبعة `24009/n`).
 - الحديث المضاف وليس في نسخة الأساس: معرّف ما قبله وبعده `m`، مثل `ahmad:381m`، ثم `m2` و`m3`. ومنه ما له رقم في الطبعة فيأخذه، مثل `bukhari:7123`.
+- **الرقم المطبوع ليس مفتاحًا:** يتكرر في مسلم لأن الترقيم يُعاد في كل كتاب، وفي المعجم الكبير للطبراني لأنه يُعاد في بعض أجزائه (9,426 من 21,924). فاستعمل `id`.
+- ما طُبع رقمه خطأً: الصواب في `printed` والمطبوع في `printed_as`. وإن كان للحديث رقمان في مصنف ابن أبي شيبة فالثاني في `second`.
+- أرقام الآيات بين قوسين في متون ابن أبي شيبة والبيهقي من نص الطبعة.
 - الحديث بلا رقم: `<collection>:u<seq>`، وseq ترتيبه في ملف الاستخراج.
 - المعرّف ثابت ما دامت الطبعة ثابتة واستخراجها ثابتًا، ويحرسه فحص الانحدار (`make test`). لن يتغير معرّف في الإصدارات 0.x إلا بتغيير الطبعة، ويُذكر ذلك في سجل التغييرات.
 - **استثناء في 0.3.1:** فُصلت في مسند أحمد أحاديث كانت مدموجة، فتغيّر 96 معرّفًا: 91 في الملحق (`u…` صارت `m…`)، و`24009` ← `m1`، و`16663` ← `16662`، و`9478.2` ← `9478.3`، و`9478.3` ← `9478.4`، و`10266.2` ← `10266.3`. والمعرّفات `24009` و`16663` و`9478.2` و`9478.3` و`10266.2` صارت لأحاديث أخرى. الجدول في `Docs/changes/2026-12-24-split-ahmad.md`.
 
 - Format `<collection>:<n>` where n is the first printed number.
 - Added hadiths missing from the base copy get the preceding id plus `m` (`ahmad:381m`, then `m2`…), or their own printed number where the edition has one (`bukhari:7123`).
+- **A printed number is not a key:** it repeats in Muslim (numbering restarts in each book) and in al-Tabarani's al-Mu'jam al-Kabir (it restarts in some volumes: 9,426 of 21,924). Use `id`. `printed_as` keeps a misprinted number, and `second` a second number of the same hadith (Ibn Abi Shaybah).
 - Repeated numbers get `.2`, `.3`… in file order; unnumbered records get `u<seq>`; the appendix of Musnad Ahmad gets `ahmad:m<n>`.
 - Ids are stable as long as the edition and the extraction are unchanged (guarded by the regression test). An id changes only if the base edition changes, and that will be announced.
 - **Exception in 0.3.1:** merged hadiths of Musnad Ahmad were split, which changed 96 ids: 91 in the appendix (`u…` became `m…`), plus `24009` → `m1`, `16663` → `16662`, `9478.2` → `9478.3`, `9478.3` → `9478.4`, `10266.2` → `10266.3`. The ids `24009`, `16663`, `9478.2`, `9478.3` and `10266.2` now name other hadiths. Table: `Docs/changes/2026-12-24-split-ahmad.md`.
@@ -107,7 +111,8 @@ Full schema: `Docs/record.schema.json`.
 
 يفصل `scripts/matn.py` كل حديث إلى سند ومتن. السند والمتن مقطعان حرفيان من النص المشكول، ثم تُزال الحركات (القسم 4). الحقل `matn_method`:
 
-- **`source`:** المتن معلَّم في ملف المصدر نفسه، ووُجد في النص حرفيًّا. ثقته `high` دائمًا. (في البخاري ومسلم والترمذي والنسائي والطيالسي وابن الجارود.)
+- **`source`:** المتن معلَّم في ملف المصدر نفسه، ووُجد في النص حرفيًّا. ثقته `high`، إلا مواضع قليلة يحيط فيها الوسم بالحديث كله بسنده، فيُفصل السند داخله آليًّا وثقته `medium` أو `low`. (في البخاري ومسلم والترمذي والنسائي والطيالسي وابن الجارود.)
+- **`fix`:** حدّ صُحّح بالمراجعة، وهو في `decisions/matn-fixes.json`. ثقته `high`.
 - **`heuristic`:** فصل آلي بقواعد صريحة على صيغ الأداء («حدثنا»، «أخبرنا»، «عن»…) وعلامات القول، وعلامة التنصيص «.
 
 ومستويات `matn_confidence` في الطريقة الآلية:
@@ -115,11 +120,12 @@ Full schema: `Docs/record.schema.json`.
 - **`high`:** ذكر النبي ﷺ بعد آخر صيغة أداء («قال رسول الله ﷺ»…)، أو اتفاق القرينة اللفظية وعلامة « على الموضع نفسه.
 - **`medium`:** قرينة واحدة متوسطة: فعل قول بعد السند، أو «أن النبي ﷺ»، أو نقطتا القول، أو علامة « وحدها.
 - **`low`:** قرينة ضعيفة («أنّ» وحدها، أو إحالة مثل «مثله/نحوه»، أو متن من ثلاث كلمات فأقل)، أو تعارض القرينتين. استعمله بحذر.
+- **سند بلا متن:** `matn` فارغ و`isnad` هو النص، وثقته `low` في الفصل الآلي. ومنه الإحالة («بمثله») وما بعد سنده تعليق من المصنف («قال أبو داود:…»).
 - **`null`:** لم يُفصل الحديث (لا قرينة، أو أثر بلا سند)، فـ`isnad` و`matn` فارغان، والنص كله في `text`.
 
 توزيع القيم في كل إصدار مسجَّل في `manifest.json` تحت `matn`. و`text` هو المرجع دائمًا، والفصل مساعد. ومقاييس دقة الطريقة الآلية على المعيار الذهبي: `python -I scripts/matn.py --eval`.
 
-`matn_method` is `source` when the source file marks the matn itself (always `high`), or `heuristic` for rule-based splitting on transmission formulas, speech markers and the « quotation mark. Heuristic confidence: **high** = the Prophet ﷺ is named right after the last transmission formula, or lexical and quotation cues agree; **medium** = one moderate cue (speech verb, "anna al-nabi", colon, or « alone); **low** = weak cue, a back-reference ("mithlahu"), a matn of ≤3 words, or conflicting cues; **null** = no split. The distribution is recorded in `manifest.json` → `matn`. `text` is always authoritative.
+`matn_method` is `source` when the source file marks the matn itself (`high`, except a few records where the mark covers the whole hadith and the chain is split off by rule: `medium` or `low`), `fix` when the boundary was corrected by review (`decisions/matn-fixes.json`, `high`), or `heuristic` for rule-based splitting on transmission formulas, speech markers and the « quotation mark. Heuristic confidence: **high** = the Prophet ﷺ is named right after the last transmission formula, or lexical and quotation cues agree; **medium** = one moderate cue (speech verb, "anna al-nabi", colon, or « alone); **low** = weak cue, a back-reference ("mithlahu"), a matn of ≤3 words, or conflicting cues; **null** = no split. The distribution is recorded in `manifest.json` → `matn`. `text` is always authoritative.
 
 ---
 
@@ -170,6 +176,8 @@ Records are built from a whitelist and every record is checked automatically; th
 - **صُحّح في 0.6.1:** 42 اسمًا كانت مربوطة بغير أصحابها، و23 وسمًا خاطئًا في المصدر في البخاري ومسلم والترمذي والنسائي. وعُيّن 63 اسمًا، وأضيفت تراجم 128 راويًا مذكورين بلفظ «أبيه» ونحوه.
 - **صُحّح في 0.7.0:** 111 اسمًا في الكتب التسعة كانت معيَّنة بغير أصحابها، وعُيّن 22 اسمًا كانت مبهمة. وما بقي فيه قول آخر مذكور في `disputes` بنوع `narrator`.
 - **صُحّح في 0.9.0:** قوبلت المعرّفات العددية كلها (5,154) بصفحات الرواة في الشاملة. فصُحّح تعيين 34 اسمًا، ومعها 10 أسماء تغيّر معرّفها إلى معرّف آخر للراوي نفسه. وأضيفت تراجم 36 راويًا، وبُدّلت 6 كانت لغير أصحابها، وصُحّحت سنة الوفاة لـ15 راويًا. وسنة التقريب باقية في `taqrib_death_year` إن خالفت.
+- **المعاجم للكتب التسعة وحدها:** في مسند الطيالسي والمنتقى 269 معرّفًا بلا ترجمة. وأكثرها ورودًا 13865، وهو يونس بن حبيب راوي مسند الطيالسي.
+- **`sahabi`:** لمن نص التقريب على صحبته. ومن اختُلف فيه أو له رؤية فلا تُوضع له، وعبارته في `taqrib_text`.
 - **`id`:** عدد من الشاملة، أو نص `taqrib-<رقم>` لمن لم يُعرف معرّفه فيها حين رُبط، والرقم رقم ترجمته في تقريب التهذيب (فإن عُرف بعدُ ذُكر في `same_as`)، أو نص `ext-<رقم>` لمن لا ترجمة له فيه (الرقم في `external/narrators`). و`0` و`1` و`2` للمبهمين.
 - **`same_as`:** معرّف آخر للراوي نفسه. وقد يكون في معجم كتاب آخر، فابحث عنه في كل الكتب لا في كتاب الصف وحده. فإن كان في الصفين رقما ترجمة (`taqrib_no`) مختلفان فليسا شخصًا واحدًا.
 - **أبو داود وابن ماجه والموطأ والدارمي ومسند أحمد:** لا وسم لرواتها في النص، فلا يوجد الحقل `narrators` في سجلاتها. وربطها من عمل المشروع في `narrators/links/` وجدول `narrator_links`.
@@ -183,6 +191,8 @@ Records are built from a whitelist and every record is checked automatically; th
 - **Corrected in 0.6.1:** 42 links that pointed to the wrong narrator, and 23 wrong narrator tags in the source of al-Bukhari, Muslim, al-Tirmidhi and al-Nasa'i. 63 names were resolved, and biographies were added for 128 narrators mentioned only as "his father" and the like.
 - **Corrected in 0.7.0:** 111 names in the Nine Books that pointed to the wrong narrator, and 22 unnamed narrators were identified. Remaining differences of opinion are in `disputes` with kind `narrator`.
 - **Corrected in 0.9.0:** all 5,154 numeric ids were checked against the narrator pages on Shamela. 34 names now point to the right narrator, and 10 more moved to another id of the same person. 36 narrators gained a biography, 6 biographies that belonged to someone else were replaced, and 15 death years were corrected (`taqrib_death_year` keeps the Taqrib's year where it differs).
+- **The dictionaries cover the Nine Books only:** 269 narrator ids in al-Tayalisi and Ibn al-Jarud have no biography. The most frequent, 13865, is Yunus b. Habib, who transmits Musnad al-Tayalisi.
+- **`sahabi`** is set when the Taqrib states that the person was a Companion. Disputed cases are left unset; see `taqrib_text`.
 - **`id`** is an integer from Shamela, or the string `taqrib-<n>` (entry number in Taqrib al-Tahdhib) when the Shamela id was not known at linking time (`same_as` gives it if it was found later), or `ext-<n>` (`ext` in `external/narrators`) for those not in the Taqrib either. `0`, `1` and `2` are unnamed persons.
 - **`same_as`** is another id of the same narrator. It may belong to another book's dictionary, so look it up across all collections, not only the row's own. If both rows have a `taqrib_no` and the numbers differ, they are not the same person.
 - **Abu Dawud, Ibn Majah, the Muwatta, al-Darimi and Musnad Ahmad** carry no narrator tags in the source, so their records have no `narrators` field. This project's own links are in `narrators/links/` and the `narrator_links` table; `method` (`by` in the file) gives the reason: `شاهد` another edition, `اسم` name alone, `شيخ` teacher, `تلميذ` student, `مراجعة` reviewed.

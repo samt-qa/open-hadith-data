@@ -1060,6 +1060,7 @@
 {"id":"ibnhibban:1243","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:1244","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnhibban:1245","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
+{"id":"ibnhibban:1246","by":"arnaout","text":"رجاله رجال الصحيح"}
 {"id":"ibnhibban:1247","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:1248","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:1249","by":"arnaout","text":"إسناده على شرط الشيخين"}
@@ -1149,6 +1150,8 @@
 {"id":"ibnhibban:1342","by":"arnaout","text":"إسناده قوي","isnad":"jayyid"}
 {"id":"ibnhibban:1343","by":"arnaout","text":"رجاله رجال الصحيح"}
 {"id":"ibnhibban:1346","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
+{"id":"ibnhibban:1347","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
+{"id":"ibnhibban:1348","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnhibban:1349","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
 {"id":"ibnhibban:1350","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:1351","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
@@ -1837,6 +1840,7 @@
 {"id":"ibnhibban:2130","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
 {"id":"ibnhibban:2131","by":"arnaout","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
 {"id":"ibnhibban:2132","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
+{"id":"ibnhibban:2134","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
 {"id":"ibnhibban:2136","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:2137","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
 {"id":"ibnhibban:2138","by":"arnaout","text":"إسناده على شرطهما"}
@@ -2143,6 +2147,7 @@
 {"id":"ibnhibban:2476","by":"arnaout","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
 {"id":"ibnhibban:2477","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:2478","by":"arnaout","text":"إسناده صحيح رجاله رجال الصحيح","isnad":"sahih"}
+{"id":"ibnhibban:2479","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:2482","by":"arnaout","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"ibnhibban:2484","by":"arnaout","text":"إسناده ضعيف لجهالة محمد بن موسى بن الحارث وأبيه","isnad":"daif","flaws":["majhul"]}
 {"id":"ibnhibban:2485","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
@@ -3028,6 +3033,7 @@
 {"id":"ibnhibban:3413","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:3414","by":"arnaout","text":"إسناده قوي وقد تقدم برقم (٣٤١٢)","isnad":"jayyid"}
 {"id":"ibnhibban:3415","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"ibnhibban:3416","by":"arnaout","text":"إسناده صحيح على شرط مسلم وسيرد عند المؤلف من طرق أخرى برقم (٣٤٢٢) (٣٤٢٣) (٣٤٢٤)","isnad":"sahih"}
 {"id":"ibnhibban:3417","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:3418","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:3419","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
@@ -4775,6 +4781,7 @@
 {"id":"ibnhibban:5287","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ibnhibban:5287.2","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ibnhibban:5288","by":"arnaout","text":"إسناده صحيح على شرط الشيخان أبو الوليد هوا الطيالسي هشام بن عبد الملك وليث: هو ابن سعد","isnad":"sahih"}
+{"id":"ibnhibban:5289","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ibnhibban:5290","by":"arnaout","text":"إسناده صحيح على شرط مسلم رجاله ثقات رجال الشيخين غير هارون بن سعيد الايلي فمن رجال مسلم ابن وهب:أبو عبد الله","isnad":"sahih"}
 {"id":"ibnhibban:5291","by":"arnaout","text":"إسناده صحيح على شرط البخاري رجاله ثقات رجال الشيخين غير الحسن بن محمد فثقة رواه له البخاري","isnad":"sahih"}
 {"id":"ibnhibban:5292","by":"arnaout","text":"إسناده صحيح على شرط الشيخين وسماع يزيد بن زريع من سعيد بن أبي عروبة قبل الاختلاط","isnad":"sahih"}
@@ -4824,7 +4831,8 @@
 {"id":"ibnhibban:5355","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ibnhibban:5358","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
 {"id":"ibnhibban:5359","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
-{"id":"ibnhibban:5361","by":"arnaout","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
+{"id":"ibnhibban:5361","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
+{"id":"ibnhibban:5362","by":"arnaout","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
 {"id":"ibnhibban:5363","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:5365","by":"arnaout","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"ibnhibban:5366","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
@@ -4913,6 +4921,7 @@
 {"id":"ibnhibban:5514","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:5515","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:5516","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
+{"id":"ibnhibban:5517","by":"arnaout","text":"إسناده قوي","isnad":"jayyid"}
 {"id":"ibnhibban:5518","by":"arnaout","text":"إسناده قوي رجاله رجال الشيخين غير محمد بن إسحاق","isnad":"jayyid"}
 {"id":"ibnhibban:5519","by":"arnaout","text":"حديث صحيح لغيره، وإسناده ضعيف","hadith":"sahih"}
 {"id":"ibnhibban:5520","by":"arnaout","text":"إسناده صحيح على شرط الشيخين أبو كريب: هو محمد بن العلاء بن كريب","isnad":"sahih"}
@@ -5001,6 +5010,7 @@
 {"id":"ibnhibban:5612","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:5613","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:5614","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
+{"id":"ibnhibban:5615","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:5616","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
 {"id":"ibnhibban:5617","by":"arnaout","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
 {"id":"ibnhibban:5618","by":"arnaout","text":"إسناده حسن على شرط مسلم","isnad":"hasan"}
