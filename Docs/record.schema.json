@@ -24,6 +24,7 @@
         "series": {"type": "integer"},
         "sub": {"type": "string"},
         "mulhaq": {"type": "integer"},
+        "second": {"type": "integer", "description": "Second number printed for the same hadith (Ibn Abi Shaybah)."},
         "printed_as": {"type": ["integer", "array"], "items": {"type": "integer"}},
         "unnumbered": {"type": "boolean"},
         "misprint": {"type": "boolean"},

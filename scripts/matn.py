@@ -62,6 +62,16 @@ PROPHET = {"النبي", "رسول", "نبي"}
 LEX_CONF = {"prophet": "high", "anna-prophet": "high", "anna-speech": "high",
             "speech": "medium", "anna": "medium",
             "colon": "low", "speech-nc": "low", "refer": "low"}
+# كنية المصنف أو اسمه في كتابه (هيكل الكلمات): «قال أبو داود: …» تعليق منه، لا متن
+AUTHOR = {
+    "bukhari": ["ابو عبد الله"], "abudawud": ["ابو داود"], "tirmidhi": ["ابو عيسي", "محمد"],
+    "nasai": ["ابو عبد الرحمن"], "nasaikubra": ["ابو عبد الرحمن"], "ibnmajah": ["ابو عبد الله"],
+    "darimi": ["ابو محمد", "عبد الله"], "ahmad": ["ابو عبد الرحمن", "عبد الله بن احمد"], "tahawi": ["ابو جعفر"],
+    "bayhaqi": ["الشيخ", "البخاري", "الامام احمد"], "ibnkhuzaymah": ["ابو بكر"], "ibnhibban": ["ابو حاتم"],
+    "bazzar": ["ابو بكر"], "abuyala": ["ابو يعلي"],
+}
+NOT_SPEAKER = {"في", "فيه", "فيها", "فى", "قلت", "كنت", "كنا", "كان", "كانت", "اذا", "ان", "لا", "ما", "من", "لو", "قال",
+               "مره", "اخره", "يوم", "رجل", "احدهما", "كل", "علي", "الله", "نعم", "هو", "هي", "هذا", "ثم", "له", "لها", "لهم"}
 TOL = 5  # تسامح المقياس بالكلمات
 GAP = 16  # أقصى بُعد (بالكلمات) بين صيغتي أداء متتاليتين في السند
 
@@ -169,6 +179,51 @@ def _nested(toks, k):
     return False
 
 
+def _speaker(toks, j):
+    """«قال فلان: …» بفعل قول بلا نقطتين عند j ثم اسم قائل قصير بنقطتين: (موضع ما بعد النقطتين، الاسم)، أو None."""
+    n = len(toks)
+    if j + 1 >= n or toks[j + 1][2] in NOT_SPEAKER - {"علي"} or _prophet_at(toks, j + 1) is not None:
+        return None
+    first = toks[j + 1][6]
+    if first.startswith("ل") and first not in ("لنا", "لي", "ليث"):  # «قال لرجل: …» مقول لا قائل
+        return None
+    if _DIAC.sub("", toks[j + 1][5]) == "على":  # «يقول على المنبر: …»
+        return None
+    for x in range(j + 1, min(j + 6, n)):
+        if "«" in toks[x][5] or "﴿" in toks[x][5] or '"' in toks[x][5] or toks[x][2] in ANNA:
+            return None
+        if x > j + 1 and toks[x][2] in SPEECH:
+            return None
+        if toks[x][3] or toks[x][4]:
+            return x + 1, " ".join(toks[y][6] for y in range(j + 1, x + 1))
+        if re.search(r"[.،؛؟!]$", toks[x][5]):
+            return None
+    return None
+
+
+def _dash_close(text, toks, j, k):
+    """جملة معترضة «- قال شعبة: … -» تبدأ عند j: موضع الكلمة التالية لإغلاقها بعد k، أو None."""
+    between = lambda x: text[toks[x - 1][1]:toks[x][0]]
+    if j == 0 or not (toks[j][5].startswith(("-", "–")) or re.search("[-–]", between(j))):
+        return None
+    for x in range(k, min(k + 26, len(toks))):
+        if re.search("[-–][،:]?$", toks[x][5]) and x + 1 < len(toks):
+            return x + 1
+        if x > k and re.search("[-–]", between(x)):
+            return x
+    return None
+
+
+def _gloss_close(toks, k):
+    """«قال روح: الغامدي، قال: …»: تعريف قصير من القائل ثم «قال:» الأولى: موضع ما بعدها، أو None."""
+    for x in range(k, min(k + 7, len(toks))):
+        if toks[x][6] in ("قال", "قالت", "يقول") and toks[x][3]:
+            return x + 1 if x > k else None
+        if toks[x][3] or toks[x][4]:
+            return None
+    return None
+
+
 def _cont(toks, k):
     """هل يستمر السند عند k (صيغة أداء أو تحويل)؟"""
     n = len(toks)
@@ -180,8 +235,32 @@ def _cont(toks, k):
     return s in TX_STRONG or s in ("عن", "ح", "يعني", "يعنى") or _txlike(s)
 
 
-def _lexical(text):
-    """يعيد (موضع بداية المتن بالحرف أو None، نوع القرينة)."""
+REFER_END = {"نحوه", "مثله", "بمثله", "بنحوه", "بمعناه", "معناه"}
+
+
+def _refer_ends(text, toks, j):
+    """هل تنتهي الجملة بإحالة عند j («نحوه.»، «نحوه ولم يرفعه،») بلا زيادة لفظ بعدها؟"""
+    if toks[j][6] not in REFER_END:
+        return False
+    if any(toks[x][6].lstrip("و") in ("زاد", "غير", "الا") for x in range(j + 1, min(j + 4, len(toks)))):
+        return False
+    for x in range(j, min(j + 5, len(toks))):
+        end = toks[x + 1][0] if x + 1 < len(toks) else len(text)
+        if re.search(r"[.،]$", toks[x][5]) or re.search(r"[.،\n]", text[toks[x][1]:end]) or x + 1 >= len(toks):
+            return True
+    return False
+
+
+# كلام الترمذي بعد الحديث: لا يبدأ متن بعده
+TIRMIDHI_COMMENT = re.compile(r"(?<!\w)(?:و?هذا (?:حديث )?(?:حسن|صحيح|غريب|أصح|حديث)|وفي الباب|والعمل على هذا"
+                              r"|و?حديث [^.\n]{2,40} حديث (?:حسن|صحيح|غريب))")
+
+
+def _lexical(text, author=(), comments=False):
+    """يعيد (موضع بداية المتن بالحرف أو None، نوع القرينة).
+
+    author أسماء المصنف في كتابه: كلامه بعد السند تعليق (kind="comment"، والموضع بداية التعليق).
+    comments: ما بعد «نحوه» و«مثله» تعليق من المصنف كله (سنن الترمذي)."""
     toks = _tokens(text)
     n = len(toks)
     if n < 4:
@@ -194,6 +273,7 @@ def _lexical(text):
     if first is None:
         return None, "no-isnad"
     refer = False
+    fallback = None  # بداية المتن إن تبين أن ما بعد القائل ليس سندًا
     last = first
     j = first + 1
     pos = lambda k: toks[k][0] if k < n else len(text)  # آخر النص: سند بلا متن
@@ -203,10 +283,12 @@ def _lexical(text):
 
     while j < n:
         if j - last > GAP:
-            return None, "gap"
+            return (fallback, "speech-nc") if fallback is not None else (None, "gap")
         t = toks[j]
         s = t[2]
         colon = t[3] or t[4]
+        if comments and _refer_ends(text, toks, j):
+            return t[1], "comment"
         # (أ) ذكر النبي ﷺ بعد صيغة أداء: عن/سمعت رسول الله ﷺ
         p = _prophet_at(toks, j)
         if p is not None and (toks[j - 1][2] in ("عن", "سمعت", "سمع", "سمعنا", "يبلغ", "رفعه", "يرفعه")
@@ -214,6 +296,8 @@ def _lexical(text):
             if _cont(toks, p):
                 last = j = p
                 continue
+            if comments and p < n and _refer_ends(text, toks, p):
+                return toks[p][1], "comment"
             if p < n and toks[p][2].startswith(REFER):
                 refer = True
                 last = j = p
@@ -239,9 +323,30 @@ def _lexical(text):
                     last = j = k
                     continue
                 return done(k, "speech")
+            sp = _speaker(toks, j) if j - last <= 8 or refer else None
+            k = _dash_close(text, toks, j, sp[0]) if sp else None
+            if k is not None:  # يُتخطى المعترض، ويستمر السند بعده أو يبدأ المتن
+                if ":" in text[toks[k - 1][1]:toks[k][0]] or toks[k - 1][5].endswith(("-:", "–:")):
+                    return done(k, "speech-nc")
+                last = j = k
+                continue
+            if sp and sp[1] in author and not _tx_ahead(toks, sp[0], 8):
+                return toks[j][0], "comment"
+            if j + 2 < n and toks[j + 2][3] and _DIAC.sub("", toks[j + 1][5]) == "على" and toks[j + 2][2] == "المنبر":
+                if not _cont(toks, j + 3):  # «يقول على المنبر: …»
+                    return done(_after_speech(toks, j + 3), "speech-nc")
             if _nested(toks, j):
                 last = j = j + 1
                 continue
+            if sp and not s.startswith("ف"):  # «قال شعبة: …»: القائل من السند، والمتن بعد النقطتين
+                if _tx_ahead(toks, sp[0], 8):
+                    fallback = pos(_after_speech(toks, sp[0]))
+                    last = j = sp[0]
+                    continue
+                k = _gloss_close(toks, sp[0])
+                if k is not None:
+                    return done(_after_speech(toks, k), "speech-nc")
+                return done(_after_speech(toks, sp[0]), "speech-nc")
             if j - last <= 8 and not s.startswith("ف"):
                 k = _after_speech(toks, j)
                 if k > j + 1:
@@ -288,12 +393,12 @@ def _word_index(text, pos):
     return sum(1 for m in _TOKEN.finditer(text, 0, pos) if _WORD.search(m.group()))
 
 
-def _heuristic(text, use_quotes=True):
+def _heuristic(text, use_quotes=True, author=()):
     """يعيد (النتيجة، موضع بداية المتن أو None، نوع القرينة، حال العلامة «)."""
     res = {"isnad": None, "matn": None, "confidence": None, "method": "heuristic"}
     if not text or not text.strip():
         return res, None, "empty", "none"
-    lex, kind = _lexical(text)
+    lex, kind = _lexical(text, author, comments="ابو عيسي" in author)
     q = text.find("«") if use_quotes else -1
     quote_ok = False
     if q >= 0:
@@ -302,6 +407,9 @@ def _heuristic(text, use_quotes=True):
         bt = [x for x in bt if x]
         quote_ok = any(x in TX_STRONG for x in bt[:6])
     start, conf, qstate = None, None, "none"
+    if kind == "comment" and not (quote_ok and q < lex):
+        res["isnad"], res["confidence"] = text.strip(), "low"
+        return res, None, kind, qstate
     if lex is not None and quote_ok:
         if abs(_word_index(text, lex) - _word_index(text, q)) <= TOL:
             start, conf, qstate = q, "high", "agree"
@@ -318,6 +426,9 @@ def _heuristic(text, use_quotes=True):
         start, conf, qstate = q, "medium", "quote-only"
     if start is None:
         return res, None, kind, qstate
+    if "ابو عيسي" in author and TIRMIDHI_COMMENT.search(_DIAC.sub("", text[:start])):
+        res["isnad"], res["confidence"] = text.strip(), "low"
+        return res, None, "comment", qstate
     matn = text[start:].strip()
     if not matn or not _WORD.search(matn):
         # انتهى النص والسند لم ينقطع: سند بلا متن (إحالة «مثله» أو تحويل)، فلا متن
@@ -337,10 +448,10 @@ def _heuristic(text, use_quotes=True):
     return res, s0, kind, qstate
 
 
-def split_heuristic(text, use_quotes=True):
+def split_heuristic(text, use_quotes=True, author=()):
     """الطريقة الآلية وحدها (تتجاهل حقل matn). يعيد dict بمفاتيح split نفسها، method="heuristic".
     use_quotes=False يحجب قرينة العلامة «» (يُستعمل في التقييم لمحاكاة الكتب التي لا علامات فيها)."""
-    return _heuristic(text, use_quotes)[0]
+    return _heuristic(text, use_quotes, author)[0]
 
 
 # ---------------------------------------------------------------- المتن من المصدر
@@ -376,21 +487,90 @@ def _locate(text, matn):
     return idx[i], idx[i + len(nm) - 1] + 1
 
 
+def _find_words(text, words):
+    """موضع عبارة بلا تشكيل في نص مشكول: (بداية، نهاية) أو None. تُطابق الحروف والمسافات بعد حذف الحركات."""
+    keep = [k for k, ch in enumerate(text) if not _DIAC.match(ch)]
+    plain = "".join(" " if text[k].isspace() else text[k] for k in keep)
+    i = plain.find(words)
+    if i < 0 or plain.find(words, i + 1) >= 0:
+        return None
+    end = keep[i + len(words) - 1] + 1
+    while end < len(text) and _DIAC.match(text[end]):
+        end += 1
+    return keep[i], end
+
+
+def _lead(text):
+    """طول «وقال فلان:» و«رواه فلان،» في أول حديث معلَّق إن تلته صيغة رواية، وإلا صفر."""
+    at = 0
+    for _ in range(2):                                 # «قال أبو عبد الله: وقال الليث: حدثني…»
+        m = re.match(r"\s*([^\s:،]+)(?:\s+[^\s:،]+){1,7}\s*[:،]\s*", text[at:])
+        if not m or not re.fullmatch("و?(?:قال|زاد|رواه|روي)", _skel(m.group(1))):
+            return 0
+        at += m.end()
+        nxt = _strip_wa(_skel((text[at:].split() or [""])[0]))
+        if nxt in TX_STRONG or nxt in ("عن", "كتب"):
+            return at
+    return 0
+
+
+def load_fixes():
+    """قيود decisions/matn-fixes.json: {المعرّف: القيد}."""
+    data = json.loads((ROOT / "decisions" / "matn-fixes.json").read_text(encoding="utf-8"))
+    return {f["id"]: f for f in data["fixes"]}
+
+
+def apply_fix(text, fix):
+    """حدّا المتن من قيد: start وend عبارتان من النص بلا تشكيل، وnone: لا متن في السجل."""
+    if fix.get("none"):
+        return {"isnad": text.strip(), "matn": None, "confidence": "high", "method": "fix"}
+    a = _find_words(text, fix["start"])
+    b = _find_words(text, fix["end"]) if "end" in fix else (0, len(text.rstrip()))
+    if a is None or b is None or b[1] <= a[0]:
+        raise ValueError(f"قيد المتن لا يطابق النص: {fix['id']}")
+    isnad = text[:a[0]].rstrip()
+    return {"isnad": isnad or None, "matn": text[a[0]:b[1]], "confidence": "high", "method": "fix"}
+
+
+_FIXES = None
+
+
 def split(record):
     """يفصل المتن عن السند في سجل حديث.
 
     يعيد {"isnad", "matn", "confidence", "method"}؛ المتن والسند شرائح حرفية من record["text"].
+    والقيد في decisions/matn-fixes.json مقدَّم على المصدر وعلى الطريقة الآلية (method="fix").
     """
+    global _FIXES
+    if _FIXES is None:
+        _FIXES = load_fixes()
     text = record.get("text") or ""
+    rid = record.get("id") or ""
+    if rid in _FIXES and text:
+        return apply_fix(text, _FIXES[rid])
+    author = AUTHOR.get(rid.split(":")[0], ())
     src = record.get("matn")
     if src and isinstance(src, str) and text:
         loc = _locate(text, src)
         if loc is not None:
             a, b = loc
             isnad = text[:a].rstrip()
+            if not _WORD.search(isnad):
+                # وسم المصدر يشمل السجل كله (رقم ثانٍ في وسط المتن): إن كان في أوله سند فُصل بالقواعد، والنهاية من المصدر
+                h, _, kind, _ = _heuristic(text[a:b], author=author)
+                k = _lead(text[a:b]) if kind == "no-isnad" else 0
+                if k:                                  # «وقال الليث: حدثني يونس…»: معلَّق، يُفصل ما بعد اسم المعلَّق عنه
+                    h, _, kind, _ = _heuristic(text[a + k:b], author=author)
+                    if h["isnad"]:
+                        h["isnad"] = text[a:a + k] + h["isnad"]
+                if h["isnad"] and h["matn"] and (kind not in ("speech-nc", "colon", "comment", "refer")
+                                                 or kind == "colon" and (k or re.match(r"و?(?:قال|عن) \w", _DIAC.sub("", text[a:b])))):
+                    return {**h, "method": "source"}
+                if kind == "isnad-only" and (k or _strip_wa(_skel(text[a:b].split()[0])) in TX_STRONG):
+                    return {**h, "isnad": h["isnad"] or isnad, "matn": None, "method": "source"}
             return {"isnad": isnad if isnad and _WORD.search(isnad) else None,
                     "matn": text[a:b], "confidence": "high", "method": "source"}
-    return split_heuristic(text)
+    return split_heuristic(text, author=author)
 
 
 # ---------------------------------------------------------------- التقييم

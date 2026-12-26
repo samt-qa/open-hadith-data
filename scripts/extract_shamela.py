@@ -33,6 +33,7 @@ EMPTY_SPAN = re.compile(r'<span[^>]*>\s*</span>')
 PAGE_MARK = re.compile(r"⦗([٠-٩]+)⦘")
 NARRATOR = re.compile(r'<a href="inr://man-(\d+)">(.*?)</a>', re.S)
 MATN = re.compile(r"<hadeeth-\d+>(.*?)<hadeeth>", re.S)
+MATN_TAG = re.compile(r"<hadeeth(?:-\d+)?>")
 TAG = re.compile(r"<[^>]+>")
 NOTE_REF = re.compile(r"\(\^(?:[٠-٩0-9]+|\*)\)")
 SEP = "_________"
@@ -67,7 +68,9 @@ RAZZAQ_TRAIL = re.compile(r"(?<=[\s»\"؛.،;:)\]])(?:" + _tol("أخبرنا") +
 RAZZAQ_LEAD_LINE = re.compile(r"[،\s]*(?:[٠-٩]\s+)?(?:أخبرنا\s*)?(?:عبد\s*)?(?:الرزاق)?[،.\s]*")
 VERSE_REF = re.compile(r"\s*\[[^\]\[\n]{2,25}:\s*[٠-٩]+(?:\s*[-–،,]\s*[٠-٩]+)*\]")
 # رقم حديث: في أول المدخل أو بعد سطر جديد أو وسم أو مسافة؛ مع لاحقة فرعية اختيارية (م) أو (م ١)
-MARK = re.compile(r"(?:(?<=^)|(?<=[\s>\]]))([٠-٩]+)\s*(\((م[^)]*)\))?\s*-\s*(\((م[^)]*)\)\s*)?(?=\S)")
+# («مكرر» لاحقة، و«(موسى بن) يزيد» اسم لا لاحقة)
+_SUB = r"م(?=[\s٠-٩)]|[\u064b-\u0652]*ك)[^)]*"
+MARK = re.compile(r"(?:(?<=^)|(?<=[\s>\]]))([٠-٩]+)\s*(\((" + _SUB + r")\))?\s*-\s*(\((" + _SUB + r")\)\s*)?(?=\S)")
 # مسلم (طبعة 711): «٥٩ - (٣٦) » أو «٢٥ - (١٦٩٧/ ١٦٩٨) » أو «• » في أول السطر
 MARK_MUSLIM = re.compile(r"(?:(?<=^)|(?<=\n))\s*(?:(?:([٠-٩]+)\s*-\s*)?\(([٠-٩]+(?:\s*/\s*[٠-٩]+)*)\)|•)\s*")
 # إعدادات كل كتاب: طريقة التقسيم
@@ -128,6 +131,39 @@ def clean(s: str) -> str:
     return s.strip()
 
 
+def tidy_title(t):
+    """عنوان في سطر واحد بلا فراغ زائد ولا نقطة أو فاصلة في آخره («كتاب الإيمان.» ← «كتاب الإيمان»)؛ لا يتغير حرف."""
+    if not t:
+        return t
+    t = re.sub(r"\s+", " ", t).strip()
+    t = re.sub(r"[.،؛]\s*(?=[\ufd40-\ufd4f\ufdfa\ufdfb]$)", " ", t)  # «سارية. ﵁»
+    if not re.search(r"(?:\.\s*\.|…)$", t):
+        t = re.sub(r"\s*[.،؛]$", "", t)
+    return re.sub(r" {2,}", " ", t)
+
+
+# مراجع الحاشية المكررة: «… المحرمة لا تتنقب (٢)» والأولى «(^٢)». الطبعة تعيد الرقم مع كل موضع للحاشية نفسها.
+REPEAT_REF_BOOKS = {148486, 12981, 8361, 333}
+
+
+def drop_repeated_refs(html):
+    """يحذف «(N)» من المتن إن كان في حواشي الصفحة حاشية بالرقم نفسه. وما بين ﴿ ﴾ أرقام آيات فيبقى."""
+    parts = re.split(r"(_{9,}|<hr\s*/?>)", html, maxsplit=1)
+    if len(parts) < 3:
+        return html
+    nums = set(re.findall(r"(?m)^\s*\(\^?([٠-٩]+)\)", parts[2]))
+
+    def ref(m):
+        a, b = html.rfind("﴿", 0, m.start()), html.rfind("﴾", 0, m.start())
+        after = re.search("[﴿﴾]", html[m.end():])
+        # أو في أول الصفحة تتمة آية بدأت في التي قبلها
+        in_verse = a > b or (a == b == -1 and after and after.group(0) == "﴾")
+        if m.group(1) not in nums or in_verse:
+            return m.group(0)
+        return ""
+    return re.sub(r"[ \t]*\(([٠-٩]{1,2})\)(?=[\s.،:؛»\"&\])]|$)", ref, parts[0]) + "".join(parts[1:])
+
+
 def level_of(span_html: str) -> int:
     m = re.search(r'data-level="(\d)"', span_html)
     return int(m.group(1)) if m else 2
@@ -151,6 +187,7 @@ class Extractor:
         self.azami_k = {}  # الموطأ 28107: الرقم العام ← عدّاد الأحاديث «٤/ ١»
         self.body_start = 0  # مسند أحمد: أول مدخل بعد المقدمات (ما قبله مقدمة لا أحاديث)
         self.last_note = None  # مسند أحمد: (السجل، موضع الحاشية) لتتمة الحاشية في الصفحة التالية
+        self.tidy = True  # تنظيف العناوين (tidy_title)، للأساس لا للشواهد
         self.misprints = {}  # مسند أحمد ت شاكر 98139: الرقم المتوقع ← الرقم كما طُبع خطأً
         self.ahmad_marks = {}  # مسند أحمد: رقم الحديث ← رمز الطبعة (زيادات عبد الله…)
         self.series = None  # المعجم الكبير 1733: الجزء الذي يبدأ فيه ترقيم جديد (١٣ و١٧ فما بعده)
@@ -158,6 +195,8 @@ class Extractor:
         self.kh_grades = []  # ابن خزيمة 1446: تعليقات المحقق «<s0>» بترتيب ورودها (علامتها ⁅G k⁆ في النص)
         self.hb_dups = []  # ابن حبان 1729: المكرر المبتور قبل «[N]» (علامته ⁅D k⁆ في النص)
         self.tasil_kind = {}  # مصنف عبد الرزاق ط التأصيل 84: رقم الحديث ← مرفوع (°) أو موقوف (•)
+        self.pending_head = ""  # ابن أبي شيبة 333: عنوان باب في آخر الصفحة السابقة
+        self.second = {}  # ابن أبي شيبة 333: رقم ثانٍ مطبوع بعد رقم الحديث
         self.pre_fix, self._idx = {}, None  # البزار 12981 وأبو يعلى 181: الأرقام المصحَّفة (seq_misprints)، والمدخل الجاري
 
     def new(self, rtype, raw, vol, page, entry, numbers=None, title=None, margin=False):
@@ -249,7 +288,8 @@ class Extractor:
             if sub:
                 ok = n == self.last_num or at_start
                 # مسند أحمد 25794: «٣٦٦٦ م - » حديث زاده المحققون في غير موضع رقمه، في أول السطر ← رقم فرعي للرقم المستعمل قبله
-                if self.book_id == 25794 and n in self.used and re.search(r"(?:^|\n)[^\S\n]*$", html[:m.start(1)]):
+                # والمستدرك 1424: «٦٤٧٤ - (م) رجعنا إلى باقي الحديث» بعد ٦٤٧٥
+                if self.book_id in (25794, 1424) and n in self.used and re.search(r"(?:^|\n)[^\S\n]*$", html[:m.start(1)]):
                     ok = True
             elif self.last_num < n <= self.last_num + 5:
                 ok = True
@@ -597,6 +637,25 @@ class Extractor:
                 # صفحة للناشر أو المحقق (غلاف الجزء، وصف النسخ، ترجمة) وقعت بين حديثين ← لا تُستخرج
                 return
         html = EMPTY_SPAN.sub("", raw_text)
+        if self.book_id in REPEAT_REF_BOOKS:
+            html = drop_repeated_refs(html)
+        if self.book_id == 8493:
+            # مسند الحميدي: رقم بلا نص في آخر المدخل («٣٤١ -»، خمسة مواضع) ← ليس من نص الحديث قبله
+            html = re.sub(r"\n\s*[٠-٩]+\s*-\s*$", "", html)
+        if self.book_id == 333:
+            # مصنف ابن أبي شيبة 333: رقمان للحديث («١٣٨٣٣ - ١٣٨١٢ - حدثنا»، ستة مواضع) ← الثاني في numbers.second
+            mm = re.match(r"\s*([٠-٩]+)\s*-\s*([٠-٩]{5})\s*-\s*", html)
+            if mm and abs(int(mm.group(1).translate(AR)) - int(mm.group(2).translate(AR))) > 1:
+                self.second[int(mm.group(1).translate(AR))] = int(mm.group(2).translate(AR))
+                html = f"{mm.group(1)} - {html[mm.end():]}"
+            # عنوان باب بلا وسم في آخر الصفحة («[١٠٥] يصلي إلى غير القبلة…»، خمسة مواضع) ← باب في أول المدخل التالي،
+            # لتبقى حواشي الصفحة لحديثها
+            html, self.pending_head = self.pending_head + html, ""
+            cut = re.split(r"(?=_{9,}|<hr)", html, maxsplit=1)
+            mm = re.search(r"\n[ \t]*﴿?(\[[٠-٩]+\][^\n<]{4,})\s*$", cut[0])
+            if mm:
+                self.pending_head = f'<span data-type="title" data-level="2">{mm.group(1)}</span>\n'
+                html = cut[0][:mm.start()] + "\n" + "".join(cut[1:])
         if self.collection in TABARANI:
             if self.book_id == 1733:
                 # الكبير: وسم العنوان بعلامة تنصيص مفردة ← مزدوجة
@@ -1215,7 +1274,8 @@ class Extractor:
             if "<s0>" in line or re.fullmatch(r"_{9,}", plain):
                 flush()
                 content = TAG.sub("", line.split("<s0>", 1)[1]) if "<s0>" in line else ""
-                m = re.match(r"\s*([٠-٩]+)\s*-\s*", content)
+                # والشرطة ساقطة في بضعة مواضع: «٩٥٤ قال الألباني: …»
+                m = re.match(r"\s*([٠-٩]+)\s*(?:-\s*|(?=[ء-ي]))", content)
                 block = {"n": int(m.group(1).translate(AR)) if m else None,
                          "lines": [content[m.end():].strip()] if m else ([content.strip()] if content.strip() else [])}
                 continue
@@ -1250,8 +1310,22 @@ class Extractor:
             if len(parts) == 2:
                 self.stats["hb_notes_without_separator"] = self.stats.get("hb_notes_without_separator", 0) + 1
         body, notes = (parts + [""])[:2]
-        # رقم مفرد في سطر وحده («٥ -») بقية ترقيم أبواب الطبعة، لا حديث
-        body, k = re.subn(r"(?m)^[ \t]*[٠-٩]{1,2}[ \t]*-[ \t]*$", "", body)
+        # تتمة حاشية الصفحة السابقة فوق الفاصل («=أبي بكير، أربعتهم…») ← حاشية
+        mm = re.search(r"(?m)^[ \t]*=", body)
+        if mm:
+            body, notes = body[:mm.start()], body[mm.start():] + "\n" + notes
+            self.stats["hb_note_above_separator"] = self.stats.get("hb_note_above_separator", 0) + 1
+        body = re.sub(r"(?m)^[ \t]*\*{3}[ \t]*$", "", body)  # فاصل زخرفي
+        # العنوان يبتلع رقم الحديث بعده («…في مائه أو مرقته\n١٢٤٦</span>- أخبرنا»، 3 مواضع) ← يُغلق قبل الرقم
+        body = re.sub(r"\s*\n\s*([٠-٩]+)\s*</span>(\s*-)", r"</span>\n\1\2", body)
+        # «<span>١٥ - باب الغلول</span>»: رقم الباب داخل الوسم ← data-num
+        body = re.sub(r'<span([^>]*data-type="title"[^>]*)>\s*([٠-٩]+)\s*-\s*(?=ب)', r'<span data-num="\2"\1>', body)
+        # «٧- فصل في إحداد المعتدة» بلا وسم ← عنوان
+        body = re.sub(r"(?m)^[ \t]*([٠-٩]+)[ \t]*-[ \t]*(فَ?صْ?لٌ? [^\n<]+)$",
+                      r'<span data-num="\1" data-type="title" data-level="2">\2</span>', body)
+        # رقم مفرد في سطر وحده («٥ -»، «١٠٩ -») بقية ترقيم أبواب الطبعة، لا حديث
+        lone = r"(?m)^[ \t]*[٠-٩]{1,%d}[ \t]*-[ \t]*$" % (3 if self.last_num > 999 else 2)
+        body, k = re.subn(lone, "", body)
         if k:
             self.stats["hb_lone_numbers"] = self.stats.get("hb_lone_numbers", 0) + k
         # (أ) المكرر المبتور: «N - …ذكر…\n[N] …» (وقد يقع «[N]» وسط السطر)
@@ -1549,7 +1623,22 @@ class Extractor:
             self.last_note = (rec, len(rec["notes"]) - 1)
             self.stats["notes"] += 1
 
+    def close_matn_tags(self):
+        """رقم ثانٍ في وسط المتن يقسم المدخل سجلين، فيبقى وسم المتن <hadeeth-N> مفتوحًا في الأول ومغلقًا بلا فتح
+        في الثاني ← يُغلق في آخر الأول ويُفتح في أول الثاني، وإلا ضاع من حقل matn ما بين الوسم والرقم."""
+        opened = None  # مدخل الوسم المفتوح
+        for r in self.records:
+            entry = r["source"]["entry"]
+            if opened == entry:
+                r["_raw"] = "<hadeeth-0>" + r["_raw"]
+                self.stats["matn_tag_carried"] = self.stats.get("matn_tag_carried", 0) + 1
+            last = (MATN_TAG.findall(r["_raw"]) or [None])[-1]
+            opened = entry if last and last != "<hadeeth>" else None
+            if opened is not None:
+                r["_raw"] += "<hadeeth>"
+
     def finish(self):
+        self.close_matn_tags()
         for r in self.records:
             raw = r.pop("_raw")
             if self.book_id == 1446:
@@ -1667,6 +1756,10 @@ class Extractor:
             if self.book_id == 12520:
                 # مسند أبي يعلى ت حسين أسد: سطر «[حكم حسين سليم أسد]: إسناده ضعيف» ← grades.husayn_asad (ليس من النص)
                 asad = [clean(m.group(1)) for m in re.finditer(r"\[حكم حسين سليم أسد\][ \t]*:?[ \t]*([^\n]*)", raw)]
+                # حكم ثانٍ في السطر التالي («والحديث الآخر في المتن قال الشيخ حسين أسد: إسناده صحيح»، موضعان)
+                other = r"\n[ \t]*(والحديث الآخر في [^\n]{4,20} قال الشيخ حسين أسد: [^\n]*)"
+                asad += [clean(x) for x in re.findall(other, raw)]
+                raw = re.sub(other, "", raw)
                 if asad:
                     r.setdefault("grades", {})["husayn_asad"] = "\n".join(a for a in asad if a)
                     self.stats["graded_asad"] = self.stats.get("graded_asad", 0) + 1
@@ -1792,6 +1885,10 @@ class Extractor:
         kitab, bab = {"n": 0, "title": None}, {"n": 0, "title": None}
         for i, r in enumerate(self.records, 1):
             r["seq"] = i
+            if self.tidy and r.get("title"):
+                r["title"] = tidy_title(r["title"])
+            if r["type"] == "hadith" and r["numbers"]["printed"] and r["numbers"]["printed"][0] in self.second:
+                r["numbers"]["second"] = self.second[r["numbers"]["printed"][0]]
             if r["type"] == "kitab":
                 kitab, bab = {"n": kitab["n"] + 1, "title": r["title"]}, {"n": 0, "title": None}
                 r["kitab"] = dict(kitab)
@@ -1811,7 +1908,9 @@ def attach_fixes(ex, recs):
             # العنوان ما في وسم العنوان إن وُجد (ابن ماجه: عنوان يُضاف قبل رقم الحديث)، وإلا فالنص كله
             m = TITLE.search(f["replace"])
             title = clean(re.sub(r"<[^>]+>", "", m.group(1) if m else f["replace"]))
-            cands = [r for r in recs if r["type"] == "bab" and r.get("title") == title]
+            cands = [r for r in recs if r["type"] == "bab" and r.get("title") in (title, tidy_title(title))]
+            if len(cands) > 1:  # عنوان مكرر («بابٌ») ← ما في مدخل الإصلاح
+                cands = [r for r in cands if r["source"]["entry"] == f["entry"]]
         else:
             # unnumbered: نص بلا رقم مطبوع (الموطأ)، يُعرف بالمدخل الذي يبدأ فيه؛ mulhaq: ملحق مسند أحمد، يُعرف برقمه فيه
             cands = [r for r in recs if r["type"] == "hadith"
@@ -1832,6 +1931,14 @@ def attach_fixes(ex, recs):
             "source": "decisions/source-fixes.json", "witnesses": f["witnesses"], "decision": f["decision"]})
         if f.get("printed_as"):
             r["numbers"]["printed_as"] = [f["printed_as"]]
+        if f.get("recovered"):
+            r["recovered"] = True
+    if any(r.get("recovered") for r in recs):
+        # سجل فُصل حديثًا عمّا ابتلعه: seq كسري بعد سابقه («664.1»)، فلا يتغير seq غيره ولا المعرّفات المبنية عليه (u، x)
+        n = k = 0
+        for r in recs:
+            n, k = (n, k + 1) if r.get("recovered") else (n + 1, 0)
+            r["seq"] = round(n + k / 10, 1) if k else n
 
 
 def main(collection: str, book_id: str, witness: bool = False) -> int:
@@ -1857,6 +1964,7 @@ def main(collection: str, book_id: str, witness: bool = False) -> int:
         # المنتقى لابن الجارود: الفهرس مستوى واحد هو الأبواب المرقّمة نفسها (لا كتب فوقها) ← لا سجلات «كتاب» منه
         toc_top = {}
     ex = Extractor(collection, book_id, toc_top)
+    ex.tidy = not witness
     fixes_path = ROOT / "decisions" / "source-fixes.json"
     if fixes_path.exists():
         for f in json.loads(fixes_path.read_text(encoding="utf-8"))["fixes"]:

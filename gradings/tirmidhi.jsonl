@@ -16,18 +16,20 @@
 {"id":"tirmidhi:34","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:35","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:36","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
+{"id":"tirmidhi:37","by":"tirmidhi","text":"ليس إسناده بذاك","isnad":"daif"}
 {"id":"tirmidhi:38","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:39","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:40","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:41","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:43","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
+{"id":"tirmidhi:43","by":"tirmidhi","text":"حسن غريب، لا نعرفه إلا من حديث ابن ثوبان، عن عبد الله بن الفضل، وهو إسناد حسن صحيح","hadith":"hasan","isnad":"hasan_sahih","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:47","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:49","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:50","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:52","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:54","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:54","by":"tirmidhi","text":"غريب وإسناده ضعيف، ورشدين بن سعد وعبد الرحمن بن زياد بن أنعم الإفريقي يضعفان في الحديث","isnad":"daif","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:56","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:57","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:57","by":"tirmidhi","text":"غريب وليس إسناده بالقوي والصحيح عند أهل الحديث؛ لأنا لا نعلم أحدا أسنده غير خارجة","isnad":"daif","flaws":["gharib"],"qualified":true}
+{"id":"tirmidhi:58","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:60","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:61","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:62","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -57,7 +59,7 @@
 {"id":"tirmidhi:103","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:104","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:105","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:106","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:106","by":"tirmidhi","text":"غريب لا نعرفه إلا من حديثه، وهو شيخ ليس بذاك","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:107","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:109","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:111","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -78,7 +80,7 @@
 {"id":"tirmidhi:140","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:141","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:142","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:144","by":"tirmidhi","text":"حسن صحيح ؛ صحيح","qualified":true}
+{"id":"tirmidhi:144","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:145","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:146","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:148","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -97,14 +99,14 @@
 {"id":"tirmidhi:168","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:169","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:173","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:174","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:174","by":"tirmidhi","text":"غريب، وليس إسناده بمتصل","flaws":["gharib","munqati"],"qualified":true}
 {"id":"tirmidhi:175","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:176","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:177","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:178","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:180","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:181","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:182","by":"tirmidhi","text":"صحيح ؛ حسن صحيح","qualified":true}
+{"id":"tirmidhi:182","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:183","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:184","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:185","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -116,7 +118,7 @@
 {"id":"tirmidhi:193","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:197","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:202","by":"tirmidhi","text":"حسن","hadith":"hasan"}
-{"id":"tirmidhi:203","by":"tirmidhi","text":"غير محفوظ ؛ حسن صحيح","qualified":true}
+{"id":"tirmidhi:203","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:204","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:205","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:206","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
@@ -145,7 +147,7 @@
 {"id":"tirmidhi:235","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:236","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:237","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:241.2","by":"tirmidhi","text":"غير محفوظ ؛ مرسل","flaws":["mursal"],"qualified":true}
+{"id":"tirmidhi:241.2","by":"tirmidhi","text":"غير محفوظ، وهو حديث مرسل، عمارة بن غزية لم يدرك أنس بن مالك","flaws":["mursal"],"qualified":true}
 {"id":"tirmidhi:244","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:246","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:247","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -199,8 +201,8 @@
 {"id":"tirmidhi:311","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:312","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:313","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:315","by":"tirmidhi","text":"حسن","hadith":"hasan"}
-{"id":"tirmidhi:316","by":"tirmidhi","text":"غير محفوظ ؛ حسن صحيح","qualified":true}
+{"id":"tirmidhi:315","by":"tirmidhi","text":"حسن وليس إسناده بمتصل، وفاطمة بنت الحسين لم تدرك فاطمة الكبرى، إنما عاشت فاطمة بعد النبي ﷺ أشهرا","hadith":"hasan","flaws":["munqati"],"qualified":true}
+{"id":"tirmidhi:316","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:318","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:320","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:321","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -213,7 +215,7 @@
 {"id":"tirmidhi:331","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:332","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:333","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:334","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:334","by":"tirmidhi","text":"غريب لا نعرفه إلا من حديث الحسن بن أبي جعفر، والحسن بن أبي جعفر قد ضعفه يحيى بن سعيد وغيره","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:335","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:336","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:337","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -222,7 +224,8 @@
 {"id":"tirmidhi:340","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:341","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:344","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:349","by":"tirmidhi","text":"حسن صحيح ؛ غريب","flaws":["gharib"],"qualified":true}
+{"id":"tirmidhi:345","by":"tirmidhi","text":"ليس إسناده بذاك، لا نعرفه إلا من حديث أشعث السمان، وأشعث بن سعيد أبو الربيع السمان يضعف في الحديث","isnad":"daif","qualified":true}
+{"id":"tirmidhi:349","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:350","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:351","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:352","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -235,7 +238,7 @@
 {"id":"tirmidhi:362","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:363","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:365","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:366","by":"tirmidhi","text":"حسن","hadith":"hasan"}
+{"id":"tirmidhi:366","by":"tirmidhi","text":"حسن إلا أن أبا عبيدة لم يسمع من أبيه","hadith":"hasan","qualified":true}
 {"id":"tirmidhi:368","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:369","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:370","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -267,6 +270,7 @@
 {"id":"tirmidhi:405","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:406","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:407","by":"tirmidhi","text":"حسن","hadith":"hasan"}
+{"id":"tirmidhi:408","by":"tirmidhi","text":"ليس إسناده بالقوي وقد اضطربوا في إسناده","isnad":"daif","qualified":true}
 {"id":"tirmidhi:409","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:410","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:411","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
@@ -280,6 +284,7 @@
 {"id":"tirmidhi:419","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:420","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:421","by":"tirmidhi","text":"حسن","hadith":"hasan"}
+{"id":"tirmidhi:422","by":"tirmidhi","text":"إسناد هذا الحديث ليس بمتصل: محمد بن إبراهيم التيمي لم يسمع من قيس","flaws":["munqati"],"qualified":true}
 {"id":"tirmidhi:423","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:424","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:425","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -323,7 +328,7 @@
 {"id":"tirmidhi:475","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:477","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:478","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:479","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:479","by":"tirmidhi","text":"غريب، وفي إسناده مقال","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:480","by":"tirmidhi","text":"صحيح غريب","hadith":"sahih","flaws":["gharib"]}
 {"id":"tirmidhi:481","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:482","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
@@ -342,6 +347,7 @@
 {"id":"tirmidhi:498","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:499","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:500","by":"tirmidhi","text":"حسن","hadith":"hasan"}
+{"id":"tirmidhi:501","by":"tirmidhi","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"tirmidhi:504","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:505","by":"tirmidhi","text":"حسن غريب صحيح","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:506","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -382,11 +388,11 @@
 {"id":"tirmidhi:546","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:547","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:548","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:549","by":"tirmidhi","text":"غريب حسن صحيح","flaws":["gharib"]}
+{"id":"tirmidhi:549","by":"tirmidhi","text":"غريب حسن صحيح","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:550","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:551","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:552","by":"tirmidhi","text":"حسن","hadith":"hasan"}
-{"id":"tirmidhi:554","by":"tirmidhi","text":"حسن غريب ؛ غريب","flaws":["gharib"],"qualified":true}
+{"id":"tirmidhi:554","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:555","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:556","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:558","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -406,11 +412,12 @@
 {"id":"tirmidhi:575","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:576","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:577","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
+{"id":"tirmidhi:578","by":"tirmidhi","text":"ليس إسناده بذاك","isnad":"daif"}
 {"id":"tirmidhi:579","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:580","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:581","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:582","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:583","by":"tirmidhi","text":"حسن صحيح ؛ صحيح","qualified":true}
+{"id":"tirmidhi:583","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:584","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:585","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:586","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
@@ -427,7 +434,7 @@
 {"id":"tirmidhi:603","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:604","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:605","by":"tirmidhi","text":"حسن","hadith":"hasan"}
-{"id":"tirmidhi:606","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:606","by":"tirmidhi","text":"غريب، لا نعرفه إلا من هذا الوجه، وإسناده ليس بذاك القوي","isnad":"daif","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:607","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:608","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:609","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
@@ -444,6 +451,7 @@
 {"id":"tirmidhi:625","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:627","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:628","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
+{"id":"tirmidhi:638","by":"tirmidhi","text":"إسناد هذا الحديث ليس بصحيح"}
 {"id":"tirmidhi:640","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:642","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:644.2","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
@@ -459,7 +467,7 @@
 {"id":"tirmidhi:658","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:661","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:662","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:663","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:663","by":"tirmidhi","text":"غريب، وصدقة بن موسى ليس عندهم بذاك القوي","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:664","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:665","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:667","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -475,10 +483,11 @@
 {"id":"tirmidhi:677","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:680","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:681","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:683","by":"tirmidhi","text":"صحيح ؛ غريب","flaws":["gharib"],"qualified":true}
+{"id":"tirmidhi:683","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:684","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:685","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:686","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
+{"id":"tirmidhi:687","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:688","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:690","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:692","by":"tirmidhi","text":"حسن","hadith":"hasan"}
@@ -525,6 +534,7 @@
 {"id":"tirmidhi:750","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:751","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:753","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
+{"id":"tirmidhi:755","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:757","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:758","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:759","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -552,17 +562,17 @@
 {"id":"tirmidhi:785","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:787","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:788","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:789","by":"tirmidhi","text":"منكر ؛ ضعيف","qualified":true}
+{"id":"tirmidhi:789","by":"tirmidhi","text":"منكر","hadith":"munkar"}
 {"id":"tirmidhi:790","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:792","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:793","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:794","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:795","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:796","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
-{"id":"tirmidhi:797","by":"tirmidhi","text":"مرسل","flaws":["mursal"]}
+{"id":"tirmidhi:797","by":"tirmidhi","text":"مرسل، عامر بن مسعود لم يدرك النبي ﷺ، وهو والد إبراهيم بن عامر القرشي الذي روى عنه شعبة والثوري","flaws":["mursal"],"qualified":true}
 {"id":"tirmidhi:798","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:800","by":"tirmidhi","text":"حسن","hadith":"hasan"}
-{"id":"tirmidhi:801","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:801","by":"tirmidhi","text":"غريب، ليس إسناده بذاك، لا نعرفه إلا من حديث سعد بن طريف، وسعد بن طريف يضعف، ويقال عمير بن مأموم أيضا","isnad":"daif","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:802","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:803","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:804","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -572,7 +582,7 @@
 {"id":"tirmidhi:809","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:810","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:811","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:812","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:812","by":"tirmidhi","text":"غريب لا نعرفه إلا من هذا الوجه، وفي إسناده مقال، وهلال بن عبد الله مجهول، والحارث يضعف في الحديث","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:813","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:814","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:815","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
@@ -587,7 +597,7 @@
 {"id":"tirmidhi:824","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:825","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:826","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:828.2","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:828.2","by":"tirmidhi","text":"غريب لا نعرفه إلا من حديث ابن أبي فديك عن الضحاك بن عثمان، ومحمد بن المنكدر لم يسمع من عبد الرحمن بن يربوع","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:829","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:830","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:831","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -638,7 +648,7 @@
 {"id":"tirmidhi:886","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:888","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:891","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:893","by":"tirmidhi","text":"حسن صحيح ؛ صحيح","qualified":true}
+{"id":"tirmidhi:893","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:894","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:895","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:896","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -715,7 +725,7 @@
 {"id":"tirmidhi:976","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:977","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:978","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:982","by":"tirmidhi","text":"حسن","hadith":"hasan"}
+{"id":"tirmidhi:982","by":"tirmidhi","text":"حسن، وقد قال بعض أهل الحديث: لا نعرف لقتادة سماعا من عبد الله بن بريدة","hadith":"hasan","qualified":true}
 {"id":"tirmidhi:983","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:985","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:986","by":"tirmidhi","text":"حسن","hadith":"hasan"}
@@ -745,7 +755,7 @@
 {"id":"tirmidhi:1016","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:1018","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:1019","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:1020","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:1020","by":"tirmidhi","text":"غريب، وبشر بن رافع ليس بالقوي في الحديث","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:1021","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:1022","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1023","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -780,11 +790,12 @@
 {"id":"tirmidhi:1058","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1059","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1060","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:1061","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:1061","by":"tirmidhi","text":"غريب، وأبو عبيدة لم يسمع من أبيه","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:1062","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:1063","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1064","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:1065","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
+{"id":"tirmidhi:1066","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1067","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1068","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:1069","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -792,9 +803,9 @@
 {"id":"tirmidhi:1071","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:1072","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1073","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:1074","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:1075","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:1076","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:1074","by":"tirmidhi","text":"غريب، وهذا حديث ليس إسناده بمتصل؛ ربيعة بن سيف إنما يروي عن أبي عبد الرحمن الحبلي عن عبد الله بن عمرو، ولا نعرف لربيعة بن سيف سماعا من عبد الله بن عمرو","flaws":["gharib","munqati"],"qualified":true}
+{"id":"tirmidhi:1075","by":"tirmidhi","text":"غريب، وما أرى إسناده بمتصل","flaws":["gharib","munqati"],"qualified":true}
+{"id":"tirmidhi:1076","by":"tirmidhi","text":"غريب، وليس إسناده بالقوي","isnad":"daif","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:1077","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:1079","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:1080","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
@@ -805,7 +816,7 @@
 {"id":"tirmidhi:1086","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1087","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:1088","by":"tirmidhi","text":"حسن","hadith":"hasan"}
-{"id":"tirmidhi:1089","by":"tirmidhi","text":"غريب حسن","flaws":["gharib"]}
+{"id":"tirmidhi:1089","by":"tirmidhi","text":"غريب حسن في هذا الباب، وعيسى بن ميمون الأنصاري يضعف في الحديث، وعيسى بن ميمون الذي يروي عن ابن أبي نجيح التفسير هو ثقة","hadith":"hasan","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:1090","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1091","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1092","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -831,6 +842,7 @@
 {"id":"tirmidhi:1115","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1116.2","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1118","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
+{"id":"tirmidhi:1119","by":"tirmidhi","text":"ليس إسناده بالقائم؛ لأن مجالد بن سعيد قد ضعفه بعض أهل العلم، منهم أحمد بن حنبل","qualified":true}
 {"id":"tirmidhi:1120","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1121","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1123","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -849,6 +861,7 @@
 {"id":"tirmidhi:1139","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1144","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:1145.2","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
+{"id":"tirmidhi:1146","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:1147","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1148","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1150","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -881,9 +894,9 @@
 {"id":"tirmidhi:1183","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1184","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:1185.2","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:1186","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:1186","by":"tirmidhi","text":"غريب من هذا الوجه، وليس إسناده بالقوي","isnad":"daif","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:1187","by":"tirmidhi","text":"حسن","hadith":"hasan"}
-{"id":"tirmidhi:1188","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
+{"id":"tirmidhi:1188","by":"tirmidhi","text":"حسن صحيح غريب من هذا الوجه، وإسناده جيد","hadith":"hasan_sahih","isnad":"jayyid","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:1189","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1190","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1194","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -909,7 +922,7 @@
 {"id":"tirmidhi:1216","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:1218","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:1219","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:1221","by":"tirmidhi","text":"حسن غريب ؛ حسن صحيح","flaws":["gharib"],"qualified":true}
+{"id":"tirmidhi:1221","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:1223","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1224","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1225.2","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -918,7 +931,7 @@
 {"id":"tirmidhi:1229","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1230","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1231","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:1233","by":"tirmidhi","text":"مرسل ؛ حسن","flaws":["mursal"],"qualified":true}
+{"id":"tirmidhi:1233","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:1234","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1236","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1237","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -950,7 +963,7 @@
 {"id":"tirmidhi:1267","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1268","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1269","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:1270","by":"tirmidhi","text":"مرسل","flaws":["mursal"]}
+{"id":"tirmidhi:1270","by":"tirmidhi","text":"مرسل، عون بن عبد الله لم يدرك ابن مسعود","flaws":["mursal"],"qualified":true}
 {"id":"tirmidhi:1271","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1272","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1273","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -960,6 +973,7 @@
 {"id":"tirmidhi:1277","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:1278","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1280","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:1282","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:1283","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:1284","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:1285","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -1093,7 +1107,7 @@
 {"id":"tirmidhi:1442","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:1443","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1445","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:1446","by":"tirmidhi","text":"مرسل ؛ حسن صحيح","flaws":["mursal"],"qualified":true}
+{"id":"tirmidhi:1446","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1447","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:1448","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1450","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
@@ -1102,6 +1116,7 @@
 {"id":"tirmidhi:1457","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:1458","by":"tirmidhi","text":"صحيح حسن","hadith":"sahih"}
 {"id":"tirmidhi:1459","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
+{"id":"tirmidhi:1461","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:1463","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:1464","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:1465.2","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -1151,7 +1166,7 @@
 {"id":"tirmidhi:1516","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1517","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:1518","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:1519","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
+{"id":"tirmidhi:1519","by":"tirmidhi","text":"حسن غريب، وإسناده ليس بمتصل، وأبو جعفر محمد بن علي بن الحسين لم يدرك علي بن أبي طالب","hadith":"hasan","flaws":["gharib","munqati"],"qualified":true}
 {"id":"tirmidhi:1520","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1521","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:1522.2","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -1207,7 +1222,7 @@
 {"id":"tirmidhi:1576","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:1577","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1578","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:1579","by":"tirmidhi","text":"حسن غريب ؛ صحيح","flaws":["gharib"],"qualified":true}
+{"id":"tirmidhi:1579","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:1579.2","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:1580","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1581","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -1282,14 +1297,14 @@
 {"id":"tirmidhi:1663","by":"tirmidhi","text":"صحيح غريب","hadith":"sahih","flaws":["gharib"]}
 {"id":"tirmidhi:1664","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1665","by":"tirmidhi","text":"حسن","hadith":"hasan"}
-{"id":"tirmidhi:1666","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:1666","by":"tirmidhi","text":"غريب من حديث الوليد بن مسلم عن إسماعيل بن رافع، وإسماعيل بن رافع قد ضعفه بعض أصحاب الحديث","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:1667","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:1668","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:1669","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:1670","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:1671","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1672","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
-{"id":"tirmidhi:1674","by":"tirmidhi","text":"حسن صحيح ؛ حسن","qualified":true}
+{"id":"tirmidhi:1674","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:1675","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1676","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1677","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
@@ -1384,7 +1399,7 @@
 {"id":"tirmidhi:1780","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:1781","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:1781.2","by":"tirmidhi","text":"حسن","hadith":"hasan"}
-{"id":"tirmidhi:1782","by":"tirmidhi","text":"منكر","hadith":"munkar"}
+{"id":"tirmidhi:1782","by":"tirmidhi","text":"منكر، وعبد الله بن بسر بصري، هو ضعيف عند أهل الحديث، ضعفه يحيى بن سعيد وغيره","hadith":"munkar","qualified":true}
 {"id":"tirmidhi:1783","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1784","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:1785","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
@@ -1394,11 +1409,12 @@
 {"id":"tirmidhi:1789","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1790","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1791","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
+{"id":"tirmidhi:1792","by":"tirmidhi","text":"ليس إسناده بالقوي","isnad":"daif"}
 {"id":"tirmidhi:1793","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1794.2","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1795","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1797","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:1798","by":"tirmidhi","text":"حسن صحيح ؛ غير محفوظ","qualified":true}
+{"id":"tirmidhi:1798","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1799","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1801","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:1803","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -1478,6 +1494,7 @@
 {"id":"tirmidhi:1888","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1889","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1890","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
+{"id":"tirmidhi:1891","by":"tirmidhi","text":"ليس إسناده بصحيح، وعبد الله بن عمر العمري يضعف من قبل حفظه ولا أدري سمع من عيسى أم لا.؟","qualified":true}
 {"id":"tirmidhi:1892","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:1893","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1894","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -1486,6 +1503,7 @@
 {"id":"tirmidhi:1900","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:1901","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1902","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
+{"id":"tirmidhi:1903","by":"tirmidhi","text":"إسناد صحيح","isnad":"sahih"}
 {"id":"tirmidhi:1904","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:1905","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:1906","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -1497,7 +1515,7 @@
 {"id":"tirmidhi:1914","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:1918","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1919","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:1921","by":"tirmidhi","text":"غريب ؛ حسن صحيح","flaws":["gharib"],"qualified":true}
+{"id":"tirmidhi:1921","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:1922","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1923","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:1924","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -1565,9 +1583,11 @@
 {"id":"tirmidhi:1989.2","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1990","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:1991","by":"tirmidhi","text":"صحيح غريب","hadith":"sahih","flaws":["gharib"]}
+{"id":"tirmidhi:1993","by":"tirmidhi","text":"حسن","hadith":"hasan"}
+{"id":"tirmidhi:1994","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:1995","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:1996","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:1997","by":"tirmidhi","text":"غريب ؛ ضعيف","flaws":["gharib"],"qualified":true}
+{"id":"tirmidhi:1997","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:1998","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1999","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:2000","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
@@ -1627,7 +1647,7 @@
 {"id":"tirmidhi:2058","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:2059","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2060.2","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:2062","by":"tirmidhi","text":"صحيح ؛ غريب","flaws":["gharib"],"qualified":true}
+{"id":"tirmidhi:2062","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:2063","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2064","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:2065","by":"tirmidhi","text":"حسن","hadith":"hasan"}
@@ -1635,7 +1655,7 @@
 {"id":"tirmidhi:2067","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2068","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:2071","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:2075","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:2075","by":"tirmidhi","text":"غريب، لا نعرفه إلا من حديث إبراهيم بن إسماعيل بن أبي حبيبة، وإبراهيم يضعف في الحديث","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:2076","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1366.4","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2078","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -1662,6 +1682,7 @@
 {"id":"tirmidhi:2107.2","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2108","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:2110","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
+{"id":"tirmidhi:2114","by":"tirmidhi","text":"ليس إسناده بالقوي","isnad":"daif"}
 {"id":"tirmidhi:2115","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:2116","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2117","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
@@ -1695,7 +1716,7 @@
 {"id":"tirmidhi:2147","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:2149","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:2150","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:2151","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:2151","by":"tirmidhi","text":"غريب، لا نعرفه إلا من حديث محمد بن أبي حميد، ويقال له أيضا حماد بن أبي حميد، وهو أبو إبراهيم المديني، وليس هو بالقوي عند أهل الحديث","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:2152","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:2155","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:2156","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
@@ -1804,7 +1825,7 @@
 {"id":"tirmidhi:2261","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:2262","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:2263","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:2264","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:2264","by":"tirmidhi","text":"غريب: لا نعرفه إلا من حديث محمد بن أبي حميد، ومحمد يضعف من قبل حفظه","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:2265","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2266","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:2267","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
@@ -1821,20 +1842,20 @@
 {"id":"tirmidhi:2283","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:2284","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:2287","by":"tirmidhi","text":"حسن","hadith":"hasan"}
-{"id":"tirmidhi:2288","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:2288","by":"tirmidhi","text":"غريب، وعثمان بن عبد الرحمن ليس عند أهل الحديث بالقوي","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:2289","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:2290","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:2292","by":"tirmidhi","text":"صحيح غريب","hadith":"sahih","flaws":["gharib"]}
 {"id":"tirmidhi:2293","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:2294","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:2296","by":"tirmidhi","text":"حسن ؛ صحيح","qualified":true}
+{"id":"tirmidhi:2296","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:2297","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:2298","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:2299","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:2298","by":"tirmidhi","text":"غريب، لا نعرفه إلا من حديث يزيد بن زياد الدمشقي، ويزيد يضعف في الحديث، ولا يعرف هذا الحديث من حديث الزهري إلا من حديثه","flaws":["gharib"],"qualified":true}
+{"id":"tirmidhi:2299","by":"tirmidhi","text":"غريب، إنما نعرفه من حديث سفيان بن زياد، واختلفوا في رواية هذا الحديث عن سفيان بن زياد، ولا نعرف لأيمن بن خريم سماعا من النبي ﷺ","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:2301","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2302","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:2304.2","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:2305","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:2305","by":"tirmidhi","text":"غريب، لا نعرفه إلا من حديث جعفر بن سليمان، والحسن لم يسمع من أبي هريرة شيئا، هكذا روي عن أيوب ويونس بن عبيد وعلي بن زيد","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:2306","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:2307","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:2308","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
@@ -1918,7 +1939,7 @@
 {"id":"tirmidhi:2390","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2391","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2392","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
-{"id":"tirmidhi:2392.2","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:2392.2","by":"tirmidhi","text":"غريب، لا نعرفه إلا من هذا الوجه، ولا نعرف ليزيد بن نعامة سماعا من النبي ﷺ","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:2393","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2394","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:2395","by":"tirmidhi","text":"حسن","hadith":"hasan"}
@@ -1938,7 +1959,7 @@
 {"id":"tirmidhi:2412","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:2413","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2415","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:2416","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:2416","by":"tirmidhi","text":"غريب لا نعرفه من حديث ابن مسعود، عن النبي ﷺ إلا من حديث الحسين بن قيس، وحسين بن قيس يضعف في الحديث من قبل حفظه","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:2417","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2418","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2419","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -1965,7 +1986,7 @@
 {"id":"tirmidhi:2445","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:2446","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2447","by":"tirmidhi","text":"حسن","hadith":"hasan"}
-{"id":"tirmidhi:2448","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:2448","by":"tirmidhi","text":"غريب، لا نعرفه إلا من هذا الوجه، وليس إسناده بالقوي","isnad":"daif","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:2449","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:2450","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:2451","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
@@ -2018,7 +2039,7 @@
 {"id":"tirmidhi:2501","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:2503","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2504","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
-{"id":"tirmidhi:2505","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
+{"id":"tirmidhi:2505","by":"tirmidhi","text":"حسن غريب، وليس إسناده بمتصل","hadith":"hasan","flaws":["gharib","munqati"],"qualified":true}
 {"id":"tirmidhi:2506","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:2508","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:2509","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -2036,6 +2057,7 @@
 {"id":"tirmidhi:2522","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2523","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:2525","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
+{"id":"tirmidhi:2526","by":"tirmidhi","text":"ليس إسناده بذاك القوي، وليس هو عندي بمتصل","isnad":"daif","qualified":true}
 {"id":"tirmidhi:2527","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:2528.2","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:2529","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -2048,6 +2070,7 @@
 {"id":"tirmidhi:2540","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:2541","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:2542","by":"tirmidhi","text":"حسن","hadith":"hasan"}
+{"id":"tirmidhi:2544","by":"tirmidhi","text":"ليس إسناده بالقوي","isnad":"daif"}
 {"id":"tirmidhi:2545","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:2546","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:2547","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -2055,7 +2078,7 @@
 {"id":"tirmidhi:2549","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:2550","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:2551","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
-{"id":"tirmidhi:2554","by":"tirmidhi","text":"حسن غريب ؛ صحيح","flaws":["gharib"],"qualified":true}
+{"id":"tirmidhi:2554","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:2555","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:2556","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:2557","by":"tirmidhi","text":"حسن","hadith":"hasan"}
@@ -2081,6 +2104,7 @@
 {"id":"tirmidhi:2583","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:2585","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2587","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
+{"id":"tirmidhi:2588","by":"tirmidhi","text":"إسناده حسن","isnad":"hasan"}
 {"id":"tirmidhi:2589","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2590","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:2592","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -2090,6 +2114,7 @@
 {"id":"tirmidhi:2596","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2597","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2598","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
+{"id":"tirmidhi:2599","by":"tirmidhi","text":"إسناد هذا الحديث ضعيف؛ لأنه عن رشدين بن سعد، ورشدين بن سعد هو ضعيف، عند أهل الحديث عن ابن أنعم، وهو الإفريقي، والإفريقي ضعيف عند أهل الحديث","isnad":"daif","qualified":true}
 {"id":"tirmidhi:2600","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2602","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2603","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -2107,7 +2132,7 @@
 {"id":"tirmidhi:2614","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2615","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:2616","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:2617","by":"tirmidhi","text":"غريب حسن","flaws":["gharib"]}
+{"id":"tirmidhi:2617","by":"tirmidhi","text":"غريب حسن","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:2619","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2620","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2621","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
@@ -2123,7 +2148,7 @@
 {"id":"tirmidhi:2631.2","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:2632","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2632.2","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:2633","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:2633","by":"tirmidhi","text":"غريب، وليس إسناده بالقوي","isnad":"daif","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:2634","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2635","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2636","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -2137,11 +2162,11 @@
 {"id":"tirmidhi:2645","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2646","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:2647","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:2648","by":"tirmidhi","text":"ضعيف","hadith":"daif"}
+{"id":"tirmidhi:2648","by":"tirmidhi","text":"ضعيف الإسناد، أبو داود اسمه: نفيع الأعمى يضعف في الحديث، ولا نعرف لعبد الله بن سخبرة كبير شيء ولا لأبيه","isnad":"daif","qualified":true}
 {"id":"tirmidhi:2649","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:2652","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2653","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:2654","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:2654","by":"tirmidhi","text":"غريب، لا نعرفه إلا من هذا الوجه، وإسحاق بن يحيى بن طلحة ليس بذاك القوي عندهم، تكلم فيه من قبل حفظه","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:2655","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:2656","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:2657","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -2166,6 +2191,7 @@
 {"id":"tirmidhi:2679","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2680","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:2681","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:2683","by":"tirmidhi","text":"ليس إسناده بمتصل، وهو عندي مرسل، ولم يدرك عندي ابن أشوع يزيد بن سلمة","flaws":["munqati","mursal"],"qualified":true}
 {"id":"tirmidhi:2684","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:2685","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:2686","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
@@ -2177,6 +2203,7 @@
 {"id":"tirmidhi:2692","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:2693","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2694","by":"tirmidhi","text":"حسن","hadith":"hasan"}
+{"id":"tirmidhi:2695","by":"tirmidhi","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"tirmidhi:2696","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:2697","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:2698","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
@@ -2194,7 +2221,7 @@
 {"id":"tirmidhi:2711","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2712","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2713","by":"tirmidhi","text":"منكر","hadith":"munkar"}
-{"id":"tirmidhi:2714","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:2714","by":"tirmidhi","text":"غريب، لا نعرفه إلا من هذا الوجه، وهو إسناد ضعيف","isnad":"daif","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:2715","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2716","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2717","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -2213,13 +2240,14 @@
 {"id":"tirmidhi:2732","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:2733","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2734","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
+{"id":"tirmidhi:2735","by":"tirmidhi","text":"ليس إسناده بصحيح، لا نعرفه مثل هذا إلا من هذا الوجه من حديث موسى بن مسعود، عن سفيان، وموسى بن مسعود ضعيف في الحديث","qualified":true}
 {"id":"tirmidhi:2736","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:2737","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:2738","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:2739","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2742","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2743","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:2744","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:2744","by":"tirmidhi","text":"غريب، وإسناده مجهول","flaws":["gharib","majhul"],"qualified":true}
 {"id":"tirmidhi:2745","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2746","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:2747","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
@@ -2267,7 +2295,7 @@
 {"id":"tirmidhi:2792","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2793","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:2794","by":"tirmidhi","text":"حسن","hadith":"hasan"}
-{"id":"tirmidhi:2795","by":"tirmidhi","text":"حسن","hadith":"hasan"}
+{"id":"tirmidhi:2795","by":"tirmidhi","text":"حسن، ما أرى إسناده بمتصل","hadith":"hasan","flaws":["munqati"],"qualified":true}
 {"id":"tirmidhi:2797","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:2798","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:2799","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
@@ -2326,7 +2354,7 @@
 {"id":"tirmidhi:2857","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2858","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2859","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:2860","by":"tirmidhi","text":"مرسل","flaws":["mursal"]}
+{"id":"tirmidhi:2860","by":"tirmidhi","text":"مرسل، سعيد بن أبي هلال لم يدرك جابر بن عبد الله","flaws":["mursal"],"qualified":true}
 {"id":"tirmidhi:2861","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:2862","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2863","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
@@ -2351,8 +2379,8 @@
 {"id":"tirmidhi:2883","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:2885","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2886.2","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:2887","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:2888","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:2887","by":"tirmidhi","text":"غريب لا نعرفه إلا من حديث حميد بن عبد الرحمن، وبالبصرة لا يعرفون من حديث قتادة إلا من هذا الوجه، وهارون أبو محمد شيخ مجهول","flaws":["gharib"],"qualified":true}
+{"id":"tirmidhi:2888","by":"tirmidhi","text":"غريب لا نعرفه إلا من هذا الوجه، وعمر بن أبي خثعم يضعف، قال محمد: هو منكر الحديث","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:2890","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:2891","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:2893","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
@@ -2367,8 +2395,8 @@
 {"id":"tirmidhi:2902","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2903","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:2904","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:2905","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:2906","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:2905","by":"tirmidhi","text":"غريب لا نعرفه إلا من هذا الوجه، وليس له إسناد صحيح، وحفص بن سليمان أبو عمر بزاز كوفي يضعف في الحديث","flaws":["gharib"],"qualified":true}
+{"id":"tirmidhi:2906","by":"tirmidhi","text":"غريب لا نعرفه إلا من حديث حمزة الزيات، وإسناده مجهول، وفي حديث الحارث مقال","flaws":["gharib","majhul"],"qualified":true}
 {"id":"tirmidhi:2907","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2908","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2910","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
@@ -2377,7 +2405,8 @@
 {"id":"tirmidhi:2914","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2915","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:2916","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:2917","by":"tirmidhi","text":"حسن","hadith":"hasan"}
+{"id":"tirmidhi:2917","by":"tirmidhi","text":"حسن ليس إسناده بذاك","hadith":"hasan","isnad":"daif","qualified":true}
+{"id":"tirmidhi:2918","by":"tirmidhi","text":"ليس إسناده بالقوي","isnad":"daif"}
 {"id":"tirmidhi:2919","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:2920","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:2921","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
@@ -2389,8 +2418,8 @@
 {"id":"tirmidhi:2927","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:2928","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:2929.2","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:2930","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:2933","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:2930","by":"tirmidhi","text":"غريب لا نعرفه إلا من حديث رشدين، وليس إسناده بالقوي، ورشدين بن سعد والإفريقي يضعفان في الحديث","isnad":"daif","flaws":["gharib"],"qualified":true}
+{"id":"tirmidhi:2933","by":"tirmidhi","text":"غريب لا نعرفه إلا من هذا الوجه، وأمية بن خالد ثقة، وأبو الجارية العبدي شيخ مجهول ولا يعرف اسمه","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:2934","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:2935","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:2936.2","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
@@ -2398,13 +2427,13 @@
 {"id":"tirmidhi:2938","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:2939","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2940","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:2941","by":"tirmidhi","text":"حسن","hadith":"hasan"}
+{"id":"tirmidhi:2941","by":"tirmidhi","text":"حسن، وهكذا روى الحكم بن عبد الملك، عن قتادة ولا نعرف لقتادة سماعا من أحد من أصحاب النبي - ﷺ - إلا من أنس وأبي الطفيل، وهذا عندي حديث مختصر، إنما يروى عن قتادة،…","truncated":true,"hadith":"hasan","qualified":true}
 {"id":"tirmidhi:2942","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2943","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:2944","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2946","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:2947","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:2948","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:2948","by":"tirmidhi","text":"غريب لا نعرفه من حديث ابن عباس إلا من هذا الوجه، وإسناده ليس بالقوي","isnad":"daif","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:2949","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2950","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:2951","by":"tirmidhi","text":"حسن","hadith":"hasan"}
@@ -2413,7 +2442,7 @@
 {"id":"tirmidhi:2953.3","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:2955","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2956.2","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:2957","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:2957","by":"tirmidhi","text":"غريب لا نعرفه إلا من حديث أشعث السمان أبي الربيع عن عاصم بن عبيد الله، وأشعث يضعف في الحديث","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:2958","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2959","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2960","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -2491,7 +2520,7 @@
 {"id":"tirmidhi:3036","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:3037","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3038","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:3039","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3039","by":"tirmidhi","text":"غريب، وفي إسناده مقال، موسى بن عبيدة يضعف في الحديث ضعفه يحيى بن سعيد، وأحمد بن حنبل، ومولى ابن سباع مجهول","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:3040","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:3041","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:3043","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -2508,7 +2537,7 @@
 {"id":"tirmidhi:3056","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:3057","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3058","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:3059","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3059","by":"tirmidhi","text":"غريب، وليس إسناده بصحيح","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:3060","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3061","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:3062","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -2523,16 +2552,16 @@
 {"id":"tirmidhi:3072","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3073","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3074","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
-{"id":"tirmidhi:3075","by":"tirmidhi","text":"حسن","hadith":"hasan"}
+{"id":"tirmidhi:3075","by":"tirmidhi","text":"حسن، ومسلم بن يسار لم يسمع من عمر، وقد ذكر بعضهم في هذا الإسناد بين مسلم بن يسار، وبين عمر رجلا","hadith":"hasan","qualified":true}
 {"id":"tirmidhi:3076","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3077","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3079","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3080","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:3081","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
-{"id":"tirmidhi:3082","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:3084","by":"tirmidhi","text":"حسن","hadith":"hasan"}
+{"id":"tirmidhi:3082","by":"tirmidhi","text":"غريب وإسماعيل بن إبراهيم بن مهاجر يضعف في الحديث","flaws":["gharib"],"qualified":true}
+{"id":"tirmidhi:3084","by":"tirmidhi","text":"حسن، وأبو عبيدة لم يسمع من أبيه","hadith":"hasan","qualified":true}
 {"id":"tirmidhi:3085","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:3086","by":"tirmidhi","text":"حسن","hadith":"hasan"}
+{"id":"tirmidhi:3086","by":"tirmidhi","text":"حسن، لا نعرفه إلا من حديث عوف، عن يزيد الفارسي، عن ابن عباس، ويزيد الفارسي قد روى عن ابن عباس غير حديث ويقال: هو يزيد بن هرمز، ويزيد الرقاشي هو يزيد بن أبان…","truncated":true,"hadith":"hasan","qualified":true}
 {"id":"tirmidhi:3087","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3090","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3091","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
@@ -2554,6 +2583,7 @@
 {"id":"tirmidhi:3110","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:3111","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3112","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
+{"id":"tirmidhi:3113","by":"tirmidhi","text":"ليس إسناده بمتصل، عبد الرحمن بن أبي ليلى لم يسمع من معاذ، ومعاذ بن جبل مات في خلافة عمر، وقتل عمر وعبد الرحمن بن أبي ليلى غلام صغير ابن ست سنين","flaws":["munqati"],"qualified":true}
 {"id":"tirmidhi:3114","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3115","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3116.2","by":"tirmidhi","text":"حسن","hadith":"hasan"}
@@ -2598,7 +2628,7 @@
 {"id":"tirmidhi:3159","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:3161","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3162.2","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:3163","by":"tirmidhi","text":"غير محفوظ"}
+{"id":"tirmidhi:3163","by":"tirmidhi","text":"غير محفوظ، رواه غير واحد من الحفاظ عن الزهري، عن سعيد بن المسيب: أن النبي ﷺ، ولم يذكروا فيه عن أبي هريرة، وصالح بن أبي الأخضر يضعف في الحديث، ضعفه يحيى بن سعيد…","truncated":true,"qualified":true}
 {"id":"tirmidhi:3164","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:3165","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:3166","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -2627,7 +2657,7 @@
 {"id":"tirmidhi:3192","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3193","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3194","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
-{"id":"tirmidhi:3195","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3195","by":"tirmidhi","text":"غريب، إنما يروى من حديث القاسم، عن أبي أمامة، والقاسم ثقة وعلي بن يزيد يضعف في الحديث","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:3196","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:3197","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3198","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -2688,7 +2718,7 @@
 {"id":"tirmidhi:3257","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:3258","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3259","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:3260","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3260","by":"tirmidhi","text":"غريب في إسناده مقال","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:3262","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:3263","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3264","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -2719,7 +2749,7 @@
 {"id":"tirmidhi:3293","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3294","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:3295","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:3296","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3296","by":"tirmidhi","text":"غريب لا نعرفه مرفوعا إلا من حديث موسى بن عبيدة، وموسى بن عبيدة ويزيد بن أبان الرقاشي يضعفان في الحديث","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:3297","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3298","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:3299","by":"tirmidhi","text":"حسن","hadith":"hasan"}
@@ -2748,7 +2778,7 @@
 {"id":"tirmidhi:3324","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3325","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3326","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:3328","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3328","by":"tirmidhi","text":"غريب، وسهيل ليس بالقوي في الحديث، وقد تفرد سهيل بهذا الحديث عن ثابت","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:3329","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3330","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:3331","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
@@ -2856,7 +2886,7 @@
 {"id":"tirmidhi:3449","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:3450","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:3451","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:3452.2","by":"tirmidhi","text":"مرسل","flaws":["mursal"]}
+{"id":"tirmidhi:3452.2","by":"tirmidhi","text":"مرسل، عبد الرحمن بن أبي ليلى لم يسمع من معاذ بن جبل ومات معاذ في خلافة عمر بن الخطاب، وقتل عمر بن الخطاب، وعبد الرحمن بن أبي ليلى غلام ابن ست سنين، هكذا روى…","truncated":true,"flaws":["mursal"],"qualified":true}
 {"id":"tirmidhi:3453","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:3454","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3455","by":"tirmidhi","text":"حسن","hadith":"hasan"}
@@ -2916,15 +2946,16 @@
 {"id":"tirmidhi:3513","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3514","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:3515","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:3516","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3516","by":"tirmidhi","text":"غريب لا نعرفه إلا من حديث زنفل، وهو ضعيف عند أهل الحديث، ويقال له زنفل بن عبد الله العرفي، وكان يسكن عرفات، وتفرد بهذا الحديث ولا يتابع عليه","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:3517","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
-{"id":"tirmidhi:3518","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3518","by":"tirmidhi","text":"غريب من هذا الوجه، وليس إسناده بالقوي","isnad":"daif","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:3519","by":"tirmidhi","text":"حسن","hadith":"hasan"}
-{"id":"tirmidhi:3520","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3520","by":"tirmidhi","text":"غريب من هذا الوجه، وليس إسناده بالقوي","isnad":"daif","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:3521","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3522","by":"tirmidhi","text":"حسن","hadith":"hasan"}
+{"id":"tirmidhi:3523","by":"tirmidhi","text":"ليس إسناده بالقوي","isnad":"daif"}
 {"id":"tirmidhi:3524.2","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:3525","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3525","by":"tirmidhi","text":"غريب وليس بمحفوظ، وإنما يروى هذا عن حماد بن سلمة، عن حميد، عن الحسن البصري، عن النبي - ﷺ - وهذا أصح، ومؤمل غلط فيه، فقال عن حميد، عن أنس، ولا يتابع فيه","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:3526","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3527.2","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:3528","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
@@ -2932,8 +2963,8 @@
 {"id":"tirmidhi:3530","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3531","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:3532","by":"tirmidhi","text":"حسن","hadith":"hasan"}
-{"id":"tirmidhi:3533","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:3534","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3533","by":"tirmidhi","text":"غريب ولا نعرف للأعمش سماعا من أنس، إلا أنه قد رآه ونظر إليه","flaws":["gharib"],"qualified":true}
+{"id":"tirmidhi:3534","by":"tirmidhi","text":"غريب لا نعرفه إلا من حديث ليث بن سعد، ولا نعرف لعمارة بن شبيب سماعا من النبي ﷺ","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:3535","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3536","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3537","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
@@ -2947,17 +2978,17 @@
 {"id":"tirmidhi:3545","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3546","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:3547","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
-{"id":"tirmidhi:3548","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:3549.2","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3548","by":"tirmidhi","text":"غريب لا نعرفه إلا من حديث عبد الرحمن بن أبي بكر القرشي، وهو المكي المليكي، وهو ضعيف في الحديث قد تكلم فيه بعض أهل الحديث من قبل حفظه","flaws":["gharib"],"qualified":true}
+{"id":"tirmidhi:3549.2","by":"tirmidhi","text":"غريب لا نعرفه من حديث بلال، إلا من هذا الوجه، ولا يصح من قبل إسناده","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:3550","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3551","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3552","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:3554","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3554","by":"tirmidhi","text":"غريب لا نعرفه من حديث صفية إلا من هذا الوجه من حديث هاشم بن سعيد الكوفي، وليس إسناده بمعروف","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:3555","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3556","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3557","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3558","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:3559","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3559","by":"tirmidhi","text":"غريب، إنما نعرفه من حديث أبي نصيرة، وليس إسناده بالقوي","isnad":"daif","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:3560","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:3561","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:3562","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -2977,11 +3008,11 @@
 {"id":"tirmidhi:3577","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:3578","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:3579","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
-{"id":"tirmidhi:3580","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3580","by":"tirmidhi","text":"غريب لا نعرفه إلا من هذا الوجه، وليس إسناده بالقوي ولا نعرف لعمارة بن زعكرة، عن النبي - ﷺ - إلا هذا الحديث الواحد","isnad":"daif","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:3581","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:3584","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:3585","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:3586","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3585","by":"tirmidhi","text":"غريب من هذا الوجه، وحماد بن أبي حميد هو محمد بن أبي حميد، وهو أبو إبراهيم الأنصاري المديني، وليس هو بالقوي عند أهل الحديث","flaws":["gharib"],"qualified":true}
+{"id":"tirmidhi:3586","by":"tirmidhi","text":"غريب لا نعرفه إلا من هذا الوجه، وليس إسناده بالقوي","isnad":"daif","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:3587","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:3588","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3589","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
@@ -2995,6 +3026,7 @@
 {"id":"tirmidhi:3598","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:3599","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:3600","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
+{"id":"tirmidhi:3601","by":"tirmidhi","text":"ليس إسناده بمتصل؛ مكحول لم يسمع من أبي هريرة","flaws":["munqati"],"qualified":true}
 {"id":"tirmidhi:3602","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:3603","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3604","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
@@ -3012,13 +3044,13 @@
 {"id":"tirmidhi:3609","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:3610","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3611","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:3612","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3612","by":"tirmidhi","text":"غريب، وإسناده ليس بالقوي، وكعب ليس هو بمعروف، ولا نعلم أحدا روى عنه غير ليث بن أبي سليم","isnad":"daif","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:3613.2","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:3614","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3615","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:3616","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:3617","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:3618","by":"tirmidhi","text":"غريب صحيح","flaws":["gharib"]}
+{"id":"tirmidhi:3618","by":"tirmidhi","text":"غريب صحيح","hadith":"sahih","flaws":["gharib"]}
 {"id":"tirmidhi:3619","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3620","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3621","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -3037,6 +3069,7 @@
 {"id":"tirmidhi:3635","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3636","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3637","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
+{"id":"tirmidhi:3638","by":"tirmidhi","text":"ليس إسناده بمتصل","flaws":["munqati"]}
 {"id":"tirmidhi:3639","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3640","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:3641","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
@@ -3048,7 +3081,7 @@
 {"id":"tirmidhi:3647","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3648","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:3649","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
-{"id":"tirmidhi:3651","by":"tirmidhi","text":"حسن","hadith":"hasan"}
+{"id":"tirmidhi:3651","by":"tirmidhi","text":"حسن الإسناد صحيح","isnad":"hasan","qualified":true}
 {"id":"tirmidhi:3652","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:3653","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3654","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -3063,9 +3096,9 @@
 {"id":"tirmidhi:3664","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:3665","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:3668","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:3669","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3669","by":"tirmidhi","text":"غريب، وسعيد بن مسلمة ليس عندهم بالقوي","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:3670","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:3671","by":"tirmidhi","text":"مرسل","flaws":["mursal"]}
+{"id":"tirmidhi:3671","by":"tirmidhi","text":"مرسل، وعبد الله بن حنطب لم يدرك النبي ﷺ","flaws":["mursal"],"qualified":true}
 {"id":"tirmidhi:3672","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3673","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:3674","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -3078,7 +3111,7 @@
 {"id":"tirmidhi:3681","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3682","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3683","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:3684","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3684","by":"tirmidhi","text":"غريب، لا نعرفه إلا من هذا الوجه، وليس إسناده بذاك","isnad":"daif","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:3685","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3686","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3687","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
@@ -3092,7 +3125,7 @@
 {"id":"tirmidhi:3695.2","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3696","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:3697","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:3698","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3698","by":"tirmidhi","text":"غريب، وليس إسناده بالقوي، وهو منقطع","isnad":"daif","flaws":["gharib","munqati"],"qualified":true}
 {"id":"tirmidhi:3699","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3700","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:3701","by":"tirmidhi","text":"حسن","hadith":"hasan"}
@@ -3103,7 +3136,7 @@
 {"id":"tirmidhi:3706","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3707","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3708","by":"tirmidhi","text":"حسن","hadith":"hasan"}
-{"id":"tirmidhi:3709","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3709","by":"tirmidhi","text":"غريب، لا نعرفه إلا من هذا الوجه، ومحمد بن زياد هذا هو صاحب ميمون بن مهران، ضعيف في الحديث جدا، ومحمد بن زياد صاحب أبي هريرة، هو بصري ثقة، ويكنى أبا الحارث،…","truncated":true,"flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:3710","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3711","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3712","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
@@ -3117,7 +3150,7 @@
 {"id":"tirmidhi:3720","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3721","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:3722","by":"tirmidhi","text":"حسن","hadith":"hasan"}
-{"id":"tirmidhi:3723","by":"tirmidhi","text":"غريب منكر","flaws":["gharib"]}
+{"id":"tirmidhi:3723","by":"tirmidhi","text":"غريب منكر","hadith":"munkar","flaws":["gharib"]}
 {"id":"tirmidhi:3724","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3725","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3726","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
@@ -3155,7 +3188,7 @@
 {"id":"tirmidhi:3760","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:3761","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3762","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:3763","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3763","by":"tirmidhi","text":"غريب من حديث أبي هريرة لا نعرفه إلا من حديث عبد الله بن جعفر، وقد ضعفه يحيى بن معين وغيره، وعبد الله بن جعفر هو والد علي بن المديني","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:3764","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:3765","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3766","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
@@ -3176,7 +3209,7 @@
 {"id":"tirmidhi:3781","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3782","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3783","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
-{"id":"tirmidhi:3784","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3784","by":"tirmidhi","text":"غريب، لا نعرفه إلا من هذا الوجه، وزمعة بن صالح قد ضعفه بعض أهل الحديث من قبل حفظه","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:3785","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:3786","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:3787","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
@@ -3213,7 +3246,7 @@
 {"id":"tirmidhi:3819","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:3820","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3821","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:3822","by":"tirmidhi","text":"مرسل","flaws":["mursal"]}
+{"id":"tirmidhi:3822","by":"tirmidhi","text":"مرسل، وأبو جهضم لم يدرك ابن عباس واسمه موسى بن سالم","flaws":["mursal"],"qualified":true}
 {"id":"tirmidhi:3823","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3824","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3825","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -3233,9 +3266,9 @@
 {"id":"tirmidhi:3840","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3841","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3842","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:3843","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:3844","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:3846","by":"tirmidhi","text":"غريب ؛ مرسل","flaws":["gharib","mursal"],"qualified":true}
+{"id":"tirmidhi:3843","by":"tirmidhi","text":"غريب وعمرو بن واقد يضعف","flaws":["gharib"],"qualified":true}
+{"id":"tirmidhi:3844","by":"tirmidhi","text":"غريب، لا نعرفه إلا من حديث ابن لهيعة، عن مشرح، وليس إسناده بالقوي","isnad":"daif","flaws":["gharib"],"qualified":true}
+{"id":"tirmidhi:3846","by":"tirmidhi","text":"غريب، ولا نعرف لزيد بن أسلم سماعا من أبي هريرة، وهو عندي حديث مرسل","flaws":["gharib","mursal"],"qualified":true}
 {"id":"tirmidhi:3847","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3848","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:3849","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
@@ -3281,7 +3314,7 @@
 {"id":"tirmidhi:3889","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3890","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3891","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:3892","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3892","by":"tirmidhi","text":"غريب، لا نعرفه من حديث صفية إلا من حديث هاشم الكوفي، وليس إسناده بذاك","isnad":"daif","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:3893","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:3894","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:3895","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -3309,13 +3342,14 @@
 {"id":"tirmidhi:3918","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3919","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:3920","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
+{"id":"tirmidhi:3921","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3922","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3923","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:3924","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:3925","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3926","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:3927","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:3928","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
+{"id":"tirmidhi:3928","by":"tirmidhi","text":"غريب، لا نعرفه إلا من حديث حصين بن عمر الأحمسي، عن مخارق، وليس حصين عند أهل الحديث بذاك القوي","flaws":["gharib"],"qualified":true}
 {"id":"tirmidhi:3929","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:3930","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
 {"id":"tirmidhi:3931","by":"tirmidhi","text":"حسن","hadith":"hasan"}

@@ -83,6 +83,9 @@ def taqrib():
                 while w and w[-1].strip(".،") in SYMS:
                     sy.append(w.pop().strip(".،"))
                 out[-1]["sym"] = sy[::-1]
+    for a, b, c in zip(out, out[1:], out[2:]):   # رقم مكرر والذي بعده ساقط: «٦٢٢، ٦٢٢، ٦٢٤» ← الثاني ٦٢٣ (موضع واحد)
+        if a["no"] == b["no"] == c["no"] - 2:
+            b["no"] += 1
     return out
 
 

@@ -1131,7 +1131,7 @@
 {"id":"ibnmajah:1139","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"ibnmajah:1140","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:1141","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"ibnmajah:1142","by":"albani","text":"ضعيف والحديث صحيح بلفظ وأربع ركعات قبل الظهر","hadith":"sahih","qualified":true}
+{"id":"ibnmajah:1142","by":"albani","text":"ضعيف والحديث صحيح بلفظ وأربع ركعات قبل الظهر","hadith":"daif","qualified":true}
 {"id":"ibnmajah:1143","by":"albani","text":"صحيح لكن المحفوظ عن ابن عمر عن حفصة","hadith":"sahih","qualified":true}
 {"id":"ibnmajah:1144","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:1145","by":"albani","text":"صحيح","hadith":"sahih"}

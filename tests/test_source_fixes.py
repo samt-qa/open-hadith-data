@@ -96,5 +96,20 @@ class AhmadEntries(unittest.TestCase):
         self.assertEqual(a["corrections"][0]["to"], "")
 
 
+class Recovered(unittest.TestCase):
+    """حديث فُصل حديثًا عمّا ابتلعه لا يغيّر معرّف غيره."""
+
+    def test_ids_and_seq_are_stable(self):
+        def h(n, entry):
+            return {"type": "hadith", "numbers": {"printed": [n] if n else []}, "source": {"entry": entry}, "text": "نص"}
+        recs = [h(342, 1), h(343, 5), h(343, 6), h(None, 7)]
+        for k, r in enumerate(recs, 1):
+            r["seq"] = k
+        run(fix("نض", "نص", number=343, recovered=True), recs)
+        self.assertEqual([r["seq"] for r in recs], [1, 1.1, 2, 3])
+        assign_ids(recs, "x")
+        self.assertEqual([r["id"] for r in recs], ["x:342", "x:343.2", "x:343", "x:u3"])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -309,12 +309,12 @@
 {"id":"darimi:335","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:337","by":"husayn_asad","text":"إسناده ضعيف لانقطاعه","isnad":"daif","flaws":["munqati"]}
 {"id":"darimi:339","by":"husayn_asad","text":"إسناده ضعيف لضعف أشعث بن سوار","isnad":"daif"}
-{"id":"darimi:340","by":"husayn_asad","text":"إلى قوله ﵊ علماء فقهاء رجاله ثقات غير أن أبا إسحاق إبراهيم بن محمد ابن الحارث ليس مذكورا فيمن سمعوا من عطاء قبل اختلاطه. وإلى قوله ﵊ \" والنشر \" اسناده صحيح.…","truncated":true,"isnad":"sahih","qualified":true}
+{"id":"darimi:340","by":"husayn_asad","text":"إلى قوله ﵊ علماء فقهاء رجاله ثقات غير أن أبا إسحاق إبراهيم بن محمد ابن الحارث ليس مذكورا فيمن سمعوا من عطاء قبل اختلاطه. وإلى قوله ﵊ \" والنشر \" اسناده صحيح.…","truncated":true,"qualified":true}
 {"id":"darimi:343","by":"husayn_asad","text":"إسناده صحيح إلى الحسن","isnad":"sahih"}
 {"id":"darimi:344","by":"husayn_asad","text":"إسناده منقطع: عون بن عبد الله بن عتبة أرسل عن ابن مسعود وهو مرسل","flaws":["munqati","mursal"]}
 {"id":"darimi:345","by":"husayn_asad","text":"في إسناد هذا الأثر علتان: ضعف محمد بن حميد واضطراب رواية سماك عن عكرمة","flaws":["mudtarib"]}
 {"id":"darimi:346","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
-{"id":"darimi:347","by":"husayn_asad","text":"يزيد بن ربيعة الصنعاني قال أبو حاتم: منكر الحديث واهي الحديث","hadith":"daif_jiddan"}
+{"id":"darimi:347","by":"husayn_asad","text":"يزيد بن ربيعة الصنعاني قال أبو حاتم: منكر الحديث واهي الحديث"}
 {"id":"darimi:348","by":"husayn_asad","text":"عباس العمي مجهول وباقي رجاله ثقات","flaws":["majhul"]}
 {"id":"darimi:349","by":"husayn_asad","text":"إسناده منقطع لم يسمع الضحاك بن مزاحم من ابن مسعود ورجاله ثقات: أبو الهزهاز هو نصر بن زياد العجلي","flaws":["munqati"]}
 {"id":"darimi:350","by":"husayn_asad","text":"إسناده ضعيف لضعف علي بن يزيد","isnad":"daif"}
@@ -435,7 +435,7 @@
 {"id":"darimi:473","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:474","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:475","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
-{"id":"darimi:480","by":"husayn_asad","text":"إلى قوله في الحديث الشريف \" الحديث في الكراريس \" إسناده جيد وإلى نهاية الحديث الشريف \" كيف شئت \" إسناده صحيح وهو وجادة","isnad":"jayyid"}
+{"id":"darimi:480","by":"husayn_asad","text":"إلى قوله في الحديث الشريف \" الحديث في الكراريس \" إسناده جيد وإلى نهاية الحديث الشريف \" كيف شئت \" إسناده صحيح وهو وجادة","qualified":true}
 {"id":"darimi:481","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:482","by":"husayn_asad","text":"إسناده ضعيف لضعف ليث وهو: ابن أبي سليم","isnad":"daif"}
 {"id":"darimi:483","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -444,7 +444,7 @@
 {"id":"darimi:487","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:488","by":"husayn_asad","text":"إسناده ضعيف لضعف محمد بن كثير الصنعاني ولكنه لم ينفرد به بل تابعه عليه المعافى بن عمران وهو ثقة فيصح الإسناد","isnad":"daif"}
 {"id":"darimi:489","by":"husayn_asad","text":"إسناده ضعيف لجهالة أبي موسى","isnad":"daif","flaws":["majhul"]}
-{"id":"darimi:490","by":"husayn_asad","text":"إلى قوله في الحديث الشريف \" ما كتبت حديث قط \" أسناده فيه قريش بن أنس وقد اختلط وهو من رجال البخاري في صحيحه. وإلى نهاية الحديث الشريف \" هؤلاء وما تقول \" إسناده…","truncated":true,"isnad":"sahih"}
+{"id":"darimi:490","by":"husayn_asad","text":"إلى قوله في الحديث الشريف \" ما كتبت حديث قط \" أسناده فيه قريش بن أنس وقد اختلط وهو من رجال البخاري في صحيحه. وإلى نهاية الحديث الشريف \" هؤلاء وما تقول \" إسناده…","truncated":true,"qualified":true}
 {"id":"darimi:492","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:493","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"darimi:494","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -517,7 +517,7 @@
 {"id":"darimi:564","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:565","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:566","by":"husayn_asad","text":"عامر بن صالح هو ابن عبد الله بن عروة متروك الحديث"}
-{"id":"darimi:567","by":"husayn_asad","text":"إسناد الحديث الأول صحيح واسناد أثر الشعبي صحيح أما اسناد حديث عمر فهو اسناد ضعيف حفص ابن عمر الشامي مجهول","flaws":["majhul"]}
+{"id":"darimi:567","by":"husayn_asad","text":"إسناد الحديث الأول صحيح واسناد أثر الشعبي صحيح أما اسناد حديث عمر فهو اسناد ضعيف حفص ابن عمر الشامي مجهول","flaws":["majhul"],"qualified":true}
 {"id":"darimi:570","by":"husayn_asad","text":"إسناده ضعيف فيه جهالة","isnad":"daif","flaws":["majhul"]}
 {"id":"darimi:571","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:572","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -560,7 +560,7 @@
 {"id":"darimi:610","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:611","by":"husayn_asad","text":"رجاله ثقات غير أنه منقطع عون بن عبد الله لم يدرك ابن مسعود","flaws":["munqati"]}
 {"id":"darimi:612","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
-{"id":"darimi:614","by":"husayn_asad","text":"إلى قوله في الحديث الشريف \" فليتبوأ مقعده من النار \" إسناده صحيح. وإلى نهاية الحديث الشريف \" فاعلموا أني قد كذبت عليه \" اسناده منقطع","isnad":"sahih","flaws":["munqati"]}
+{"id":"darimi:614","by":"husayn_asad","text":"إلى قوله في الحديث الشريف \" فليتبوأ مقعده من النار \" إسناده صحيح. وإلى نهاية الحديث الشريف \" فاعلموا أني قد كذبت عليه \" اسناده منقطع","flaws":["munqati"],"qualified":true}
 {"id":"darimi:616","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:617","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:618","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -840,11 +840,11 @@
 {"id":"darimi:904","by":"husayn_asad","text":"إسناده حسن من أجل شريك","isnad":"hasan"}
 {"id":"darimi:905","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:906","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
-{"id":"darimi:907","by":"husayn_asad","text":"إلى نهاية الحديث الشريف \" قال: توضأ \" إسناده ضعيف لضعف الحجاج وهو: ابن أرطاة. وإلى نهاية الحديث الشريف \" تستطهر بثلاثة أيام \" إسناده صحيح","isnad":"daif"}
+{"id":"darimi:907","by":"husayn_asad","text":"إلى نهاية الحديث الشريف \" قال: توضأ \" إسناده ضعيف لضعف الحجاج وهو: ابن أرطاة. وإلى نهاية الحديث الشريف \" تستطهر بثلاثة أيام \" إسناده صحيح","qualified":true}
 {"id":"darimi:909","by":"husayn_asad","text":"إسناده صحيح إلى الحسن","isnad":"sahih"}
 {"id":"darimi:910","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:912","by":"husayn_asad","text":"أثر قتادة إسناده صحيح. أما الحديث الذي نهايته \" تقضي الظهر \" في إسناده أثر عطاء الحجاج بن أرطاة وهو ضعيف ولكن الأثر صحيح بسابقه","hadith":"sahih","isnad":"sahih","qualified":true}
-{"id":"darimi:915","by":"husayn_asad","text":"الحديث الأول محمد بن عيسى حدثنا هشيم أنبأنا يونس عن الحسن إسناده صحيح إلى الحسن. والحديث الثاني مغيرة عن عامر إسناده صحيح. والحديث الثالث عبيدة إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:915","by":"husayn_asad","text":"الحديث الأول محمد بن عيسى حدثنا هشيم أنبأنا يونس عن الحسن إسناده صحيح إلى الحسن. والحديث الثاني مغيرة عن عامر إسناده صحيح. والحديث الثالث عبيدة إسناده صحيح","isnad":"sahih","qualified":true}
 {"id":"darimi:916","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:917","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:918","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -1134,11 +1134,11 @@
 {"id":"darimi:1216","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:1217","by":"husayn_asad","text":"إسنادهما صحيح"}
 {"id":"darimi:1219","by":"husayn_asad","text":"رجاله ثقات"}
-{"id":"darimi:1220","by":"husayn_asad","text":"اسناده صحيح"}
+{"id":"darimi:1220","by":"husayn_asad","text":"اسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1221","by":"husayn_asad","text":"إسناده ضعيف لضعف عبد الله بن صالح ولكن الحديث صحيح","hadith":"sahih","isnad":"daif","qualified":true}
 {"id":"darimi:1222","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1223","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
-{"id":"darimi:1224","by":"husayn_asad","text":"اسناد ضعيف ولكن الحديث صحيح","hadith":"sahih","qualified":true}
+{"id":"darimi:1224","by":"husayn_asad","text":"اسناد ضعيف ولكن الحديث صحيح","hadith":"sahih","isnad":"daif","qualified":true}
 {"id":"darimi:1224.2","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"darimi:1225","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1226","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -1219,7 +1219,7 @@
 {"id":"darimi:1302","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1303","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1304","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
-{"id":"darimi:1305","by":"husayn_asad","text":"إلى قوله ﵊ ولو حبوا: إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:1305","by":"husayn_asad","text":"إلى قوله ﵊ ولو حبوا: إسناده صحيح","isnad":"sahih","qualified":true}
 {"id":"darimi:1307","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"darimi:1308","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"darimi:1310","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -1554,7 +1554,7 @@
 {"id":"darimi:1655","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1656","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1657","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
-{"id":"darimi:1658","by":"husayn_asad","text":"إسناده صحيحقَالَ: وَقَالَ أَبُو الزُّبَيْرِ: سَمِعْتُ عُبَيْدَ بْنَ عُمَيْرٍ يَقُولُ: قَالَ رَجُلٌ: يَا رَسُولَ اللَّهِ مَا حَقُّ الْإِبِلِ؟ قَالَ: «حَلَبُهَا…","truncated":true,"isnad":"sahih"}
+{"id":"darimi:1658","by":"husayn_asad","text":"…الْإِبِلِ؟ قَالَ: «حَلَبُهَا عَلَى الْمَاءِ، وَإِعَارَةُ دَلْوِهَا، وَإِعَارَةُ فَحْلِهَا، وَمَنْحُهَا، وَحَمْلٌ عَلَيْهَا فِي سَبِيلِ اللَّهِ» إسناده صحيح","truncated":true,"isnad":"sahih"}
 {"id":"darimi:1659","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1660","by":"husayn_asad","text":"في اسناده سفيان بن حسين عن الزهري قال ابن حبان: «أما روايته عن الزهري فإن فيها تخاليط يجب أن يجانب وهو ثقة في غير الزهري». وهو حديث صحيح بشواهده","hadith":"sahih"}
 {"id":"darimi:1661","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -1819,7 +1819,7 @@
 {"id":"darimi:1935","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1936","by":"husayn_asad","text":"إسناده صحيح أما هاتان الروايتان فهما من المزيد في متصل الأسانيد","isnad":"sahih"}
 {"id":"darimi:1937","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
-{"id":"darimi:1938","by":"husayn_asad","text":"إلى قوله ﵊ \" يوم النفر \" اسناده ضعيف لإنقطاعه عبد الله بن أبي بكر لم يسمع أبا البداح وإلى (أبي البداح) اسناده صحيح"}
+{"id":"darimi:1938","by":"husayn_asad","text":"إلى قوله ﵊ \" يوم النفر \" اسناده ضعيف لإنقطاعه عبد الله بن أبي بكر لم يسمع أبا البداح وإلى (أبي البداح) اسناده صحيح","qualified":true}
 {"id":"darimi:1939","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1940","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1941","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -2078,7 +2078,7 @@
 {"id":"darimi:2206","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2207","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2208","by":"husayn_asad","text":"إسناده ضعيف لضعف مجالد بن سعيد","isnad":"daif"}
-{"id":"darimi:2209","by":"husayn_asad","text":"إسناده رجاله ثقات غير أن ابن إسحاق قد عنعن ومع ذلك فقد قال الحافظ في الفتح إسناده حسن (قلت: وكذا قال الأرناؤوطان في تحقيق زاد المعاد: إسناده حسن)","isnad":"hasan","qualified":true}
+{"id":"darimi:2209","by":"husayn_asad","text":"إسناده رجاله ثقات غير أن ابن إسحاق قد عنعن ومع ذلك فقد قال الحافظ في الفتح إسناده حسن (قلت: وكذا قال الأرناؤوطان في تحقيق زاد المعاد: إسناده حسن)","qualified":true}
 {"id":"darimi:2210","by":"husayn_asad","text":"رجاله ثقات وقد صرح ابن إسحاق بالتحديث ولكن الحديث مرسل","flaws":["mursal"],"qualified":true}
 {"id":"darimi:2211","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
 {"id":"darimi:2212","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}

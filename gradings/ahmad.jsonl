@@ -15244,7 +15244,7 @@
 {"id":"ahmad:15626","by":"arnaout","text":"إسناد ضعيف كسابقه","isnad":"daif"}
 {"id":"ahmad:15627","by":"arnaout","text":"إسناده ضعيف كسابقه","isnad":"daif"}
 {"id":"ahmad:15628","by":"arnaout","text":"إسناده ضعيف كسابقه","isnad":"daif"}
-{"id":"ahmad:15629","by":"arnaout","text":"حديث حسن إلى قوله: ولا تتخذوها كراسي، وهذا إسناد ضعيف كسابقه","hadith":"hasan","isnad":"daif"}
+{"id":"ahmad:15629","by":"arnaout","text":"حديث حسن إلى قوله: ولا تتخذوها كراسي، وهذا إسناد ضعيف كسابقه","hadith":"hasan","isnad":"daif","qualified":true}
 {"id":"ahmad:15630","by":"arnaout","text":"إسناده حسن من أجل أبي مرحوم عبد الرحيم بن ميمون: وهو المعافري","isnad":"hasan"}
 {"id":"ahmad:15631","by":"arnaout","text":"إسناده حسن كسابقه","isnad":"hasan"}
 {"id":"ahmad:15632","by":"arnaout","text":"إسناده حسن كسابقه","isnad":"hasan"}
@@ -15261,7 +15261,7 @@
 {"id":"ahmad:15643","by":"arnaout","text":"إسناده ضعيف كسابقه","isnad":"daif"}
 {"id":"ahmad:15644","by":"arnaout","text":"إسناده ضعيف كسابقه","isnad":"daif"}
 {"id":"ahmad:15645","by":"arnaout","text":"حديث حسن لغيره دون قوله: \"ومن قرأ القرآن فأكمله","hadith":"hasan","qualified":true}
-{"id":"ahmad:15646","by":"arnaout","text":"حديث حسن إلى قوله: \"ولا تتخذوها كراسيَّ\"، وهذا إسناد ضعيف","hadith":"hasan","isnad":"daif"}
+{"id":"ahmad:15646","by":"arnaout","text":"حديث حسن إلى قوله: \"ولا تتخذوها كراسيَّ\"، وهذا إسناد ضعيف","hadith":"hasan","isnad":"daif","qualified":true}
 {"id":"ahmad:15647","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ahmad:15648","by":"arnaout","text":"إسناده حسن من أجل سهل بن معاذ","isnad":"hasan"}
 {"id":"ahmad:15649","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
@@ -15370,7 +15370,7 @@
 {"id":"ahmad:15760","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
 {"id":"ahmad:15761","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ahmad:15762","by":"arnaout","text":"حديث صحيح لغيره، وهذا إسناد ضعيف لانقطاعه","hadith":"sahih","isnad":"daif","flaws":["munqati"]}
-{"id":"ahmad:15763","by":"arnaout","text":"إسناده ضعيف دون قوله: \"فلا نستعين بالمشركين على المشركين\" فهو صحيح لغيره","hadith":"sahih","isnad":"daif","qualified":true}
+{"id":"ahmad:15763","by":"arnaout","text":"إسناده ضعيف دون قوله: \"فلا نستعين بالمشركين على المشركين\" فهو صحيح لغيره","isnad":"daif","qualified":true}
 {"id":"ahmad:15764","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ahmad:15765","by":"arnaout","text":"حديث صحيح، وهذا إسناد ظاهر الانقطاع بين ابن كعب وأبيه","hadith":"sahih","flaws":["munqati"]}
 {"id":"ahmad:15766","by":"arnaout","text":"حديث صحيح بغير هذه السياقة، وهذا إسناد ضعيف لضعف زمعة: وهو ابن صالح الجَنَدي","hadith":"sahih","isnad":"daif"}
@@ -16412,7 +16412,7 @@
 {"id":"ahmad:16825","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
 {"id":"ahmad:16826","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
 {"id":"ahmad:16827","by":"arnaout","text":"إسناده جيد","isnad":"jayyid"}
-{"id":"ahmad:16828","by":"arnaout","text":"إسناده إلى قوله: \"وأنا أشهد أن محمدًا رسول الله\" صحيح على شرط الشيخين"}
+{"id":"ahmad:16828","by":"arnaout","text":"إسناده إلى قوله: \"وأنا أشهد أن محمدًا رسول الله\" صحيح على شرط الشيخين","qualified":true}
 {"id":"ahmad:16829","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:16830","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ahmad:16831","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف","hadith":"sahih","isnad":"daif"}
@@ -18847,7 +18847,7 @@
 {"id":"ahmad:19347","by":"arnaout","text":"إسناده على شرط مسلم"}
 {"id":"ahmad:19348","by":"arnaout","text":"إسناده حسن من أجل يونس بن أبي إسحاق- وهو السَّبيعي- وبقية","isnad":"hasan"}
 {"id":"ahmad:19349","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
-{"id":"ahmad:19350","by":"arnaout","text":"ضعيف دون قوله \"ومن لم يشكر الناسَ لم يشكر الله\" فهو صحيح لغيره وهو مكرر الحديث السالف برقم (١٨٤٤٩) سندًا ومتنًا","hadith":"sahih","qualified":true}
+{"id":"ahmad:19350","by":"arnaout","text":"ضعيف دون قوله \"ومن لم يشكر الناسَ لم يشكر الله\" فهو صحيح لغيره وهو مكرر الحديث السالف برقم (١٨٤٤٩) سندًا ومتنًا","hadith":"daif","qualified":true}
 {"id":"ahmad:19352","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
 {"id":"ahmad:19353","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
 {"id":"ahmad:19354","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
@@ -23770,7 +23770,7 @@
 {"id":"ahmad:24292","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:24293","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:24294","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
-{"id":"ahmad:24295","by":"arnaout","text":"إسناده صحيح على شرط الشيخين غير أنَّ قولَ عروة في آخر الحديث: أُخبرت أنَّ رسول الله ﷺ قال: \"لقد حكَمْتَ فيهم بحكم الله ﷿\" صحيح لغيره","hadith":"sahih","isnad":"sahih","qualified":true}
+{"id":"ahmad:24295","by":"arnaout","text":"إسناده صحيح على شرط الشيخين غير أنَّ قولَ عروة في آخر الحديث: أُخبرت أنَّ رسول الله ﷺ قال: \"لقد حكَمْتَ فيهم بحكم الله ﷿\" صحيح لغيره","isnad":"sahih","qualified":true}
 {"id":"ahmad:24296","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:24297","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:24298","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
@@ -23857,7 +23857,7 @@
 {"id":"ahmad:24381","by":"arnaout","text":"حديث حسن، وهذا إسناد اختلف فيه على أسامة- وهو ابن زيد-","hadith":"hasan"}
 {"id":"ahmad:24382","by":"arnaout","text":"إسناده قوي","isnad":"jayyid"}
 {"id":"ahmad:24383","by":"arnaout","text":"إسناده قوي","isnad":"jayyid"}
-{"id":"ahmad:24384","by":"arnaout","text":"إسناده ضعيف لانقطاعه دون قوله: \"صلي في الحجر\" فهو حسن لغيره","hadith":"hasan","isnad":"daif","flaws":["munqati"],"qualified":true}
+{"id":"ahmad:24384","by":"arnaout","text":"إسناده ضعيف لانقطاعه دون قوله: \"صلي في الحجر\" فهو حسن لغيره","isnad":"daif","flaws":["munqati"],"qualified":true}
 {"id":"ahmad:24385","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ahmad:24386","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ahmad:24387","by":"arnaout","text":"إسناده ضعيف لضعف شريك","isnad":"daif"}

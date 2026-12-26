@@ -4,6 +4,8 @@
 - إن تكرر الرقم نفسه في الكتاب: الأول "<col>:<n>"، والتالي "<col>:<n>.2" ثم ".3"…
 - إن كان في ملحق المسند: "ahmad:m<رقمه في الملحق>"، فلا يتأثر بترتيب السجلات.
 - إن لم يكن للحديث رقم: "<col>:u<seq>".
+- المفصول حديثًا عمّا ابتلعه (recovered، من decisions/source-fixes.json): يُعيَّن معرّفه بعد غيره، فإن كان رقمه
+  مستعملًا أخذ «.2» وما بعدها، ولا يتغير معرّف سجل سابق.
 - المضاف من نسخة أخرى (decisions/added-hadiths.json): معرّفه مكتوب في قيده، مثل "ahmad:381m"، ويُدرج
   بعد تعيين المعرّفات، فلا يغيّر معرّف سجل قبله ولا بعده.
 الترتيب ترتيب الملف (seq)، فالمعرّف ثابت ما دام الاستخراج ثابتًا (يحرسه tests/regression.sh).
@@ -27,7 +29,7 @@ COLLECTIONS = [
 def assign_ids(records, collection):
     """يضيف الحقل "id" لكل سجل hadith (يعدّل السجلات في مكانها) ويعيدها."""
     seen = Counter()
-    for r in records:
+    for r in sorted(records, key=lambda r: bool(r.get("recovered"))):  # الفرز ثابت: ترتيب الملف، والمفصول حديثًا آخرًا
         if r.get("type") != "hadith":
             continue
         printed = (r.get("numbers") or {}).get("printed") or []
