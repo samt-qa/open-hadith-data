@@ -51,6 +51,7 @@ _LETTERS = "".join(map(chr, range(0x621, 0x653)))
 _ABD = ("عبد", "عبيد")
 _KUNYA = ("أبو", "أبي", "أبا", "أبى")
 _TWO = ("أبي", "عبد", "عبيد")
+_CLITIC = re.compile("^[وف]?[لبك]?")
 # طبعة ابن حبان تكتب «بن» بلا ألف في أول الكلام: «قال: بن أخي»، «ﷺ بن صياد»
 _OPENS = re.compile("[:ﷺ]\\s*$")
 
@@ -107,11 +108,13 @@ def ibn(m, collection=None):
     whole = "ا" + m[0][1:]  # «أبن» و«إبن» بهمزة: «ابن»
     if not before or not after or listed(ADD):
         return whole
-    name, prev = (f"{p2} {p1}", p3) if p2.lstrip("و") in _ABD else (p1, p2)
-    table = (KUNYA_BAYHAQI if collection == "bayhaqi" else KUNYA) if prev.lstrip("و") in _KUNYA else DROP
-    fathers = table.get(name) or table.get(name[1:] if name[0] == "و" else "") or ()
-    father = f"{n1} {n2}" if n1 in _TWO and n2 else n1
-    return m["b"] if father in fathers else whole
+    name, prev = (f"{p2} {p1}", p3) if _CLITIC.sub("", p2) in _ABD else (p1, p2)
+    # «أبي والأسود» عطف لا كنية
+    kunya = _CLITIC.sub("", prev) in _KUNYA and not name.startswith("وال")
+    table = (KUNYA_BAYHAQI if collection == "bayhaqi" else KUNYA) if kunya else DROP
+    fathers = table.get(name) or table.get(_CLITIC.sub("", name)) or ()   # «وحماد»، «لعبد الله»
+    father = f"{n1} {n2}" if n1 in _TWO and n2 else n1   # «عبيد الله»، و«عبيد» وحده
+    return m["b"] if father in fathers or n1 in fathers else whole
 
 
 def unify(text, collection=None):
