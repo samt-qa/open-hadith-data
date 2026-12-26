@@ -37,7 +37,7 @@ VERSION = "0.9.0"
 # معاجم الرواة المكتملة، وملفات ربط الكتب التي لا وسم في نصها
 NAME_BOOKS = ["bukhari", "muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah", "malik", "darimi", "ahmad"]
 LINK_BOOKS = ["abudawud", "ibnmajah", "malik", "darimi", "ahmad"]
-EXPECTED_TOTAL = 251400  # منها 30 مضافة (decisions/added-hadiths.json)
+EXPECTED_TOTAL = 251417  # منها 30 مضافة (decisions/added-hadiths.json)، و17 فُصلت عما قبلها (source-fixes.json)
 FORBIDDEN = {"notes", "grades", "sharh", "meter", "colophon", "text_source", "editor_omitted", "from_margin"}
 
 AR_NAMES = {

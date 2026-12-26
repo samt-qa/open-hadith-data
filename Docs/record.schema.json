@@ -74,7 +74,7 @@
           "verdict": {"type": "string", "enum": ["disputed", "doubtful", "supported", "compared", "alternative"]},
           "reviewed": {"type": "boolean"}, "adopted": {"$ref": "#/$defs/opinion"},
           "others": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/opinion"}}, "note": {"type": "string"}}}},
-    "spelling": {"type": "array", "description": "Words whose spelling was unified, with the printed form.",
+    "spelling": {"type": "array", "description": "Words whose spelling was unified, with the printed form. For «بن/ابن» the neighbouring words are included.",
       "items": {"type": "object", "required": ["from", "to"], "additionalProperties": false,
         "properties": {"from": {"type": "string"}, "to": {"type": "string"}, "in": {"type": "string", "enum": ["kitab", "bab"]}}}},
     "added": {"type": "object", "description": "The hadith was missing from the base copy and was added: its source, witnesses and place."},
