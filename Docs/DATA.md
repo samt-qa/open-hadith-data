@@ -1,7 +1,7 @@
 # open-hadith-data — دليل البيانات / Data guide
 
-الإصدار 0.9.0 · 27 كتابًا · 251,400 حديث
-Release 0.9.0 · 27 collections · 251,400 hadith records
+الإصدار 0.9.1 · 27 كتابًا · 251,417 حديثًا
+Release 0.9.1 · 27 collections · 251,417 hadith records
 
 يُبنى الإصدار بالأمر `make release` (أو `python -I scripts/export_release.py`) في `build/release/`.
 The release is built with `make release` into `build/release/`.
@@ -21,7 +21,7 @@ The release is built with `make release` into `build/release/`.
 | `manifest.json` | الإصدار، والتاريخ، والأعداد، والطبعات، وsha256 كل ملف وحجمه / version, date, counts, editions, sha256 + size of every file |
 | `README_DATA.md` | هذا الملف / this file |
 | `LICENSE-DATA.md` | الرخصة / license |
-| `open-hadith-data-0.9.0.zip` | الحزمة كاملة / the whole bundle |
+| `open-hadith-data-0.9.1.zip` | الحزمة كاملة / the whole bundle |
 | `external.zip` | حزمة منفصلة، ليست داخل الحزمة الكاملة: شروح وتخريج وأحكام وأقوال من قاعدة خارجية، ومعها من 0.8.0 نص الكتب التسعة بتشكيله وعناوين أبوابه كما في تلك القاعدة، وهو غير نصنا المعتمد. ومن 0.9.0 بطاقة لكل راوٍ (`narrator-cards`): ترجمته وأقوال العلماء فيه وشيوخه وتلاميذه. **لا تشملها رخصة المشروع.** دليلها `external/README.md` / separate download, not in the bundle: commentaries, takhrij, rulings and sayings from an external database and, since 0.8.0, its own vowelled text and chapter titles of the Nine Books, which is not our reference text, and, since 0.9.0, one card per narrator (`narrator-cards`) with biography, scholars' sayings, teachers and students. **Not covered by the project licence** |
 
 الترميز UTF-8 في كل الملفات. ترتيب السجلات ترتيب الطبعة.
@@ -176,6 +176,7 @@ Records are built from a whitelist and every record is checked automatically; th
 - **صُحّح في 0.6.1:** 42 اسمًا كانت مربوطة بغير أصحابها، و23 وسمًا خاطئًا في المصدر في البخاري ومسلم والترمذي والنسائي. وعُيّن 63 اسمًا، وأضيفت تراجم 128 راويًا مذكورين بلفظ «أبيه» ونحوه.
 - **صُحّح في 0.7.0:** 111 اسمًا في الكتب التسعة كانت معيَّنة بغير أصحابها، وعُيّن 22 اسمًا كانت مبهمة. وما بقي فيه قول آخر مذكور في `disputes` بنوع `narrator`.
 - **صُحّح في 0.9.0:** قوبلت المعرّفات العددية كلها (5,154) بصفحات الرواة في الشاملة. فصُحّح تعيين 34 اسمًا، ومعها 10 أسماء تغيّر معرّفها إلى معرّف آخر للراوي نفسه. وأضيفت تراجم 36 راويًا، وبُدّلت 6 كانت لغير أصحابها، وصُحّحت سنة الوفاة لـ15 راويًا. وسنة التقريب باقية في `taqrib_death_year` إن خالفت.
+- **زاد في 0.9.1:** علامة `sahabi` لـ26 صحابيًا، ودرجة 357 راويًا كانت ناقصة، وصُحّحت درجة عشرة. ولم يتغير معرّف راوٍ.
 - **المعاجم للكتب التسعة وحدها:** في مسند الطيالسي والمنتقى 269 معرّفًا بلا ترجمة. وأكثرها ورودًا 13865، وهو يونس بن حبيب راوي مسند الطيالسي.
 - **`sahabi`:** لمن نص التقريب على صحبته. ومن اختُلف فيه أو له رؤية فلا تُوضع له، وعبارته في `taqrib_text`.
 - **`id`:** عدد من الشاملة، أو نص `taqrib-<رقم>` لمن لم يُعرف معرّفه فيها حين رُبط، والرقم رقم ترجمته في تقريب التهذيب (فإن عُرف بعدُ ذُكر في `same_as`)، أو نص `ext-<رقم>` لمن لا ترجمة له فيه (الرقم في `external/narrators`). و`0` و`1` و`2` للمبهمين.
@@ -191,6 +192,7 @@ Records are built from a whitelist and every record is checked automatically; th
 - **Corrected in 0.6.1:** 42 links that pointed to the wrong narrator, and 23 wrong narrator tags in the source of al-Bukhari, Muslim, al-Tirmidhi and al-Nasa'i. 63 names were resolved, and biographies were added for 128 narrators mentioned only as "his father" and the like.
 - **Corrected in 0.7.0:** 111 names in the Nine Books that pointed to the wrong narrator, and 22 unnamed narrators were identified. Remaining differences of opinion are in `disputes` with kind `narrator`.
 - **Corrected in 0.9.0:** all 5,154 numeric ids were checked against the narrator pages on Shamela. 34 names now point to the right narrator, and 10 more moved to another id of the same person. 36 narrators gained a biography, 6 biographies that belonged to someone else were replaced, and 15 death years were corrected (`taqrib_death_year` keeps the Taqrib's year where it differs).
+- **Added in 0.9.1:** the `sahabi` flag for 26 Companions and the missing grade of 357 narrators; 10 grades were corrected. No narrator id changed.
 - **The dictionaries cover the Nine Books only:** 269 narrator ids in al-Tayalisi and Ibn al-Jarud have no biography. The most frequent, 13865, is Yunus b. Habib, who transmits Musnad al-Tayalisi.
 - **`sahabi`** is set when the Taqrib states that the person was a Companion. Disputed cases are left unset; see `taqrib_text`.
 - **`id`** is an integer from Shamela, or the string `taqrib-<n>` (entry number in Taqrib al-Tahdhib) when the Shamela id was not known at linking time (`same_as` gives it if it was found later), or `ext-<n>` (`ext` in `external/narrators`) for those not in the Taqrib either. `0`, `1` and `2` are unnamed persons.
