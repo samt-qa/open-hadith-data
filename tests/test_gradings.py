@@ -1,21 +1,33 @@
 """تصنيف أحكام العلماء (scripts/gradings.py): القائل، والقيد، والإسناد، وكلام غير صاحب الحكم."""
+import gzip
+import hashlib
 import json
 import re
 import sys
 import unittest
+from collections import Counter, defaultdict
+from functools import cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from gradings import G, GRADES, MARKS, classify, classify_tirmidhi, load_fixes, tirmidhi  # noqa: E402
+from gradings import BY, G, GRADES, MARKS, OURS, classify, classify_quote, classify_tirmidhi, key, load_fixes, tirmidhi  # noqa: E402
+from hadith_ids import COLLECTIONS, load, load_extras  # noqa: E402
 
 ISNAD = re.compile(rf"^(?:{G}) الإسناد(?!\w)")
 
 
+NEW = ("differs", "also", "ref", "source")   # حقول أُضيفت 2026-12-28
+
+
+@cache
 def rows():
-    for p in sorted((ROOT / "gradings").glob("*.jsonl")):
-        for line in p.read_text(encoding="utf-8").splitlines():
-            yield json.loads(line)
+    return [json.loads(line) for p in sorted((ROOT / "gradings").glob("*.jsonl")) for line in p.read_text(encoding="utf-8").splitlines()]
+
+
+def read_gz(p):
+    with gzip.open(p, "rt", encoding="utf-8") as f:
+        return [json.loads(x) for x in f]
 
 
 class Classify(unittest.TestCase):
@@ -41,6 +53,44 @@ class Tirmidhi(unittest.TestCase):
         self.assertEqual(tirmidhi("هذا حديث غريب. وحديث فلان حديث حسن صحيح.")[0], "غريب")
 
 
+class Quote(unittest.TestCase):
+    """عبارات المتقدمين الطويلة: لا يُؤخذ منها إلا ما يخص كتابنا."""
+
+    def test_grade_after_our_book(self):
+        self.assertEqual(classify_quote("رواه أبو داود بإسناد حسن.", OURS["abudawud"])[:3], (None, "hasan", None))
+        self.assertEqual(classify_quote("هذا إسناد ضعيف؛ لضعف ليث بن أبي سليم.", OURS["ibnmajah"])[:3], (None, "daif", None))
+
+    def test_weak_hadith_with_a_sound_chain_elsewhere_is_not_guessed(self):
+        got = classify_quote("حديث ضعيف، رواه أبو داود وغيره، ورواه الشافعي بإسناد صحيح.", OURS["abudawud"])
+        self.assertTrue(got[4])
+        self.assertNotIn("sahih", got[:3])
+
+    def test_grade_on_another_book_is_not_ours(self):
+        text = "أخرجه الترمذي من حديث عبد الله بن عمرو بسند ضعيف، وقال: غريب، وهو عند الطبراني بسند جيد."
+        self.assertEqual(classify_quote(text, OURS["tirmidhi"])[1], "daif")
+        self.assertIsNone(classify_quote("رواه البيهقي بإسناد صحيح وابن ماجه.", OURS["ibnmajah"])[1])
+
+    def test_grade_on_another_wording_is_not_ours(self):
+        got = classify_quote('رويناه من حديث علي، وهو حديث موضوع والمعروف: "الثلاثة ركب"، رواه أبو داود، والترمذي.', OURS["tirmidhi"])
+        self.assertEqual((got[:3], got[4]), ((None, None, None), True))
+
+    def test_sound_isnad_is_not_a_sound_hadith(self):
+        self.assertEqual(classify_quote("هذا حديث صحيح الإسناد، ولم يخرجاه", None)[:3], (None, "sahih", None))
+        self.assertEqual(classify_quote("هذا حديث صحيح على شرط الشيخين، ولم يخرجاه", None)[0], "sahih")
+
+    def test_symbols_of_suyuti(self):
+        self.assertEqual(classify_quote("رمز له بالحسن.", None)[0], "hasan")
+
+    def test_haythami_names_more_than_one_book(self):
+        from gradings_classical import haythami_class
+        both = {"ahmad", "bazzar"}
+        self.assertEqual(haythami_class("رواه أحمد، والبزار، وإسناد أحمد صحيح.", "ahmad", both)[1], "sahih")
+        self.assertIsNone(haythami_class("رواه أحمد، والبزار، وإسناد أحمد صحيح.", "bazzar", both)[1])
+        self.assertEqual(haythami_class("رواه البزار، وإسناده حسن.", "bazzar", {"bazzar"})[1], "hasan")
+        unclear = haythami_class("رواه أحمد والبزار، وإسناده حسن.", "ahmad", both)
+        self.assertEqual((unclear[1], unclear[4]), (None, True))
+
+
 class Files(unittest.TestCase):
     """فحوص على الملفات المبنية: ما وُجد خطؤه في مراجعة 2026-12-26 لا يعود."""
 
@@ -56,7 +106,8 @@ class Files(unittest.TestCase):
     def test_class_has_its_word_in_the_text(self):
         """تصنيف لا توجد كلمته في نص الحكم خطأ، إلا المقتطع وما صُحّح بقيد."""
         fixed = {k for k, f in load_fixes().items() if "set" in f}
-        word = {k: re.compile(p + (r"|ليس\b.*\bب(?:القوي|ذاك)" if k == "daif" else "")) for p, k in GRADES}
+        also = {"daif": r"|ليس\b.*\bب(?:القوي|ذاك)|له بالضعف", "sahih": "|له بالصحة", "hasan": "|له بالحسن"}   # الرموز من الجامع الصغير
+        word = {k: re.compile(p + also.get(k, "")) for p, k in GRADES}
         bad = []
         for r in rows():
             if r.get("truncated") or (r["id"], r["by"]) in fixed:
@@ -64,6 +115,84 @@ class Files(unittest.TestCase):
             t = MARKS.sub("", r["text"])
             bad += [(r["id"], k) for k in {r.get("hadith"), r.get("isnad"), r.get("general")} - {None} if not word[k].search(t)]
         self.assertEqual(bad, [])
+
+    # صفوف الطبعات كما كانت قبل ضم القاعدة الخارجية وكتب المتقدمين: عددها وبصمتها.
+    # إن تغيرت عمدًا (قيد جديد في grading-fixes.json، أو تصحيح في التصنيف) فراجع الفرق ثم حدّث البصمة.
+    EDITION = {
+        "abudawud": (5172, "5f9ecf312b7db3ff"),
+        "abuyala": (7081, "ff2c436efaee85e0"),
+        "adabmufrad": (1324, "dbea996fa21b2646"),
+        "ahmad": (27000, "5b67fd75475ebfc1"),
+        "darimi": (3377, "50275e68b55754a4"),
+        "hakim": (8037, "28f6444c79395d21"),
+        "ibnabishaybah": (20637, "41f3c82423e5b5b2"),
+        "ibnhibban": (6271, "b5becb1a756ee76b"),
+        "ibnkhuzaymah": (1581, "4b7fab221fc709e9"),
+        "ibnmajah": (4298, "89ae16cf09ae42ae"),
+        "tirmidhi": (3377, "cadbb50b99ab30ad"),
+    }
+
+    def test_edition_rows_are_as_they_were(self):
+        got = defaultdict(list)
+        for r in rows():
+            if "source" not in r:
+                got[r["id"].split(":")[0]].append(json.dumps({k: v for k, v in r.items() if k not in NEW}, ensure_ascii=False, separators=(",", ":")))
+        self.assertEqual({b: (len(x), hashlib.sha256("\n".join(x).encode()).hexdigest()[:16]) for b, x in got.items()}, self.EDITION)
+
+    def test_every_external_ruling_is_here(self):
+        """كل حكم في external/ موجود على أحد معرّفاته بلفظه: صفًّا، أو في `also`، أو جزءًا من عبارة طبعتنا."""
+        said = defaultdict(list)
+        cut = set()
+        for r in rows():
+            said[r["id"], r["by"]] += [key(r["text"]).replace(" ", "")] + [key(x).replace(" ", "") for x in r.get("also", [])]
+            if r.get("truncated"):
+                cut.add((r["id"], r["by"]))
+        missing, n = [], 0
+        for kind in ("rulings", "rulings-modern", "rulings-unattributed"):
+            for p in (ROOT / "external" / kind).glob("*.jsonl.gz"):
+                for r in read_gz(p):
+                    n += 1
+                    by, t = r["by"] or "unattributed", key(r["text"]).replace(" ", "")
+                    if not any((i, by) in cut or any(t in x for x in said[i, by]) for i in r["ids"]):
+                        # أو العبارة نفسها بالدرجة نفسها مع إضافة عندهم، وهي على حديث أخيه في السجل الواحد
+                        missing.append(r["ext"])
+        self.assertGreater(n, 30000)
+        self.assertEqual(missing, [])
+
+    def test_unattributed_stays_unattributed(self):
+        n = sum(len(r["ids"]) for p in (ROOT / "external" / "rulings-unattributed").glob("*.jsonl.gz") for r in read_gz(p))
+        got = [r for r in rows() if r["by"] == "unattributed"]
+        self.assertTrue(all(r["source"] == "external-db" for r in got))
+        self.assertLessEqual(len(got), n)
+        self.assertGreater(len(got), n * .99)
+
+    def test_ids_exist(self):
+        books = {r["id"].split(":")[0] for r in rows()}
+        self.assertLessEqual(books, set(COLLECTIONS))
+        ids = {r["id"] for b in books for r in load(b) if r.get("id")} | {r["id"] for b in books for r in load_extras(b)}
+        self.assertEqual({r["id"] for r in rows()} - ids, set())
+
+    def test_no_row_twice(self):
+        same = Counter((r["id"], r["by"], key(r["text"])) for r in rows() if "source" in r)
+        self.assertEqual([k for k, n in same.items() if n > 1], [])
+
+    def test_differs_has_what_it_differs_from(self):
+        mine = {(r["id"], r["by"]): r for r in rows() if "source" not in r}
+        for r in rows():
+            if r.get("differs"):
+                o = mine[r["id"], r["by"]]
+                self.assertTrue(any(o.get(k) and r.get(k) and o[k] != r[k] for k in ("hadith", "isnad", "general")), r["id"])
+
+    def test_every_scholar_and_source_is_documented(self):
+        readme = (ROOT / "gradings" / "README.md").read_text(encoding="utf-8")
+        for v in {r["by"] for r in rows()} | {r["source"] for r in rows() if "source" in r} | set(NEW):
+            self.assertIn(f"`{v}`", readme)
+        self.assertLessEqual({r["by"] for r in rows()}, set(BY))
+
+    def test_classical_rows_come_from_the_extracted_files(self):
+        want = Counter(r["id"].split(":")[0] + " " + r["by"] for p in (ROOT / "decisions" / "gradings-classical").glob("*.jsonl.gz") for r in read_gz(p))
+        got = Counter(r["id"].split(":")[0] + " " + r["by"] for r in rows() if r.get("source") not in (None, "external-db"))
+        self.assertEqual(got, want)
 
 
 if __name__ == "__main__":

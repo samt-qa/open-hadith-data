@@ -20,6 +20,10 @@ The code (`scripts/`, `tests/`, `Makefile`) is under the MIT license in `LICENSE
   **متون الأحاديث وأسانيدها** نصوص تراثية ملك عام، لا يملكها أحد، ولا هذا المشروع.
 - **Scholars' rulings** (`gradings/`) are quoted and attributed to each scholar. They remain theirs. The project owner reports that the publishers did not object to their inclusion (see `Docs/changes/2026-12-22-gradings.md`). If you hold rights and object, open an issue and they will be removed.
   **أحكام العلماء** (`gradings/`) منقولة منسوبة إلى أصحابها، وتبقى لهم. أفاد مالك المشروع بأن المكتبات لم تمانع. ومن له حق ويعترض فليفتح بلاغًا، وتُزال.
+- **Rulings from other sources** in the same files (field `source`): those marked `external-db` come from the external database described below, on the same terms. The rest are quoted from classical works (al-Haythami, al-Dhahabi, and the authors' own words).
+  **الأحكام المأخوذة من غير الطبعات** في الملفات نفسها (وفيها `source`): ما كان `external-db` فمن القاعدة الخارجية المذكورة أدناه وبحكمها. وما عداه منقول من كتب المتقدمين.
+- **Commentaries** (`sharh/`, and the `sharh` tables of the SQLite file) are included in the main package but are not covered by this license. Most come from the external database described below. The rest are works of classical authors taken from digital copies, without the editors' vocalisation and without the footnotes we could identify. The rights of each edition were not reviewed. If you hold rights and object, open an issue and they will be removed.
+  **الشروح** (`sharh/` وجداول `sharh` في SQLite) داخل الحزمة الأساسية، ولا تشملها هذه الرخصة. أكثرها من القاعدة الخارجية المذكورة أدناه. والباقي لمؤلفين متقدمين من نسخ رقمية، بلا تشكيل الطبعة ولا ما أمكن تمييزه من حواشيها. ولم تُراجع حقوق كل طبعة. ومن له حق ويعترض فليفتح بلاغًا، وتُزال.
 - **Ibn Hajar's Taqrib al-Tahdhib** (`taqrib_text` in `vowels/names/`) is a classical work in the public domain.
   **تقريب التهذيب** لابن حجر (`taqrib_text`) تراث ملك عام.
 - **Modern editors' work** — footnotes (`notes`), the raw `grades` field, and an edition's own vocalisation and numbering — belongs to those editors and publishers. This license grants no rights over it.

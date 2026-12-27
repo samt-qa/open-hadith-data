@@ -18,6 +18,7 @@ The release is built with `make release` into `build/release/`.
 | `narrators/<collection>.jsonl.gz` | رواة الكتب التسعة: البخاري ومسلم وأبي داود والترمذي والنسائي وابن ماجه والموطأ والدارمي ومسند أحمد. أسماؤهم مشكولة، وتراجمهم (القسم 7) / narrators of the nine books, vowelled names and biographies (section 7) |
 | `narrators/links/<collection>.jsonl.gz` | ربط أسماء السند برواتها في أبي داود وابن ماجه والموطأ والدارمي ومسند أحمد (القسم 7) / name-to-narrator links for Abu Dawud, Ibn Majah, the Muwatta, al-Darimi and Musnad Ahmad (section 7) |
 | `extras/<collection>.jsonl.gz` | نصوص في الكتب التسعة ليست أحاديث معدودة: المعلقات، وأقوال مالك والأئمة، ومقدمة مسلم. الحقول في القسم 2 / texts of the nine books that are not counted hadiths: suspended reports, sayings of Malik and other imams, Muslim's introduction |
+| `sharh/<collection>.jsonl.gz` | الشروح: شرح الأحاديث والأبواب في تسعة كتب: البخاري ومسلم وأبي داود والترمذي والنسائي وابن ماجه والموطأ ومسند أحمد وشرح معاني الآثار. وأسماؤها ومؤلفوها في `sharh/works.json`. ليست داخل سجل الحديث، بل تُربط به بالمعرّف (القسم 8). **لا تشملها رخصة المشروع** / commentaries on nine books, joined to the hadiths by id; titles and authors in `sharh/works.json` (section 8). **Not covered by the project licence** |
 | `manifest.json` | الإصدار، والتاريخ، والأعداد، والطبعات، وsha256 كل ملف وحجمه / version, date, counts, editions, sha256 + size of every file |
 | `README_DATA.md` | هذا الملف / this file |
 | `LICENSE-DATA.md` | الرخصة / license |
@@ -52,7 +53,7 @@ All files are UTF-8. Records follow the order of the printed edition.
 | `narrators` | [{id, name}] | الرواة بترتيبهم في السند، في الكتب التي فيها ذلك فقط. المعرّف من الشاملة، وما ثبت خطؤه صُحّح في `decisions/narrator-fixes.json` | narrators in chain order (only where the source tags them); ids from Shamela, with documented corrections in `decisions/narrator-fixes.json` |
 | `refs` | object | رقم الحديث في ترقيمات أخرى: `{"نظام": قيمة}` | numbers of this hadith in other numbering systems |
 | `links` | object | الكتب التسعة وحدها. `books`: الكتب التي وُجد فيها الحديث نفسه، و`agreed_upon`: في الصحيحين معًا، و`same` و`unknown` و`shahid`: المعرّفات المرتبطة. ربط آلي، وغيابه ليس دليلًا على العدم. الشرح: `links/README.md` | Nine Books only: computed links to the same hadith elsewhere. `agreed_upon` = found in both al-Bukhari and Muslim. A missing link is not proof of absence |
-| `gradings` | [object] | أحكام العلماء منسوبة إليهم: `by` و`text`، وتصنيفها في `hadith` (على الحديث) و`isnad` (على الإسناد وحده) و`general`. الشرح: `gradings/README.md` | rulings attributed to the named scholar: verbatim `text`, plus an automatic class for the hadith, for this isnad only, or unspecified |
+| `gradings` | [object] | أحكام العلماء منسوبة إليهم: `by` و`text`، وتصنيفها في `hadith` (على الحديث) و`isnad` (على الإسناد وحده) و`general`. و`ref` موضع الحكم في كتاب صاحبه، و`source` مصدره إن لم يكن من الطبعة نفسها، و`also` عبارات أخرى له، و`differs` إن خالف حكمًا آخر للعالم نفسه، فاعرض الحكمين معًا. و`by: unattributed` حكم لم يُذكر قائله، فلا تنسبه إلى أحد. الشرح: `gradings/README.md` | rulings attributed to the named scholar: verbatim `text`, plus an automatic class for the hadith, for this isnad only, or unspecified. `ref` = where he says it; `source` = where we took it from, when not the base edition; `also` = his other wordings; `differs` = conflicts with another ruling by the same scholar, show both. `by: unattributed` = the source names no scholar |
 | `disputes` | [object] | الكتب التسعة وحدها: مواضع فيها قول آخر غير ما اعتمدناه، في اللفظ أو الضبط أو الراوي، لتُعرض حاشيةً. لا تغيّر النص. الحقول ومعنى `verdict` في `disputes/README.md`. **وفي نوع `vowel` كلمات مشكولة من ضبط المشروع** | Nine Books only: places where another reading, vocalisation or narrator identification exists, for use as footnotes; never alters the text. See `disputes/README.md`. The `vowel` kind contains vocalised words, vocalised by this project |
 | `spelling` | [{from, to, in}] | كلمات وُحّد رسمها في الكتب كلها (المئات و«الزنا» و«بن/ابن») وأصلها في الطبعة. ومع «بن» و«ابن» الكلمة التي قبلها والتي بعدها، ليُعرف الموضع. و`in` إن كانت في عنوان الكتاب أو الباب | words whose spelling was unified in all books, with the printed form (for «بن/ابن» together with the neighbouring words); `in` marks a title |
 | `added` | object | الحديث ليس في نسخة الأساس فأُضيف: مصدره وشواهده وموضعه. و`disputed` إن حذفه المحقق عمدًا | the hadith was missing from the base copy and was added: source, witnesses, place; `disputed` when the editor left it out on purpose |
@@ -66,7 +67,7 @@ All files are UTF-8. Records follow the order of the printed edition.
 الحقول `taqasim` و`abdullah_mark` و`duplicate_fragment` و`narrators` و`links` و`gradings` و`disputes` و`spelling` و`added` و`taraf` و`companion` لا تظهر إلا حيث وُجدت.
 The fields `taqasim`, `abdullah_mark`, `duplicate_fragment`, `narrators`, `links`, `gradings`, `disputes`, `spelling`, `added`, `taraf` and `companion` appear only where present.
 
-**`extras/`:** `id` و`collection` و`kind` (`bab` نص تحت الباب، و`other` غيره) و`after` (الحديث الذي قبله) و`kitab` و`bab` و`loc` و`edition` و`counted_as` (رقمه عند من عدّه حديثًا) و`text` و`text_plain`. وهي خارج عدد الأحاديث.
+**`extras/`:** ولخمسة نصوص منها `gradings`. وحقولها: `id` و`collection` و`kind` (`bab` نص تحت الباب، و`other` غيره) و`after` (الحديث الذي قبله) و`kitab` و`bab` و`loc` و`edition` و`counted_as` (رقمه عند من عدّه حديثًا) و`text` و`text_plain`. وهي خارج عدد الأحاديث.
 **`extras/`** records are outside the hadith count; `after` is the preceding hadith id and `counted_as` its number in collections that count it.
 
 المخطط الكامل: `Docs/record.schema.json` (JSON Schema 2020-12).
@@ -135,16 +136,16 @@ Full schema: `Docs/record.schema.json`.
 |---|---|---|
 | `notes` | حواشي المحققين | editors' footnotes |
 | `grades` | الحقل الخام. عبارة الحكم منشورة منسوبة إلى صاحبها في `gradings` | raw field; the ruling itself is published, attributed, in `gradings` |
-| `sharh` | شرح المحقق | editor's commentary |
+| `sharh` | شرح محقق الطبعة، وهو معاصر. وليس هو الشروح التي في مجلد `sharh/` | the modern editor's commentary; not the classical commentaries in the `sharh/` folder |
 | `meter` | بحور الشعر من إضافة المحقق | editor's annotation of poetic meter |
 | `colophon` | خاتمة الطبعة، خارج نص الحديث | edition colophon, not hadith text |
 | `text_source` | نص ملف الشاملة قبل التصحيح (النص المصحَّح في `text`) | pre-correction source text |
 | `editor_omitted` | علامة لما حذفه المحقق، خارج النص | editor-omission flag |
 | `from_margin` | ما أُخذ من الهامش | material taken from the margin |
 
-يُبنى السجل بقائمة بيضاء من الحقول، ثم يفحص السكربت كل سجل آليًّا، فيفشل البناء إن وُجد فيه حقل من هذه. وكذلك يُستبعد التشكيل افتراضيًّا (القسم 4). ونصوص الأحاديث نفسها تراث ملك عام، وبنية السجلات والتصحيحات بالرخصة CC BY 4.0 (انظر `LICENSE-DATA.md`).
+يُبنى السجل بقائمة بيضاء من الحقول، ثم يفحص السكربت كل سجل آليًّا، فيفشل البناء إن وُجد فيه حقل من هذه. وكذلك يُستبعد التشكيل افتراضيًّا (القسم 4). ونصوص الأحاديث نفسها تراث ملك عام، وبنية السجلات والتصحيحات بالرخصة CC BY 4.0، ولا تشمل الرخصة الشروح ولا الأحكام (انظر `LICENSE-DATA.md`).
 
-Records are built from a whitelist and every record is checked automatically; the build fails if any excluded field appears. Hadith texts are public domain; the record structure and corrections are CC BY 4.0 (see `LICENSE-DATA.md`).
+Records are built from a whitelist and every record is checked automatically; the build fails if any excluded field appears. Hadith texts are public domain; the record structure and corrections are CC BY 4.0. The licence does not cover the commentaries or the rulings (see `LICENSE-DATA.md`).
 
 ---
 
@@ -160,7 +161,10 @@ Records are built from a whitelist and every record is checked automatically; th
 | `hadith_refs` | hadith_id, system, value |
 | `hadith_books` | hadith_id, books (JSON), book_count, agreed_upon |
 | `hadith_links` | hadith_id, other_id, relation (same / unknown / shahid), score |
-| `gradings` | hadith_id, scholar, text, hadith, isnad, general, flaws (JSON), qualified, truncated |
+| `gradings` | hadith_id, scholar, text, hadith, isnad, general, flaws (JSON), qualified, truncated, ref, source, also (JSON), differs |
+| `sharh_works` | key, collection, title, author, death_year, source |
+| `sharh` | id, collection, n, work, kind (hadith / bab), attribution, source, ref, ext, title, next_id, text |
+| `sharh_hadiths` | hadith_id, sharh_id, link (source / lemma / bab / repeat / edition) |
 | `disputes` | hadith_id, kind, quote, occurrence, verdict, reviewed, adopted (JSON), others (JSON), note |
 | `extras` | id, collection, kind, after_id, kitab_n, kitab_title, bab_n, bab_title, loc (JSON), edition_id, counted_as, text, text_plain |
 | `narrators` | collection, id, name, name_vowelled, kunya, grade, tabaqa, sahabi, death_year, death_basis, taqrib_no, taqrib_text, same_as |
@@ -203,7 +207,34 @@ Records are built from a whitelist and every record is checked automatically; th
 
 ---
 
-## 8. أمثلة / Examples
+## 8. الشروح / Commentaries
+
+سطر لكل نص شرح في `sharh/<collection>.jsonl.gz`:
+
+| الحقل / Field | الشرح | Description |
+|---|---|---|
+| `n` | ترتيبه في ملف الكتاب | running number within the collection |
+| `work` | مفتاح كتاب الشرح في `works.json` | key of the commentary in `works.json` |
+| `ids` | الأحاديث التي يشرحها. وقد تكون فارغة، وأكثر الفارغ شروح أبواب | the hadiths it explains; may be empty, mostly for chapter commentary |
+| `kind` | `hadith` شرح حديث، و`bab` شرح باب، ومعه `title` عنوان الباب و`next` أول حديث فيه إن عُرف | commentary on a hadith or on a chapter (`title`, and `next` = its first hadith when known) |
+| `attribution` | ثبوت نسبة النص إلى كتاب الشرح: `verified` قوبل بنسخة أخرى فطابقها، و`partial` طابق بعضه، و`unverified` لم يثبت | how far the text was confirmed against a copy of the named work |
+| `extended` | أحاديث ألحقها المشروع بشرح قائم، ونوع الإلحاق: `lemma` لفظ مشترك، أو `bab` شرح الباب، أو `repeat` الحديث نفسه في موضع آخر من الكتاب، أو `edition` موضعه في الطبعة | hadiths this project attached to an existing commentary, with the kind of evidence |
+| `source`، `ref`، `ext` | مصدر النص، والجزء والصفحة إن عُرفا، ورقمه في القاعدة الخارجية | origin, volume/page when known, row id in the external database |
+| `text` | نص الشرح | the commentary |
+
+- **ليس لكل حديث شرح.** أكثر ما ينقص في مسند أحمد (34.5% فقط له شرح) والنسائي (68.6%). وليس للدارمي والكتب الـ17 الباقية شرح.
+- **مسند أحمد:** أكثر نصوص `sindi_ahmad` نسبتها `unverified`. فلا يُقال «قال السندي» إلا فيما هو `verified`.
+- **الإلحاق آلي.** قُرئت منه عينات، وقد يبقى فيه خطأ. ومن أراد ربط المصدر وحده أخذ من `sharh_hadiths` ما `link` فيه `source`، ومن الملفات ما ليس في `extended`.
+- الجدول الكامل للكتب والتغطية في `sharh/README.md` في المستودع.
+
+- **Not every hadith has a commentary.** The largest gaps are Musnad Ahmad (34.5% covered) and al-Nasa'i (68.6%). Al-Darimi and the other 17 collections have none.
+- **Musnad Ahmad:** most `sindi_ahmad` texts are `unverified`; do not present them as al-Sindi's words without checking.
+- **Links in `extended` are automatic** and only samples were read. For the source's own links alone, use `link = 'source'`.
+- Full table of works and coverage: `sharh/README.md` in the repository.
+
+---
+
+## 9. أمثلة / Examples
 
 ### Python: قراءة jsonl.gz
 
@@ -246,6 +277,14 @@ WHERE h.collection = 'bukhari' AND b.agreed_upon = 1;
 SELECT hadith_id, text FROM gradings
 WHERE scholar = 'albani' AND hadith = 'daif' AND hadith_id LIKE 'abudawud:%';
 
+-- شرح حديث / commentaries on a hadith
+SELECT w.title, w.author, s.attribution, s.text
+FROM sharh_hadiths l JOIN sharh s ON s.id = l.sharh_id JOIN sharh_works w ON w.key = s.work
+WHERE l.hadith_id = 'bukhari:1';
+
+-- كل ما قيل في الحكم على حديث / every ruling on a hadith
+SELECT scholar, text, ref, differs FROM gradings WHERE hadith_id = 'tirmidhi:3';
+
 -- عدد الأحاديث في كل كتاب / counts
 SELECT key, name_ar, hadith_count FROM collections ORDER BY ord;
 ```
@@ -262,6 +301,6 @@ for (hid,) in db.execute("SELECT h.id FROM hadiths_fts JOIN hadiths h ON h.rowid
 
 ---
 
-## 9. النسبة / Citation
+## 10. النسبة / Citation
 
 > open-hadith-data by samt-qa — https://github.com/samt-qa/open-hadith-data — CC BY 4.0

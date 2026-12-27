@@ -1,0 +1,1065 @@
+{"id": "muslim:4", "ext": "muslim/5", "by": "lemma", "lemma": ["ان كذبا علي ليس ككذب علي احد فمن كذب علي متعمدا ليتبوا مقعده من النار", "ليتبوا مقعده من النار", "كذب علي متعمدا"], "near": "muslim:1"}
+{"id": "muslim:4.2", "ext": "muslim/5", "by": "lemma", "lemma": ["ان كذبا علي ليس ككذب علي احد"], "near": "muslim:1"}
+{"id": "muslim:u62", "ext": "muslim/58", "by": "lemma", "lemma": ["احس الحارث بالشر", "احس"], "near": "muslim:u61"}
+{"id": "muslim:u84", "ext": "muslim/64", "by": "lemma", "lemma": ["الحميدي"], "near": "muslim:u67"}
+{"id": "muslim:6.2", "ext": "muslim/109", "by": "edition", "lemma": ["يعني السراري"]}
+{"id": "muslim:11", "ext": "muslim/114", "by": "lemma", "lemma": ["ان نسال رسول الله عن شي", "ان نسال"], "near": "muslim:10"}
+{"id": "muslim:20", "ext": "muslim/122", "by": "lemma", "lemma": ["بني الاسلام علي خمس علي ان يعبد الله يكفر بما دونه اقام الصلاه ايتا الزكاه وحج البيت صوم رمضان", "اقام الصلاه ايتا الزكاه وحج البيت صوم رمضان", "اقام الصلاه ايتا الزكاه"], "near": "muslim:19"}
+{"id": "muslim:21", "ext": "muslim/122", "by": "lemma", "lemma": ["بني الاسلام علي خمس شهاده ان لا اله الا الله وان محمدا عبده رسوله اقام الصلاه ايتا الزكاه وحج البيت صوم رمضان", "اقام الصلاه ايتا الزكاه وحج البيت صوم رمضان", "اقام الصلاه ايتا الزكاه"], "near": "muslim:19"}
+{"id": "muslim:70", "ext": "muslim/176", "by": "lemma", "lemma": ["من لده والده الناس اجمعين", "حتي اكون احب اليه من"], "near": "muslim:69"}
+{"id": "muslim:72", "ext": "muslim/176", "by": "edition", "lemma": ["لا يومن عبد حتي"]}
+{"id": "muslim:86", "ext": "muslim/190", "by": "bab", "lemma": ["الايمان يمان الكفر قبل المشرق السكينه في اهل الغنم الفخر الريا في الفدادين اهل الخيل الوبر", "السكينه في اهل الغنم", "الكفر قبل المشرق"]}
+{"id": "muslim:87", "ext": "muslim/190", "by": "bab", "lemma": ["الفدادين اهل الوبر السكينه في اهل الغنم", "السكينه في اهل الغنم", "الفخر الخيلا في"]}
+{"id": "muslim:88", "ext": "muslim/190", "by": "bab", "lemma": ["الايمان يمان الحكمه يمانيه", "يمان الحكمه يمانيه", "الايمان يمان"]}
+{"id": "muslim:89", "ext": "muslim/190", "by": "bab", "lemma": ["جا اهل اليمن هم ارق افيده", "الايمان يمان الحكمه يمانيه", "السكينه في اهل الغنم الفخر"]}
+{"id": "muslim:90", "ext": "muslim/193", "by": "edition", "lemma": ["الين قلوبا ارق افيده"]}
+{"id": "muslim:90.2", "ext": "muslim/190", "by": "bab", "lemma": ["راس الكفر قبل المشرق", "الكفر قبل المشرق", "راس الكفر"]}
+{"id": "muslim:91", "ext": "muslim/190", "by": "bab", "lemma": ["الفخر الخيلا في"]}
+{"id": "muslim:92", "ext": "muslim/190", "by": "edition", "lemma": ["الايمان في اهل الحجاز"]}
+{"id": "muslim:111.2", "ext": "muslim/215", "by": "edition", "lemma": ["لاخيه"]}
+{"id": "muslim:126", "ext": "muslim/234", "by": "lemma", "lemma": ["ما انعمت علي عبادي من نعمه الا اصبح ريق منهم بها كافرين", "الا اصبح ريق", "بها كافرين"], "near": "muslim:125"}
+{"id": "muslim:128.2", "ext": "muslim/239", "by": "lemma", "lemma": ["حب الانصار ايه الايمان بغضهم ايه النفاق", "حب الانصار", "الانصار ايه"], "near": "muslim:128"}
+{"id": "muslim:129", "ext": "muslim/239", "by": "lemma", "lemma": ["لا يحبهم الا مومن ولا يبغضهم الا منافق من احبهم احبه الله ومن ابغضهم ابغضه الله", "الا مومن ولا"], "near": "muslim:128"}
+{"id": "muslim:130", "ext": "muslim/239", "by": "lemma", "lemma": ["لا يبغض الانصار رجل يومن بالله اليوم الاخر"], "near": "muslim:128"}
+{"id": "muslim:130.2", "ext": "muslim/239", "by": "lemma", "lemma": ["لا يبغض الانصار رجل يومن بالله اليوم الاخر"], "near": "muslim:128"}
+{"id": "muslim:138", "ext": "muslim/251", "by": "bab", "lemma": ["اي الاعمال اقرب الي الجنه قال الصلاه علي مواقيتها قلت ماذا", "قال بر الوالدين قلت ماذا", "قال بر الوالدين قلت"]}
+{"id": "muslim:139", "ext": "muslim/251", "by": "bab", "lemma": ["بر الوالدين قلت ثم اي قال", "استزدته لزادني", "بر الوالدين قلت"]}
+{"id": "muslim:140", "ext": "muslim/251", "by": "bab", "lemma": ["الصلاه لوقتها وبر الوالدين", "افضل الاعمال"]}
+{"id": "muslim:169", "ext": "muslim/294", "by": "lemma", "lemma": ["لا يدخل الجنه", "قتات"], "near": "muslim:168"}
+{"id": "muslim:200", "ext": "muslim/334", "by": "lemma", "lemma": ["وان تبدوا ما في انفسكم او تخفوه يحاسبكم به الله", "انزل الله تعالي"], "near": "muslim:199"}
+{"id": "muslim:202", "ext": "muslim/337", "by": "lemma", "lemma": ["حدثت به انفسها ما لم", "حدثت به انفسها", "ان الله تجاوز لامتي"], "near": "muslim:201"}
+{"id": "muslim:217", "ext": "muslim/348", "by": "lemma", "lemma": ["الخلق فمن خلق الله"], "near": "muslim:213"}
+{"id": "muslim:222", "ext": "muslim/356", "by": "lemma", "lemma": ["مال امري مسلم", "وهو عليه غضبان"], "near": "muslim:221"}
+{"id": "muslim:251", "ext": "muslim/398", "by": "lemma", "lemma": ["مستقرها تحت العرش"], "near": "muslim:250"}
+{"id": "muslim:253", "ext": "muslim/402", "by": "lemma", "lemma": ["اول ما بدي به رسول الله من الوحي", "عم اسمع من ابن اخيك", "قالت خديجه اي ابن عم"], "near": "muslim:252"}
+{"id": "muslim:254", "ext": "muslim/402", "by": "lemma", "lemma": ["اول ما بدي به رسول الله من الوحي الرويا الصادقه", "والله لا يخزيك الله ابدا", "عم اسمع من ابن اخيك"], "near": "muslim:252"}
+{"id": "muslim:265", "ext": "muslim/409", "by": "lemma", "lemma": ["بطست من ذهب ممتلي حكمه ايمانا"], "near": "muslim:263"}
+{"id": "muslim:275", "ext": "muslim/419", "by": "lemma", "lemma": ["اعور العين اليمني", "اعور العين", "المسيح ابن مريم"], "near": "muslim:273"}
+{"id": "muslim:289", "ext": "muslim/434", "by": "edition", "lemma": ["قالت سبحان الله لقد قف شعري لما قلت"]}
+{"id": "muslim:295", "ext": "muslim/440", "by": "lemma", "lemma": ["عمل النهار بالليل عمل الليل بالنهار", "ان الله لا ينام ولا ينبغي له ان ينام", "لا ينام ولا ينبغي له ان ينام"], "near": "muslim:294"}
+{"id": "muslim:302.2", "ext": "muslim/448", "by": "edition", "lemma": ["زاد بعد قوله بغير عمل عملوه ولا قدم قدموه"]}
+{"id": "muslim:303", "ext": "muslim/448", "by": "edition", "lemma": ["باسنادهما"]}
+{"id": "muslim:313", "ext": "muslim/458", "by": "lemma", "lemma": ["عن اخس اهل الجنه"], "near": "muslim:312"}
+{"id": "muslim:323", "ext": "muslim/466", "by": "lemma", "lemma": ["يوم القيامه يهتمون", "الا من حبسه القران", "اقول يا رب"], "near": "muslim:322"}
+{"id": "muslim:324", "ext": "muslim/466", "by": "lemma", "lemma": ["ما بقي في النار الا من حبسه القران", "اي وجب عليه الخلود", "اقول يا رب"], "near": "muslim:322"}
+{"id": "muslim:328", "ext": "muslim/469", "by": "edition", "lemma": ["الا تقولون كيفه قالوا كيفه"]}
+{"id": "muslim:339", "ext": "muslim/477", "by": "lemma", "lemma": ["اني اختبات دعوتي شفاعه لامتي يوم القيامه", "دعوتي شفاعه لامتي يوم القيامه", "لكل نبي دعوه مستجابه"], "near": "muslim:334"}
+{"id": "muslim:340", "ext": "muslim/477", "by": "lemma", "lemma": ["لكل نبي دعوه دعا بها في امته استجيب له اني اريد ان شا الله ان اوخر دعوتي شفاعه لامتي يوم القيامه", "دعوتي شفاعه لامتي يوم القيامه", "لكل نبي دعوه"], "near": "muslim:334"}
+{"id": "muslim:345", "ext": "muslim/477", "by": "lemma", "lemma": ["دعوتي شفاعه لامتي يوم القيامه", "لكل نبي دعوه", "دعا بها في امته"], "near": "muslim:334"}
+{"id": "muslim:351", "ext": "muslim/491", "by": "lemma", "lemma": ["يا اطمه بنت"], "near": "muslim:350"}
+{"id": "muslim:377", "ext": "muslim/517", "by": "lemma", "lemma": ["ان تكونوا ربع اهل الجنه قال", "ان تكونوا ثلث اهل الجنه", "اني لارجو ان تكونوا"], "near": "muslim:376"}
+{"id": "muslim:11.2", "ext": "muslim/535", "by": "lemma", "lemma": ["لما بينهن"], "near": "muslim:8.2"}
+{"id": "muslim:22.2", "ext": "muslim/551", "by": "lemma", "lemma": ["استجمر ليوتر"], "near": "muslim:20.2"}
+{"id": "muslim:24.2", "ext": "muslim/551", "by": "lemma", "lemma": ["اذا استجمر احدكم"], "near": "muslim:20.2"}
+{"id": "muslim:28.2", "ext": "muslim/556", "by": "bab", "lemma": ["ويل للاعقاب من النار"]}
+{"id": "muslim:30.2", "ext": "muslim/556", "by": "bab", "lemma": ["ويل للاعقاب من النار"]}
+{"id": "muslim:47.2", "ext": "muslim/584", "by": "lemma", "lemma": ["يشوص فاه بالسواك"], "near": "muslim:46.4"}
+{"id": "muslim:53.2", "ext": "muslim/589", "by": "lemma", "lemma": ["اعفا اللحيه", "الشوارب"], "near": "muslim:50.2"}
+{"id": "muslim:54.2", "ext": "muslim/591", "by": "lemma", "lemma": ["اوفوا اللحي", "احفوا الشوارب", "اوفوا"], "near": "muslim:52.2"}
+{"id": "muslim:56.2", "ext": "muslim/589", "by": "lemma", "lemma": ["عشر من الفطره قص الشارب اعفا اللحيه السواك استنشاق الما وقص الاظفار غسل البراجم نتف الابط حلق العانه انتقاص الما قال", "مصعب نسيت العاشره الا ان تكون المضمضه", "نتف الابط حلق العانه"], "near": "muslim:50.2"}
+{"id": "muslim:56.3", "ext": "muslim/589", "by": "lemma", "lemma": ["نسيت العاشره"], "near": "muslim:50.2"}
+{"id": "muslim:62.2", "ext": "muslim/596", "by": "bab", "lemma": ["مستقبل الشام مستدبر القبله", "رايت رسول الله قاعدا"]}
+{"id": "muslim:64.2", "ext": "muslim/605", "by": "lemma", "lemma": ["ذكره بيمينه", "الخلا"], "near": "muslim:63.2"}
+{"id": "muslim:65.2", "ext": "muslim/605", "by": "lemma", "lemma": ["يتنفس في الانا", "ذكره بيمينه"], "near": "muslim:63.2"}
+{"id": "muslim:76.2", "ext": "muslim/619", "by": "lemma", "lemma": ["توضا مسح علي خفيه"], "near": "muslim:73.2"}
+{"id": "muslim:77.2", "ext": "muslim/619", "by": "lemma", "lemma": ["مسح علي خفيه"], "near": "muslim:73.2"}
+{"id": "muslim:88.2", "ext": "muslim/637", "by": "lemma", "lemma": ["باتت يده", "اذا استيقظ احدكم", "انه لا يدري"], "near": "muslim:87.4"}
+{"id": "muslim:88.7", "ext": "muslim/637", "by": "lemma", "lemma": ["حتي يغسلها", "رزين"], "near": "muslim:87.4"}
+{"id": "muslim:90.3", "ext": "muslim/640", "by": "lemma", "lemma": ["ليغسله سبع مرات", "الكلب في انا احدكم", "سبع مرات"], "near": "muslim:89.3"}
+{"id": "muslim:91.2", "ext": "muslim/640", "by": "lemma", "lemma": ["ان يغسله سبع مرات اولاهن بالتراب", "سبع مرات اولاهن بالتراب", "طهور انا احدكم اذا ولغ"], "near": "muslim:89.3"}
+{"id": "muslim:92.2", "ext": "muslim/640", "by": "lemma", "lemma": ["طهور انا احدكم اذا ولغ الكلب فيه ان يغسله سبع مرات", "اذا ولغ الكلب", "طهور انا احدكم"], "near": "muslim:89.3"}
+{"id": "muslim:94.2", "ext": "muslim/645", "by": "bab", "lemma": ["نهي ان يبال في الما الراكد"]}
+{"id": "muslim:99.2", "ext": "muslim/651", "by": "bab", "lemma": ["صاح به الناس قال رسول الله دعوه لما فرغ امر رسول الله بذنوب فصب علي بوله"]}
+{"id": "muslim:102.2", "ext": "muslim/655", "by": "bab", "lemma": ["بصبي يرضع بال في حجره دعا بما صبه عليه", "دعا بما"]}
+{"id": "muslim:103.4", "ext": "muslim/655", "by": "bab", "lemma": ["بابن لها لم ياكل الطعام وضعته في حجره بال", "فلم يزد علي ان نضح بالما"]}
+{"id": "muslim:103.5", "ext": "muslim/655", "by": "bab", "lemma": ["دعا بما رشه"]}
+{"id": "muslim:104", "ext": "muslim/655", "by": "bab", "lemma": ["ولم يغسله غسلا", "بابن لها لم"]}
+{"id": "muslim:106.2", "ext": "muslim/661", "by": "lemma", "lemma": ["كنت افركه من ثوب رسول الله", "افركه من ثوب رسول الله"], "near": "muslim:105.2"}
+{"id": "muslim:108.2", "ext": "muslim/661", "by": "lemma", "lemma": ["ان رسول الله كان يغسل المني ثم يخرج الي الصلاه في ذلك الثوب"], "near": "muslim:105.2"}
+{"id": "muslim:108.3", "ext": "muslim/661", "by": "lemma", "lemma": ["ان رسول الله كان يغسل المني"], "near": "muslim:105.2"}
+{"id": "muslim:2.4", "ext": "muslim/671", "by": "lemma", "lemma": ["كان احدانا اذا كانت حايضا امرها رسول الله ان تاتزر في فور حيضتها ثم يباشرها قالت ايكم يملك اربه كما كان رسول الله يملك اربه", "ايكم يملك اربه", "في فور حيضتها"], "near": "muslim:1.4"}
+{"id": "muslim:3.4", "ext": "muslim/671", "by": "lemma", "lemma": ["كان رسول الله يباشر نساه فوق الازار وهن حيض"], "near": "muslim:1.4"}
+{"id": "muslim:5.6", "ext": "muslim/675", "by": "lemma", "lemma": ["بينما انا مضطجعه مع رسول الله في الخميله اذ حضت انسللت اخذت ثياب حيضتي قال لي رسول الله انفست قلت نعم دعاني اضطجعت معه في الخميله", "اخذت ثياب حيضتي", "حيضتي"], "near": "muslim:4.5"}
+{"id": "muslim:7.4", "ext": "muslim/677", "by": "bab", "lemma": ["ارجله كان لا يدخل البيت الا لحاجه"]}
+{"id": "muslim:9.3", "ext": "muslim/677", "by": "bab", "lemma": ["يدني الي راسه"]}
+{"id": "muslim:12.3", "ext": "muslim/683", "by": "lemma", "lemma": ["الخمره من المسجد قلت اني حايض قال", "ليست في يدك", "الخمره"], "near": "muslim:11.3"}
+{"id": "muslim:13.3", "ext": "muslim/683", "by": "lemma", "lemma": ["اني حايض قال ان حيضتك ليست في يدك", "ان حيضتك ليست في يدك", "ليست في يدك"], "near": "muslim:11.3"}
+{"id": "muslim:18.6", "ext": "muslim/690", "by": "lemma", "lemma": ["امرت المقداد", "منه الوضو"], "near": "muslim:17.5"}
+{"id": "muslim:24.3", "ext": "muslim/696", "by": "lemma", "lemma": ["نعم ليتوضا ثم لينم حتي يغتسل اذا شا", "احدنا وهو جنب قال نعم"], "near": "muslim:21.3"}
+{"id": "muslim:25.6", "ext": "muslim/696", "by": "lemma", "lemma": ["توضا اغسل ذكرك ثم نم"], "near": "muslim:21.3"}
+{"id": "muslim:26.4", "ext": "muslim/696", "by": "lemma", "lemma": ["ربما اغتسل نام ربما توضا نام", "قبل ان ينام"], "near": "muslim:21.3"}
+{"id": "muslim:28.3", "ext": "muslim/696", "by": "lemma", "lemma": ["كان يطوف علي نسايه بغسل احد"], "near": "muslim:21.3"}
+{"id": "muslim:34.4", "ext": "muslim/711", "by": "lemma", "lemma": ["زايده كبد النون", "كبد النون", "انثا"], "near": "muslim:34.3"}
+{"id": "muslim:45.3", "ext": "muslim/723", "by": "lemma", "lemma": ["من انا احد تختلف ايدينا فيه"], "near": "muslim:44.3"}
+{"id": "muslim:46.5", "ext": "muslim/719", "by": "lemma", "lemma": ["كنت اغتسل انا رسول الله من"], "near": "muslim:40.3"}
+{"id": "muslim:51.3", "ext": "muslim/729", "by": "lemma", "lemma": ["يتوضا بالمد يغتسل بالصاع الي خمسه امداد"], "near": "muslim:50.3"}
+{"id": "muslim:61.5", "ext": "muslim/742", "by": "lemma", "lemma": ["تطهري بها"], "near": "muslim:60.4"}
+{"id": "muslim:64.5", "ext": "muslim/746", "by": "lemma", "lemma": ["ان ابنه جحش كانت تستحاض", "ابنه جحش"], "near": "muslim:63.3"}
+{"id": "muslim:81.3", "ext": "muslim/769", "by": "lemma", "lemma": ["انما الما من الما", "الما من الما"], "near": "muslim:80.4"}
+{"id": "muslim:90.6", "ext": "muslim/780", "by": "bab", "lemma": ["مما مست النار"]}
+{"id": "muslim:93.5", "ext": "muslim/788", "by": "lemma", "lemma": ["صلي ولم يتوضا"], "near": "muslim:93.4"}
+{"id": "muslim:99.3", "ext": "muslim/796", "by": "lemma", "lemma": ["حتي يسمع صوتا او يجد ريحا"], "near": "muslim:98.3"}
+{"id": "muslim:101.3", "ext": "muslim/798", "by": "bab", "lemma": ["هلا انتفعتم بجلدها قالوا انها ميته قال انما حرم اكلها", "قالوا انها ميته قال انما حرم اكلها", "انتفعتم"]}
+{"id": "muslim:104.2", "ext": "muslim/798", "by": "bab", "lemma": ["الا انتفعتم باهابها"]}
+{"id": "muslim:107.5", "ext": "muslim/798", "by": "bab", "lemma": ["قلت انا نكون بالمغرب ياتينا المجوس بالاسقيه يها الما الودك قال اشرب قلت اراي تراه قال ابن عباس سمعت رسول الله يقول دباغه طهوره"]}
+{"id": "muslim:116.2", "ext": "muslim/815", "by": "lemma", "lemma": ["ان المسلم لا ينجس", "المسلم لا ينجس", "حاد عنه"], "near": "muslim:u1022"}
+{"id": "muslim:120.3", "ext": "muslim/821", "by": "lemma", "lemma": ["الا توضا قال لم"], "near": "muslim:119.2"}
+{"id": "muslim:126.3", "ext": "muslim/826", "by": "bab", "lemma": ["يناجيه حتي نام", "حتي نام القوم"]}
+{"id": "muslim:5.7", "ext": "muslim/835", "by": "lemma", "lemma": ["امر بلال ان يشفع الاذان يوتر الاقامه", "امر بلال ان يشفع الاذان", "يشفع الاذان"], "near": "muslim:2.5"}
+{"id": "muslim:8.4", "ext": "muslim/842", "by": "bab", "lemma": ["كان ابن ام مكتوم يوذن لرسول الله وهو اعمي"]}
+{"id": "muslim:32.6", "ext": "muslim/863", "by": "bab", "lemma": ["يكبر كلما خفض رفع"]}
+{"id": "muslim:35.7", "ext": "muslim/869", "by": "bab", "lemma": ["لا صلاه لمن لم", "بام القران"]}
+{"id": "muslim:36.5", "ext": "muslim/869", "by": "bab", "lemma": ["لا صلاه لمن لم يقرا", "بام القران"]}
+{"id": "muslim:60.5", "ext": "muslim/889", "by": "lemma", "lemma": ["السلام عليك ايها النبي رحمه الله بركاته السلام علينا علي عباد الله الصالحين", "السلام علينا علي عباد الله الصالحين", "السلام عليك ايها النبي"], "near": "muslim:59.5"}
+{"id": "muslim:66.5", "ext": "muslim/894", "by": "lemma", "lemma": ["قولوا اللهم صل علي محمد علي ال محمد كما صليت علي ال ابراهيم", "بارك علي محمد علي ال محمد كما باركت علي ال ابراهيم", "اللهم صل علي محمد علي ال محمد"], "near": "muslim:65.4"}
+{"id": "muslim:69.4", "ext": "muslim/894", "by": "lemma", "lemma": ["كما صليت علي ال ابراهيم بارك علي محمد علي", "كما باركت علي ال ابراهيم", "قولوا اللهم صل علي محمد علي"], "near": "muslim:65.4"}
+{"id": "muslim:74.5", "ext": "muslim/898", "by": "bab", "lemma": ["احداهما الاخري غفر له ما تقدم من ذنبه", "امين الملايكه في السما امين", "غفر له ما تقدم من ذنبه"]}
+{"id": "muslim:75.5", "ext": "muslim/898", "by": "bab", "lemma": ["اذا قال احدكم امين الملايكه في السما امين وافقت احداهما الاخري غفر له ما تقدم من ذنبه", "غفر له ما تقدم من ذنبه"]}
+{"id": "muslim:76.4", "ext": "muslim/898", "by": "bab", "lemma": ["اذا قال القاري غير المغضوب عليهم ولا الضالين قال من خلفه امين وافق قوله قول اهل السما غفر له ما تقدم من ذنبه", "غير المغضوب عليهم ولا الضالين", "وافق قوله قول اهل السما"]}
+{"id": "muslim:82.5", "ext": "muslim/905", "by": "lemma", "lemma": ["بصلاته قياما اشار اليهم ان اجلسوا جلسوا", "قال انما جعل الامام ليوتم به اذا", "اذا رفع ارفعوا اذا"], "near": "muslim:81.4"}
+{"id": "muslim:86.5", "ext": "muslim/905", "by": "lemma", "lemma": ["اذا قال سمع الله لمن حمده قولوا", "اذا كبر كبروا اذا", "الامام ليوتم به"], "near": "muslim:81.4"}
+{"id": "muslim:92.4", "ext": "muslim/915", "by": "lemma", "lemma": ["استاذن ازواجه ان يمرض في"], "near": "muslim:91.7"}
+{"id": "muslim:97.5", "ext": "muslim/914", "by": "lemma", "lemma": ["ان يصلي بالناس"], "near": "muslim:90.7"}
+{"id": "muslim:115.3", "ext": "muslim/936", "by": "lemma", "lemma": ["صورته في صوره حمار", "قبل الامام ان يحول الله"], "near": "muslim:114.3"}
+{"id": "muslim:116.3", "ext": "muslim/936", "by": "lemma", "lemma": ["جهه وجه حمار"], "near": "muslim:114.3"}
+{"id": "muslim:118.3", "ext": "muslim/939", "by": "lemma", "lemma": ["او لتخطفن ابصارهم", "لينتهين اقوام"], "near": "muslim:117.3"}
+{"id": "muslim:121.3", "ext": "muslim/942", "by": "lemma", "lemma": ["كانها اذناب خيل شمس"], "near": "muslim:119.4"}
+{"id": "muslim:136.3", "ext": "muslim/961", "by": "lemma", "lemma": ["لا تمنعوا اما الله مساجد الله"], "near": "muslim:135.3"}
+{"id": "muslim:139.3", "ext": "muslim/964", "by": "lemma", "lemma": ["يتخذنه دغلا"], "near": "muslim:138.3"}
+{"id": "muslim:142.2", "ext": "muslim/967", "by": "lemma", "lemma": ["اذا شهدت احداكن المسجد فلا تمس طيبا", "اذا شهدت احداكن"], "near": "muslim:141.2"}
+{"id": "muslim:150.3", "ext": "muslim/979", "by": "lemma", "lemma": ["اثار نيرانهم"], "near": "muslim:150.2"}
+{"id": "muslim:151.2", "ext": "muslim/979", "by": "lemma", "lemma": ["اثار نيرانهم"], "near": "muslim:150.2"}
+{"id": "muslim:155.2", "ext": "muslim/982", "by": "bab", "lemma": ["يسمعنا الايه احيانا يقرا في الركعتين الاخريين بفاتحه الكتاب", "كان يقرا في الركعتين الاوليين", "في الركعتين الاوليين"]}
+{"id": "muslim:157.2", "ext": "muslim/982", "by": "bab", "lemma": ["قدر ثلاثين ايه وفي الاخريين قدر خمس عشره ايه او قال نصف ذلك وفي العصر في الركعتين الاوليين في كل ركعه قدر قراه خمس عشره", "وفي الاخريين قدر نصف ذلك", "الركعتين الاوليين"]}
+{"id": "muslim:166.2", "ext": "muslim/993", "by": "lemma", "lemma": ["سمع النبي يقرا في الفجر"], "near": "muslim:164.3"}
+{"id": "muslim:168.2", "ext": "muslim/993", "by": "lemma", "lemma": ["يقرا في الفجر"], "near": "muslim:164.3"}
+{"id": "muslim:169.2", "ext": "muslim/993", "by": "lemma", "lemma": ["يقرا في الفجر"], "near": "muslim:164.3"}
+{"id": "muslim:172.3", "ext": "muslim/993", "by": "lemma", "lemma": ["يقرا في الفجر"], "near": "muslim:164.3"}
+{"id": "muslim:185.2", "ext": "muslim/1015", "by": "lemma", "lemma": ["وذا الحاجه", "ليخفف فان"], "near": "muslim:183.2"}
+{"id": "muslim:196.2", "ext": "muslim/1026", "by": "lemma", "lemma": ["بين السجدتين"], "near": "muslim:193.2"}
+{"id": "muslim:199.2", "ext": "muslim/1031", "by": "lemma", "lemma": ["رفع راسه من الركوع", "انهم كانوا يصلون"], "near": "muslim:197.2"}
+{"id": "muslim:203.2", "ext": "muslim/1037", "by": "lemma", "lemma": ["اللهم ربنا لك الحمد مل السماوات ومل الارض ومل ما شيت من شي بعد", "ربنا لك الحمد"], "near": "muslim:202.3"}
+{"id": "muslim:206.2", "ext": "muslim/1040", "by": "lemma", "lemma": ["لا مانع لما اعطيت ولا معطي لما منعت ولا ينفع ذا الجد منك الجد", "اهل الثنا المجد", "ذا الجد"], "near": "muslim:205.2"}
+{"id": "muslim:206.3", "ext": "muslim/1037", "by": "lemma", "lemma": ["ومل ما شيت من شي بعد"], "near": "muslim:202.3"}
+{"id": "muslim:209.2", "ext": "muslim/1043", "by": "lemma", "lemma": ["نهاني رسول الله ان اقرا راكعا او ساجدا", "راكعا او ساجدا"], "near": "muslim:208.2"}
+{"id": "muslim:212.2", "ext": "muslim/1043", "by": "lemma", "lemma": ["ان اقرا راكعا او ساجدا", "راكعا او ساجدا"], "near": "muslim:208.2"}
+{"id": "muslim:214.3", "ext": "muslim/1043", "by": "lemma", "lemma": ["نهيت ان اقرا"], "near": "muslim:208.2"}
+{"id": "muslim:220.2", "ext": "muslim/1052", "by": "lemma", "lemma": ["اتوب"], "near": "muslim:217.3"}
+{"id": "muslim:227.2", "ext": "muslim/1062", "by": "bab", "lemma": ["امر النبي ان يسجد علي سبعه نهي ان يكف شعره", "الركبتين القدمين", "علي سبعه اعظم"]}
+{"id": "muslim:228.2", "ext": "muslim/1062", "by": "bab", "lemma": ["امرت ان اسجد علي سبعه اعظم", "امرت ان اسجد علي"]}
+{"id": "muslim:229.3", "ext": "muslim/1062", "by": "bab", "lemma": ["امر النبي ان يسجد علي"]}
+{"id": "muslim:231.4", "ext": "muslim/1062", "by": "bab", "lemma": ["امرت ان اسجد علي سبع ولا اكفت الشعر ولا الثياب الجبهه الانف اليدين الركبتين القدمين", "امرت ان اسجد علي"]}
+{"id": "muslim:243.2", "ext": "muslim/1080", "by": "lemma", "lemma": ["مثل موخره الرحل"], "near": "muslim:241.3"}
+{"id": "muslim:260.2", "ext": "muslim/1094", "by": "lemma", "lemma": ["اذا كان احدكم يصلي فلا يدع احدا يمر بين يديه", "فان معه القرين", "فان ابي ليقاتله"], "near": "muslim:258.2"}
+{"id": "muslim:270.2", "ext": "muslim/1106", "by": "lemma", "lemma": ["بينه بين القبله"], "near": "muslim:267.2"}
+{"id": "muslim:276.2", "ext": "muslim/1115", "by": "lemma", "lemma": ["في ثوب احد قال"], "near": "muslim:275.3"}
+{"id": "muslim:279.2", "ext": "muslim/1118", "by": "lemma", "lemma": ["بين طرفيه", "رايت رسول الله يصلي في"], "near": "muslim:278.3"}
+{"id": "muslim:280.2", "ext": "muslim/1118", "by": "lemma", "lemma": ["مخالفا بين طرفيه", "رايت رسول الله يصلي في ثوب احد"], "near": "muslim:278.3"}
+{"id": "muslim:281.2", "ext": "muslim/1118", "by": "lemma", "lemma": ["يصلي في ثوب احد", "متوشحا به"], "near": "muslim:278.3"}
+{"id": "muslim:283.2", "ext": "muslim/1118", "by": "lemma", "lemma": ["يصلي في ثوب", "متوشحا به"], "near": "muslim:278.3"}
+{"id": "muslim:7.7", "ext": "muslim/1130", "by": "lemma", "lemma": ["اتيت بمفاتيح خزاين الارض"], "near": "muslim:6.8"}
+{"id": "muslim:8.6", "ext": "muslim/1129", "by": "lemma", "lemma": ["جوامع الكلم", "الكلم"], "near": "muslim:5.8"}
+{"id": "muslim:12.5", "ext": "muslim/1137", "by": "lemma", "lemma": ["بيت المقدس"], "near": "muslim:11.5"}
+{"id": "muslim:15.6", "ext": "muslim/1137", "by": "lemma", "lemma": ["بيت المقدس"], "near": "muslim:11.5"}
+{"id": "muslim:25.8", "ext": "muslim/1149", "by": "edition", "lemma": ["من بني مسجدا لله بني الله"]}
+{"id": "muslim:28.5", "ext": "muslim/1152", "by": "lemma", "lemma": ["عن يمينه الاخر عن شماله"], "near": "muslim:27.5"}
+{"id": "muslim:49.5", "ext": "muslim/1178", "by": "lemma", "lemma": ["اعلا واحده"], "near": "muslim:47.5"}
+{"id": "muslim:u1503", "ext": "muslim/1182", "by": "lemma", "lemma": ["راي بصاقا", "مخاطا", "نخامه"], "near": "muslim:51.5"}
+{"id": "muslim:55.5", "ext": "muslim/1188", "by": "edition", "lemma": ["كفارتها دفنها"]}
+{"id": "muslim:62.6", "ext": "muslim/1195", "by": "lemma", "lemma": ["ايتوني بانبجانيه", "الهتني", "بانبجانيه"], "near": "muslim:61.8"}
+{"id": "muslim:63.5", "ext": "muslim/1195", "by": "lemma", "lemma": ["كسا له انبجانيا", "خميصه"], "near": "muslim:61.8"}
+{"id": "muslim:64.8", "ext": "muslim/1199", "by": "lemma", "lemma": ["به قبل ان تصلوا صلاه المغرب ولا تعجلوا عن عشايكم", "اذا قرب العشا حضرت الصلاه"], "near": "muslim:64.7"}
+{"id": "muslim:74.6", "ext": "muslim/1204", "by": "lemma", "lemma": ["فلا يقربن مسجدنا", "فلا يقربن", "من اكل من هذه"], "near": "muslim:68.6"}
+{"id": "muslim:75.7", "ext": "muslim/1204", "by": "lemma", "lemma": ["من اكل من هذه الشجره", "الثوم فلا", "مسجدنا"], "near": "muslim:68.6"}
+{"id": "muslim:81.5", "ext": "muslim/1215", "by": "lemma", "lemma": ["قال من دعا الي الجمل الاحمر قال النبي لا جدت انما بنيت المساجد لما بنيت له", "الي الجمل الاحمر"], "near": "muslim:79.6"}
+{"id": "muslim:90.10", "ext": "muslim/1225", "by": "lemma", "lemma": ["ليتحر الصواب"], "near": "muslim:90.9"}
+{"id": "muslim:90.11", "ext": "muslim/1225", "by": "lemma", "lemma": ["ليتحر اقرب ذلك الي الصواب"], "near": "muslim:90.9"}
+{"id": "muslim:90.12", "ext": "muslim/1225", "by": "lemma", "lemma": ["ليتحر الذي يري انه الصواب"], "near": "muslim:90.9"}
+{"id": "muslim:90.13", "ext": "muslim/1225", "by": "lemma", "lemma": ["ليتحر الصواب"], "near": "muslim:90.9"}
+{"id": "muslim:93.7", "ext": "muslim/1226", "by": "lemma", "lemma": ["ازيد في الصلاه قال وما ذاك قالوا صليت خمسا"], "near": "muslim:91.8"}
+{"id": "muslim:96.7", "ext": "muslim/1229", "by": "lemma", "lemma": ["يا رسول الله احدث في الصلاه شي قال", "ليسجد سجدتين", "زاد او نقص"], "near": "muslim:94.5"}
+{"id": "muslim:98.5", "ext": "muslim/1232", "by": "lemma", "lemma": ["احدي صلاتي العشي"], "near": "muslim:97.6"}
+{"id": "muslim:102.6", "ext": "muslim/1232", "by": "lemma", "lemma": ["في ثلاث ركعات من العصر ثم قام دخل الحجره قام رجل بسيط اليدين قال اقصرت الصلاه", "سلم رسول الله في ثلاث ركعات من العصر ثم", "رجل بسيط اليدين"], "near": "muslim:97.6"}
+{"id": "muslim:104.4", "ext": "muslim/1237", "by": "edition", "lemma": ["يسجد بنا"]}
+{"id": "muslim:107.8", "ext": "muslim/1240", "by": "lemma", "lemma": ["اذا السما انشقت"], "near": "muslim:106.6"}
+{"id": "muslim:110.6", "ext": "muslim/1240", "by": "lemma", "lemma": ["اذا السما انشقت"], "near": "muslim:106.6"}
+{"id": "muslim:111.7", "ext": "muslim/1240", "by": "lemma", "lemma": ["اذا السما انشقت"], "near": "muslim:106.6"}
+{"id": "muslim:116.4", "ext": "muslim/1248", "by": "edition", "lemma": ["اشار باصبعه"]}
+{"id": "muslim:118.4", "ext": "muslim/1253", "by": "lemma", "lemma": ["تسليمتين قال عبد الله اني علقها"], "near": "muslim:117.4"}
+{"id": "muslim:119.5", "ext": "muslim/1253", "by": "lemma", "lemma": ["كنت اري رسول الله يسلم عن يمينه وعن يساره حتي اري بياض خده"], "near": "muslim:117.4"}
+{"id": "muslim:121.4", "ext": "muslim/1256", "by": "bab", "lemma": ["كنا نعرف انقضا صلاه رسول الله"]}
+{"id": "muslim:138.4", "ext": "muslim/1276", "by": "lemma", "lemma": ["ولا ينفع ذا الجد منك الجد"], "near": "muslim:137.6"}
+{"id": "muslim:145.3", "ext": "muslim/1280", "by": "lemma", "lemma": ["معقبات لا يخيب قايلهن او اعلهن"], "near": "muslim:144.5"}
+{"id": "muslim:156.3", "ext": "muslim/1294", "by": "edition", "lemma": ["اذا اقيمت الصلاه فلا تقوموا حتي تروني"]}
+{"id": "muslim:156.4", "ext": "muslim/1294", "by": "bab", "lemma": ["حتي تروني"]}
+{"id": "muslim:159.3", "ext": "muslim/1294", "by": "bab", "lemma": ["ان الصلاه كانت تقام لرسول الله ياخذ الناس مصافهم قبل ان يقوم النبي مقامه", "ياخذ الناس مصافهم قبل"]}
+{"id": "muslim:162.3", "ext": "muslim/1300", "by": "bab", "lemma": ["من ادرك ركعه من الصلاه مع الامام فقد ادرك الصلاه", "من ادرك ركعه من الصلاه", "فقد ادرك الصلاه"]}
+{"id": "muslim:162.4", "ext": "muslim/1300", "by": "bab", "lemma": ["فقد ادرك الصلاه", "فقد ادرك"]}
+{"id": "muslim:164.5", "ext": "muslim/1300", "by": "bab", "lemma": ["من الصبح قبل ان تطلع", "قبل ان تغرب الشمس"]}
+{"id": "muslim:165.3", "ext": "muslim/1300", "by": "bab", "lemma": ["قبل ان تغرب الشمس فقد ادرك", "قبل ان تطلع الشمس فقد ادرك", "فقد ادرك"]}
+{"id": "muslim:168.3", "ext": "muslim/1309", "by": "edition", "lemma": ["كان يصلي العصر الشمس في حجرتها قبل ان تظهر"]}
+{"id": "muslim:169.3", "ext": "muslim/1309", "by": "lemma", "lemma": ["كان يصلي العصر الشمس في حجرتها", "يصلي العصر الشمس"], "near": "muslim:167.7"}
+{"id": "muslim:182.4", "ext": "muslim/1323", "by": "lemma", "lemma": ["الحر من فيح جهنم", "ابردوا بالصلاه", "ابردوا"], "near": "muslim:181.3"}
+{"id": "muslim:186.3", "ext": "muslim/1323", "by": "lemma", "lemma": ["فان شده الحر من فيح جهنم", "ابردوا عن الصلاه", "ابردوا"], "near": "muslim:181.3"}
+{"id": "muslim:189.3", "ext": "muslim/1333", "by": "edition", "lemma": ["فلم يشكنا"]}
+{"id": "muslim:193.3", "ext": "muslim/1336", "by": "lemma", "lemma": ["ثم يذهب الذاهب الي قبا ياتيهم الشمس مرتفعه", "كنا نصلي العصر ثم", "يذهب الذاهب الي"], "near": "muslim:192.4"}
+{"id": "muslim:196.3", "ext": "muslim/1339", "by": "lemma", "lemma": ["وجدناه يصلي العصر قلت يا عم ما هذه الصلاه التي صليت قال العصر هذه صلاه رسول الله التي كنا نصلي معه", "دخلنا علي انس"], "near": "muslim:195.5"}
+{"id": "muslim:201.3", "ext": "muslim/1344", "by": "lemma", "lemma": ["العصر كانما وتر اهله ماله"], "near": "muslim:200.4"}
+{"id": "muslim:208.3", "ext": "muslim/1352", "by": "lemma", "lemma": ["حافظوا علي الصلوات الصلاه الوسطي"], "near": "muslim:207.3"}
+{"id": "muslim:226.4", "ext": "muslim/1367", "by": "lemma", "lemma": ["العشا الاخره"], "near": "muslim:220.3"}
+{"id": "muslim:229.4", "ext": "muslim/1375", "by": "edition", "lemma": ["لا تغلبنكم الاعراب علي اسم صلاتكم العشا انها في كتاب الله العشا انها تعتم"]}
+{"id": "muslim:231.6", "ext": "muslim/1378", "by": "lemma", "lemma": ["متلفعات", "بمروطهن", "المومنات"], "near": "muslim:230.4"}
+{"id": "muslim:243.3", "ext": "muslim/1386", "by": "lemma", "lemma": ["يوخرون الصلاه عن قتها", "الصلاه عن قتها", "الصلاه لوقتها"], "near": "muslim:238.5"}
+{"id": "muslim:244.3", "ext": "muslim/1386", "by": "lemma", "lemma": ["صلوا الصلاه لوقتها اجعلوا صلاتكم", "امرا يوخرون الصلاه"], "near": "muslim:238.5"}
+{"id": "muslim:245.3", "ext": "muslim/1393", "by": "bab", "lemma": ["بخمسه عشرين جزا", "صلاه الجماعه"]}
+{"id": "muslim:247.3", "ext": "muslim/1395", "by": "lemma", "lemma": ["خمسا عشرين"], "near": "muslim:246.4"}
+{"id": "muslim:249.3", "ext": "muslim/1393", "by": "bab", "lemma": ["بسبع عشرين درجه", "عشرين درجه", "صلاه الجماعه"]}
+{"id": "muslim:250.6", "ext": "muslim/1393", "by": "bab", "lemma": ["عشرين درجه"]}
+{"id": "muslim:254.3", "ext": "muslim/1400", "by": "lemma", "lemma": ["لقد هممت ان امر رجلا يصلي بالناس ثم", "رجال يتخلفون", "يتخلفون عن"], "near": "muslim:251.3"}
+{"id": "muslim:281.3", "ext": "muslim/1436", "by": "lemma", "lemma": ["بني سلمه دياركم تكتب اثاركم"], "near": "muslim:280.3"}
+{"id": "muslim:286.2", "ext": "muslim/5468", "by": "repeat", "lemma": ["كانوا يتحدثون ياخذون في امر الجاهليه يضحكون يتبسم", "كان لا يقوم من مصلاه الذي", "حتي تطلع الشمس"], "near": "muslim:69.24"}
+{"id": "muslim:307.2", "ext": "muslim/1454", "by": "lemma", "lemma": ["اللهم العن"], "near": "muslim:294.3"}
+{"id": "muslim:313.2", "ext": "muslim/1473", "by": "lemma", "lemma": ["قبيل الصبح"], "near": "muslim:312.3"}
+{"id": "muslim:315.2", "ext": "muslim/1470", "by": "lemma", "lemma": ["من نسي صلاه", "اذا ذكرها"], "near": "muslim:309.2"}
+{"id": "muslim:316.2", "ext": "muslim/1469", "by": "bab", "lemma": ["ليصلها اذا ذكرها"]}
+{"id": "muslim:2.7", "ext": "muslim/1480", "by": "lemma", "lemma": ["اقرت صلاه السفر"], "near": "muslim:1.7"}
+{"id": "muslim:10.7", "ext": "muslim/1490", "by": "edition", "lemma": ["صلي الظهر بالمدينه اربعا"]}
+{"id": "muslim:25.10", "ext": "muslim/1503", "by": "lemma", "lemma": ["ليصل من شا منكم في رحله"], "near": "muslim:24.6"}
+{"id": "muslim:32.8", "ext": "muslim/1507", "by": "lemma", "lemma": ["علي راحلته حيث", "توجهت به"], "near": "muslim:31.6"}
+{"id": "muslim:33.7", "ext": "muslim/1507", "by": "lemma", "lemma": ["يصلي وهو مقبل من مكه الي المدينه علي راحلته حيث كان جهه"], "near": "muslim:31.6"}
+{"id": "muslim:36.7", "ext": "muslim/1507", "by": "lemma", "lemma": ["كان يوتر علي البعير"], "near": "muslim:31.6"}
+{"id": "muslim:37.7", "ext": "muslim/1507", "by": "lemma", "lemma": ["حيثما توجهت به"], "near": "muslim:31.6"}
+{"id": "muslim:42.6", "ext": "muslim/1519", "by": "repeat", "lemma": ["به السير جمع بين المغرب العشا"], "near": "muslim:43.8"}
+{"id": "muslim:44.6", "ext": "muslim/1519", "by": "lemma", "lemma": ["اذا جد به السير", "بين المغرب العشا"], "near": "muslim:43.8"}
+{"id": "muslim:45.7", "ext": "muslim/1519", "by": "lemma", "lemma": ["المغرب حتي يجمع بينها بين"], "near": "muslim:43.8"}
+{"id": "muslim:46.8", "ext": "muslim/1519", "by": "lemma", "lemma": ["وقت العصر ثم"], "near": "muslim:43.8"}
+{"id": "muslim:47.6", "ext": "muslim/1519", "by": "edition", "lemma": ["اذا اراد ان يجمع بين الصلاتين في السفر اخر الظهر حتي يدخل اول وقت"]}
+{"id": "muslim:52.8", "ext": "muslim/1525", "by": "bab", "lemma": ["في غزوه تبوك", "الظهر العصر جميعا"]}
+{"id": "muslim:54.6", "ext": "muslim/1525", "by": "bab", "lemma": ["قلت لابن عباس لم فعل ذلك قال كي لا يحرج امته", "المغرب العشا بالمدينه في غير خوف ولا مطر", "ذلك قال اراد ان لا يحرج امته"]}
+{"id": "muslim:55.6", "ext": "muslim/1525", "by": "bab", "lemma": ["صليت مع النبي ثمانيا جميعا سبعا جميعا قلت يا ابا الشعثا اظنه اخر الظهر عجل العصر اخر المغرب عجل العشا قال انا اظن ذاك"]}
+{"id": "muslim:56.7", "ext": "muslim/1525", "by": "bab", "lemma": ["الظهر العصر المغرب العشا"]}
+{"id": "muslim:70.6", "ext": "muslim/1551", "by": "lemma", "lemma": ["فلا يجلس حتي يركع ركعتين", "اذا دخل احدكم المسجد", "ركعتين قبل ان"], "near": "muslim:69.6"}
+{"id": "muslim:79.7", "ext": "muslim/1558", "by": "bab", "lemma": ["يزيد ما شا"]}
+{"id": "muslim:91.9", "ext": "muslim/1611", "by": "repeat", "lemma": ["يصلي ركعتين بين الندا الاقامه من صلاه الصبح"], "near": "muslim:126.6"}
+{"id": "muslim:93.8", "ext": "muslim/1573", "by": "lemma", "lemma": ["اذا طلع الفجر"], "near": "muslim:88.14"}
+{"id": "muslim:95.7", "ext": "muslim/1579", "by": "lemma", "lemma": ["شي من النوافل"], "near": "muslim:94.6"}
+{"id": "muslim:109.7", "ext": "muslim/1592", "by": "lemma", "lemma": ["قاعدا ركع قاعدا"], "near": "muslim:108.7"}
+{"id": "muslim:110.8", "ext": "muslim/1592", "by": "lemma", "lemma": ["قاعدا ركع قاعدا"], "near": "muslim:108.7"}
+{"id": "muslim:114.5", "ext": "muslim/1597", "by": "lemma", "lemma": ["اذا اراد ان يركع قام"], "near": "muslim:113.5"}
+{"id": "muslim:119.6", "ext": "muslim/1592", "by": "lemma", "lemma": ["صلي قاعدا"], "near": "muslim:108.7"}
+{"id": "muslim:124.5", "ext": "muslim/1605", "by": "bab", "lemma": ["كان يصلي ثلاث عشره", "بركعتي الفجر", "ثلاث عشره"]}
+{"id": "muslim:137.7", "ext": "muslim/1621", "by": "lemma", "lemma": ["انتهي تره الي السحر", "من كل الليل"], "near": "muslim:136.7"}
+{"id": "muslim:140.5", "ext": "muslim/1625", "by": "lemma", "lemma": ["صلي من النهار ثنتي عشره ركعه"], "near": "muslim:139.5"}
+{"id": "muslim:141.4", "ext": "muslim/1625", "by": "lemma", "lemma": ["صلي من النهار ثنتي عشره ركعه"], "near": "muslim:139.5"}
+{"id": "muslim:144.6", "ext": "muslim/1630", "by": "lemma", "lemma": ["صلاه الاوابين"], "near": "muslim:143.4"}
+{"id": "muslim:146.9", "ext": "muslim/1633", "by": "lemma", "lemma": ["مثني مثني"], "near": "muslim:145.5"}
+{"id": "muslim:147.5", "ext": "muslim/1633", "by": "lemma", "lemma": ["صلاه الليل مثني مثني", "مثني مثني"], "near": "muslim:145.5"}
+{"id": "muslim:148.4", "ext": "muslim/1633", "by": "lemma", "lemma": ["مثني مثني"], "near": "muslim:145.5"}
+{"id": "muslim:152.5", "ext": "muslim/1633", "by": "lemma", "lemma": ["قبل الصبح"], "near": "muslim:145.5"}
+{"id": "muslim:154.4", "ext": "muslim/1641", "by": "lemma", "lemma": ["الوتر ركعه من اخر الليل"], "near": "muslim:153.4"}
+{"id": "muslim:155.5", "ext": "muslim/1641", "by": "lemma", "lemma": ["ركعه من اخر الليل"], "near": "muslim:153.4"}
+{"id": "muslim:156.5", "ext": "muslim/1633", "by": "lemma", "lemma": ["مثني مثني"], "near": "muslim:145.5"}
+{"id": "muslim:159.4", "ext": "muslim/1633", "by": "lemma", "lemma": ["صلاه الليل مثني مثني", "مثني مثني"], "near": "muslim:145.5"}
+{"id": "muslim:160.4", "ext": "muslim/1633", "by": "lemma", "lemma": ["اوتروا قبل"], "near": "muslim:145.5"}
+{"id": "muslim:162.5", "ext": "muslim/1651", "by": "edition", "lemma": ["فان صلاه اخر الليل مشهوده ذلك افضل"]}
+{"id": "muslim:165.5", "ext": "muslim/1653", "by": "lemma", "lemma": ["طول القنوت"], "near": "muslim:164.6"}
+{"id": "muslim:167.8", "ext": "muslim/1656", "by": "lemma", "lemma": ["الا اعطاه اياه", "مسلم يسال الله"], "near": "muslim:166.4"}
+{"id": "muslim:184.4", "ext": "muslim/1674", "by": "lemma", "lemma": ["قمت عن يساره"], "near": "muslim:181.4"}
+{"id": "muslim:192.5", "ext": "muslim/1674", "by": "lemma", "lemma": ["اخذ بيدي"], "near": "muslim:181.4"}
+{"id": "muslim:193.4", "ext": "muslim/1674", "by": "lemma", "lemma": ["قمت عن يساره"], "near": "muslim:181.4"}
+{"id": "muslim:193.5", "ext": "muslim/1675", "by": "lemma", "lemma": ["بت عند خالتي"], "near": "muslim:183.4"}
+{"id": "muslim:194.5", "ext": "muslim/1608", "by": "repeat", "lemma": ["يصلي من الليل ثلاث عشره ركعه"], "near": "muslim:123.5"}
+{"id": "muslim:198.4", "ext": "muslim/1686", "by": "lemma", "lemma": ["صلاته بركعتين خفيفتين"], "near": "muslim:197.4"}
+{"id": "muslim:209.5", "ext": "muslim/1699", "by": "lemma", "lemma": ["في بيوتكم ولا تتخذوها قبورا"], "near": "muslim:208.4"}
+{"id": "muslim:210.5", "ext": "muslim/1699", "by": "lemma", "lemma": ["فان الله جاعل في بيته من صلاته خيرا"], "near": "muslim:208.4"}
+{"id": "muslim:218.5", "ext": "muslim/1706", "by": "lemma", "lemma": ["احب الاعمال الي الله"], "near": "muslim:215.7"}
+{"id": "muslim:221.4", "ext": "muslim/1712", "by": "lemma", "lemma": ["من العمل ما تطيقون", "لا تنام"], "near": "muslim:220.4"}
+{"id": "muslim:230.5", "ext": "muslim/1717", "by": "lemma", "lemma": ["ايه كيت كيت بل هو نسي"], "near": "muslim:224.4"}
+{"id": "muslim:231.7", "ext": "muslim/1720", "by": "lemma", "lemma": ["اشد تفلتا", "لهو اشد", "في عقلها"], "near": "muslim:228.4"}
+{"id": "muslim:233.5", "ext": "muslim/1725", "by": "lemma", "lemma": ["ما اذن الله لشي ما اذن لنبي", "يتغني بالقران يجهر به", "يتغني بالقران"], "near": "muslim:232.6"}
+{"id": "muslim:256.5", "ext": "muslim/1756", "by": "lemma", "lemma": ["من اخر سوره البقره", "في ليله كفتاه"], "near": "muslim:255.5"}
+{"id": "muslim:262.5", "ext": "muslim/1762", "by": "lemma", "lemma": ["قل هو الله احد", "ثلث القران"], "near": "muslim:260.6"}
+{"id": "muslim:267.4", "ext": "muslim/1770", "by": "lemma", "lemma": ["لا حسد الا"], "near": "muslim:266.4"}
+{"id": "muslim:277.4", "ext": "muslim/1780", "by": "lemma", "lemma": ["سوره في عشر ركعات", "النظاير التي كان"], "near": "muslim:276.5"}
+{"id": "muslim:279.4", "ext": "muslim/1780", "by": "lemma", "lemma": ["هذا كهذ الشعر", "المفصل في ركعه قال", "النظاير التي كان رسول الله"], "near": "muslim:276.5"}
+{"id": "muslim:281.4", "ext": "muslim/1785", "by": "lemma", "lemma": ["مدكر"], "near": "muslim:280.4"}
+{"id": "muslim:301.3", "ext": "muslim/1806", "by": "lemma", "lemma": ["الركعتين بعد العصر"], "near": "muslim:299.3"}
+{"id": "muslim:8.8", "ext": "muslim/1833", "by": "lemma", "lemma": ["يمس طيبا"], "near": "muslim:7.10"}
+{"id": "muslim:14.8", "ext": "muslim/1841", "by": "lemma", "lemma": ["الا اعطاه اياه", "بيده يقللها", "قايم يصلي"], "near": "muslim:13.8"}
+{"id": "muslim:15.11", "ext": "muslim/1841", "by": "lemma", "lemma": ["وهي ساعه خفيفه", "الا اعطاه اياه"], "near": "muslim:13.8"}
+{"id": "muslim:15.12", "ext": "muslim/1841", "by": "lemma", "lemma": ["وهي ساعه خفيفه"], "near": "muslim:13.8"}
+{"id": "muslim:17.10", "ext": "muslim/1847", "by": "edition", "lemma": ["خير يوم طلعت"]}
+{"id": "muslim:21.7", "ext": "muslim/1849", "by": "lemma", "lemma": ["الكتاب من قبلنا اوتيناه من بعدهم", "السابقون يوم القيامه", "اليهود غدا"], "near": "muslim:19.9"}
+{"id": "muslim:42.7", "ext": "muslim/1877", "by": "lemma", "lemma": ["كانت صلاته قصدا خطبته قصدا"], "near": "muslim:41.8"}
+{"id": "muslim:63.8", "ext": "muslim/1899", "by": "lemma", "lemma": ["اتاك"], "near": "muslim:62.9"}
+{"id": "muslim:65.7", "ext": "muslim/1902", "by": "lemma", "lemma": ["الم تنزيل"], "near": "muslim:64.14"}
+{"id": "muslim:66.9", "ext": "muslim/1902", "by": "lemma", "lemma": ["وفي الثانيه هل اتي علي الانسان حين من الدهر", "كان يقرا في الصبح يوم الجمعه", "الم تنزيل"], "near": "muslim:64.14"}
+{"id": "muslim:6.12", "ext": "muslim/1917", "by": "lemma", "lemma": ["قبل الخطبه"], "near": "muslim:4.12"}
+{"id": "muslim:7.11", "ext": "muslim/1917", "by": "lemma", "lemma": ["بغير اذان ولا اقامه"], "near": "muslim:4.12"}
+{"id": "muslim:8.10", "ext": "muslim/1917", "by": "lemma", "lemma": ["قبل الخطبه"], "near": "muslim:4.12"}
+{"id": "muslim:11.11", "ext": "muslim/1950", "by": "edition", "lemma": ["الف الله بين السحاب مكثنا حتي رايت الرجل الشديد تهمه نفسه ان ياتي اهله"]}
+{"id": "muslim:2.14", "ext": "muslim/1960", "by": "lemma", "lemma": ["هل بلغت"], "near": "muslim:1.12"}
+{"id": "muslim:5.14", "ext": "muslim/1959", "by": "bab", "lemma": ["اربع ركعات"]}
+{"id": "muslim:13.12", "ext": "muslim/1972", "by": "lemma", "lemma": ["لا تقل كسفت الشمس لكن قل خسفت الشمس"], "near": "muslim:11.12"}
+{"id": "muslim:14.13", "ext": "muslim/1972", "by": "lemma", "lemma": ["كسفت الشمس"], "near": "muslim:11.12"}
+{"id": "muslim:17.15", "ext": "muslim/1975", "by": "edition", "lemma": ["تكعكعت"]}
+{"id": "muslim:2.15", "ext": "muslim/1990", "by": "lemma", "lemma": ["لقنوا موتاكم لا اله الا الله"], "near": "muslim:1.14"}
+{"id": "muslim:18.14", "ext": "muslim/2010", "by": "bab", "lemma": ["ان الميت ليعذب ببكا", "ببكا الحي"]}
+{"id": "muslim:19.12", "ext": "muslim/2010", "by": "bab", "lemma": ["ان الميت ليعذب ببكا", "ببكا الحي"]}
+{"id": "muslim:23.9", "ext": "muslim/2010", "by": "edition", "lemma": ["ان الميت ليعذب ببكا اهله عليه"]}
+{"id": "muslim:23.10", "ext": "muslim/2018", "by": "lemma", "lemma": ["ببعض بكا اهله", "ان الميت يعذب"], "near": "muslim:u2585"}
+{"id": "muslim:23.11", "ext": "muslim/2010", "by": "bab", "lemma": ["ببكا اهله عليه"]}
+{"id": "muslim:24.10", "ext": "muslim/2018", "by": "lemma", "lemma": ["ان الميت يعذب ببكا", "يعذب ببكا"], "near": "muslim:u2585"}
+{"id": "muslim:25.13", "ext": "muslim/2018", "by": "lemma", "lemma": ["الميت يعذب ببكا", "يعذب ببكا اهله", "ببكا اهله"], "near": "muslim:u2585"}
+{"id": "muslim:27.11", "ext": "muslim/2010", "by": "bab", "lemma": ["ان الميت ليعذب ببكا", "ببكا الحي"]}
+{"id": "muslim:28.9", "ext": "muslim/2012", "by": "lemma", "lemma": ["بما نيح عليه", "نيح عليه"], "near": "muslim:17.16"}
+{"id": "muslim:32.10", "ext": "muslim/2028", "by": "lemma", "lemma": ["فما وفت منا", "في البيعه", "اخذ علينا رسول الله"], "near": "muslim:31.8"}
+{"id": "muslim:34.10", "ext": "muslim/2033", "by": "repeat", "lemma": ["عن اتباع الجنايز ولم يعزم علينا"], "near": "muslim:35.12"}
+{"id": "muslim:54.9", "ext": "muslim/2053", "by": "lemma", "lemma": ["فله قيراط ومن", "حتي توضع في القبر", "حتي توضع في"], "near": "muslim:52.12"}
+{"id": "muslim:63.9", "ext": "muslim/2068", "by": "lemma", "lemma": ["في اليوم الذي مات فيه", "اربع تكبيرات"], "near": "muslim:62.11"}
+{"id": "muslim:14.15", "ext": "muslim/2143", "by": "lemma", "lemma": ["صاعا من تمر او صاعا من شعير", "او صاعا من شعير", "تمر او صاعا من"], "near": "muslim:12.12"}
+{"id": "muslim:23.13", "ext": "muslim/2154", "by": "lemma", "lemma": ["الفطر ان تودي قبل خروج الناس الي الصلاه"], "near": "muslim:22.13"}
+{"id": "muslim:25.14", "ext": "muslim/2157", "by": "lemma", "lemma": ["لا يفقد منها صيلا احدا", "منها حقها"], "near": "muslim:24.11"}
+{"id": "muslim:68.13", "ext": "muslim/2211", "by": "lemma", "lemma": ["النار ولو بشق تمره"], "near": "muslim:66.11"}
+{"id": "muslim:77.8", "ext": "muslim/2222", "by": "lemma", "lemma": ["مثل البخيل المتصدق", "جنتان من حديد", "يوسعها فلا"], "near": "muslim:75.10"}
+{"id": "muslim:87.14", "ext": "muslim/5613", "by": "edition", "lemma": ["من اصبح منكم اليوم صايما قال ابو بكر انا"]}
+{"id": "muslim:100.9", "ext": "muslim/2256", "by": "lemma", "lemma": ["من يرد الله به خيرا يفقهه في الدين", "انما انا قاسم يعطي الله"], "near": "muslim:98.8"}
+{"id": "muslim:102.9", "ext": "muslim/2260", "by": "lemma", "lemma": ["ليس المسكين"], "near": "muslim:101.9"}
+{"id": "muslim:104.8", "ext": "muslim/2263", "by": "lemma", "lemma": ["ليس في جهه مزعه لحم"], "near": "muslim:103.13"}
+{"id": "muslim:107.11", "ext": "muslim/2266", "by": "lemma", "lemma": ["من ان يسال رجلا"], "near": "muslim:106.12"}
+{"id": "muslim:114.6", "ext": "muslim/2276", "by": "lemma", "lemma": ["قلب الشيخ شاب علي حب اثنتين"], "near": "muslim:113.6"}
+{"id": "muslim:117.6", "ext": "muslim/2280", "by": "lemma", "lemma": ["ولن يملا فاه الا التراب", "لو كان لابن ادم", "علي من تاب"], "near": "muslim:116.8"}
+{"id": "muslim:118.7", "ext": "muslim/2280", "by": "lemma", "lemma": ["ولا يملا نفس ابن ادم الا التراب", "ابن ادم الا التراب", "علي من تاب"], "near": "muslim:116.8"}
+{"id": "muslim:119.7", "ext": "muslim/2280", "by": "lemma", "lemma": ["لو كان لابن ادم اديان من مال لابتغي اديا ثالثا ولا يملا جوف ابن ادم الا التراب", "ابن ادم الا التراب", "ولا يملا"], "near": "muslim:116.8"}
+{"id": "muslim:122.9", "ext": "muslim/2287", "by": "lemma", "lemma": ["او يلم الا اكله الخضر", "ما يخرج الله لكم من زهره الدنيا", "خاصرتاها استقبلت الشمس"], "near": "muslim:121.6"}
+{"id": "muslim:130.8", "ext": "muslim/2298", "by": "lemma", "lemma": ["خبات هذا لك"], "near": "muslim:129.5"}
+{"id": "muslim:134.6", "ext": "muslim/2304", "by": "lemma", "lemma": ["شعب الانصار", "لسلكت"], "near": "muslim:133.7"}
+{"id": "muslim:152.6", "ext": "muslim/2316", "by": "lemma", "lemma": ["اولي الطايفتين بالحق", "في رقه من الناس", "رقه من الناس"], "near": "muslim:148.7"}
+{"id": "muslim:163.6", "ext": "muslim/2333", "by": "lemma", "lemma": ["اني لانقلب الي اهلي اجد التمره ساقطه علي راشي", "ارفعها لاكلها ثم اخشي ان تكون صدقه"], "near": "muslim:162.6"}
+{"id": "muslim:164.7", "ext": "muslim/2336", "by": "repeat", "lemma": ["قال لولا ان تكون من الصدقه لاكلتها"], "near": "muslim:165.6"}
+{"id": "muslim:166.5", "ext": "muslim/2336", "by": "lemma", "lemma": ["قال لولا ان تكون"], "near": "muslim:165.6"}
+{"id": "muslim:2.18", "ext": "muslim/2354", "by": "lemma", "lemma": ["اذا كان رمضان تحت ابواب الرحمه غلقت ابواب جهنم سلسلت الشياطين", "تحت ابواب الرحمه", "رمضان تحت ابواب"], "near": "muslim:1.16"}
+{"id": "muslim:4.17", "ext": "muslim/2371", "by": "edition", "lemma": ["صوموا لرويته افطروا لرويته"]}
+{"id": "muslim:5.20", "ext": "muslim/2357", "by": "edition", "lemma": ["فان غم عليكم"]}
+{"id": "muslim:5.21", "ext": "muslim/2357", "by": "lemma", "lemma": ["اقدروا له"], "near": "muslim:3.15"}
+{"id": "muslim:6.17", "ext": "muslim/2357", "by": "lemma", "lemma": ["ولا تفطروا حتي تروه فان", "فان غم عليكم اقدروا له", "فان غم عليكم"], "near": "muslim:3.15"}
+{"id": "muslim:7.17", "ext": "muslim/2357", "by": "lemma", "lemma": ["اذا رايتم الهلال صوموا اذا رايتموه افطروا فان غم عليكم اقدروا له", "فان غم عليكم", "عليكم اقدروا له"], "near": "muslim:3.15"}
+{"id": "muslim:8.16", "ext": "muslim/2357", "by": "lemma", "lemma": ["صوموا اذا رايتموه افطروا فان غم عليكم اقدروا له", "فان غم عليكم", "عليكم اقدروا له"], "near": "muslim:3.15"}
+{"id": "muslim:9.16", "ext": "muslim/2357", "by": "lemma", "lemma": ["فان غم عليكم اقدروا له", "ولا تفطروا حتي تروه", "فان غم عليكم"], "near": "muslim:3.15"}
+{"id": "muslim:11.16", "ext": "muslim/2363", "by": "lemma", "lemma": ["الشهر تسع عشرون"], "near": "muslim:10.14"}
+{"id": "muslim:14.16", "ext": "muslim/2363", "by": "lemma", "lemma": ["الشهر تسع عشرون"], "near": "muslim:10.14"}
+{"id": "muslim:17.19", "ext": "muslim/2357", "by": "lemma", "lemma": ["اذا رايتم الهلال صوموا اذا رايتموه افطروا فان غم عليكم", "فان غم عليكم صوموا ثلاثين يوما", "فان غم عليكم"], "near": "muslim:3.15"}
+{"id": "muslim:20.13", "ext": "muslim/2357", "by": "lemma", "lemma": ["صوموا اذا رايتموه افطروا فان", "فان اغمي عليكم"], "near": "muslim:3.15"}
+{"id": "muslim:32.12", "ext": "muslim/2389", "by": "lemma", "lemma": ["شهرا عيد لا ينقصان", "رمضان وذو الحجه"], "near": "muslim:31.11"}
+{"id": "muslim:34.12", "ext": "muslim/2392", "by": "lemma", "lemma": ["حتي يتبين لكم الخيط الابيض من الخيط الاسود"], "near": "muslim:33.11"}
+{"id": "muslim:36.12", "ext": "muslim/2396", "by": "edition", "lemma": ["ان بلالا يوذن بليل كلوا اشربوا حتي تسمعوا تاذين"]}
+{"id": "muslim:42.10", "ext": "muslim/2398", "by": "lemma", "lemma": ["اذان بلال"], "near": "muslim:40.10"}
+{"id": "muslim:43.12", "ext": "muslim/2398", "by": "lemma", "lemma": ["اذان بلال"], "near": "muslim:40.10"}
+{"id": "muslim:44.11", "ext": "muslim/2398", "by": "lemma", "lemma": ["ندا بلال"], "near": "muslim:40.10"}
+{"id": "muslim:61.15", "ext": "muslim/2420", "by": "lemma", "lemma": ["يطعمني ربي يسقيني", "يطعمني ربي"], "near": "muslim:60.13"}
+{"id": "muslim:66.12", "ext": "muslim/2422", "by": "bab", "lemma": ["كان املككم لاربه"]}
+{"id": "muslim:67.11", "ext": "muslim/2426", "by": "lemma", "lemma": ["يباشر وهو صايم"], "near": "muslim:65.11"}
+{"id": "muslim:72.12", "ext": "muslim/2426", "by": "lemma", "lemma": ["يقبل وهو صايم"], "near": "muslim:65.11"}
+{"id": "muslim:76.8", "ext": "muslim/2437", "by": "lemma", "lemma": ["من غير حلم"], "near": "muslim:75.12"}
+{"id": "muslim:77.9", "ext": "muslim/2437", "by": "lemma", "lemma": ["يصبح جنبا من"], "near": "muslim:75.12"}
+{"id": "muslim:80.11", "ext": "muslim/2437", "by": "lemma", "lemma": ["يصبح جنبا من غير"], "near": "muslim:75.12"}
+{"id": "muslim:84.11", "ext": "muslim/2445", "by": "edition", "lemma": ["امر رجلا افطر في رمضان ان يعتق رقبه او يصوم شهرين او يطعم ستين"]}
+{"id": "muslim:87.15", "ext": "muslim/2443", "by": "bab", "lemma": ["احترقت احترقت"]}
+{"id": "muslim:111.11", "ext": "muslim/2472", "by": "lemma", "lemma": ["بعرفه شربه"], "near": "muslim:110.12"}
+{"id": "muslim:114.8", "ext": "muslim/2475", "by": "bab", "lemma": ["من شا صامه ومن شا تركه", "يوم عاشورا"]}
+{"id": "muslim:115.10", "ext": "muslim/2475", "by": "bab", "lemma": ["لما فرض رمضان", "يوم عاشورا", "بصيامه"]}
+{"id": "muslim:117.7", "ext": "muslim/2475", "by": "bab", "lemma": ["شا صامه ومن شا تركه", "يوم عاشورا"]}
+{"id": "muslim:118.8", "ext": "muslim/2475", "by": "bab", "lemma": ["يوم عاشورا"]}
+{"id": "muslim:120.9", "ext": "muslim/2475", "by": "bab", "lemma": ["يوم عاشورا"]}
+{"id": "muslim:121.7", "ext": "muslim/2475", "by": "bab", "lemma": ["شا صامه ومن شا تركه", "يوم عاشورا"]}
+{"id": "muslim:122.10", "ext": "muslim/2475", "by": "bab", "lemma": ["يوم عاشورا"]}
+{"id": "muslim:123.8", "ext": "muslim/2475", "by": "bab", "lemma": ["يوم عاشورا"]}
+{"id": "muslim:124.8", "ext": "muslim/2475", "by": "bab", "lemma": ["يوم عاشورا"]}
+{"id": "muslim:125.7", "ext": "muslim/2475", "by": "bab", "lemma": ["لما فرض رمضان", "يوم عاشورا"]}
+{"id": "muslim:129.6", "ext": "muslim/2475", "by": "bab", "lemma": ["يوم عاشورا"]}
+{"id": "muslim:131.8", "ext": "muslim/2475", "by": "bab", "lemma": ["يوم عاشورا"]}
+{"id": "muslim:141.6", "ext": "muslim/2501", "by": "bab", "lemma": ["يوم الفطر يوم"]}
+{"id": "muslim:143.6", "ext": "muslim/2501", "by": "bab", "lemma": ["يوم الفطر يوم الاضحي"]}
+{"id": "muslim:158.9", "ext": "muslim/2522", "by": "lemma", "lemma": ["صوم شهرين"], "near": "muslim:153.6"}
+{"id": "muslim:164.8", "ext": "muslim/2532", "by": "lemma", "lemma": ["اطيب عند الله من ريح المسك", "لي انا اجزي به", "كل عمل ابن ادم"], "near": "muslim:161.8"}
+{"id": "muslim:165.7", "ext": "muslim/2532", "by": "lemma", "lemma": ["فم الصايم اطيب عند الله من ريح المسك", "لي انا اجزي به", "انا اجزي به"], "near": "muslim:161.8"}
+{"id": "muslim:180.8", "ext": "muslim/2546", "by": "bab", "lemma": ["قد صام قد صام يفطر حتي", "قد افطر قد افطر", "كان يصوم حتي"]}
+{"id": "muslim:184.5", "ext": "muslim/2558", "by": "lemma", "lemma": ["اقرا القران في كل شهر", "سبع ولا تزد"], "near": "muslim:183.5"}
+{"id": "muslim:185.6", "ext": "muslim/2556", "by": "bab", "lemma": ["لان كان يقوم الليل ترك قيام الليل"]}
+{"id": "muslim:187.7", "ext": "muslim/2562", "by": "edition", "lemma": ["نفهت النفس"]}
+{"id": "muslim:188.7", "ext": "muslim/2562", "by": "lemma", "lemma": ["هجمت", "نفهت"], "near": "muslim:187.6"}
+{"id": "muslim:192.6", "ext": "muslim/2561", "by": "lemma", "lemma": ["كان يصوم يوما يفطر يوما"], "near": "muslim:186.5"}
+{"id": "muslim:198.5", "ext": "muslim/2573", "by": "lemma", "lemma": ["فيه لدت فيه", "سيل عن صوم"], "near": "muslim:197.5"}
+{"id": "muslim:203.6", "ext": "muslim/2580", "by": "lemma", "lemma": ["افضل الصيام بعد شهر رمضان", "افضل الصيام بعد", "افضل الصلاه بعد"], "near": "muslim:202.7"}
+{"id": "muslim:207.5", "ext": "muslim/2585", "by": "lemma", "lemma": ["اري روياكم"], "near": "muslim:205.5"}
+{"id": "muslim:219.6", "ext": "muslim/2586", "by": "lemma", "lemma": ["تحروا ليله القدر"], "near": "muslim:206.6"}
+{"id": "muslim:221.5", "ext": "muslim/2586", "by": "lemma", "lemma": ["ليله القدر"], "near": "muslim:206.6"}
+{"id": "muslim:8.17", "ext": "muslim/2612", "by": "lemma", "lemma": ["كان رسول الله يجتهد في العشر الاواخر ما", "يجتهد في غيره"], "near": "muslim:7.18"}
+{"id": "muslim:2.21", "ext": "muslim/2619", "by": "lemma", "lemma": ["اسفل من الكعبين", "يجد نعلين", "لا يلبس"], "near": "muslim:1.18"}
+{"id": "muslim:3.17", "ext": "muslim/2619", "by": "lemma", "lemma": ["ليلبس الخفين ليقطعهما اسفل من الكعبين", "من لم يجد نعلين ليلبس"], "near": "muslim:1.18"}
+{"id": "muslim:5.23", "ext": "muslim/2619", "by": "lemma", "lemma": ["من لم يجد نعلين ليلبس خفين"], "near": "muslim:1.18"}
+{"id": "muslim:29.14", "ext": "muslim/2645", "by": "bab", "lemma": ["تستوي به"]}
+{"id": "muslim:33.12", "ext": "muslim/2653", "by": "lemma", "lemma": ["لحله قبل ان يطوف بالبيت", "لحله قبل ان يطوف", "لحله"], "near": "muslim:31.12"}
+{"id": "muslim:34.13", "ext": "muslim/2653", "by": "lemma", "lemma": ["لحرمه", "لحله"], "near": "muslim:31.12"}
+{"id": "muslim:36.13", "ext": "muslim/2653", "by": "lemma", "lemma": ["طيبت رسول الله عند"], "near": "muslim:31.12"}
+{"id": "muslim:38.14", "ext": "muslim/2653", "by": "lemma", "lemma": ["طيبت رسول الله لحرمه حين احرم لحله قبل ان", "لحله قبل ان", "لحرمه"], "near": "muslim:31.12"}
+{"id": "muslim:40.11", "ext": "muslim/2653", "by": "lemma", "lemma": ["انظر الي بيص الطيب في مفارق رسول الله وهو", "انظر الي بيص الطيب"], "near": "muslim:31.12"}
+{"id": "muslim:41.13", "ext": "muslim/2653", "by": "lemma", "lemma": ["كاني انظر الي بيص الطيب في مفارق رسول الله وهو", "كاني انظر الي بيص الطيب"], "near": "muslim:31.12"}
+{"id": "muslim:42.11", "ext": "muslim/2653", "by": "lemma", "lemma": ["انظر الي بيص الطيب في مفارق رسول الله وهو محرم", "انظر الي بيص الطيب"], "near": "muslim:31.12"}
+{"id": "muslim:43.13", "ext": "muslim/2653", "by": "lemma", "lemma": ["الي بيص الطيب في مفارق رسول الله وهو محرم", "الي بيص الطيب"], "near": "muslim:31.12"}
+{"id": "muslim:45.14", "ext": "muslim/2653", "by": "lemma", "lemma": ["كاني انظر الي بيص"], "near": "muslim:31.12"}
+{"id": "muslim:46.15", "ext": "muslim/2653", "by": "lemma", "lemma": ["قبل ان يطوف بالبيت", "قبل ان يطوف"], "near": "muslim:31.12"}
+{"id": "muslim:49.11", "ext": "muslim/2669", "by": "lemma", "lemma": ["ان اصبح محرما انضخ طيبا"], "near": "muslim:47.13"}
+{"id": "muslim:53.16", "ext": "muslim/2673", "by": "lemma", "lemma": ["حمار وحش"], "near": "muslim:52.15"}
+{"id": "muslim:54.15", "ext": "muslim/2673", "by": "lemma", "lemma": ["عجز حمار وحش يقطر دما", "شق حمار وحش", "حمار وحش"], "near": "muslim:52.15"}
+{"id": "muslim:55.12", "ext": "muslim/2673", "by": "lemma", "lemma": ["من لحم صيد"], "near": "muslim:52.15"}
+{"id": "muslim:62.14", "ext": "muslim/2676", "by": "lemma", "lemma": ["حمار وحش", "كلوه"], "near": "muslim:56.13"}
+{"id": "muslim:63.13", "ext": "muslim/2677", "by": "lemma", "lemma": ["هل معكم منه شي قالوا معنا رجله", "اخذها رسول الله اكلها", "هل معكم"], "near": "muslim:58.15"}
+{"id": "muslim:64.20", "ext": "muslim/2676", "by": "lemma", "lemma": ["هل اشار اليه انسان منكم او امره بشي قالوا لا"], "near": "muslim:56.13"}
+{"id": "muslim:90.19", "ext": "muslim/2707", "by": "lemma", "lemma": ["بالصبر"], "near": "muslim:89.12"}
+{"id": "muslim:91.14", "ext": "muslim/2709", "by": "edition", "lemma": ["بين القرنين"]}
+{"id": "muslim:105.12", "ext": "muslim/2722", "by": "lemma", "lemma": ["حجي اشترطي ان محلي حيث حبستني", "ضباعه"], "near": "muslim:104.10"}
+{"id": "muslim:107.13", "ext": "muslim/2722", "by": "lemma", "lemma": ["ضباعه"], "near": "muslim:104.10"}
+{"id": "muslim:108.11", "ext": "muslim/2722", "by": "lemma", "lemma": ["حجي اشترطي ان محلي حيث", "ضباعه"], "near": "muslim:104.10"}
+{"id": "muslim:118.9", "ext": "muslim/2732", "by": "lemma", "lemma": ["خرجنا مع رسول الله عام حجه الوداع منا من اهل بعمره منا من اهل بحج", "خرجنا مع رسول الله عام حجه الوداع", "اهل بحج"], "near": "muslim:112.9"}
+{"id": "muslim:124.9", "ext": "muslim/2730", "by": "bab", "lemma": ["منا من اهل"]}
+{"id": "muslim:125.8", "ext": "muslim/2740", "by": "edition", "lemma": ["من لم يكن معه هدي"]}
+{"id": "muslim:132.16", "ext": "muslim/2730", "by": "edition", "lemma": ["يسعك طوافك لحجك عمرتك"]}
+{"id": "muslim:144.10", "ext": "muslim/2740", "by": "lemma", "lemma": ["مع رسول الله مهلين بالحج", "ان يجعلها عمره", "نحل"], "near": "muslim:123.9"}
+{"id": "muslim:148.9", "ext": "muslim/2762", "by": "edition", "lemma": ["كانت العرب يدفع بهم ابو سياره"]}
+{"id": "muslim:155.10", "ext": "muslim/2771", "by": "lemma", "lemma": ["طفت بالبيت بالصفا المروه ثم اتيت امراه من", "وان ناخذ بسنه", "قال ان ناخذ بكتاب الله فان"], "near": "muslim:154.9"}
+{"id": "muslim:156.8", "ext": "muslim/2771", "by": "lemma", "lemma": ["كاهلال النبي قال", "قال قلت لبيك"], "near": "muslim:154.9"}
+{"id": "muslim:161.9", "ext": "muslim/2777", "by": "lemma", "lemma": ["كانت لنا رخصه", "المتعه في الحج"], "near": "muslim:160.7"}
+{"id": "muslim:163.8", "ext": "muslim/2779", "by": "lemma", "lemma": ["لنا خاصه"], "near": "muslim:162.8"}
+{"id": "muslim:169.8", "ext": "muslim/2782", "by": "lemma", "lemma": ["ان رسول الله جمع بين حج عمره ثم لم", "رجل برايه ما شا"], "near": "muslim:166.7"}
+{"id": "muslim:170.8", "ext": "muslim/2782", "by": "lemma", "lemma": ["ينزل فيه القران قال رجل برايه ما شا", "قال رجل برايه ما شا", "تمتعنا مع رسول الله"], "near": "muslim:166.7"}
+{"id": "muslim:171.10", "ext": "muslim/2782", "by": "lemma", "lemma": ["تمتعنا معه", "تمتع"], "near": "muslim:166.7"}
+{"id": "muslim:175.8", "ext": "muslim/2789", "by": "lemma", "lemma": ["تمتع الناس", "تمتع"], "near": "muslim:174.9"}
+{"id": "muslim:177.7", "ext": "muslim/2792", "by": "lemma", "lemma": ["ما شان الناس حلوا ولم", "قلدت هديي", "لبدت راسي"], "near": "muslim:176.11"}
+{"id": "muslim:178.7", "ext": "muslim/2792", "by": "lemma", "lemma": ["فلا احل حتي انحر"], "near": "muslim:176.11"}
+{"id": "muslim:179.7", "ext": "muslim/2792", "by": "lemma", "lemma": ["قال اني لبدت راسي قلدت هديي فلا احل حتي انحر", "لبدت راسي قلدت هديي"], "near": "muslim:176.11"}
+{"id": "muslim:182.7", "ext": "muslim/2796", "by": "lemma", "lemma": ["اشهدكم اني قد اوجبت", "اشهدكم"], "near": "muslim:180.9"}
+{"id": "muslim:186.7", "ext": "muslim/2800", "by": "lemma", "lemma": ["ابن عمر قال اهللنا"], "near": "muslim:184.6"}
+{"id": "muslim:212.6", "ext": "muslim/2829", "by": "lemma", "lemma": ["نصرخ بالحج صراخا"], "near": "muslim:211.6"}
+{"id": "muslim:215.9", "ext": "muslim/2801", "by": "repeat", "lemma": ["انس سمعت رسول الله يقول لبيك", "عمره حجا"], "near": "muslim:185.7"}
+{"id": "muslim:235.5", "ext": "muslim/2856", "by": "lemma", "lemma": ["ثلاثه اطواف"], "near": "muslim:231.8"}
+{"id": "muslim:238.7", "ext": "muslim/2862", "by": "lemma", "lemma": ["سنه قال صدقوا كذبوا", "قومك يزعمون", "قلت لابن عباس"], "near": "muslim:237.7"}
+{"id": "muslim:243.6", "ext": "muslim/2868", "by": "lemma", "lemma": ["لم يكن رسول الله يستلم من اركان البيت الا الركن الاسود الذي يليه من نحو دور الجمحيين"], "near": "muslim:242.6"}
+{"id": "muslim:247.6", "ext": "muslim/2868", "by": "lemma", "lemma": ["الركنين اليمانيين", "لم ار رسول الله"], "near": "muslim:242.6"}
+{"id": "muslim:251.5", "ext": "muslim/2875", "by": "lemma", "lemma": ["انك حجر لولا اني رايت رسول الله يقبلك"], "near": "muslim:248.8"}
+{"id": "muslim:255.6", "ext": "muslim/2882", "by": "lemma", "lemma": ["الناس ليشرف ليسالوه", "فان الناس غشوه"], "near": "muslim:254.5"}
+{"id": "muslim:263.5", "ext": "muslim/2888", "by": "lemma", "lemma": ["فلا جناح عليه ان يطوف بهما", "يهلون لمناه", "فلا جناح عليه"], "near": "muslim:259.5"}
+{"id": "muslim:264.5", "ext": "muslim/2888", "by": "lemma", "lemma": ["فلا جناح عليه ان يطوف بهما", "فلا جناح عليه", "يطوف بهما"], "near": "muslim:259.5"}
+{"id": "muslim:266.6", "ext": "muslim/2896", "by": "edition", "lemma": ["لم يزل يلبي حتي بلغ الجمره"]}
+{"id": "muslim:270.5", "ext": "muslim/2899", "by": "lemma", "lemma": ["ان عبد الله لبي حين افاض من جمع قيل اعرابي هذا", "سمعت الذي انزلت عليه سوره البقره يقول في هذا", "سمعت الذي انزلت عليه سوره البقره"], "near": "muslim:269.7"}
+{"id": "muslim:271.6", "ext": "muslim/2899", "by": "lemma", "lemma": ["بجمع سمعت الذي انزلت عليه سوره البقره", "سمعت الذي انزلت عليه سوره البقره", "لبيك اللهم لبيك"], "near": "muslim:269.7"}
+{"id": "muslim:289.6", "ext": "muslim/2908", "by": "lemma", "lemma": ["صلاهما باقامه احده"], "near": "muslim:276.6"}
+{"id": "muslim:290.5", "ext": "muslim/2918", "by": "lemma", "lemma": ["جمع رسول الله بين المغرب العشا بجمع", "العشا ركعتين"], "near": "muslim:287.5"}
+{"id": "muslim:295.5", "ext": "muslim/2925", "by": "lemma", "lemma": ["ثبطه"], "near": "muslim:293.5"}
+{"id": "muslim:298.4", "ext": "muslim/2926", "by": "lemma", "lemma": ["من جمع بليل"], "near": "muslim:294.5"}
+{"id": "muslim:312.5", "ext": "muslim/2943", "by": "lemma", "lemma": ["حججت مع رسول الله حجه الوداع", "رمي جمره العقبه"], "near": "muslim:311.4"}
+{"id": "muslim:316.3", "ext": "muslim/2951", "by": "edition", "lemma": ["حلق طايفه من اصحابه قصر بعضهم"]}
+{"id": "muslim:321.2", "ext": "muslim/2951", "by": "bab", "lemma": ["للمحلقين ثلاثا", "للمقصرين مره"]}
+{"id": "muslim:327.2", "ext": "muslim/2963", "by": "edition", "lemma": ["يا رسول الله لم اشعر حلقت قبل ان انحر قال اذبح ولا حرج ثم"]}
+{"id": "muslim:329.2", "ext": "muslim/2963", "by": "edition", "lemma": ["ان النبي بينا هو يخطب يوم النحر قام اليه رجل"]}
+{"id": "muslim:330.2", "ext": "muslim/2963", "by": "bab", "lemma": ["حلقت قبل ان انحر", "نحرت قبل ان ارمي", "حلقت قبل ان"]}
+{"id": "muslim:331.2", "ext": "muslim/2963", "by": "bab", "lemma": ["قبل ان ارمي قال ارم ولا حرج", "ارمي قال ارم ولا حرج", "قال اذبح ولا حرج"]}
+{"id": "muslim:333.2", "ext": "muslim/2963", "by": "bab", "lemma": ["حلقت قبل ان ارمي قال ارم ولا حرج", "قبل ان ارمي قال ارم ولا حرج", "وهو اقف عند الجمره"]}
+{"id": "muslim:334.2", "ext": "muslim/2963", "by": "bab", "lemma": ["قيل له في الذبح الحلق الرمي التقديم التاخير قال لا حرج", "لا حرج"]}
+{"id": "muslim:337.2", "ext": "muslim/2973", "by": "bab", "lemma": ["الابطح"]}
+{"id": "muslim:340.2", "ext": "muslim/2976", "by": "lemma", "lemma": ["اسمح لخروجه"], "near": "muslim:339.3"}
+{"id": "muslim:344.2", "ext": "muslim/2980", "by": "lemma", "lemma": ["غدا بخيف بني كنانه حيث تقاسموا علي الكفر"], "near": "muslim:343"}
+{"id": "muslim:345.2", "ext": "muslim/2980", "by": "lemma", "lemma": ["حيث تقاسموا علي الكفر"], "near": "muslim:343"}
+{"id": "muslim:350.2", "ext": "muslim/2989", "by": "bab", "lemma": ["نحرنا مع رسول الله عام الحديبيه البدنه عن سبعه البقره عن سبعه"]}
+{"id": "muslim:351.3", "ext": "muslim/2989", "by": "bab", "lemma": ["خرجنا مع رسول الله مهلين بالحج امرنا رسول الله ان نشترك في الابل البقر كل سبعه منا في بدنه"]}
+{"id": "muslim:352.2", "ext": "muslim/2989", "by": "bab", "lemma": ["عن سبعه البقره عن سبعه"]}
+{"id": "muslim:631", "ext": "muslim/3001", "by": "lemma", "lemma": ["افتل قلايد"], "near": "muslim:360.3"}
+{"id": "muslim:366.2", "ext": "muslim/3001", "by": "lemma", "lemma": ["لا يجتنب شييا مما يجتنب المحرم"], "near": "muslim:360.3"}
+{"id": "muslim:370.2", "ext": "muslim/3001", "by": "lemma", "lemma": ["افتل قلايد"], "near": "muslim:360.3"}
+{"id": "muslim:375.2", "ext": "muslim/3013", "by": "lemma", "lemma": ["اركبها بالمعروف اذا الجيت اليها حتي تجد ظهرا"], "near": "muslim:371.3"}
+{"id": "muslim:376.2", "ext": "muslim/3013", "by": "lemma", "lemma": ["حتي تجد ظهرا", "اركبها بالمعروف"], "near": "muslim:371.3"}
+{"id": "muslim:378.2", "ext": "muslim/3020", "by": "lemma", "lemma": ["انت ولا احد من اهل رفقتك", "صفحتها ولا", "في دمها ثم"], "near": "muslim:377.3"}
+{"id": "muslim:385", "ext": "muslim/3026", "by": "lemma", "lemma": ["صفيه بنت حيي"], "near": "muslim:383.2"}
+{"id": "muslim:393", "ext": "muslim/3031", "by": "bab", "lemma": ["بين العمودين"]}
+{"id": "muslim:394", "ext": "muslim/3031", "by": "bab", "lemma": ["بين العمودين", "دخل الكعبه"]}
+{"id": "muslim:396", "ext": "muslim/3031", "by": "bab", "lemma": ["ان النبي دخل الكعبه", "ولم يصل"]}
+{"id": "muslim:401", "ext": "muslim/3042", "by": "lemma", "lemma": ["بابا شرقيا بابا غربيا", "فان قريشا اقتصرتها"], "near": "muslim:398.2"}
+{"id": "muslim:408", "ext": "muslim/3052", "by": "lemma", "lemma": ["امراه من خثعم", "حجي عنه", "لا يستطيع ان"], "near": "muslim:407"}
+{"id": "muslim:411", "ext": "muslim/3055", "by": "lemma", "lemma": ["الهذا حج قال نعم ولك اجر"], "near": "muslim:409"}
+{"id": "muslim:414", "ext": "muslim/3061", "by": "lemma", "lemma": ["لا يحل لامراه تومن بالله اليوم الاخر تسافر مسيره ثلاث ليال الا معها ذو محرم", "لا يحل لامراه تومن بالله اليوم الاخر تسافر مسيره", "الا معها ذو محرم"], "near": "muslim:413.2"}
+{"id": "muslim:417", "ext": "muslim/3061", "by": "lemma", "lemma": ["لا تسافر المراه ثلاثا الا", "الا مع ذي محرم", "لا تسافر المراه"], "near": "muslim:413.2"}
+{"id": "muslim:418", "ext": "muslim/3061", "by": "lemma", "lemma": ["الا مع ذي محرم", "ثلاث ليال الا", "لا تسافر امراه"], "near": "muslim:413.2"}
+{"id": "muslim:418.2", "ext": "muslim/3061", "by": "lemma", "lemma": ["الا مع ذي محرم"], "near": "muslim:413.2"}
+{"id": "muslim:419", "ext": "muslim/3061", "by": "lemma", "lemma": ["لا يحل لامراه مسلمه تسافر مسيره ليله الا معها", "ذو حرمه منها", "لا يحل لامراه"], "near": "muslim:413.2"}
+{"id": "muslim:420", "ext": "muslim/3061", "by": "lemma", "lemma": ["لا يحل لامراه تومن بالله اليوم الاخر تسافر مسيره يوم الا مع ذي محرم", "لا يحل لامراه تومن بالله اليوم الاخر تسافر مسيره", "الا مع ذي محرم"], "near": "muslim:413.2"}
+{"id": "muslim:422", "ext": "muslim/3061", "by": "lemma", "lemma": ["ثلاثا الا معها ذو محرم", "الا معها ذو محرم منها", "الا معها ذو محرم"], "near": "muslim:413.2"}
+{"id": "muslim:423", "ext": "muslim/3061", "by": "lemma", "lemma": ["لا يحل لامراه تومن بالله اليوم الاخر", "ذو محرم منها", "لا يحل لامراه"], "near": "muslim:413.2"}
+{"id": "muslim:429", "ext": "muslim/3076", "by": "lemma", "lemma": ["ايبون"], "near": "muslim:428.3"}
+{"id": "muslim:431", "ext": "muslim/3079", "by": "lemma", "lemma": ["بالبطحا التي بذي الحليفه", "بذي الحليفه"], "near": "muslim:430"}
+{"id": "muslim:432", "ext": "muslim/3079", "by": "lemma", "lemma": ["اناخ بالبطحا التي بذي الحليفه", "بذي الحليفه"], "near": "muslim:430"}
+{"id": "muslim:433", "ext": "muslim/3079", "by": "lemma", "lemma": ["اتي في معرسه بذي الحليفه قيل له انك ببطحا مباركه", "بذي الحليفه"], "near": "muslim:430"}
+{"id": "muslim:434", "ext": "muslim/3079", "by": "lemma", "lemma": ["انك ببطحا مباركه"], "near": "muslim:430"}
+{"id": "muslim:440", "ext": "muslim/3091", "by": "lemma", "lemma": ["قال وهل ترك لنا عقيل"], "near": "muslim:439"}
+{"id": "muslim:440.2", "ext": "muslim/3091", "by": "lemma", "lemma": ["قال وهل ترك لنا عقيل من"], "near": "muslim:439"}
+{"id": "muslim:443", "ext": "muslim/3096", "by": "lemma", "lemma": ["المهاجر بمكه بعد", "بعد الصدر"], "near": "muslim:442"}
+{"id": "muslim:451.2", "ext": "muslim/3107", "by": "lemma", "lemma": ["عليه عمامه سودا"], "near": "muslim:450"}
+{"id": "muslim:452", "ext": "muslim/3108", "by": "edition", "lemma": ["عليه عمامه سودا"]}
+{"id": "muslim:457", "ext": "muslim/3114", "by": "lemma", "lemma": ["ما بين لابتيها"], "near": "muslim:456"}
+{"id": "muslim:464", "ext": "muslim/3120", "by": "lemma", "lemma": ["عليه لعنه الله الملايكه الناس اجمعين", "عليه لعنه الله"], "near": "muslim:463"}
+{"id": "muslim:472", "ext": "muslim/3124", "by": "lemma", "lemma": ["ما بين لابتيها", "بين لابتيها"], "near": "muslim:468.2"}
+{"id": "muslim:478", "ext": "muslim/3131", "by": "lemma", "lemma": ["اني حرمت"], "near": "muslim:475"}
+{"id": "muslim:490", "ext": "muslim/3145", "by": "lemma", "lemma": ["كما تنفي النار خبث الفضه", "انها تنفي"], "near": "muslim:487"}
+{"id": "muslim:493.2", "ext": "muslim/3151", "by": "lemma", "lemma": ["القراظ"], "near": "muslim:492"}
+{"id": "muslim:497.2", "ext": "muslim/3155", "by": "lemma", "lemma": ["المدينه خير لهم لو كانوا يعلمون"], "near": "muslim:496"}
+{"id": "muslim:501", "ext": "muslim/3161", "by": "lemma", "lemma": ["روضه من رياض الجنه"], "near": "muslim:500"}
+{"id": "muslim:503", "ext": "muslim/5398", "by": "edition", "lemma": ["هذا احد وهو جبل يحبنا نحبه"]}
+{"id": "muslim:504.2", "ext": "muslim/3166", "by": "lemma", "lemma": ["ان احدا جبل يحبنا نحبه"], "near": "muslim:504"}
+{"id": "muslim:506", "ext": "muslim/3169", "by": "lemma", "lemma": ["من المساجد الا المسجد الحرام", "خير من الف صلاه", "صلاه في مسجدي هذا"], "near": "muslim:505"}
+{"id": "muslim:507", "ext": "muslim/3169", "by": "lemma", "lemma": ["افضل من الف صلاه يما سواه من المساجد الا المسجد الحرام", "افضل من الف صلاه يما سواه", "افضل من الف صلاه"], "near": "muslim:505"}
+{"id": "muslim:508", "ext": "muslim/3169", "by": "lemma", "lemma": ["يما سواه من المساجد الا", "خير من الف صلاه", "صلاه في مسجدي هذا"], "near": "muslim:505"}
+{"id": "muslim:509", "ext": "muslim/3169", "by": "lemma", "lemma": ["صلاه في مسجدي هذا افضل من الف صلاه يما سواه الا المسجد الحرام", "صلاه في مسجدي هذا افضل من الف صلاه يما سواه", "افضل من الف صلاه"], "near": "muslim:505"}
+{"id": "muslim:513", "ext": "muslim/3176", "by": "lemma", "lemma": ["مسجد ايليا", "الي ثلاثه مساجد", "ايليا"], "near": "muslim:512"}
+{"id": "muslim:516", "ext": "muslim/3181", "by": "lemma", "lemma": ["ياتي مسجد قبا"], "near": "muslim:515"}
+{"id": "muslim:520", "ext": "muslim/3181", "by": "edition", "lemma": ["كل سبت"]}
+{"id": "muslim:521", "ext": "muslim/3181", "by": "lemma", "lemma": ["كل سبت كان", "كل سبت"], "near": "muslim:515"}
+{"id": "muslim:522", "ext": "muslim/3181", "by": "lemma", "lemma": ["كل سبت"], "near": "muslim:515"}
+{"id": "muslim:6.21", "ext": "muslim/3194", "by": "repeat", "lemma": ["اذن له لاختصينا", "التبتل"], "near": "muslim:7.20"}
+{"id": "muslim:10.17", "ext": "muslim/3197", "by": "lemma", "lemma": ["اذا احدكم اعجبته المراه وقعت في قلبه ليعمد الي امراته ليواقعها فان ذلك يرد ما في نفسه", "فان ذلك يرد ما في نفسه"], "near": "muslim:9.20"}
+{"id": "muslim:30.14", "ext": "muslim/3217", "by": "lemma", "lemma": ["يوم خيبر وعن"], "near": "muslim:29.16"}
+{"id": "muslim:31.13", "ext": "muslim/3217", "by": "lemma", "lemma": ["لحوم الحمر الانسيه", "يوم خيبر وعن", "متعه النسا"], "near": "muslim:29.16"}
+{"id": "muslim:32.14", "ext": "muslim/3217", "by": "lemma", "lemma": ["عن متعه النسا يوم خيبر وعن اكل لحوم الحمر الانسيه", "الانسيه"], "near": "muslim:29.16"}
+{"id": "muslim:82.13", "ext": "muslim/3273", "by": "lemma", "lemma": ["تزوجت امراه"], "near": "muslim:79.13"}
+{"id": "muslim:83.12", "ext": "muslim/3273", "by": "lemma", "lemma": ["امراه علي وزن نواه من ذهب"], "near": "muslim:79.13"}
+{"id": "muslim:85.23", "ext": "muslim/3279", "by": "lemma", "lemma": ["اصدقها"], "near": "muslim:84.14"}
+{"id": "muslim:95.12", "ext": "muslim/3290", "by": "lemma", "lemma": ["ام سليم حيسا", "اذهب ادع لي"], "near": "muslim:94.12"}
+{"id": "muslim:97.12", "ext": "muslim/3293", "by": "lemma", "lemma": ["اذا دعي احدكم الي"], "near": "muslim:96.14"}
+{"id": "muslim:112.10", "ext": "muslim/3307", "by": "lemma", "lemma": ["تذوقي عسيلته", "يذوق عسيلتك", "فبت"], "near": "muslim:111.13"}
+{"id": "muslim:118.10", "ext": "muslim/3314", "by": "edition", "lemma": ["ان يهود كانت تقول"]}
+{"id": "muslim:119.10", "ext": "muslim/3314", "by": "lemma", "lemma": ["ان شا مجبيه وان شا غير مجبيه غير ان ذلك في صمام احد"], "near": "muslim:117.10"}
+{"id": "muslim:124.11", "ext": "muslim/3321", "by": "lemma", "lemma": ["يوم القيامه الرجل يفضي الي امراته تفضي اليه ثم ينشر سرها"], "near": "muslim:123.10"}
+{"id": "muslim:127.9", "ext": "muslim/3324", "by": "lemma", "lemma": ["هي كاينه", "الي يوم القيامه الا"], "near": "muslim:126.13"}
+{"id": "muslim:5.25", "ext": "muslim/3347", "by": "lemma", "lemma": ["ان افلح اخا ابي القعيس", "يستاذن عليها", "القعيس"], "near": "muslim:4.24"}
+{"id": "muslim:6.22", "ext": "muslim/3347", "by": "lemma", "lemma": ["يستاذن عليها", "القعيس"], "near": "muslim:4.24"}
+{"id": "muslim:7.21", "ext": "muslim/3347", "by": "lemma", "lemma": ["عمي من الرضاعه"], "near": "muslim:4.24"}
+{"id": "muslim:7.22", "ext": "muslim/3347", "by": "lemma", "lemma": ["اخا ابي القعيس", "القعيس"], "near": "muslim:4.24"}
+{"id": "muslim:7.23", "ext": "muslim/3347", "by": "lemma", "lemma": ["القعيس"], "near": "muslim:4.24"}
+{"id": "muslim:8.20", "ext": "muslim/3347", "by": "lemma", "lemma": ["استاذن علي عمي من الرضاعه ابو الجعد رددته قال لي هشام انما هو ابو القعيس", "القعيس"], "near": "muslim:4.24"}
+{"id": "muslim:9.21", "ext": "muslim/3347", "by": "lemma", "lemma": ["عمها من الرضاعه"], "near": "muslim:4.24"}
+{"id": "muslim:16.18", "ext": "muslim/3358", "by": "lemma", "lemma": ["لو انها لم تكن ربيبتي في حجري ما حلت لي انها ابنه اخي من الرضاعه", "فلا تعرضن علي بناتكن ولا اخواتكن", "لست لك بمخليه"], "near": "muslim:15.24"}
+{"id": "muslim:16.19", "ext": "muslim/3358", "by": "lemma", "lemma": ["عزه"], "near": "muslim:15.24"}
+{"id": "muslim:19.17", "ext": "muslim/3361", "by": "lemma", "lemma": ["قال يا نبي الله هل تحرم الرضعه الواحده قال لا"], "near": "muslim:17.22"}
+{"id": "muslim:20.18", "ext": "muslim/3361", "by": "lemma", "lemma": ["تحرم الرضعه", "لا تحرم"], "near": "muslim:17.22"}
+{"id": "muslim:22.17", "ext": "muslim/3361", "by": "lemma", "lemma": ["لا تحرم الاملاجه الاملاجتان", "لا تحرم"], "near": "muslim:17.22"}
+{"id": "muslim:27.17", "ext": "muslim/3371", "by": "lemma", "lemma": ["ارضعيه"], "near": "muslim:26.20"}
+{"id": "muslim:30.15", "ext": "muslim/3371", "by": "lemma", "lemma": ["ارضعيه"], "near": "muslim:26.20"}
+{"id": "muslim:35.17", "ext": "muslim/3380", "by": "lemma", "lemma": ["المحصنات من النسا الا ما ملكت ايمانكم"], "near": "muslim:34.15"}
+{"id": "muslim:37.15", "ext": "muslim/3383", "by": "lemma", "lemma": ["الولد للفراش للعاهر الحجر", "الولد للفراش"], "near": "muslim:36.16"}
+{"id": "muslim:39.17", "ext": "muslim/3386", "by": "lemma", "lemma": ["الم تري ان مجززا", "هذه الاقدام"], "near": "muslim:38.16"}
+{"id": "muslim:40.14", "ext": "muslim/3386", "by": "lemma", "lemma": ["هذه الاقدام"], "near": "muslim:38.16"}
+{"id": "muslim:40.15", "ext": "muslim/3386", "by": "lemma", "lemma": ["مجزز"], "near": "muslim:38.16"}
+{"id": "muslim:42.13", "ext": "muslim/3390", "by": "lemma", "lemma": ["ليس بك علي اهلك هوان ان شيت سبعت", "وان شيت ثلثت ثم درت قالت ثلث", "ليس بك علي اهلك هوان"], "near": "muslim:41.16"}
+{"id": "muslim:42.14", "ext": "muslim/3390", "by": "lemma", "lemma": ["اراد ان يخرج اخذت بثوبه قال رسول الله ان شيت زدتك حاسبتك", "للبكر سبع للثيب ثلاث", "حين تزوج ام سلمه"], "near": "muslim:41.16"}
+{"id": "muslim:43.15", "ext": "muslim/3390", "by": "lemma", "lemma": ["وان سبعت لك سبعت لنسايي", "سبعت لك"], "near": "muslim:41.16"}
+{"id": "muslim:50.17", "ext": "muslim/3400", "by": "lemma", "lemma": ["في هواك"], "near": "muslim:49.13"}
+{"id": "muslim:54.17", "ext": "muslim/3404", "by": "lemma", "lemma": ["بذات الدين تربت يداك"], "near": "muslim:53.18"}
+{"id": "muslim:2.25", "ext": "muslim/3424", "by": "lemma", "lemma": ["العده التي امر الله ان يطلق لها النسا", "حتي تطهر ثم تحيض", "العده التي امر الله ان"], "near": "muslim:1.21"}
+{"id": "muslim:3.20", "ext": "muslim/3424", "by": "lemma", "lemma": ["تلك العده التي امر الله ان يطلق لها النسا", "تلك العده التي امر الله ان", "حتي تطهر ثم"], "near": "muslim:1.21"}
+{"id": "muslim:4.25", "ext": "muslim/3425", "by": "lemma", "lemma": ["تطليقه احده"], "near": "muslim:1.22"}
+{"id": "muslim:6.23", "ext": "muslim/3424", "by": "lemma", "lemma": ["حتي تطهر ثم تحيض", "مره ليراجعها", "ثم تطهر ثم"], "near": "muslim:1.21"}
+{"id": "muslim:9.22", "ext": "muslim/3431", "by": "lemma", "lemma": ["قال فمه اوان عجز استحمق", "عجز استحمق", "بتلك التطليقه"], "near": "muslim:8.21"}
+{"id": "muslim:10.19", "ext": "muslim/3431", "by": "lemma", "lemma": ["عجز استحمق"], "near": "muslim:8.21"}
+{"id": "muslim:11.22", "ext": "muslim/3431", "by": "lemma", "lemma": ["اعتددت بتلك التطليقه التي طلقت وهي حايض قال ما لي لا اعتد بها وان كنت عجزت استحمقت"], "near": "muslim:8.21"}
+{"id": "muslim:12.17", "ext": "muslim/3424", "by": "lemma", "lemma": ["مره ليراجعها ثم", "مره ليراجعها"], "near": "muslim:1.21"}
+{"id": "muslim:12.18", "ext": "muslim/3431", "by": "lemma", "lemma": ["فمه"], "near": "muslim:8.21"}
+{"id": "muslim:16.20", "ext": "muslim/3439", "by": "lemma", "lemma": ["قال لابن عباس اتعلم انما كانت الثلاث تجعل احده علي عهد النبي ابي بكر ثلاثا من اماره عمر قال ابن عباس نعم", "ان ابا الصهبا قال لابن عباس"], "near": "muslim:15.25"}
+{"id": "muslim:19.18", "ext": "muslim/3443", "by": "lemma", "lemma": ["امراته فهي يمين يكفرها", "اذا حرم الرجل"], "near": "muslim:18.20"}
+{"id": "muslim:25.21", "ext": "muslim/3450", "by": "lemma", "lemma": ["طلاقا"], "near": "muslim:24.16"}
+{"id": "muslim:26.21", "ext": "muslim/3450", "by": "lemma", "lemma": ["فلم يكن طلاقا"], "near": "muslim:24.16"}
+{"id": "muslim:27.18", "ext": "muslim/3450", "by": "lemma", "lemma": ["اخترناه فلم يعده طلاقا", "اخترناه فلم", "طلاقا"], "near": "muslim:24.16"}
+{"id": "muslim:28.17", "ext": "muslim/3450", "by": "lemma", "lemma": ["اخترناه فلم يعددها علينا شييا", "اخترناه فلم"], "near": "muslim:24.16"}
+{"id": "muslim:32.17", "ext": "muslim/3458", "by": "edition", "lemma": ["كان الي منهن شهرا"]}
+{"id": "muslim:40.16", "ext": "muslim/3463", "by": "lemma", "lemma": ["طلقها اخر ثلاث تطليقات"], "near": "muslim:36.17"}
+{"id": "muslim:44.16", "ext": "muslim/3470", "by": "lemma", "lemma": ["المطلقه ثلاثا"], "near": "muslim:43.16"}
+{"id": "muslim:46.18", "ext": "muslim/3463", "by": "edition", "lemma": ["سنه نبينا"]}
+{"id": "muslim:53.19", "ext": "muslim/3463", "by": "lemma", "lemma": ["اخاف ان يقتحم علي"], "near": "muslim:36.17"}
+{"id": "muslim:54.19", "ext": "muslim/3469", "by": "lemma", "lemma": ["طلقها زوجها البته"], "near": "muslim:42.17"}
+{"id": "muslim:58.19", "ext": "muslim/3487", "by": "lemma", "lemma": ["لا يحل لامراه تومن بالله اليوم الاخر تحد علي ميت فوق ثلاث الا علي زوج اربعه اشهر عشرا", "لا يحل لامراه تومن بالله", "اربعه اشهر عشرا"], "near": "muslim:58.18"}
+{"id": "muslim:61.20", "ext": "muslim/3489", "by": "lemma", "lemma": ["انما هي اربعه اشهر عشر", "ترمي بالبعره", "اشتكت عينها"], "near": "muslim:58.21"}
+{"id": "muslim:63.17", "ext": "muslim/3487", "by": "lemma", "lemma": ["لا يحل لامراه تومن بالله اليوم الاخر", "لا يحل لامراه تومن بالله", "تحد علي ميت فوق"], "near": "muslim:58.18"}
+{"id": "muslim:64.24", "ext": "muslim/3487", "by": "lemma", "lemma": ["اربعه اشهر عشرا"], "near": "muslim:58.18"}
+{"id": "muslim:65.15", "ext": "muslim/3487", "by": "lemma", "lemma": ["لا يحل لامراه تومن بالله اليوم الاخر", "تحد علي ميت فوق ثلاث الا علي", "لا يحل لامراه تومن بالله"], "near": "muslim:58.18"}
+{"id": "muslim:67.14", "ext": "muslim/3487", "by": "lemma", "lemma": ["علي ميت فوق ثلاث الا علي زوج اربعه اشهر عشرا", "اربعه اشهر عشرا"], "near": "muslim:58.18"}
+{"id": "muslim:6.24", "ext": "muslim/3501", "by": "lemma", "lemma": ["احدكما كاذب"], "near": "muslim:5.27"}
+{"id": "muslim:9.23", "ext": "muslim/3499", "by": "lemma", "lemma": ["فرق بينهما"], "near": "muslim:3.21"}
+{"id": "muslim:13.20", "ext": "muslim/3508", "by": "lemma", "lemma": ["احدا بغير بينه", "امراه اعلنت"], "near": "muslim:12.20"}
+{"id": "muslim:16.21", "ext": "muslim/3510", "by": "lemma", "lemma": ["كلا الذي بعثك بالحق ان كنت لاعاجله بالسيف", "اسمعوا الي ما يقول سيدكم"], "near": "muslim:14.23"}
+{"id": "muslim:17.25", "ext": "muslim/3513", "by": "lemma", "lemma": ["غير مصفح"], "near": "muslim:17.24"}
+{"id": "muslim:10.22", "ext": "muslim/3522", "by": "lemma", "lemma": ["فان الولا لمن اعتق", "الولا لمن اعتق", "اشتريها اعتقيها"], "near": "muslim:5.28"}
+{"id": "muslim:11.24", "ext": "muslim/3522", "by": "lemma", "lemma": ["هو لها صدقه لنا هديه", "الولا لمن"], "near": "muslim:5.28"}
+{"id": "muslim:14.24", "ext": "muslim/3522", "by": "lemma", "lemma": ["انما الولا لمن اعتق", "الولا لمن اعتق", "لنا هديه"], "near": "muslim:5.28"}
+{"id": "muslim:15.27", "ext": "muslim/3522", "by": "lemma", "lemma": ["انما الولا لمن اعتق", "الولا لمن اعتق", "لهم الولا"], "near": "muslim:5.28"}
+{"id": "muslim:19.20", "ext": "muslim/3535", "by": "lemma", "lemma": ["من تولي قوما بغير اذن مواليه"], "near": "muslim:18.22"}
+{"id": "muslim:23.20", "ext": "muslim/3539", "by": "lemma", "lemma": ["من اعتق رقبه مومنه اعتق الله بكل", "اعتق الله بكل عضو", "عضو منه عضوا"], "near": "muslim:21.21"}
+{"id": "muslim:24.17", "ext": "muslim/3539", "by": "lemma", "lemma": ["ايما امري مسلم اعتق امرا مسلما", "ايما امري مسلم اعتق", "عضو منه عضوا"], "near": "muslim:21.21"}
+{"id": "muslim:6.27", "ext": "muslim/3553", "by": "lemma", "lemma": ["حبل الحبله", "حبل", "الحبله"], "near": "muslim:5.29"}
+{"id": "muslim:15.28", "ext": "muslim/3564", "by": "lemma", "lemma": ["نهي عن تلقي البيوع"], "near": "muslim:14.26"}
+{"id": "muslim:16.24", "ext": "muslim/3564", "by": "lemma", "lemma": ["الجلب"], "near": "muslim:14.26"}
+{"id": "muslim:18.23", "ext": "muslim/3568", "by": "bab", "lemma": ["لا يبع حاضر لباد", "ان يبيع حاضر لباد", "حاضر لباد قال"]}
+{"id": "muslim:19.22", "ext": "muslim/3568", "by": "edition", "lemma": ["حاضر لباد قال لا يكن له سمسارا"]}
+{"id": "muslim:20.24", "ext": "muslim/3568", "by": "bab", "lemma": ["لا يبع حاضر لباد دعوا الناس يرزق الله بعضهم من بعض", "حاضر لباد"]}
+{"id": "muslim:21.22", "ext": "muslim/3568", "by": "bab", "lemma": ["نهينا ان يبيع حاضر لباد وان كان اخاه او اباه", "ان يبيع حاضر لباد", "حاضر لباد"]}
+{"id": "muslim:22.21", "ext": "muslim/3568", "by": "bab", "lemma": ["ان يبيع حاضر لباد", "حاضر لباد"]}
+{"id": "muslim:23.21", "ext": "muslim/3574", "by": "edition", "lemma": ["من اشتري شاه مصراه لينقلب بها ليحلبها فان رضي حلابها امسكها الا ردها معها"]}
+{"id": "muslim:24.18", "ext": "muslim/3574", "by": "bab", "lemma": ["مصراه فهو يها بالخيار ثلاثه ايام ان شا امسكها وان شا ردها ورد معها صاعا من تمر", "ان شا امسكها وان شا ردها", "شاه مصراه فهو"]}
+{"id": "muslim:25.24", "ext": "muslim/3574", "by": "bab", "lemma": ["من اشتري شاه مصراه فهو بالخيار ثلاثه ايام فان", "معها صاعا من طعام لا سمرا", "من اشتري شاه مصراه فهو"]}
+{"id": "muslim:26.22", "ext": "muslim/3574", "by": "bab", "lemma": ["من اشتري شاه مصراه فهو بخير النظرين ان شا امسكها وان شا ردها صاعا من تمر لا سمرا", "شاه مصراه فهو بخير النظرين", "ان شا امسكها وان شا ردها"]}
+{"id": "muslim:27.19", "ext": "muslim/3574", "by": "bab", "lemma": ["فهو بالخيار"]}
+{"id": "muslim:28.19", "ext": "muslim/3574", "by": "bab", "lemma": ["اذا ما احدكم اشتري لقحه مصراه او شاه مصراه فهو بخير النظرين بعد ان يحلبها اما هي الا ليردها صاعا من تمر", "شاه مصراه فهو بخير النظرين", "شاه مصراه فهو"]}
+{"id": "muslim:30.17", "ext": "muslim/3581", "by": "lemma", "lemma": ["من ابتاع طعاما فلا يبعه حتي", "حتي يقبضه"], "near": "muslim:29.20"}
+{"id": "muslim:32.18", "ext": "muslim/3581", "by": "lemma", "lemma": ["من ابتاع طعاما فلا يبعه حتي يستوفيه", "من ابتاع طعاما فلا يبعه حتي"], "near": "muslim:29.20"}
+{"id": "muslim:35.20", "ext": "muslim/3581", "by": "lemma", "lemma": ["طعاما فلا يبعه حتي يستوفيه", "طعاما فلا يبعه حتي", "يقبضه"], "near": "muslim:29.20"}
+{"id": "muslim:36.18", "ext": "muslim/3581", "by": "lemma", "lemma": ["من ابتاع طعاما فلا يبعه حتي", "حتي يقبضه"], "near": "muslim:29.20"}
+{"id": "muslim:38.18", "ext": "muslim/3581", "by": "lemma", "lemma": ["رايت الناس في عهد رسول الله اذا ابتاعوا الطعام جزافا يضربون", "ان يبيعوه في مكانهم ذلك حتي", "ان يبيعوه في"], "near": "muslim:29.20"}
+{"id": "muslim:38.19", "ext": "muslim/3581", "by": "lemma", "lemma": ["الطعام جزافا"], "near": "muslim:29.20"}
+{"id": "muslim:39.20", "ext": "muslim/3581", "by": "lemma", "lemma": ["طعاما فلا يبعه حتي يكتاله", "طعاما فلا يبعه حتي"], "near": "muslim:29.20"}
+{"id": "muslim:41.18", "ext": "muslim/3592", "by": "lemma", "lemma": ["حتي تستوفيه"], "near": "muslim:40.18"}
+{"id": "muslim:51.16", "ext": "muslim/3605", "by": "bab", "lemma": ["لا تبتاعوا الثمر حتي يبدو صلاحه تذهب عنه الافه قال يبدو صلاحه حمرته صفرته"]}
+{"id": "muslim:51.17", "ext": "muslim/3605", "by": "bab", "lemma": ["حتي يبدو صلاحه", "يبدو صلاحه"]}
+{"id": "muslim:52.19", "ext": "muslim/3605", "by": "bab", "lemma": ["الثمر حتي يبدو صلاحه", "يبدو صلاحه"]}
+{"id": "muslim:52.20", "ext": "muslim/3605", "by": "bab", "lemma": ["قيل لابن عمر ما صلاحه قال تذهب عاهته"]}
+{"id": "muslim:57.19", "ext": "muslim/3605", "by": "bab", "lemma": ["الثمر حتي يبدو صلاحه", "نهي عن بيع الثمر حتي", "يبدو صلاحه"]}
+{"id": "muslim:58.22", "ext": "muslim/3605", "by": "bab", "lemma": ["لا تبتاعوا الثمر حتي يبدو صلاحه", "يبدو صلاحه"]}
+{"id": "muslim:63.19", "ext": "muslim/3618", "by": "edition", "lemma": ["رخص في بيع العريه بخرصها"]}
+{"id": "muslim:66.17", "ext": "muslim/3616", "by": "bab", "lemma": ["رخص في بيع العرايا", "رخص في بيع"]}
+{"id": "muslim:72.15", "ext": "muslim/3617", "by": "lemma", "lemma": ["بيع الثمر بالتمر", "الثمر بالتمر"], "near": "muslim:59.19"}
+{"id": "muslim:78.14", "ext": "muslim/3632", "by": "lemma", "lemma": ["الا ان يشترط"], "near": "muslim:77.13"}
+{"id": "muslim:79.14", "ext": "muslim/3632", "by": "lemma", "lemma": ["الا ان يشترط المبتاع"], "near": "muslim:77.13"}
+{"id": "muslim:86.14", "ext": "muslim/3637", "by": "lemma", "lemma": ["بيع الثمر حتي"], "near": "muslim:81.18"}
+{"id": "muslim:88.27", "ext": "muslim/3644", "by": "lemma", "lemma": ["من كانت له ارض ليزرعها فان لم", "من كانت له ارض ليزرعها", "ليزرعها اخاه"], "near": "muslim:87.19"}
+{"id": "muslim:89.14", "ext": "muslim/3644", "by": "lemma", "lemma": ["ارض ليزرعها او", "ليمنحها اخاه", "ارض ليزرعها"], "near": "muslim:87.19"}
+{"id": "muslim:91.16", "ext": "muslim/3644", "by": "lemma", "lemma": ["من كانت له ارض ليزرعها فان لم يستطع ان يزرعها عجز عنها ليمنحها اخاه المسلم ولا يواجرها اياه", "من كانت له ارض ليزرعها"], "near": "muslim:87.19"}
+{"id": "muslim:92.15", "ext": "muslim/3644", "by": "lemma", "lemma": ["من كانت له ارض ليزرعها او ليزرعها اخاه ولا يكرها", "ليزرعها او ليزرعها اخاه ولا", "من كانت له ارض ليزرعها"], "near": "muslim:87.19"}
+{"id": "muslim:93.16", "ext": "muslim/3644", "by": "lemma", "lemma": ["نهي عن المخابره"], "near": "muslim:87.19"}
+{"id": "muslim:96.15", "ext": "muslim/3644", "by": "lemma", "lemma": ["من كانت له ارض ليزرعها فان لم", "من كانت له ارض ليزرعها", "ليمنحها اخاه"], "near": "muslim:87.19"}
+{"id": "muslim:97.13", "ext": "muslim/3644", "by": "lemma", "lemma": ["من كانت له ارض"], "near": "muslim:87.19"}
+{"id": "muslim:98.12", "ext": "muslim/3644", "by": "lemma", "lemma": ["ليزرعها او ليزرعها"], "near": "muslim:87.19"}
+{"id": "muslim:99.16", "ext": "muslim/3644", "by": "lemma", "lemma": ["عن كرا الارض"], "near": "muslim:87.19"}
+{"id": "muslim:102.14", "ext": "muslim/3644", "by": "lemma", "lemma": ["من كانت له ارض ليزرعها او", "من كانت له ارض ليزرعها", "ليمنحها اخاه"], "near": "muslim:87.19"}
+{"id": "muslim:103.17", "ext": "muslim/3644", "by": "lemma", "lemma": ["كرا الارض"], "near": "muslim:87.19"}
+{"id": "muslim:105.16", "ext": "muslim/3644", "by": "lemma", "lemma": ["كرا الارض"], "near": "muslim:87.19"}
+{"id": "muslim:116.13", "ext": "muslim/3644", "by": "edition", "lemma": ["اقبال"]}
+{"id": "muslim:121.10", "ext": "muslim/3679", "by": "lemma", "lemma": ["ياخذ عليها خرجا"], "near": "muslim:120.13"}
+{"id": "muslim:122.14", "ext": "muslim/3679", "by": "lemma", "lemma": ["ياخذ عليها"], "near": "muslim:120.13"}
+{"id": "muslim:9.27", "ext": "muslim/3690", "by": "lemma", "lemma": ["زرعا ياكل منه", "مسلم غرسا ولا"], "near": "muslim:7.30"}
+{"id": "muslim:12.25", "ext": "muslim/3690", "by": "lemma", "lemma": ["يزرع زرعا ياكل منه", "ما من مسلم يغرس غرسا"], "near": "muslim:7.30"}
+{"id": "muslim:15.29", "ext": "muslim/3696", "by": "lemma", "lemma": ["النخل حتي تزهو قلنا لانس ما زهوها قال تحمر تصفر ارايتك ان منع الله الثمره بم تستحل مال اخيك", "مال اخيك", "نهي عن بيع"], "near": "muslim:14.29"}
+{"id": "muslim:15.30", "ext": "muslim/3696", "by": "lemma", "lemma": ["تستحل مال اخيك", "منع الله الثمره", "مال اخيك"], "near": "muslim:14.29"}
+{"id": "muslim:23.22", "ext": "muslim/3706", "by": "lemma", "lemma": ["في الرجل الذي يعدم اذا وجد عنده المتاع ولم يفرقه انه لصاحبه الذي باعه"], "near": "muslim:22.23"}
+{"id": "muslim:28.20", "ext": "muslim/3711", "by": "lemma", "lemma": ["كنت انظر المعسر اتجوز في السكه او في النقد", "انظر المعسر"], "near": "muslim:26.23"}
+{"id": "muslim:36.19", "ext": "muslim/3721", "by": "lemma", "lemma": ["لا يمنع فضل الما ليمنع به الكلا", "به الكلا", "فضل الما"], "near": "muslim:34.19"}
+{"id": "muslim:37.20", "ext": "muslim/3721", "by": "lemma", "lemma": ["به الكلا", "فضل الما"], "near": "muslim:34.19"}
+{"id": "muslim:40.19", "ext": "muslim/3727", "by": "lemma", "lemma": ["شر الكسب مهر البغي ثمن الكلب كسب الحجام", "مهر البغي", "كسب الحجام"], "near": "muslim:39.22"}
+{"id": "muslim:44.18", "ext": "muslim/3732", "by": "lemma", "lemma": ["بقتل الكلاب ارسل في اقطار المدينه ان تقتل", "امر رسول الله"], "near": "muslim:43.21"}
+{"id": "muslim:45.20", "ext": "muslim/3732", "by": "lemma", "lemma": ["يامر بقتل الكلاب ننبعث في المدينه اطرافها فلا ندع كلبا الا قتلناه حتي انا لنقتل كلب المريه من اهل الباديه يتبعها", "بقتل الكلاب"], "near": "muslim:43.21"}
+{"id": "muslim:52.21", "ext": "muslim/3732", "by": "lemma", "lemma": ["نقص من عمله كل يوم قيراطان", "من اقتني كلبا الا كلب", "نقص من عمله كل يوم"], "near": "muslim:43.21"}
+{"id": "muslim:53.22", "ext": "muslim/3732", "by": "lemma", "lemma": ["من اقتني كلبا الا كلب ماشيه او", "نقص من عمله كل يوم قيراط", "نقص من عمله كل يوم"], "near": "muslim:43.21"}
+{"id": "muslim:54.21", "ext": "muslim/3732", "by": "lemma", "lemma": ["نقص من عمله كل يوم قيراطان", "من اقتني كلبا الا كلب", "نقص من عمله كل يوم"], "near": "muslim:43.21"}
+{"id": "muslim:55.18", "ext": "muslim/3738", "by": "lemma", "lemma": ["الا كلب ماشيه او كلب صايد", "كلبا الا كلب ماشيه او", "كلبا الا كلب"], "near": "muslim:50.20"}
+{"id": "muslim:56.19", "ext": "muslim/3732", "by": "lemma", "lemma": ["ينقص من اجره كل يوم قيراط", "من اجره كل يوم قيراط", "كلبا الا كلب"], "near": "muslim:43.21"}
+{"id": "muslim:57.21", "ext": "muslim/3732", "by": "lemma", "lemma": ["من اقتني كلبا ليس بكلب صيد ولا ماشيه ولا ارض انه ينقص من اجره قيراطان كل يوم", "من اقتني كلبا", "ينقص من اجره"], "near": "muslim:43.21"}
+{"id": "muslim:58.24", "ext": "muslim/3732", "by": "lemma", "lemma": ["انتقص من اجره كل يوم قيراط", "كلبا الا كلب ماشيه او", "من اجره كل يوم قيراط"], "near": "muslim:43.21"}
+{"id": "muslim:59.20", "ext": "muslim/3732", "by": "lemma", "lemma": ["من عمله كل يوم قيراط", "كل يوم قيراط", "من عمله كل يوم"], "near": "muslim:43.21"}
+{"id": "muslim:60.21", "ext": "muslim/3732", "by": "lemma", "lemma": ["كلبا ليس بكلب صيد ولا", "نقص من عمله كل يوم قيراط", "نقص من عمله كل يوم"], "near": "muslim:43.21"}
+{"id": "muslim:64.27", "ext": "muslim/3751", "by": "lemma", "lemma": ["حجمه"], "near": "muslim:63.20"}
+{"id": "muslim:70.14", "ext": "muslim/3758", "by": "edition", "lemma": ["الايات من اخر سوره البقره في الربا"]}
+{"id": "muslim:73.18", "ext": "muslim/3761", "by": "lemma", "lemma": ["قاتل الله اليهود"], "near": "muslim:71.17"}
+{"id": "muslim:74.15", "ext": "muslim/3761", "by": "lemma", "lemma": ["باعوه اكلوا ثمنه", "قاتل الله اليهود"], "near": "muslim:71.17"}
+{"id": "muslim:76.13", "ext": "muslim/3766", "by": "lemma", "lemma": ["ولا تبيعوا شييا غايبا منه بناجز الا يدا بيد", "ولا تشفوا", "ولا تبيعوا"], "near": "muslim:75.17"}
+{"id": "muslim:84.16", "ext": "muslim/3774", "by": "lemma", "lemma": ["فمن زاد او"], "near": "muslim:82.16"}
+{"id": "muslim:95.14", "ext": "muslim/3789", "by": "lemma", "lemma": ["بتمر جنيب قال له رسول الله اكل تمر خيبر هكذا قال لا الله يا رسول الله انا", "الجمع"], "near": "muslim:94.14"}
+{"id": "muslim:98.13", "ext": "muslim/3789", "by": "lemma", "lemma": ["الجمع"], "near": "muslim:94.14"}
+{"id": "muslim:100.14", "ext": "muslim/3794", "by": "lemma", "lemma": ["سالت ابن عمر ابن عباس عن الصرف فلم يريا به باسا", "قال ما زاد فهو ربا انكرت ذلك لقولهما", "عباس عن الصرف"], "near": "muslim:99.18"}
+{"id": "muslim:101.14", "ext": "muslim/3794", "by": "edition", "lemma": ["ان النبي قال الربا في النسييه"]}
+{"id": "muslim:102.15", "ext": "muslim/3794", "by": "lemma", "lemma": ["انما الربا في النسييه", "الربا في النسييه", "في النسييه"], "near": "muslim:99.18"}
+{"id": "muslim:103.18", "ext": "muslim/3794", "by": "lemma", "lemma": ["لا ربا يما كان يدا بيد"], "near": "muslim:99.18"}
+{"id": "muslim:117.13", "ext": "muslim/3806", "by": "lemma", "lemma": ["باربعه دنانير", "دنانير"], "near": "muslim:109.16"}
+{"id": "muslim:121.12", "ext": "muslim/3812", "by": "edition", "lemma": ["خياركم محاسنكم قضا"]}
+{"id": "muslim:122.15", "ext": "muslim/3812", "by": "lemma", "lemma": ["خيركم احسنكم قضا"], "near": "muslim:119.12"}
+{"id": "muslim:124.12", "ext": "muslim/3818", "by": "bab", "lemma": ["من يهودي طعاما"]}
+{"id": "muslim:125.12", "ext": "muslim/3818", "by": "bab", "lemma": ["رهنه درعا", "من يهودي طعاما"]}
+{"id": "muslim:126.14", "ext": "muslim/3818", "by": "bab", "lemma": ["اشتري من يهودي طعاما الي اجل رهنه درعا له من حديد"]}
+{"id": "muslim:132.18", "ext": "muslim/3829", "by": "lemma", "lemma": ["اياكم كثره الحلف في البيع انه ينفق ثم يمحق"], "near": "muslim:131.14"}
+{"id": "muslim:134.10", "ext": "muslim/3831", "by": "bab", "lemma": ["قضي رسول الله بالشفعه في كل شركه لم تقسم ربعه او حايط لا يحل له ان يبيع حتي يوذن شريكه فان شا اخذ وان شا ترك اذا باع ولم يوذنه فهو احق به", "له ان يبيع حتي يوذن شريكه فان", "ربعه او"]}
+{"id": "muslim:135.11", "ext": "muslim/3831", "by": "bab", "lemma": ["الشفعه في كل شرك في ارض او ربع او حايط لا يصلح ان يبيع حتي يعرض علي شريكه ياخذ او يدع فان ابي شريكه احق به حتي يوذنه", "او حايط لا", "ان يبيع حتي"]}
+{"id": "muslim:137.12", "ext": "muslim/3837", "by": "edition", "lemma": ["من اقتطع شبرا من الارض ظلما طوقه الله اياه يوم القيامه من سبع ارضين"]}
+{"id": "muslim:138.12", "ext": "muslim/3837", "by": "bab", "lemma": ["من اخذ شبرا من الارض بغير", "في سبع ارضين يوم القيامه", "سبع ارضين"]}
+{"id": "muslim:139.14", "ext": "muslim/3837", "by": "bab", "lemma": ["شبرا من الارض ظلما طوقه", "من اخذ شبرا من الارض", "سبع ارضين"]}
+{"id": "muslim:140.10", "ext": "muslim/3837", "by": "bab", "lemma": ["يوم القيامه من سبع ارضين", "شبرا من الارض ظلما", "من اخذ شبرا من الارض"]}
+{"id": "muslim:141.9", "ext": "muslim/3837", "by": "bab", "lemma": ["سبع ارضين يوم القيامه", "شبرا من الارض بغير", "سبع ارضين"]}
+{"id": "muslim:4.33", "ext": "muslim/3849", "by": "lemma", "lemma": ["اقسموا المال بين اهل الفرايض علي كتاب الله فما تركت الفرايض لاولي رجل ذكر", "فما تركت الفرايض لاولي رجل ذكر", "لاولي رجل ذكر"], "near": "muslim:2.31"}
+{"id": "muslim:7.31", "ext": "muslim/3853", "by": "lemma", "lemma": ["في مالي فلم يرد علي شييا حتي نزلت ايه الميراث", "ثم صب علي من ضويه افقت", "نزلت ايه الميراث"], "near": "muslim:5.31"}
+{"id": "muslim:8.25", "ext": "muslim/3853", "by": "lemma", "lemma": ["يستفتونك قل الله يفتيكم في الكلاله", "نزلت ايه الميراث", "علي من ضويه"], "near": "muslim:5.31"}
+{"id": "muslim:8.26", "ext": "muslim/3853", "by": "lemma", "lemma": ["نزلت ايه"], "near": "muslim:5.31"}
+{"id": "muslim:15.31", "ext": "muslim/3866", "by": "edition", "lemma": ["ايكم ما ترك دينا او ضياعا انا مولاه ايكم ترك مالا الي العصبه من"]}
+{"id": "muslim:17.30", "ext": "muslim/3866", "by": "lemma", "lemma": ["كلا الينا", "ترك مالا"], "near": "muslim:16.26"}
+{"id": "muslim:17.31", "ext": "muslim/3866", "by": "lemma", "lemma": ["ترك كلا"], "near": "muslim:16.26"}
+{"id": "muslim:2.32", "ext": "muslim/3870", "by": "lemma", "lemma": ["اضاعه"], "near": "muslim:1.33"}
+{"id": "muslim:3.27", "ext": "muslim/3870", "by": "lemma", "lemma": ["لا تبتعه ولا تعد في صدقتك"], "near": "muslim:1.33"}
+{"id": "muslim:4.35", "ext": "muslim/3870", "by": "lemma", "lemma": ["تعد في صدقتك"], "near": "muslim:1.33"}
+{"id": "muslim:6.30", "ext": "muslim/3875", "by": "lemma", "lemma": ["في صدقته كمثل الكلب يقي ثم"], "near": "muslim:5.34"}
+{"id": "muslim:8.27", "ext": "muslim/3875", "by": "lemma", "lemma": ["يقي ثم يعود في قييه"], "near": "muslim:5.34"}
+{"id": "muslim:10.28", "ext": "muslim/3879", "by": "bab", "lemma": ["رسول الله قال اني نحلت ابني هذا غلاما", "اردده"]}
+{"id": "muslim:11.28", "ext": "muslim/3879", "by": "bab", "lemma": ["اكل لدك"]}
+{"id": "muslim:13.26", "ext": "muslim/3879", "by": "bab", "lemma": ["قال له رسول الله افعلت هذا بولدك كلهم قال لا قال اتقوا الله اعدلوا في اولادكم", "رجع ابي فرد تلك الصدقه"]}
+{"id": "muslim:15.32", "ext": "muslim/3879", "by": "bab", "lemma": ["اشهد علي جور", "علي جور"]}
+{"id": "muslim:16.27", "ext": "muslim/3879", "by": "bab", "lemma": ["لا تشهدني علي جور"]}
+{"id": "muslim:17.32", "ext": "muslim/3880", "by": "lemma", "lemma": ["اشهد علي هذا غيري", "نحلت"], "near": "muslim:9.30"}
+{"id": "muslim:21.24", "ext": "muslim/3891", "by": "edition", "lemma": ["حقه يها وهي لمن اعمر لعقبه"]}
+{"id": "muslim:22.24", "ext": "muslim/3891", "by": "lemma", "lemma": ["اعمر رجلا عمري له لعقبه", "اعطي عطا قعت فيه المواريث", "عمري له لعقبه"], "near": "muslim:20.27"}
+{"id": "muslim:23.23", "ext": "muslim/3891", "by": "lemma", "lemma": ["انما العمري التي اجاز رسول الله ان يقول هي لك لعقبك اما اذا قال هي لك ما عشت انها ترجع الي صاحبها"], "near": "muslim:20.27"}
+{"id": "muslim:25.26", "ext": "muslim/3891", "by": "lemma", "lemma": ["العمري لمن هبت له"], "near": "muslim:20.27"}
+{"id": "muslim:30.19", "ext": "muslim/3891", "by": "lemma", "lemma": ["العمري جايزه"], "near": "muslim:20.27"}
+{"id": "muslim:31.19", "ext": "muslim/3891", "by": "lemma", "lemma": ["العمري ميراث"], "near": "muslim:20.27"}
+{"id": "muslim:32.21", "ext": "muslim/3891", "by": "lemma", "lemma": ["العمري جايزه"], "near": "muslim:20.27"}
+{"id": "muslim:32.22", "ext": "muslim/3891", "by": "lemma", "lemma": ["ميراث", "جايزه"], "near": "muslim:20.27"}
+{"id": "muslim:4.36", "ext": "muslim/3904", "by": "lemma", "lemma": ["ما حق امري مسلم له شي", "يوصي فيه يبيت", "ثلاث ليال"], "near": "muslim:3.29"}
+{"id": "muslim:7.34", "ext": "muslim/3907", "by": "lemma", "lemma": ["الثلث كثير"], "near": "muslim:5.37"}
+{"id": "muslim:12.30", "ext": "muslim/3914", "by": "lemma", "lemma": ["اظنها لو تكلمت تصدقت", "ان امي افتلتت نفسها", "عنها قال نعم"], "near": "muslim:12.29"}
+{"id": "muslim:16.28", "ext": "muslim/3920", "by": "bab", "lemma": ["فلم كتب علي المسلمين الوصيه"]}
+{"id": "muslim:17.33", "ext": "muslim/3920", "by": "bab", "lemma": ["كتب علي المسلمين الوصيه"]}
+{"id": "muslim:18.27", "ext": "muslim/3920", "by": "bab", "lemma": ["ما ترك رسول الله دينارا ولا درهما ولا شاه ولا بعيرا ولا اوصي"]}
+{"id": "muslim:19.25", "ext": "muslim/3920", "by": "edition", "lemma": ["اوصي"]}
+{"id": "muslim:3.30", "ext": "muslim/3931", "by": "lemma", "lemma": ["انما يستخرج به من البخيل", "انما يستخرج به من"], "near": "muslim:2.35"}
+{"id": "muslim:5.38", "ext": "muslim/3931", "by": "edition", "lemma": ["شييا انما يستخرج به من البخيل"]}
+{"id": "muslim:6.33", "ext": "muslim/3931", "by": "lemma", "lemma": ["انما يستخرج به من البخيل", "انما يستخرج به من", "نهي عن النذر قال انه لا"], "near": "muslim:2.35"}
+{"id": "muslim:8.30", "ext": "muslim/3938", "by": "edition", "lemma": ["ناقه ذلول مجرسه وفي"]}
+{"id": "muslim:10.30", "ext": "muslim/3940", "by": "lemma", "lemma": ["يمشي بين ابنيه", "بين ابنيه"], "near": "muslim:9.34"}
+{"id": "muslim:11.30", "ext": "muslim/3940", "by": "edition", "lemma": ["ان استفتي لها رسول الله استفتيته قال لتمش لتركب"]}
+{"id": "muslim:12.31", "ext": "muslim/3940", "by": "lemma", "lemma": ["نذرت اختي"], "near": "muslim:9.34"}
+{"id": "muslim:4.41", "ext": "muslim/3948", "by": "lemma", "lemma": ["تحلفوا بابايكم", "لا تحلفوا"], "near": "muslim:4.40"}
+{"id": "muslim:9.37", "ext": "muslim/3957", "by": "edition", "lemma": ["عن زهدم الجرمي"]}
+{"id": "muslim:11.31", "ext": "muslim/3953", "by": "bab", "lemma": ["من حلف علي يمين راي غيرها خيرا منها", "ليكفر عن يمينه"]}
+{"id": "muslim:12.33", "ext": "muslim/3953", "by": "bab", "lemma": ["من حلف علي يمين راي غيرها خيرا منها", "ليكفر عن يمينه"]}
+{"id": "muslim:13.29", "ext": "muslim/3953", "by": "bab", "lemma": ["من حلف علي يمين راي غيرها خيرا منها ليات الذي هو خير ليكفر عن يمينه", "ليات الذي هو خير", "الذي هو خير"]}
+{"id": "muslim:14.35", "ext": "muslim/3953", "by": "bab", "lemma": ["الذي هو خير"]}
+{"id": "muslim:16.29", "ext": "muslim/3953", "by": "bab", "lemma": ["من حلف علي يمين راي غيرها خيرا منها ليات الذي هو خير", "ليات الذي هو خير", "الذي هو خير"]}
+{"id": "muslim:17.34", "ext": "muslim/3953", "by": "bab", "lemma": ["اذا حلف احدكم علي اليمين راي خيرا منها ليكفرها ليات الذي هو خير", "ليات الذي هو خير", "الذي هو خير"]}
+{"id": "muslim:18.29", "ext": "muslim/3953", "by": "bab", "lemma": ["خيرا منها ليات الذي هو خير", "ليات الذي هو خير", "من حلف علي يمين"]}
+{"id": "muslim:21.26", "ext": "muslim/3967", "by": "lemma", "lemma": ["اليمين علي نيه المستحلف"], "near": "muslim:20.30"}
+{"id": "muslim:24.22", "ext": "muslim/3969", "by": "edition", "lemma": ["لو قال ان شا الله لم يحنث"]}
+{"id": "muslim:27.22", "ext": "muslim/3976", "by": "bab", "lemma": ["اوف بنذرك"]}
+{"id": "muslim:28.23", "ext": "muslim/3976", "by": "bab", "lemma": ["اعتكاف يوم"]}
+{"id": "muslim:28.24", "ext": "muslim/3976", "by": "bab", "lemma": ["ذكر عند ابن عمر عمره رسول الله من الجعرانه قال لم يعتمر منها", "نذر اعتكاف", "ليله في الجاهليه"]}
+{"id": "muslim:28.25", "ext": "muslim/3976", "by": "bab", "lemma": ["اعتكاف يوم"]}
+{"id": "muslim:35.22", "ext": "muslim/3985", "by": "lemma", "lemma": ["اقدر عليك منك", "اعلم ابا مسعود"], "near": "muslim:34.21"}
+{"id": "muslim:40.20", "ext": "muslim/3991", "by": "lemma", "lemma": ["ولا تكلفوهم ما يغلبهم فان كلفتموهم اعينوهم", "انك امرو فيك جاهليه", "جعلهم الله تحت ايديكم"], "near": "muslim:39.23"}
+{"id": "muslim:47.20", "ext": "muslim/3517", "by": "repeat", "lemma": ["من اعتق شركا له في عبد كان له مال يبلغ ثمن العبد قوم عليه قيمه العدل اعطي شركاه حصصهم عتق عليه العبد الا فقد عتق منه ما عتق", "الا فقد عتق منه ما عتق", "كان له مال"], "near": "muslim:1.24"}
+{"id": "muslim:51.21", "ext": "muslim/4002", "by": "lemma", "lemma": ["من اعتق شركا له"], "near": "muslim:48.22"}
+{"id": "muslim:54.22", "ext": "muslim/4006", "by": "lemma", "lemma": ["من اعتق شقيصا", "شقيصا"], "near": "muslim:53.23"}
+{"id": "muslim:55.19", "ext": "muslim/3520", "by": "repeat", "lemma": ["ثم يستسعي في نصيب الذي لم يعتق غير مشقوق عليه", "غير مشقوق عليه"], "near": "muslim:4.29"}
+{"id": "muslim:59.23", "ext": "muslim/4010", "by": "lemma", "lemma": ["لم يكن له مال غيره", "اشتراه ابن النحام", "ابن النحام"], "near": "muslim:58.25"}
+{"id": "muslim:14.36", "ext": "muslim/4020", "by": "lemma", "lemma": ["سمل", "الرعا"], "near": "muslim:9.41"}
+{"id": "muslim:16.30", "ext": "muslim/4024", "by": "lemma", "lemma": ["قتل جاريه من الانصار علي حلي لها ثم القاها في", "امر به ان يرجم حتي يموت رجم حتي مات", "رضخ راسها بالحجاره"], "near": "muslim:15.38"}
+{"id": "muslim:17.36", "ext": "muslim/4024", "by": "lemma", "lemma": ["ان جاريه وجد راسها قد رض بين حجرين سالوها من صنع هذا بك لان لان حتي ذكروا", "اومت براسها اخذ اليهودي اقر امر به رسول الله ان يرض راسه بالحجاره", "بين حجرين"], "near": "muslim:15.38"}
+{"id": "muslim:22.27", "ext": "muslim/4028", "by": "lemma", "lemma": ["انتزع يده", "الفحل"], "near": "muslim:18.32"}
+{"id": "muslim:23.26", "ext": "muslim/4028", "by": "lemma", "lemma": ["فعض احدهما"], "near": "muslim:18.32"}
+{"id": "muslim:26.26", "ext": "muslim/4037", "by": "lemma", "lemma": ["مسلم يشهد ان لا اله الا الله اني رسول الله الا", "المفارق للجماعه", "النفس بالنفس"], "near": "muslim:25.32"}
+{"id": "muslim:38.22", "ext": "muslim/4052", "by": "lemma", "lemma": ["سجع كسجع الاعراب", "استهل مثل ذلك يطل قال", "بعمود سطاط"], "near": "muslim:36.23"}
+{"id": "muslim:38.24", "ext": "muslim/4050", "by": "lemma", "lemma": ["بغره"], "near": "muslim:34.22"}
+{"id": "muslim:2.41", "ext": "muslim/4058", "by": "lemma", "lemma": ["لا تقطع يد السارق الا في ربع دينار صاعدا", "تقطع يد السارق", "في ربع دينار صاعدا"], "near": "muslim:1.40"}
+{"id": "muslim:3.33", "ext": "muslim/4058", "by": "lemma", "lemma": ["لا تقطع اليد الا في ربع دينار فما وقه", "الا في ربع دينار", "في ربع دينار"], "near": "muslim:1.40"}
+{"id": "muslim:4.43", "ext": "muslim/4058", "by": "lemma", "lemma": ["لا تقطع يد السارق الا في ربع دينار صاعدا", "تقطع يد السارق", "في ربع دينار صاعدا"], "near": "muslim:1.40"}
+{"id": "muslim:6.36", "ext": "muslim/4058", "by": "lemma", "lemma": ["قطع سارقا في مجن قيمته ثلاثه دراهم", "سارقا في مجن قيمته ثلاثه دراهم", "في مجن قيمته"], "near": "muslim:1.40"}
+{"id": "muslim:6.37", "ext": "muslim/4058", "by": "lemma", "lemma": ["ثلاثه دراهم"], "near": "muslim:1.40"}
+{"id": "muslim:43.24", "ext": "muslim/4101", "by": "lemma", "lemma": ["ولا يعضه بعضنا بعضا فمن وفي منكم اجره علي الله ومن اتي منكم حدا اقيم عليه فهو كفارته ومن ستره الله عليه امره الي الله ان شا عذبه وان شا غفر له", "فمن وفي منكم اجره علي الله ومن", "ستره الله عليه امره الي الله ان شا"], "near": "muslim:42.22"}
+{"id": "muslim:44.21", "ext": "muslim/4101", "by": "edition", "lemma": ["ولا نعصي الجنه ان علنا ذلك"]}
+{"id": "muslim:46.23", "ext": "muslim/4105", "by": "lemma", "lemma": ["جبار وفي الركاز الخمس", "العجما جرحها جبار", "وفي الركاز الخمس"], "near": "muslim:45.25"}
+{"id": "muslim:2.42", "ext": "muslim/4109", "by": "lemma", "lemma": ["قضي باليمين علي المدعي عليه", "علي المدعي عليه"], "near": "muslim:1.41"}
+{"id": "muslim:18.35", "ext": "muslim/4130", "by": "lemma", "lemma": ["من عمل عملا ليس عليه امرنا فهو رد", "فهو رد"], "near": "muslim:17.38"}
+{"id": "muslim:7.43", "ext": "muslim/4139", "by": "lemma", "lemma": ["اعرف عفاصها وكاها ثم", "عرفها سنه فان", "اعرف عفاصها"], "near": "muslim:1.42"}
+{"id": "muslim:8.36", "ext": "muslim/4139", "by": "lemma", "lemma": ["اعرف عفاصها وكاها", "اعرف عفاصها"], "near": "muslim:1.42"}
+{"id": "muslim:9.44", "ext": "muslim/4139", "by": "lemma", "lemma": ["فان جا صاحبها الا", "فان جا صاحبها"], "near": "muslim:1.42"}
+{"id": "muslim:10.37", "ext": "muslim/4141", "by": "lemma", "lemma": ["عامين او ثلاثه", "اعطها اياه"], "near": "muslim:6.39"}
+{"id": "muslim:8.38", "ext": "muslim/4163", "by": "lemma", "lemma": ["يسروا ولا تعسروا سكنوا ولا تنفروا", "يسروا ولا تعسروا", "ولا تنفروا"], "near": "muslim:6.40"}
+{"id": "muslim:9.46", "ext": "muslim/4166", "by": "bab", "lemma": ["لكل غادر لوا", "هذه غدره لان", "يوم القيامه يرفع"]}
+{"id": "muslim:10.38", "ext": "muslim/4166", "by": "bab", "lemma": ["لوا يوم القيامه يقال", "هذه غدره لان", "لوا يوم القيامه"]}
+{"id": "muslim:11.36", "ext": "muslim/4166", "by": "bab", "lemma": ["لكل غادر لوا يوم القيامه", "لكل غادر لوا"]}
+{"id": "muslim:12.41", "ext": "muslim/4166", "by": "bab", "lemma": ["لكل غادر لوا يوم القيامه يقال هذه غدره لان", "لكل غادر لوا يوم القيامه", "لكل غادر لوا"]}
+{"id": "muslim:12.42", "ext": "muslim/4166", "by": "bab", "lemma": ["يقال هذه غدره لان"]}
+{"id": "muslim:13.37", "ext": "muslim/4166", "by": "bab", "lemma": ["لكل غادر لوا يوم القيامه", "يقال هذه غدره لان", "لكل غادر لوا"]}
+{"id": "muslim:14.40", "ext": "muslim/4166", "by": "edition", "lemma": ["يعرف به"]}
+{"id": "muslim:15.47", "ext": "muslim/4166", "by": "bab", "lemma": ["لكل غادر لوا عند استه يوم القيامه", "لكل غادر لوا"]}
+{"id": "muslim:16.36", "ext": "muslim/4166", "by": "bab", "lemma": ["لكل غادر لوا يوم القيامه يرفع له بقدر غدره الا ولا غادر اعظم غدرا من امير عامه", "لكل غادر لوا يوم القيامه", "لكل غادر لوا"]}
+{"id": "muslim:18.37", "ext": "muslim/4176", "by": "edition", "lemma": ["الحرب خدعه"]}
+{"id": "muslim:27.28", "ext": "muslim/4188", "by": "lemma", "lemma": ["البيات", "قال هم منهم"], "near": "muslim:26.30"}
+{"id": "muslim:31.23", "ext": "muslim/4192", "by": "lemma", "lemma": ["نخل بني النضير", "حرق"], "near": "muslim:29.27"}
+{"id": "muslim:36.26", "ext": "muslim/4200", "by": "lemma", "lemma": ["بعيرا فلم يغيره رسول الله", "عشر بعيرا نفلوا", "عشر بعيرا"], "near": "muslim:35.26"}
+{"id": "muslim:37.25", "ext": "muslim/4200", "by": "lemma", "lemma": ["نفلنا رسول الله بعيرا بعيرا", "بعيرا بعيرا", "عشر بعيرا"], "near": "muslim:35.26"}
+{"id": "muslim:38.27", "ext": "muslim/4200", "by": "lemma", "lemma": ["نفلنا رسول الله"], "near": "muslim:35.26"}
+{"id": "muslim:39.26", "ext": "muslim/4200", "by": "lemma", "lemma": ["نفل"], "near": "muslim:35.26"}
+{"id": "muslim:50.22", "ext": "muslim/4214", "by": "lemma", "lemma": ["كان ينفق علي اهله", "ينفق علي اهله"], "near": "muslim:48.23"}
+{"id": "muslim:56.21", "ext": "muslim/4215", "by": "repeat", "lemma": ["لا نورث ما", "لا نورث"], "near": "muslim:49.20"}
+{"id": "muslim:58.26", "ext": "muslim/4225", "by": "edition", "lemma": ["لما كان يوم بدر"]}
+{"id": "muslim:60.22", "ext": "muslim/4227", "by": "lemma", "lemma": ["الا انه قال ان تقتلني تقتل ذا دم", "تقتل ذا دم", "ان تقتلني"], "near": "muslim:59.28"}
+{"id": "muslim:66.19", "ext": "muslim/4234", "by": "lemma", "lemma": ["لقد حكمت يهم بحكم الله", "لقد حكمت"], "near": "muslim:64.29"}
+{"id": "muslim:74.17", "ext": "muslim/4246", "by": "edition", "lemma": ["مشي من حمص الي ايليا شكرا لما ابلاه الله"]}
+{"id": "muslim:77.15", "ext": "muslim/4250", "by": "lemma", "lemma": ["قال انهزموا ورب", "علي بغلته"], "near": "muslim:76.15"}
+{"id": "muslim:80.20", "ext": "muslim/4251", "by": "lemma", "lemma": ["انا النبي لا كذب", "انا ابن عبد المطلب", "يوم حنين قال"], "near": "muslim:78.16"}
+{"id": "muslim:85.28", "ext": "muslim/4260", "by": "edition", "lemma": ["ثم قال بيديه احداهما علي الاخري احصدوهم حصدا"]}
+{"id": "muslim:104.14", "ext": "muslim/4280", "by": "lemma", "lemma": ["كسرت رباعيته"], "near": "muslim:103.19"}
+{"id": "muslim:110.18", "ext": "muslim/4286", "by": "lemma", "lemma": ["رايتهم صرعي"], "near": "muslim:107.19"}
+{"id": "muslim:114.15", "ext": "muslim/4292", "by": "edition", "lemma": ["ما دعك"]}
+{"id": "muslim:116.16", "ext": "muslim/4294", "by": "edition", "lemma": ["ذلك قبل ان يسلم عبد الله"]}
+{"id": "muslim:122.16", "ext": "muslim/4301", "by": "lemma", "lemma": ["انا اذا نزلنا بساحه قوم فسا صباح المنذرين"], "near": "muslim:120.15"}
+{"id": "muslim:127.11", "ext": "muslim/4308", "by": "lemma", "lemma": ["لا عيش الا عيش الاخره"], "near": "muslim:126.16"}
+{"id": "muslim:128.16", "ext": "muslim/4308", "by": "lemma", "lemma": ["لا عيش الا عيش الاخره"], "near": "muslim:126.16"}
+{"id": "muslim:129.10", "ext": "muslim/1134", "by": "repeat", "lemma": ["كانوا يرتجزون"], "near": "muslim:9.5"}
+{"id": "muslim:146.14", "ext": "muslim/4327", "by": "bab", "lemma": ["قاتل في ثمان منهن", "تسع عشره غزوه"]}
+{"id": "muslim:147.9", "ext": "muslim/4330", "by": "lemma", "lemma": ["ست عشره غزوه"], "near": "muslim:145.11"}
+{"id": "muslim:148.10", "ext": "muslim/4330", "by": "lemma", "lemma": ["غزوت مع رسول الله"], "near": "muslim:145.11"}
+{"id": "muslim:2.45", "ext": "muslim/4340", "by": "lemma", "lemma": ["الناس تبع لقريش في هذا الشان مسلمهم", "الناس تبع لقريش في", "لمسلمهم كافرهم"], "near": "muslim:1.45"}
+{"id": "muslim:4.49", "ext": "muslim/4340", "by": "edition", "lemma": ["لا يزال هذا الامر في قريش ما بقي من الناس اثنان"]}
+{"id": "muslim:6.41", "ext": "muslim/4344", "by": "lemma", "lemma": ["لا يزال امر الناس ماضيا ما ليهم اثنا عشر رجلا", "اثنا عشر", "كلهم من قريش"], "near": "muslim:5.48"}
+{"id": "muslim:6.42", "ext": "muslim/4344", "by": "lemma", "lemma": ["لا يزال امر الناس ماضيا"], "near": "muslim:5.48"}
+{"id": "muslim:7.46", "ext": "muslim/4344", "by": "lemma", "lemma": ["لا يزال الاسلام عزيزا الي اثني عشر خليفه", "عشر خليفه", "كلهم من قريش"], "near": "muslim:5.48"}
+{"id": "muslim:8.39", "ext": "muslim/4344", "by": "lemma", "lemma": ["عزيزا الي اثني عشر خليفه", "عشر خليفه", "كلهم من قريش"], "near": "muslim:5.48"}
+{"id": "muslim:22.31", "ext": "muslim/4364", "by": "lemma", "lemma": ["لولا اني في الموت لم احدثك به", "لم يدخل معهم الجنه"], "near": "muslim:21.33"}
+{"id": "muslim:33.25", "ext": "muslim/4375", "by": "lemma", "lemma": ["ومن اطاع اميري فقد اطاعني", "من اطاعني فقد اطاع الله"], "near": "muslim:32.29"}
+{"id": "muslim:37.31", "ext": "muslim/2943", "by": "repeat", "lemma": ["سمعته يقول ان امر عليكم عبد مجدع حسبتها قالت اسود يقودكم بكتاب الله اسمعوا", "حججت مع رسول الله حجه الوداع"], "near": "muslim:311.4"}
+{"id": "muslim:38.28", "ext": "muslim/4377", "by": "lemma", "lemma": ["السمع الطاعه"], "near": "muslim:35.27"}
+{"id": "muslim:40.23", "ext": "muslim/4382", "by": "lemma", "lemma": ["انما الطاعه في المعروف"], "near": "muslim:39.27"}
+{"id": "muslim:54.24", "ext": "muslim/4399", "by": "lemma", "lemma": ["يغضب للعصبه يقاتل للعصبه", "علي امتي يضرب برها فاجرها", "تحت رايه عميه"], "near": "muslim:53.26"}
+{"id": "muslim:55.22", "ext": "muslim/4399", "by": "lemma", "lemma": ["مات ميته جاهليه", "ارق الجماعه"], "near": "muslim:53.26"}
+{"id": "muslim:56.22", "ext": "muslim/4399", "by": "lemma", "lemma": ["مات ميته جاهليه"], "near": "muslim:53.26"}
+{"id": "muslim:57.26", "ext": "muslim/4399", "by": "lemma", "lemma": ["تحت رايه عميه", "او ينصر"], "near": "muslim:53.26"}
+{"id": "muslim:63.23", "ext": "muslim/4411", "by": "lemma", "lemma": ["امرا تعرفون تنكرون فمن", "سلم لكن من رضي تابع قالوا", "فقد بري ومن انكر"], "near": "muslim:62.22"}
+{"id": "muslim:64.30", "ext": "muslim/4411", "by": "lemma", "lemma": ["فقد بري ومن", "فقد بري", "كره فقد"], "near": "muslim:62.22"}
+{"id": "muslim:64.31", "ext": "muslim/4411", "by": "lemma", "lemma": ["لكن من رضي تابع"], "near": "muslim:62.22"}
+{"id": "muslim:69.19", "ext": "muslim/4417", "by": "lemma", "lemma": ["يوم الحديبيه"], "near": "muslim:67.18"}
+{"id": "muslim:71.19", "ext": "muslim/4417", "by": "lemma", "lemma": ["كنا يوم الحديبيه الفا اربعمايه"], "near": "muslim:67.18"}
+{"id": "muslim:73.21", "ext": "muslim/4422", "by": "lemma", "lemma": ["لو كنا مايه الف لكفانا كنا"], "near": "muslim:72.19"}
+{"id": "muslim:74.18", "ext": "muslim/4417", "by": "lemma", "lemma": ["الفا اربعمايه"], "near": "muslim:67.18"}
+{"id": "muslim:75.21", "ext": "muslim/4417", "by": "lemma", "lemma": ["الفا ثلاثمايه"], "near": "muslim:67.18"}
+{"id": "muslim:76.16", "ext": "muslim/4417", "by": "lemma", "lemma": ["نبايعه علي الموت"], "near": "muslim:67.18"}
+{"id": "muslim:78.17", "ext": "muslim/4427", "by": "lemma", "lemma": ["العام المقبل"], "near": "muslim:77.17"}
+{"id": "muslim:80.22", "ext": "muslim/4417", "by": "lemma", "lemma": ["يوم الحديبيه"], "near": "muslim:67.18"}
+{"id": "muslim:84.18", "ext": "muslim/4435", "by": "lemma", "lemma": ["علي الاسلام الجهاد الخير", "علي الهجره قال"], "near": "muslim:83.18"}
+{"id": "muslim:86.17", "ext": "muslim/4437", "by": "edition", "lemma": ["لكن جهاد نيه"]}
+{"id": "muslim:93.19", "ext": "muslim/4448", "by": "lemma", "lemma": ["ان يسافر بالقران الي ارض العدو", "مخافه ان يناله العدو", "ان يناله العدو"], "near": "muslim:92.18"}
+{"id": "muslim:94.16", "ext": "muslim/4448", "by": "lemma", "lemma": ["اني لا امن ان يناله العدو", "ان يناله العدو"], "near": "muslim:92.18"}
+{"id": "muslim:94.17", "ext": "muslim/4448", "by": "lemma", "lemma": ["مخافه ان يناله العدو", "ان يناله العدو"], "near": "muslim:92.18"}
+{"id": "muslim:96.18", "ext": "muslim/2158", "by": "repeat", "lemma": ["الخيل في نواصيها الخير الي يوم القيامه"], "near": "muslim:26.13"}
+{"id": "muslim:98.15", "ext": "muslim/4455", "by": "lemma", "lemma": ["الخير الي يوم القيامه الاجر", "الخيل معقود"], "near": "muslim:97.19"}
+{"id": "muslim:100.16", "ext": "muslim/4455", "by": "lemma", "lemma": ["البركه في نواصي الخيل"], "near": "muslim:97.19"}
+{"id": "muslim:104.15", "ext": "muslim/4462", "by": "lemma", "lemma": ["ما نال من اجر او غنيمه", "في سبيله لا يخرجه", "تصديق كلمته"], "near": "muslim:103.20"}
+{"id": "muslim:113.16", "ext": "muslim/4472", "by": "lemma", "lemma": ["خير من الدنيا وما يها", "الغدوه"], "near": "muslim:112.14"}
+{"id": "muslim:114.16", "ext": "muslim/4472", "by": "lemma", "lemma": ["خير من الدنيا وما يها"], "near": "muslim:112.14"}
+{"id": "muslim:115.18", "ext": "muslim/4472", "by": "lemma", "lemma": ["في سبيل الله او روحه خير"], "near": "muslim:112.14"}
+{"id": "muslim:123.14", "ext": "muslim/4485", "by": "lemma", "lemma": ["في شعب من الشعاب يعبد ربه يدع الناس من شره", "اي الناس افضل"], "near": "muslim:122.17"}
+{"id": "muslim:129.11", "ext": "muslim/4489", "by": "lemma", "lemma": ["يقتل احدهما الاخر كلاهما يدخل الجنه", "في سبيل الله يستشهد", "ثم يتوب الله علي"], "near": "muslim:128.18"}
+{"id": "muslim:131.16", "ext": "muslim/4492", "by": "lemma", "lemma": ["لا يجتمعان في النار اجتماعا يضر احدهما الاخر قيل من هم يا رسول الله قال", "لا يجتمعان في النار اجتماعا يضر احدهما الاخر", "مومن قتل كافرا ثم سدد"], "near": "muslim:130.15"}
+{"id": "muslim:136.16", "ext": "muslim/4499", "by": "edition", "lemma": ["من جهز غازيا فقد غزا ومن"]}
+{"id": "muslim:138.14", "ext": "muslim/4501", "by": "lemma", "lemma": ["الي بني لحيان", "من كل رجلين"], "near": "muslim:137.16"}
+{"id": "muslim:142.15", "ext": "muslim/4506", "by": "lemma", "lemma": ["لا يستوي القاعدون من المومنين", "غير اولي الضرر"], "near": "muslim:141.12"}
+{"id": "muslim:152.10", "ext": "muslim/4520", "by": "lemma", "lemma": ["قال له ناتل"], "near": "muslim:152.9"}
+{"id": "muslim:157.8", "ext": "muslim/4527", "by": "lemma", "lemma": ["من سال الله الشهاده بصدق بلغه الله منازل الشهدا وان مات علي راشه"], "near": "muslim:156.9"}
+{"id": "muslim:166.8", "ext": "muslim/4539", "by": "lemma", "lemma": ["الطاعون شهاده لكل مسلم"], "near": "muslim:164.12"}
+{"id": "muslim:171.11", "ext": "muslim/4547", "by": "lemma", "lemma": ["من امتي ظاهرين علي", "امر الله وهم"], "near": "muslim:170.9"}
+{"id": "muslim:172.11", "ext": "muslim/4547", "by": "lemma", "lemma": ["حتي تقوم الساعه"], "near": "muslim:170.9"}
+{"id": "muslim:173.12", "ext": "muslim/4547", "by": "lemma", "lemma": ["لا تزال طايفه من امتي"], "near": "muslim:170.9"}
+{"id": "muslim:174.10", "ext": "muslim/4547", "by": "lemma", "lemma": ["لا تزال طايفه من امتي", "لا يضرهم من خذلهم", "حتي ياتي امر الله وهم"], "near": "muslim:170.9"}
+{"id": "muslim:178.8", "ext": "muslim/4557", "by": "edition", "lemma": ["اذا سافرتم في الخصب اعطوا الابل حظها من الارض اذا سافرتم"]}
+{"id": "muslim:181.8", "ext": "muslim/4561", "by": "lemma", "lemma": ["تستحد المغيبه", "تمتشط الشعثه"], "near": "muslim:180.11"}
+{"id": "muslim:182.8", "ext": "muslim/4561", "by": "lemma", "lemma": ["اذا قدم احدكم ليلا فلا ياتين اهله طروقا حتي تستحد المغيبه تمتشط الشعثه", "اهله طروقا"], "near": "muslim:180.11"}
+{"id": "muslim:183.7", "ext": "muslim/4561", "by": "lemma", "lemma": ["نهي رسول الله اذا اطال الرجل الغيبه ان ياتي اهله طروقا", "اهله طروقا"], "near": "muslim:180.11"}
+{"id": "muslim:7.47", "ext": "muslim/4573", "by": "lemma", "lemma": ["اذكر اسم الله فان"], "near": "muslim:6.43"}
+{"id": "muslim:10.41", "ext": "muslim/4577", "by": "lemma", "lemma": ["يدرك صيده بعد ثلاث كله ما لم ينتن", "ما لم ينتن"], "near": "muslim:9.49"}
+{"id": "muslim:16.40", "ext": "muslim/4584", "by": "lemma", "lemma": ["عن كل ذي ناب من السباع", "كل ذي ناب من السباع", "ذي مخلب من الطير"], "near": "muslim:16.39"}
+{"id": "muslim:20.42", "ext": "muslim/4587", "by": "lemma", "lemma": ["نحمل ازوادنا علي رقابنا", "نحمل ازوادنا"], "near": "muslim:17.43"}
+{"id": "muslim:23.31", "ext": "muslim/4593", "by": "lemma", "lemma": ["حرم رسول الله لحوم الحمر الاهليه", "لحوم الحمر الاهليه", "لحوم الحمر"], "near": "muslim:22.34"}
+{"id": "muslim:24.29", "ext": "muslim/4593", "by": "lemma", "lemma": ["لحوم الحمر الاهليه", "لحوم الحمر"], "near": "muslim:22.34"}
+{"id": "muslim:27.30", "ext": "muslim/4593", "by": "lemma", "lemma": ["نادي منادي", "لحوم الحمر"], "near": "muslim:22.34"}
+{"id": "muslim:28.34", "ext": "muslim/4597", "by": "lemma", "lemma": ["اكفيوا القدور"], "near": "muslim:26.33"}
+{"id": "muslim:29.29", "ext": "muslim/4597", "by": "lemma", "lemma": ["ان اكفيوا القدور"], "near": "muslim:26.33"}
+{"id": "muslim:30.29", "ext": "muslim/4593", "by": "lemma", "lemma": ["نهينا عن لحوم الحمر الاهليه", "لحوم الحمر الاهليه", "عن لحوم الحمر"], "near": "muslim:22.34"}
+{"id": "muslim:34.27", "ext": "muslim/4593", "by": "lemma", "lemma": ["اكفيت القدور بما يها", "الا ان الله رسوله ينهيانكم عنها", "رجس من عمل الشيطان"], "near": "muslim:22.34"}
+{"id": "muslim:35.28", "ext": "muslim/4593", "by": "lemma", "lemma": ["ينهيانكم عن لحوم الحمر انها رجس او نجس", "اكفيت القدور بما يها", "ان الله رسوله ينهيانكم"], "near": "muslim:22.34"}
+{"id": "muslim:37.32", "ext": "muslim/4608", "by": "lemma", "lemma": ["خيبر الخيل حمر الوحش نهانا النبي عن الحمار الاهلي"], "near": "muslim:36.30"}
+{"id": "muslim:39.28", "ext": "muslim/4611", "by": "bab", "lemma": ["لست باكله ولا محرمه"]}
+{"id": "muslim:40.25", "ext": "muslim/4611", "by": "bab", "lemma": ["لا اكله ولا احرمه"]}
+{"id": "muslim:41.30", "ext": "muslim/4611", "by": "bab", "lemma": ["لا اكله ولا احرمه"]}
+{"id": "muslim:42.25", "ext": "muslim/4611", "by": "bab", "lemma": ["كلوا انه حلال لكنه ليس من طعامي"]}
+{"id": "muslim:55.23", "ext": "muslim/4629", "by": "lemma", "lemma": ["ينكا"], "near": "muslim:54.26"}
+{"id": "muslim:56.23", "ext": "muslim/4629", "by": "edition", "lemma": ["احدثك ان رسول الله نهي"]}
+{"id": "muslim:58.33", "ext": "muslim/4635", "by": "lemma", "lemma": ["لا تتخذوا شييا فيه الروح غرضا"], "near": "muslim:58.32"}
+{"id": "muslim:59.31", "ext": "muslim/4635", "by": "lemma", "lemma": ["من فعل هذا"], "near": "muslim:58.32"}
+{"id": "muslim:6.44", "ext": "muslim/4645", "by": "lemma", "lemma": ["قال ضح بها"], "near": "muslim:4.52"}
+{"id": "muslim:8.42", "ext": "muslim/4646", "by": "lemma", "lemma": ["عندي عناق لبن هي خير من شاتي لحم", "ولا تجزي جذعه عن احد بعدك", "عندي عناق لبن"], "near": "muslim:5.52"}
+{"id": "muslim:9.50", "ext": "muslim/4646", "by": "lemma", "lemma": ["عن احد بعدك", "تجزي"], "near": "muslim:5.52"}
+{"id": "muslim:9.51", "ext": "muslim/4646", "by": "lemma", "lemma": ["هي خير من", "هي خير"], "near": "muslim:5.52"}
+{"id": "muslim:16.43", "ext": "muslim/4655", "by": "lemma", "lemma": ["قال ضح به"], "near": "muslim:15.51"}
+{"id": "muslim:18.40", "ext": "muslim/4658", "by": "lemma", "lemma": ["بكبشين املحين اقرنين", "سمي كبر", "علي صفاحهما"], "near": "muslim:17.44"}
+{"id": "muslim:40.26", "ext": "muslim/4680", "by": "lemma", "lemma": ["فلا ياخذن شعرا ولا يقلمن ظفرا", "ان يضحي فلا"], "near": "muslim:39.29"}
+{"id": "muslim:44.26", "ext": "muslim/4685", "by": "lemma", "lemma": ["لعن الله من ذبح لغير الله لعن الله من اوي محدثا لعن الله من", "لعن الله من لعن الديه", "لعن الله من لعن"], "near": "muslim:43.28"}
+{"id": "muslim:7.51", "ext": "muslim/4692", "by": "lemma", "lemma": ["البسر التمر"], "near": "muslim:3.43"}
+{"id": "muslim:14.45", "ext": "muslim/4704", "by": "lemma", "lemma": ["الخمر من هاتين الشجرتين النخله العنبه"], "near": "muslim:13.42"}
+{"id": "muslim:15.52", "ext": "muslim/4704", "by": "lemma", "lemma": ["الخمر من هاتين الشجرتين", "الكرمه النخله", "الكرم النخل"], "near": "muslim:13.42"}
+{"id": "muslim:17.45", "ext": "muslim/4708", "by": "lemma", "lemma": ["نهي ان ينبذ التمر الزبيب جميعا نهي ان ينبذ الرطب البسر جميعا", "الرطب البسر", "التمر الزبيب"], "near": "muslim:16.45"}
+{"id": "muslim:18.43", "ext": "muslim/4708", "by": "lemma", "lemma": ["لا تجمعوا بين الرطب البسر بين الزبيب التمر", "الرطب البسر"], "near": "muslim:16.45"}
+{"id": "muslim:19.38", "ext": "muslim/4708", "by": "lemma", "lemma": ["جميعا نهي ان ينبذ", "الزبيب التمر", "نهي ان ينبذ"], "near": "muslim:16.45"}
+{"id": "muslim:20.44", "ext": "muslim/4708", "by": "lemma", "lemma": ["التمر الزبيب"], "near": "muslim:16.45"}
+{"id": "muslim:21.38", "ext": "muslim/4708", "by": "lemma", "lemma": ["بين الزبيب التمر"], "near": "muslim:16.45"}
+{"id": "muslim:22.37", "ext": "muslim/4708", "by": "lemma", "lemma": ["من شرب النبيذ منكم ليشربه زبيبا ردا او تمرا ردا او بسرا ردا"], "near": "muslim:16.45"}
+{"id": "muslim:25.42", "ext": "muslim/4708", "by": "lemma", "lemma": ["لا تنتبذوا الزهو الرطب جميعا"], "near": "muslim:16.45"}
+{"id": "muslim:25.43", "ext": "muslim/4708", "by": "lemma", "lemma": ["التمر الزبيب"], "near": "muslim:16.45"}
+{"id": "muslim:26.36", "ext": "muslim/4708", "by": "lemma", "lemma": ["الزهو الرطب", "الزبيب التمر"], "near": "muslim:16.45"}
+{"id": "muslim:28.36", "ext": "muslim/4708", "by": "lemma", "lemma": ["التمر الزبيب جميعا", "التمر الزبيب", "نهي ان ينبذ"], "near": "muslim:16.45"}
+{"id": "muslim:29.31", "ext": "muslim/4708", "by": "lemma", "lemma": ["التمر الزبيب جميعا", "التمر الزبيب", "نهي ان ينبذ"], "near": "muslim:16.45"}
+{"id": "muslim:64.32", "ext": "muslim/4757", "by": "lemma", "lemma": ["نهيتكم عن الظروف وان الظروف او ظرفا لا يحل شييا ولا يحرمه وكل مسكر حرام"], "near": "muslim:63.25"}
+{"id": "muslim:68.25", "ext": "muslim/4762", "by": "lemma", "lemma": ["كل شراب اسكر فهو حرام", "سيل رسول الله عن البتع قال"], "near": "muslim:67.19"}
+{"id": "muslim:69.20", "ext": "muslim/4762", "by": "edition", "lemma": ["سيل عن البتع"]}
+{"id": "muslim:72.20", "ext": "muslim/4764", "by": "lemma", "lemma": ["يقال له المزر"], "near": "muslim:70.17"}
+{"id": "muslim:80.24", "ext": "muslim/4779", "by": "edition", "lemma": ["فان فضل منه شي"]}
+{"id": "muslim:81.22", "ext": "muslim/4779", "by": "edition", "lemma": ["الي مسا الثالثه"]}
+{"id": "muslim:102.21", "ext": "muslim/4802", "by": "lemma", "lemma": ["قدم مجي"], "near": "muslim:102.20"}
+{"id": "muslim:106.22", "ext": "muslim/4805", "by": "lemma", "lemma": ["فان الشيطان ياكل بشماله يشرب", "ولا ياخذ بها ولا يعطي بها"], "near": "muslim:105.22"}
+{"id": "muslim:115.20", "ext": "muslim/4813", "by": "lemma", "lemma": ["نهي عن الشرب قايما", "عن الشرب قايما"], "near": "muslim:112.15"}
+{"id": "muslim:153.9", "ext": "muslim/4865", "by": "lemma", "lemma": ["بيت لا تمر فيه جياع اهله"], "near": "muslim:152.11"}
+{"id": "muslim:8.44", "ext": "muslim/4917", "by": "lemma", "lemma": ["انما يلبس هذه من لا خلاق له", "حله من استبرق"], "near": "muslim:6.48"}
+{"id": "muslim:16.46", "ext": "muslim/4917", "by": "lemma", "lemma": ["من ديباج"], "near": "muslim:6.48"}
+{"id": "muslim:19.39", "ext": "muslim/4917", "by": "lemma", "lemma": ["حله سيرا"], "near": "muslim:6.48"}
+{"id": "muslim:20.45", "ext": "muslim/4920", "by": "lemma", "lemma": ["انما بعثت بها اليك لتنتفع"], "near": "muslim:9.55"}
+{"id": "muslim:21.40", "ext": "muslim/4914", "by": "lemma", "lemma": ["لبس الحرير"], "near": "muslim:3.48"}
+{"id": "muslim:22.38", "ext": "muslim/4914", "by": "lemma", "lemma": ["لبس الحرير"], "near": "muslim:3.48"}
+{"id": "muslim:26.40", "ext": "muslim/4936", "by": "lemma", "lemma": ["شكوا الي رسول الله القمل رخص لهما في قمص الحرير في غزاه لهما", "في قمص الحرير في"], "near": "muslim:24.34"}
+{"id": "muslim:29.32", "ext": "muslim/4940", "by": "lemma", "lemma": ["نهي عن لبس القسي المعصفر"], "near": "muslim:27.35"}
+{"id": "muslim:56.26", "ext": "muslim/4975", "by": "edition", "lemma": ["اتخذ رسول الله خاتما من"]}
+{"id": "muslim:94.19", "ext": "muslim/5027", "by": "lemma", "lemma": ["وقد سترت"], "near": "muslim:92.21"}
+{"id": "muslim:102.22", "ext": "muslim/5019", "by": "lemma", "lemma": ["لا تدخل الملايكه بيتا فيه"], "near": "muslim:83.20"}
+{"id": "muslim:27.36", "ext": "muslim/656", "by": "repeat", "lemma": ["يبرك عليهم", "يحنكهم"], "near": "muslim:101.2"}
+{"id": "muslim:12.50", "ext": "muslim/5139", "by": "lemma", "lemma": ["الم تسمع ما قالوا قال", "علي رسول الله قالوا السام", "عليكم قالت عايشه"], "near": "muslim:6.51"}
+{"id": "muslim:17.51", "ext": "muslim/5152", "by": "lemma", "lemma": ["انه ليتعشي"], "near": "muslim:17.50"}
+{"id": "muslim:21.42", "ext": "muslim/5156", "by": "lemma", "lemma": ["الحمو"], "near": "muslim:20.48"}
+{"id": "muslim:28.39", "ext": "muslim/5165", "by": "lemma", "lemma": ["لكن تفسحوا توسعوا"], "near": "muslim:27.37"}
+{"id": "muslim:28.40", "ext": "muslim/5165", "by": "lemma", "lemma": ["لكن تفسحوا توسعوا"], "near": "muslim:27.37"}
+{"id": "muslim:30.35", "ext": "muslim/5165", "by": "lemma", "lemma": ["لا يقيمن احدكم"], "near": "muslim:27.37"}
+{"id": "muslim:36.38", "ext": "muslim/5177", "by": "bab", "lemma": ["اذا كان ثلاثه فلا يتناجي اثنان دون احد"]}
+{"id": "muslim:37.41", "ext": "muslim/5177", "by": "bab", "lemma": ["ثلاثه فلا يتناجي اثنان دون", "بالناس من اجل ان يحزنه"]}
+{"id": "muslim:38.39", "ext": "muslim/5177", "by": "bab", "lemma": ["ثلاثه فلا يتناجي اثنان دون"]}
+{"id": "muslim:47.26", "ext": "muslim/5191", "by": "lemma", "lemma": ["لا يغادر سقما", "اذهب الباس"], "near": "muslim:46.32"}
+{"id": "muslim:48.32", "ext": "muslim/5191", "by": "lemma", "lemma": ["لا يغادر سقما", "قال اذهب الباس"], "near": "muslim:46.32"}
+{"id": "muslim:49.26", "ext": "muslim/5191", "by": "lemma", "lemma": ["اذهب الباس"], "near": "muslim:46.32"}
+{"id": "muslim:53.33", "ext": "muslim/5199", "by": "lemma", "lemma": ["في الرقيه من"], "near": "muslim:52.30"}
+{"id": "muslim:57.32", "ext": "muslim/5198", "by": "bab", "lemma": ["النمله"]}
+{"id": "muslim:99.27", "ext": "muslim/5257", "by": "edition", "lemma": ["اكنت معجزه"]}
+{"id": "muslim:108.19", "ext": "muslim/5260", "by": "lemma", "lemma": ["لا عدوي ولا", "ولا صفر"], "near": "muslim:103.27"}
+{"id": "muslim:149.11", "ext": "muslim/5307", "by": "lemma", "lemma": ["هلا نمله احده", "امر بجهازه اخرج من", "احرقت اوحي الله اليه"], "near": "muslim:148.14"}
+{"id": "muslim:155.15", "ext": "muslim/5315", "by": "lemma", "lemma": ["يطيف", "نزعت"], "near": "muslim:154.13"}
+{"id": "muslim:3.53", "ext": "muslim/5345", "by": "lemma", "lemma": ["اصدق كلمه قالها شاعر كلمه لبيد الا كل شي ما خلا الله باطل", "كلمه لبيد الا كل شي ما خلا الله باطل"], "near": "muslim:2.55"}
+{"id": "muslim:4.65", "ext": "muslim/5345", "by": "lemma", "lemma": ["الا كل شي ما خلا الله باطل", "اصدق بيت قاله الشاعر", "اصدق بيت"], "near": "muslim:2.55"}
+{"id": "muslim:5.59", "ext": "muslim/5345", "by": "lemma", "lemma": ["اصدق بيت قالته الشعرا", "الا كل شي ما خلا الله باطل", "اصدق بيت"], "near": "muslim:2.55"}
+{"id": "muslim:6.53", "ext": "muslim/5345", "by": "lemma", "lemma": ["اصدق كلمه قالها شاعر كلمه لبيد الا كل شي ما خلا الله باطل", "كلمه لبيد الا كل شي ما خلا الله باطل"], "near": "muslim:2.55"}
+{"id": "muslim:5.60", "ext": "muslim/5356", "by": "lemma", "lemma": ["يساره ثلاثا ليستعذ بالله من الشيطان ثلاثا ليتحول عن جنبه الذي كان عليه", "عن يساره ثلاثا"], "near": "muslim:1.60"}
+{"id": "muslim:17.56", "ext": "muslim/5377", "by": "lemma", "lemma": ["الليله في المنام ظله تنطف السمن العسل", "تنطف"], "near": "muslim:17.55"}
+{"id": "muslim:32.37", "ext": "muslim/5416", "by": "lemma", "lemma": ["انا رطكم علي الحوض", "رطكم علي الحوض"], "near": "muslim:25.49"}
+{"id": "muslim:33.39", "ext": "muslim/5423", "by": "lemma", "lemma": ["بين صنعا المدينه"], "near": "muslim:31.33"}
+{"id": "muslim:43.34", "ext": "muslim/5418", "by": "lemma", "lemma": ["تري فيه اباريق الذهب الفضه كعدد نجوم السما", "كعدد نجوم السما", "نجوم السما"], "near": "muslim:27.38"}
+{"id": "muslim:43.35", "ext": "muslim/5418", "by": "lemma", "lemma": ["اكثر من عدد نجوم السما", "نجوم السما"], "near": "muslim:27.38"}
+{"id": "muslim:44.33", "ext": "muslim/5418", "by": "lemma", "lemma": ["كان الاباريق فيه النجوم", "النجوم"], "near": "muslim:27.38"}
+{"id": "muslim:45.39", "ext": "muslim/4349", "by": "repeat", "lemma": ["انا الفرط علي الحوض", "الفرط"], "near": "muslim:10.39"}
+{"id": "muslim:55.30", "ext": "muslim/5447", "by": "lemma", "lemma": ["كان رسول الله احسن الناس خلقا"], "near": "muslim:51.31"}
+{"id": "muslim:92.23", "ext": "muslim/5498", "by": "lemma", "lemma": ["ما رايت من ذي لمه احسن", "ليس بالطويل ولا بالقصير"], "near": "muslim:91.27"}
+{"id": "muslim:107.25", "ext": "muslim/5511", "by": "lemma", "lemma": ["رايت رسول الله ابيض قد شاب"], "near": "muslim:100.23"}
+{"id": "muslim:107.26", "ext": "muslim/5511", "by": "lemma", "lemma": ["ابيض قد شاب"], "near": "muslim:100.23"}
+{"id": "muslim:108.20", "ext": "muslim/5511", "by": "lemma", "lemma": ["سيل عن شيب النبي قال كان اذا دهن راسه لم ير منه شي اذا لم يدهن ريي منه", "لم ير"], "near": "muslim:100.23"}
+{"id": "muslim:116.25", "ext": "muslim/5532", "by": "repeat", "lemma": ["قلت لعروه كم", "النبي بمكه قال عشرا", "قلت فان ابن عباس يقول"], "near": "muslim:116.26"}
+{"id": "muslim:127.18", "ext": "muslim/5546", "by": "edition", "lemma": ["والله لانا اعلمهم بالله اشدهم له خشيه"]}
+{"id": "muslim:171.14", "ext": "muslim/5597", "by": "edition", "lemma": ["كذب نوف"]}
+{"id": "muslim:173.15", "ext": "muslim/5596", "by": "lemma", "lemma": ["لتخذت عليه اجرا", "لتخذت"], "near": "muslim:170.12"}
+{"id": "muslim:83.24", "ext": "muslim/5697", "by": "lemma", "lemma": ["لما قعت بها لم انشبها", "لم انشبها ان اثخنتها", "لم انشبها"], "near": "muslim:83.23"}
+{"id": "muslim:89.22", "ext": "muslim/5683", "by": "repeat", "lemma": ["فضل عايشه علي النسا كفضل الثريد علي ساير الطعام"], "near": "muslim:70.23"}
+{"id": "muslim:92.25", "ext": "muslim/5707", "by": "lemma", "lemma": ["ولا تنقث ميرتنا تنقيثا", "اعطاني من كل ذابحه زوجا", "عيايا طباقا"], "near": "muslim:92.24"}
+{"id": "muslim:132.29", "ext": "muslim/5760", "by": "edition", "lemma": ["شنفوا له تجهموا"]}
+{"id": "muslim:132.30", "ext": "muslim/5760", "by": "edition", "lemma": ["اين كنت توجه"]}
+{"id": "muslim:180.13", "ext": "muslim/5821", "by": "lemma", "lemma": ["دور الانصار"], "near": "muslim:177.12"}
+{"id": "muslim:192.8", "ext": "muslim/5837", "by": "lemma", "lemma": ["اسد غطفان"], "near": "muslim:190.7"}
+{"id": "muslim:200.8", "ext": "muslim/5851", "by": "repeat", "lemma": ["في صغره ارعاه علي زوج في ذات يده", "خير نسا ركبن الابل", "نسا قريش احناه علي"], "near": "muslim:202.10"}
+{"id": "muslim:57.35", "ext": "muslim/5962", "by": "lemma", "lemma": ["الظلم ظلمات يوم القيامه"], "near": "muslim:56.31"}
+{"id": "muslim:72.26", "ext": "muslim/5984", "by": "lemma", "lemma": ["عبدا في الدنيا الا ستره الله يوم القيامه", "لا يستر عبد عبدا", "الا ستره الله يوم القيامه"], "near": "muslim:71.25"}
+{"id": "muslim:11.53", "ext": "muslim/6106", "by": "lemma", "lemma": ["بعمل اهل النار", "بعمل اهل الجنه"], "near": "muslim:1.65"}
+{"id": "muslim:30.40", "ext": "muslim/6133", "by": "lemma", "lemma": ["طوبي له عصفور من عصافير الجنه", "توفي صبي"], "near": "muslim:22.48"}
+{"id": "muslim:31.37", "ext": "muslim/6133", "by": "lemma", "lemma": ["عصفور من عصافير الجنه لم يعمل السو ولم يدركه قال اوغير ذلك يا عايشه ان الله خلق للجنه اهلا خلقهم لها وهم في اصلاب ابايهم خلق للنار اهلا خلقهم لها وهم في اصلاب ابايهم", "صبي من الانصار"], "near": "muslim:22.48"}
+{"id": "muslim:32.45", "ext": "muslim/6145", "by": "lemma", "lemma": ["عذاب في القبر", "من عذاب في النار"], "near": "muslim:32.44"}
+{"id": "muslim:39.39", "ext": "muslim/6218", "by": "lemma", "lemma": ["غشيتهم الرحمه", "نزلت عليهم السكينه"], "near": "muslim:38.47"}
+{"id": "muslim:55.37", "ext": "muslim/6237", "by": "lemma", "lemma": ["اعوذ بكلمات الله التامات"], "near": "muslim:54.36"}
+{"id": "muslim:55.38", "ext": "muslim/6237", "by": "lemma", "lemma": ["اعوذ بكلمات الله التامات"], "near": "muslim:54.36"}
+{"id": "muslim:67.28", "ext": "muslim/6249", "by": "lemma", "lemma": ["اللهم اني اعوذ بك من شر ما عملت"], "near": "muslim:66.32"}
+{"id": "muslim:68.34", "ext": "muslim/6250", "by": "edition", "lemma": ["اللهم لك اسلمت وبك امنت"]}
+{"id": "muslim:75.30", "ext": "muslim/6258", "by": "lemma", "lemma": ["اعوذ بك من الكسل وسو الكبر", "وسو"], "near": "muslim:74.26"}
+{"id": "muslim:76.24", "ext": "muslim/6258", "by": "lemma", "lemma": ["اللهم اني اعوذ بك من الكسل", "وسو الكبر", "وسو"], "near": "muslim:74.26"}
+{"id": "muslim:2.66", "ext": "muslim/6297", "by": "edition", "lemma": ["لله اشد رحا بتوبه"]}
+{"id": "muslim:3.63", "ext": "muslim/6299", "by": "lemma", "lemma": ["من رجل بداويه"], "near": "muslim:3.62"}
+{"id": "muslim:7.70", "ext": "muslim/6297", "by": "lemma", "lemma": ["لله اشد رحا بتوبه عبده"], "near": "muslim:1.67"}
+{"id": "muslim:13.63", "ext": "muslim/6309", "by": "edition", "lemma": ["قلت يا رسول الله نافق حنظله قال مه"]}
+{"id": "muslim:54.37", "ext": "muslim/6349", "by": "edition", "lemma": ["قلما يريد غزوه الا وري بغيرها"]}
+{"id": "muslim:55.40", "ext": "muslim/6349", "by": "edition", "lemma": ["لم يتخلف عن رسول الله في غزوه غزاها قط غير غزوتين"]}
+{"id": "muslim:57.37", "ext": "muslim/6351", "by": "edition", "lemma": ["ما كشفت"]}
+{"id": "muslim:58.43", "ext": "muslim/6351", "by": "edition", "lemma": ["اشيروا علي في اناس ابنوا اهلي"]}
+{"id": "muslim:50.40", "ext": "muslim/6405", "by": "lemma", "lemma": ["احد اصبر علي اذي يسمعه من الله"], "near": "muslim:49.37"}
+{"id": "muslim:68.35", "ext": "muslim/6427", "by": "lemma", "lemma": ["سراياه يفتنون الناس"], "near": "muslim:66.35"}
+{"id": "muslim:80.35", "ext": "muslim/6442", "by": "lemma", "lemma": ["غفر الله لك ما تقدم من ذنبك وما تاخر قال افلا اكون عبدا شكورا"], "near": "muslim:79.30"}
+{"id": "muslim:81.33", "ext": "muslim/6442", "by": "lemma", "lemma": ["لك ما تقدم من ذنبك وما تاخر قال", "افلا اكون عبدا شكورا", "هذا وقد غفر"], "near": "muslim:79.30"}
+{"id": "muslim:83.30", "ext": "muslim/6446", "by": "lemma", "lemma": ["الا كراهيه ان املكم ان رسول الله كان يتخولنا بالموعظه في الايام", "السامه علينا", "ما يمنعني ان"], "near": "muslim:82.29"}
+{"id": "muslim:2.70", "ext": "muslim/6451", "by": "repeat", "lemma": ["اعددت لعبادي الصالحين ما لا عين رات ولا اذن سمعت ولا خطر علي قلب بشر"], "near": "muslim:3.65"}
+{"id": "muslim:4.77", "ext": "muslim/6451", "by": "lemma", "lemma": ["اعددت لعبادي الصالحين ما لا عين رات ولا اذن سمعت ولا خطر علي قلب بشر ذخرا بله ما اطلعكم الله عليه", "ذخرا", "بله"], "near": "muslim:3.65"}
+{"id": "muslim:5.72", "ext": "muslim/6451", "by": "lemma", "lemma": ["ما لا عين رات ولا اذن سمعت ولا خطر علي قلب بشر"], "near": "muslim:3.65"}
+{"id": "muslim:16.64", "ext": "muslim/6468", "by": "lemma", "lemma": ["اخلاقهم علي خلق رجل احد", "مجامرهم الالوه", "علي صوره ابيهم"], "near": "muslim:15.77"}
+{"id": "muslim:19.54", "ext": "muslim/6472", "by": "lemma", "lemma": ["يها يشربون"], "near": "muslim:18.58"}
+{"id": "muslim:22.55", "ext": "muslim/6475", "by": "lemma", "lemma": ["تنعموا فلا"], "near": "muslim:21.53"}
+{"id": "muslim:25.59", "ext": "muslim/6479", "by": "lemma", "lemma": ["ستون ميلا في كل زاويه منها اهل", "طولها في السما ستون ميلا", "ستون ميلا"], "near": "muslim:24.46"}
+{"id": "muslim:37.50", "ext": "muslim/6495", "by": "lemma", "lemma": ["لا تزال جهنم تقول هل من مزيد حتي يضع يها رب العزه", "قدمه تقول قط قط"], "near": "muslim:36.52"}
+{"id": "muslim:38.51", "ext": "muslim/6495", "by": "lemma", "lemma": ["تقول هل من مزيد حتي يضع", "تقول قط قط", "لا تزال جهنم"], "near": "muslim:36.52"}
+{"id": "muslim:39.43", "ext": "muslim/6495", "by": "lemma", "lemma": ["لها خلقا"], "near": "muslim:36.52"}
+{"id": "muslim:43.41", "ext": "muslim/6499", "by": "lemma", "lemma": ["بين الجنه النار"], "near": "muslim:41.48"}
+{"id": "muslim:57.40", "ext": "muslim/6515", "by": "lemma", "lemma": ["حفاه عراه غرلا"], "near": "muslim:56.37"}
+{"id": "muslim:63.34", "ext": "muslim/6524", "by": "lemma", "lemma": ["كل مال نحلته عبدا حلال", "نحلته"], "near": "muslim:63.33"}
+{"id": "muslim:80.36", "ext": "muslim/6539", "by": "lemma", "lemma": ["من نوقش الحساب", "نوقش"], "near": "muslim:79.32"}
+{"id": "muslim:80.37", "ext": "muslim/6539", "by": "lemma", "lemma": ["من نوقش الحساب", "نوقش"], "near": "muslim:79.32"}
+{"id": "muslim:82.30", "ext": "muslim/6542", "by": "lemma", "lemma": ["لا يموتن احدكم الا وهو يحسن", "الا وهو يحسن الظن بالله"], "near": "muslim:81.35"}
+{"id": "muslim:83.31", "ext": "muslim/6542", "by": "lemma", "lemma": ["يبعث كل عبد علي ما مات عليه"], "near": "muslim:81.35"}
+{"id": "muslim:84.29", "ext": "muslim/6542", "by": "lemma", "lemma": ["ثم بعثوا علي"], "near": "muslim:81.35"}
+{"id": "muslim:2.71", "ext": "muslim/6548", "by": "lemma", "lemma": ["فتح اليوم من ردم ياجوج ماجوج مثل هذه", "حلق باصبعه الابهام التي تليها", "انهلك فينا الصالحون قال"], "near": "muslim:1.72"}
+{"id": "muslim:3.66", "ext": "muslim/6548", "by": "lemma", "lemma": ["فتح اليوم من ردم ياجوج ماجوج مثل هذه عقد", "عقد هيب بيده تسعين"], "near": "muslim:1.72"}
+{"id": "muslim:12.67", "ext": "muslim/6558", "by": "lemma", "lemma": ["تنه النايم يها خير من اليقظان اليقظان يها خير من القايم", "يها خير من القايم القايم يها خير من", "يها خير من الساعي"], "near": "muslim:11.60"}
+{"id": "muslim:15.78", "ext": "muslim/6562", "by": "lemma", "lemma": ["المسلمان بسيفيهما القاتل المقتول في النار", "المقتول في النار"], "near": "muslim:14.67"}
+{"id": "muslim:31.45", "ext": "muslim/6579", "by": "lemma", "lemma": ["عن جبل من ذهب"], "near": "muslim:29.49"}
+{"id": "muslim:58.47", "ext": "muslim/6616", "by": "lemma", "lemma": ["يخرب الكعبه ذو السويقتين من الحبشه"], "near": "muslim:57.41"}
+{"id": "muslim:59.43", "ext": "muslim/6616", "by": "lemma", "lemma": ["ذو السويقتين من الحبشه"], "near": "muslim:57.41"}
+{"id": "muslim:63.36", "ext": "muslim/6621", "by": "lemma", "lemma": ["المجان المطرقه", "المجان", "المطرقه"], "near": "muslim:62.36"}
+{"id": "muslim:101.28", "ext": "muslim/6657", "by": "lemma", "lemma": ["ليس باعور"], "near": "muslim:100.30"}
+{"id": "muslim:102.27", "ext": "muslim/6660", "by": "repeat", "lemma": ["ك ف ر", "مكتوب بين عينيه"], "near": "muslim:103.31"}
+{"id": "muslim:107.30", "ext": "muslim/6662", "by": "lemma", "lemma": ["الذي يراه نارا", "يراه"], "near": "muslim:105.30"}
+{"id": "muslim:108.24", "ext": "muslim/6662", "by": "lemma", "lemma": ["الذي يراه", "يراه"], "near": "muslim:105.30"}
+{"id": "muslim:111.29", "ext": "muslim/6667", "by": "edition", "lemma": ["يسيرون حتي ينتهوا الي جبل الخمر"]}
+{"id": "muslim:115.28", "ext": "muslim/6672", "by": "lemma", "lemma": ["قال هو اهون علي الله من ذلك"], "near": "muslim:114.25"}
+{"id": "muslim:120.27", "ext": "muslim/6678", "by": "lemma", "lemma": ["اتحفتنا برطب يقال له رطب ابن طاب", "سويق سلت", "الصلاه جامعه"], "near": "muslim:119.23"}
+{"id": "muslim:121.24", "ext": "muslim/6678", "by": "edition", "lemma": ["تاهت به سفينته"]}
+{"id": "muslim:122.27", "ext": "muslim/6678", "by": "lemma", "lemma": ["تميم الداري", "الي جزيره"], "near": "muslim:119.23"}
+{"id": "muslim:133.23", "ext": "muslim/6690", "by": "lemma", "lemma": ["بعثت انا الساعه"], "near": "muslim:132.32"}
+{"id": "muslim:134.23", "ext": "muslim/6690", "by": "lemma", "lemma": ["بعثت انا الساعه هكذا"], "near": "muslim:132.32"}
+{"id": "muslim:135.21", "ext": "muslim/6690", "by": "lemma", "lemma": ["وضم السبابه الوسطي", "بعثت انا الساعه"], "near": "muslim:132.32"}
+{"id": "muslim:137.27", "ext": "muslim/6694", "by": "lemma", "lemma": ["يدركه الهرم حتي تقوم الساعه", "ان يعش هذا الغلام عسي", "يدركه الهرم"], "near": "muslim:136.23"}
+{"id": "muslim:138.25", "ext": "muslim/6694", "by": "lemma", "lemma": ["ان عمر هذا لم يدركه الهرم حتي تقوم الساعه", "يدركه الهرم حتي تقوم الساعه", "هذا لم يدركه الهرم"], "near": "muslim:136.23"}
+{"id": "muslim:139.26", "ext": "muslim/6694", "by": "lemma", "lemma": ["يدركه الهرم حتي تقوم الساعه", "يدركه الهرم", "ان يوخر هذا"], "near": "muslim:136.23"}
+{"id": "muslim:143.24", "ext": "muslim/6700", "by": "lemma", "lemma": ["عجب الذنب"], "near": "muslim:141.20"}
+{"id": "muslim:15.80", "ext": "muslim/6715", "by": "lemma", "lemma": ["الا ورق الحبله", "الحبله"], "near": "muslim:13.69"}
+{"id": "muslim:19.57", "ext": "muslim/6720", "by": "lemma", "lemma": ["اللهم اجعل رزق ال محمد قوتا"], "near": "muslim:18.60"}
+{"id": "muslim:19.58", "ext": "muslim/6720", "by": "lemma", "lemma": ["كفافا"], "near": "muslim:18.60"}
+{"id": "muslim:49.40", "ext": "muslim/6757", "by": "repeat", "lemma": ["ليتكلم بالكلمه"], "near": "muslim:50.43"}
+{"id": "muslim:57.42", "ext": "muslim/6766", "by": "lemma", "lemma": ["تثاب"], "near": "muslim:56.39"}
+{"id": "muslim:58.48", "ext": "muslim/6766", "by": "lemma", "lemma": ["تثاب"], "near": "muslim:56.39"}
+{"id": "muslim:59.44", "ext": "muslim/6766", "by": "lemma", "lemma": ["ليكظم ما استطاع", "تثاب"], "near": "muslim:56.39"}
+{"id": "muslim:62.37", "ext": "muslim/6773", "by": "lemma", "lemma": ["التوراه"], "near": "muslim:61.38"}
+{"id": "muslim:u9102", "ext": "muslim/6793", "by": "edition", "lemma": ["كان قوت كل رجل"]}
+{"id": "muslim:4.81", "ext": "muslim/6799", "by": "lemma", "lemma": ["نزلت ليله جمع نحن مع رسول الله بعرفات", "اليوم اكملت لكم دينكم", "ذلك اليوم عيدا"], "near": "muslim:3.69"}
+{"id": "muslim:5.75", "ext": "muslim/6799", "by": "lemma", "lemma": ["اليوم اكملت لكم دينكم", "بعرفات في يوم جمعه", "ذلك اليوم عيدا"], "near": "muslim:3.69"}

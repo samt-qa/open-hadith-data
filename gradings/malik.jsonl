@@ -1,0 +1,1522 @@
+{"id":"malik:1","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:3","by":"unattributed","text":"حديث مرسل","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:6","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:9","by":"unattributed","text":"حديث حسن.","hadith":"hasan","source":"external-db"}
+{"id":"malik:10","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:11","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:13","by":"ibnhajar","text":"إسناده صحيح.","isnad":"sahih","ref":"الفتح (387/2).","source":"external-db"}
+{"id":"malik:15","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:16","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:17","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:18","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:19","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:20","by":"unattributed","text":"في سنده مجهول.","flaws":["majhul"],"source":"external-db"}
+{"id":"malik:21","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:22","by":"unattributed","text":"في سنده انقطاع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:24","by":"nawawi","text":"صحيح. رواه مالك.","general":"sahih","ref":"الخلاصة (1/ 251).","source":"external-db"}
+{"id":"malik:24","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:25","by":"unattributed","text":"مرسل، وقد أخرجه موصولا من حديث سعيد بن المسيب عن أبي هريرة: مسلم وغيره.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:26","by":"ibnhajar","text":"رواه مالك في الموطأ، عن زيد بن أسلم، مرسلا.","flaws":["mursal"],"ref":"الفتح (448/1).","source":"external-db"}
+{"id":"malik:26","by":"unattributed","text":"هذا الحديث في الموطآت لم يسنده عن زيد أحد من رواه الموطأ، وقد جاء معناه متصلا مسندا من وجوه صحاح ثابتة.","source":"external-db"}
+{"id":"malik:27","by":"unattributed","text":"هذا الحديث يتصل من وجوه كثيرة ثابتة.","source":"external-db"}
+{"id":"malik:28","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:29","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:30","by":"unattributed","text":"هكذا في الموطأ عند جميعهم مرسل إلا ما رواه محمد بن معمر عن روح بن عبادة عن صالح بن أبي الأخضر ومالك بن أنس عن الزهري عن سعيد عن أبي هريرة موصولا.","flaws":["mursal"],"qualified":true,"source":"external-db"}
+{"id":"malik:1.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:3.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:4.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:6.2","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:7.2","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:8.2","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:9.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:10.2","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:u55","by":"nawawi","text":"رواه مالك، والشافعي بإسناد صحيح.","isnad":"sahih","ref":"المجموع (2/ 19).","source":"external-db"}
+{"id":"malik:u55","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:12.2","by":"nawawi","text":"حديث صحيح. رواه مالك في \"الموطأ\"، والشافعي، وأبو داود، والترمذي، والنسائي، وغيرهم. قال البخاري في غير صحيحه: \"هو حديث صحيح\". وقال الترمذي: \"حديث حسن صحيح\".","hadith":"sahih","ref":"المجموع (1/ 82).","source":"external-db"}
+{"id":"malik:12.2","by":"unattributed","text":"حديث صحيح رجاله ثقات.","hadith":"sahih","source":"external-db"}
+{"id":"malik:13.2","by":"nawawi","text":"حديث صحيح. رواه مالك في \"الموطأ\"، وأبو داود، والترمذي، وغيرهم. قال الترمذي: \"حديث حسن صحيح\".","hadith":"sahih","ref":"المجموع (1/ 118).","source":"external-db"}
+{"id":"malik:13.2","by":"unattributed","text":"حسن صحيح","general":"hasan_sahih","source":"external-db"}
+{"id":"malik:14.2","by":"nawawi","text":"رواه مالك في \"الموطأ\"، إسناده صحيح إلى يحيى بن عبد الرحمن؛ لكنه مرسل منقطع، فإن يحيى وإن كان ثقة فلم يدرك عمر بل ولد في خلافة عثمان، إلا أن هذا المرسل له شواهد تقويه.","isnad":"sahih","flaws":["munqati","mursal"],"qualified":true,"ref":"المجموع (1/ 173، 174).","source":"external-db"}
+{"id":"malik:14.2","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:15.2","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:16.2","by":"unattributed","text":"هذا الحديث يتقوى بشاهد من حديث امرأة من بني عبد الأشهل قالت: سألت النبي فقلت: إن بيني وبين المسجد طريقا قذرة... الحديث","source":"external-db"}
+{"id":"malik:18.2","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:19.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:20.2","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:21.2","by":"unattributed","text":"حديث صحيح.","hadith":"sahih","source":"external-db"}
+{"id":"malik:22.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:u70","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:24.2","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:25.2","by":"unattributed","text":"هكذا هذا الحديث في الموطأ عند جميع الرواة فيما علمت مرسلا.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:26.2","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:27.2","by":"unattributed","text":"هكذا روى هذا الحديث عن مالك جماعة الرواة مرسلا إلا ما ذكره سحنون في رواية بعض الشيوخ عنه.","flaws":["mursal"],"qualified":true,"source":"external-db"}
+{"id":"malik:28.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:29.2","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:30.2","by":"unattributed","text":"صحيح.","general":"sahih","source":"external-db"}
+{"id":"malik:31","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:32","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:33","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:35","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:36","by":"unattributed","text":"هذا البلاغ رواه عن مالك: أبو مصعب الزهري وهو يتصل مسندا من حديث ثوبان ومتن الحديث صحيح.","hadith":"sahih","source":"external-db"}
+{"id":"malik:37","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:41","by":"unattributed","text":"هذا الحديث في الصحيحين من طريق عروة بن المغيرة عن أبيه.","source":"external-db"}
+{"id":"malik:44","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:46","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:47","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:51","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:53","by":"unattributed","text":"هذا إسناد ليس بمتصل.","source":"external-db"}
+{"id":"malik:54","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:55","by":"unattributed","text":"للحديث شواهد يتقوى بها.","source":"external-db"}
+{"id":"malik:58","by":"nawawi","text":"رواه مالك في \"الموطأ\" والثلاثة بأسانيد صحيحة.","isnad":"sahih","ref":"الخلاصة (1/ 133).","source":"external-db"}
+{"id":"malik:58","by":"unattributed","text":"صحيح.","general":"sahih","source":"external-db"}
+{"id":"malik:59","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:60","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:62","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:63","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:64","by":"nawawi","text":"هذا إسناد في نهاية الصحة.","ref":"الخلاصة (1/ 134).","source":"external-db"}
+{"id":"malik:64","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:65","by":"nawawi","text":"هذا إسناد في نهاية الصحة.","ref":"الخلاصة (1/ 134).","source":"external-db"}
+{"id":"malik:65","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:67","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:68","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:69","by":"nawawi","text":"هذا الأثر عن ابن عمر رضي الله عنهما، صحيح. رواه مالك في الموطأ، والبيهقي، وغيرهما.","ref":"المجموع (1/ 368).","source":"external-db"}
+{"id":"malik:69","by":"nawawi","text":"رواه مالك، صحيح موقوف.","flaws":["mawquf"],"ref":"الخلاصة (1/ 107).","source":"external-db"}
+{"id":"malik:69","by":"unattributed","text":"وصله البخاري.","source":"external-db"}
+{"id":"malik:70","by":"nawawi","text":"هذا الأثر عن ابن عمر رضي الله عنهما، صحيح. رواه مالك في الموطأ، والبيهقي، وغيرهما.","ref":"المجموع (1/ 368).","source":"external-db"}
+{"id":"malik:70","by":"nawawi","text":"رواه مالك، صحيح موقوف.","flaws":["mawquf"],"ref":"الخلاصة (1/ 107).","source":"external-db"}
+{"id":"malik:70","by":"unattributed","text":"وصله البخاري.","source":"external-db"}
+{"id":"malik:71","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:73","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:74","by":"nawawi","text":"صحيح. رواه مالك في \"الموطأ\" بإسناده الصحيح.","general":"sahih","ref":"المجموع (2/ 137).","source":"external-db"}
+{"id":"malik:76","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:77","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:78","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:79","by":"ibnhajar","text":"رواه مالك مرسلا.","flaws":["mursal"],"ref":"الفتح (122/2).","source":"external-db"}
+{"id":"malik:79","by":"unattributed","text":"هذا المتن قد روي في الصحيحين موصولا من حديث أبي سلمة عن أبي هريرة.","source":"external-db"}
+{"id":"malik:80","by":"unattributed","text":"حديث حسن.","hadith":"hasan","source":"external-db"}
+{"id":"malik:81","by":"unattributed","text":"حديث حسن.","hadith":"hasan","source":"external-db"}
+{"id":"malik:82","by":"unattributed","text":"حديث حسن.","hadith":"hasan","source":"external-db"}
+{"id":"malik:84","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:85","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:86","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:87","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:88","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:89","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:91","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:93","by":"unattributed","text":"لا أعلم أحدا روى هذا الحديث مسندا بهذا اللفظ: أن رجلا سأل رسول الله هكذا، ومعناه صحيح ثابت.","source":"external-db"}
+{"id":"malik:94","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:97","by":"nawawi","text":"صحيح، رواه مالك في الموطأ، وذكره البخاري تعليقا.","general":"sahih","ref":"الخلاصة (1/ 233).","source":"external-db"}
+{"id":"malik:97","by":"unattributed","text":"في سنده مرجانة والدة علقمة، لم يوثقها غير ابن حبان والعجلي.","source":"external-db"}
+{"id":"malik:100","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:102","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:103","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:104","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:105","by":"nawawi","text":"صحيح، رواه مالك، والشافعي، وأحمد، وأبو داود، والنسائي بأسانيد على شرط البخاري، ومسلم.","general":"sahih","ref":"الخلاصة (1/ 238).","source":"external-db"}
+{"id":"malik:105","by":"nawawi","text":"حديث صحيح، رواه مالك في الموطأ، والشافعي، وأحمد، في مسندهما، وأبو داود، والنسائي، وابن ماجه، في سننهم بأسانيد صحيحة على شرط البخاري، ومسلم.","hadith":"sahih","isnad":"sahih","ref":"المجموع (2/ 415).","source":"external-db"}
+{"id":"malik:105","by":"unattributed","text":"سليمان بن يسار لم يسمع من أم سلمة، فرواية الموطأ منقطعة.","source":"external-db"}
+{"id":"malik:106","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:109","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:110","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:111","by":"unattributed","text":"قد روي مسندا متصلا عن يحيى بن سعيد عن أنس من وجوه صحاح، وهو محفوظ ثابت من حديث أنس ومن حديث أبي هريرة.","source":"external-db"}
+{"id":"malik:113","by":"ibnhajar","text":"أخرجه ابن ماجه من رواية صالح بن أبي الأخضر، عن الزهري، عن عبيد. وصالح، ضعيف. وقد خالفه مالك؛ فرواه عن الزهري، عن عبيد بن السباق، بمعناه مرسلا. فإن كان صالح حفظ فيه ابن عباس، احتمل أن يكون ذكره بعد ما نسيه، أو عكس ذلك.الفتح (373/2). وقال أيضا: وفي الموطأ في أثناء حديث: \"عليكم بالسواك\" ولا يثبت. الفتح (376/2). وقال أيضا: وقع في الموطأ: عن الزهري، عن عبيد بن السباق، مرسلا وهو في أثناء حديث وصله ابن ماجه، من طريق صالح بن أبي الأخضر، عن الزهري، يذكر ابن عباس فيه، وسبق الكلام عليه. ورواه معمر، عن الزهري، قال: أخبرني من لا أتهم من أصحاب محمد صلى الله عليه وسلم، أنهم سمعوه يقول ذلك. الفتح (376/2).","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:113","by":"unattributed","text":"رواية مالك المرسلة هي الأصح.","source":"external-db"}
+{"id":"malik:114","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:115","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:1.3","by":"unattributed","text":"المشهور من الروايات الحديث المرفوع المسند من طريق محمد بن عبد الله بن زيد عن أبيه.","source":"external-db"}
+{"id":"malik:2.3","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (691).","source":"external-db"}
+{"id":"malik:2.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:3.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:4.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:5.3","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:6.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:9.3","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:10.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:11.3","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:14.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:15.3","by":"unattributed","text":"رواه عن مالك مرسلا: أبو مصعب الزهري، وسويد بن سعيد، ورواه موصولا من حديث الزهري عن سالم عن أبيه أن رسول الله، القعنبي عن مالك عند البخاري.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:16.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:17.3","by":"unattributed","text":"لا أعلم بين رواة الموطأ خلافا في إرسال هذا الحديث.","source":"external-db"}
+{"id":"malik:18.3","by":"unattributed","text":"هكذا هذا الحديث مرسلا عند كل من رواه عن مالك.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:19.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:u218","by":"unattributed","text":"صحيح.","general":"sahih","source":"external-db"}
+{"id":"malik:21.3","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:23.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:24.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:25.3","by":"nawawi","text":"رواه مالك \"الموطأ\" بإسناده الصحيح.","ref":"المجموع (3/ 383).","source":"external-db"}
+{"id":"malik:25.3","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:26.3","by":"nawawi","text":"صحيح، رواه مالك في الموطأ.","general":"sahih","ref":"الخلاصة (1/ 390).","source":"external-db"}
+{"id":"malik:26.3","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:27.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:28.3","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:29.3","by":"unattributed","text":"صحيح.","general":"sahih","source":"external-db"}
+{"id":"malik:31.2","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:32.2","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:34.2","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:35.2","by":"unattributed","text":"الفرافصة بن عمير الحنفي لم يوثقه غير ابن حبان والعجلي، وباقي رجاله ثقات.","source":"external-db"}
+{"id":"malik:36.2","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:37.2","by":"unattributed","text":"إسناده مرسل، وقد اختلف فيه على العلاء.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:38.2","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:39.2","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:43.2","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:44.2","by":"unattributed","text":"صحيح.","general":"sahih","source":"external-db"}
+{"id":"malik:u251","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:45.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:46.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:47.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:48.2","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:51.2","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:52.2","by":"nawawi","text":"رواه مالك بإنسناده الصحيح.","ref":"الخلاصة (1/ 425).","source":"external-db"}
+{"id":"malik:52.2","by":"unattributed","text":"صحيح.","general":"sahih","source":"external-db"}
+{"id":"malik:54.2","by":"nawawi","text":"رواه مالك في \"الموطأ\"، والبيهقي في \"السنن\" بالإسناد الصحيح.","ref":"الأذكار (ص 64).","source":"external-db"}
+{"id":"malik:54.2","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:55.2","by":"nawawi","text":"صحيح، رواه مالك في الموطأ.","general":"sahih","ref":"المجموع (3/ 457).","source":"external-db"}
+{"id":"malik:55.2","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:56.2","by":"nawawi","text":"صحيح، رواه مالك في الموطأ.","general":"sahih","ref":"المجموع (3/ 457).","source":"external-db"}
+{"id":"malik:56.2","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:57.2","by":"unattributed","text":"مليح بن عبد الله السعدي، لم أجد له ترجمة في و و و، وقد ذكره أبو حاتم في وسكت عليه.","source":"external-db"}
+{"id":"malik:58.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:59.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:60.2","by":"unattributed","text":"هذا حديث منقطع عند جميع رواة الموطأ.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:61.2","by":"unattributed","text":"هذا حديث منقطع عند جميع رواة الموطأ.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:62.2","by":"unattributed","text":"هكذا روى هذا الحديث عن مالك جميع رواه الموطأ عنه، ولا أعلم أحدا أسنده عن مالك إلا الوليد بن مسلم، فإنه وصله وأسنده عن مالك.","qualified":true,"source":"external-db"}
+{"id":"malik:63.2","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:64.2","by":"unattributed","text":"حديث حسن.","hadith":"hasan","source":"external-db"}
+{"id":"malik:65.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:66.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:67.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:68.2","by":"unattributed","text":"هذا مرسل عند جميع الرواة عن مالك إلا معن بن عيسى؛ فإنه رواه عن مالك عن هشام عن أبيه عن عائشة مسندا، وكذلك يرويه جماعة أصحاب هشام عن هشام مسندا عن أبيه عن عائشة.","flaws":["mursal"],"qualified":true,"source":"external-db"}
+{"id":"malik:69.2","by":"unattributed","text":"هذا الحديث لا أعلمه يروى من غير هذا الوجه، وهو منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:70.2","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:1.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.4","by":"iraqi","text":"ذكره مالك في الموطأ بلاغا بغير إسناد وقال ابن عبد البر: لا يوجد في الموطأ إلا مرسلا لا إسناد له. وكذا قال حمزة الكناني إنه لم يرد من غير طريق مالك، وقال أبو طاهر الأنماطي: وقد طال بحثي عنه وسؤالي عنه للأئمة والحفاظ فلم أظفر به ولا سمعت عن أحد أنه ظفر به، قال: وادعى بعض طلبة الحديث أنه وقع له مسندا.","ref":"المغني (3639).","source":"external-db"}
+{"id":"malik:2.4","by":"unattributed","text":"هذا الحديث بهذا اللفظ لا أعلمه يروى عن النبي بوجه من الوجوه مسندا ولا مقطوعا من غير هذا الوجه، والله أعلم.","flaws":["maqtu"],"source":"external-db"}
+{"id":"malik:3.4","by":"iraqi","text":"ذكره مالك في الموطأ بلاغا بغير إسناد وقال ابن عبد البر: لا يوجد في الموطأ إلا مرسلا لا إسناد له. وكذا قال حمزة الكناني إنه لم يرد من غير طريق مالك، وقال أبو طاهر الأنماطي: وقد طال بحثي عنه وسؤالي عنه للأئمة والحفاظ فلم أظفر به ولا سمعت عن أحد أنه ظفر به، قال: وادعى بعض طلبة الحديث أنه وقع له مسندا.","ref":"المغني (3639).","source":"external-db"}
+{"id":"malik:3.4","by":"unattributed","text":"هذا الحديث بهذا اللفظ لا أعلمه يروى عن النبي بوجه من الوجوه مسندا ولا مقطوعا من غير هذا الوجه، والله أعلم.","flaws":["maqtu"],"source":"external-db"}
+{"id":"malik:1.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:3.5","by":"unattributed","text":"هكذا رواه أكثر رواة الموطأ عن مالك مرسلا.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:4.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:5.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:6.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:7.4","by":"nawawi","text":"حديث صحيح، رواه الشافعي في الأم بإسنادين صحيحين، ورواه مالك في الموطأ بمعناه.","hadith":"sahih","ref":"المجموع (4/ 550).","source":"external-db"}
+{"id":"malik:7.4","by":"nawawi","text":"صحيح، رواه مالك في الموطأ.","general":"sahih","ref":"الخلاصة (2/ 808).","source":"external-db"}
+{"id":"malik:7.4","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:8.4","by":"nawawi","text":"حديث صحيح، رواه مالك في \" الموطأ \" بإسناده الصحيح.","hadith":"sahih","ref":"الخلاصة (2/ 806).","source":"external-db"}
+{"id":"malik:8.4","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:9.4","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:13.4","by":"unattributed","text":"سنده إلى ابن شهاب صحيح.","source":"external-db"}
+{"id":"malik:15.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:16.4","by":"nawawi","text":"رواه مالك في \"الموطأ\"، وأبو داود بإسناد على شرط الصحيحين. ورواه الترمذي، والنسائي بمعناه.","ref":"الخلاصة (2/ 753).","source":"external-db"}
+{"id":"malik:16.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:17.4","by":"ibnhajar","text":"في الموطأ، عن يحيى بن سعيد الأنصاري: أنه بلغه أن رسول الله صلى الله عليه وسلم، قال: «ما على أحدكم لو اتخذ ثوبين لجمعته، سوى ثوبي مهنته». ووصله ابن عبد البر في التمهيد، من طريق يحيى بن سعيد الأموي، عن يحيى بن سعيد الأنصاري، عن عمرة، عن عائشة رضي الله عنها. وفي إسناده نظر؛ فقد رواه أبو داود، من طريق عمرو بن الحارث. وسعيد بن منصور، عن ابن عيينة. وعبد الرزاق، عن الثوري. -ثلاثتهم-، عن يحيى بن سعيد، عن محمد بن يحيى بن حبان، مرسلا. ووصله أبو داود، وابن ماجه من وجه آخر، عن محمد بن يحيى، عن عبد الله بن سلام. ولحديث عائشة طريق عند ابن خزيمة، وابن ماجه.","ref":"الفتح (2/ 374).","source":"external-db"}
+{"id":"malik:17.4","by":"unattributed","text":"هذا الحديث يتصل من وجوه حسان عن النبي من حديث عائشة وغيرها.","source":"external-db"}
+{"id":"malik:u319","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:18.4","by":"unattributed","text":"في سنده جهالة، له شاهد.","flaws":["majhul"],"source":"external-db"}
+{"id":"malik:19.4","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:20.4","by":"unattributed","text":"هذا الحديث يستند من وجوه عن النبي، أحسنها إسنادا حديث أبي الجعد الضمري.","source":"external-db"}
+{"id":"malik:21.4","by":"unattributed","text":"هكذا رواه جماعة رواة الموطأ مرسلا، وهو يتصل من وجوه ثابتة من غير حديث مالك.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:1.6","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.6","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:3.6","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:4.5","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:5.5","by":"nawawi","text":"رواه مالك في الموطأ، عن يزيد بن رومان، ورواه البيهقي، لكنه مرسل، فإن يزيد بن رومان لم يدرك عمر.","ref":"المجموع (4/ 33).","source":"external-db"}
+{"id":"malik:5.5","by":"unattributed","text":"ضعيف لانقطاعه.","general":"daif","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:1.7","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:2.7","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:3.7","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:4.6","by":"unattributed","text":"هذا حديث منقطع من رواية إسماعيل ابن أبي حكيم وقد يتصل معنى ولفظا عن النبي صلى الله عليه وسلم من حديث مالك وغيره من طرق صحاح ثابتة.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:5.6","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:6.6","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:7.6","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:8.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:9.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:10.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:11.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:12.5","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:13.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:14.5","by":"nawawi","text":"حديث صحيح. رواه أبو داود، وغيره بأسانيد صحيحة.","hadith":"sahih","qualified":true,"ref":"المجموع (3/ 17).","source":"external-db"}
+{"id":"malik:14.5","by":"unattributed","text":"إسناد هذا الحديث ضعيف.","isnad":"daif","source":"external-db"}
+{"id":"malik:15.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:16.5","by":"unattributed","text":"ضعيف","general":"daif","source":"external-db"}
+{"id":"malik:17.5","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:18.5","by":"unattributed","text":"إسناده منقطع، وله شاهد.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:19.5","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:20.5","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:21.5","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:22.4","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:24.4","by":"unattributed","text":"إسناده منقطع، ولكن له شواهد.","flaws":["munqati"],"qualified":true,"source":"external-db"}
+{"id":"malik:29.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:30.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:31.3","by":"unattributed","text":"هكذا أخرجه مالك عن شريك مرسلا تابعه عليه الثوري والدراوردي- فيما قاله أبو حاتم الرازي- وخالفه محمد بن عمارة وإبراهيم ين طهمان فروياه عن شريك عن أنس مرفوعا.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:32.3","by":"unattributed","text":"إسناده منقطع، وله شاهد.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:33.3","by":"unattributed","text":"إسناده منقطع، وله شاهد.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:1.8","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.8","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:3.8","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:4.7","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:5.7","by":"unattributed","text":"لم يختلف عن مالك في إسناد هذا الحديث وإرساله ولا يحفظ هذا اللفظ عن النبي صلى الله عليه وسلم مسندا ومعناه محفوظ من وجوه ثابتة.","source":"external-db"}
+{"id":"malik:6.7","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:7.7","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:u385","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:8.6","by":"nawawi","text":"صحيح، رواه مالك في \" الموطأ \".","general":"sahih","ref":"الخلاصة (2/ 666).","source":"external-db"}
+{"id":"malik:8.6","by":"unattributed","text":"صحيح.","general":"sahih","source":"external-db"}
+{"id":"malik:9.6","by":"nawawi","text":"صحيح في \"الموطأ\".","general":"sahih","ref":"الخلاصة (2/ 666).","source":"external-db"}
+{"id":"malik:11.6","by":"unattributed","text":"سنده رجل مجهول، ولكن له شواهد.","flaws":["majhul"],"qualified":true,"source":"external-db"}
+{"id":"malik:12.6","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:13.6","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:14.6","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:16.6","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:17.6","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:18.6","by":"unattributed","text":"لم يختلف عن مالك -فيما علمت- في إرسال هذا الحديث وقد أسنده جماعة عن هشام بن عروة عن أبيه عن عائشة منهم حماد بن سلمة وابن نمير وأبو أسامة","source":"external-db"}
+{"id":"malik:19.6","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:20.6","by":"unattributed","text":"هكذا روى هذا الحديث عن مالك جماعة الرواة فيما علمت بهذا الإسناد مرسلا.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:21.6","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:22.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:23.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:25.5","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:29.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:30.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:33.4","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:35.3","by":"unattributed","text":"إسناده منقطع أو معضل.","flaws":["mudal","munqati"],"source":"external-db"}
+{"id":"malik:36.3","by":"unattributed","text":"حديث ضعيف.","hadith":"daif","source":"external-db"}
+{"id":"malik:37.3","by":"unattributed","text":"حديث ضعيف.","hadith":"daif","source":"external-db"}
+{"id":"malik:1.9","by":"unattributed","text":"رواه عن مالك مرسلا: أبو مصعب، وسويد بن سعيد، ومحمد بن الحسن الشيباني.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:2.9","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:3.9","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:4.8","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:5.8","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:7.8","by":"unattributed","text":"هكذا رواه جماعة الرواة عن مالك ولم يقم مالك إسناد هذا الحديث أيضا.","source":"external-db"}
+{"id":"malik:8.7","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:9.7","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:10.7","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:11.7","by":"nawawi","text":"رواه مالك بإسناده الصحيح في الموطأ","ref":"المجموع (4/ 328).","source":"external-db"}
+{"id":"malik:11.7","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:12.7","by":"nawawi","text":"رواه مالك بإسناده الصحيح في الموطأ.","ref":"المجموع (4/ 328).","source":"external-db"}
+{"id":"malik:12.7","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:13.7","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:16.7","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:17.7","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:19.7","by":"nawawi","text":"رواه مالك في الموطأ بإسناده الصحيح.","ref":"المجموع (8/ 92).","source":"external-db"}
+{"id":"malik:u452","by":"nawawi","text":"رواه مالك في الموطأ بإسناده الصحيح.","ref":"المجموع (8/ 92).","source":"external-db"}
+{"id":"malik:21.7","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:25.6","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:26.6","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:27.6","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:28.6","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:29.6","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:30.6","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:31.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:32.5","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:33.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:34.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:35.4","by":"unattributed","text":"إسناده صحيح، وهو موقوف على كعب الأحبار.","isnad":"sahih","flaws":["mawquf"],"source":"external-db"}
+{"id":"malik:36.4","by":"unattributed","text":"إسناده منقطع؛ وله شاهد.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:37.4","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:38.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:39.3","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:40.3","by":"unattributed","text":"إسناده منقطع، وله شاهد.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:u480","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:43.3","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:44.3","by":"unattributed","text":"في سنده انقطاع، بين نافع وعمر، ولكن له شاهد.","flaws":["munqati"],"qualified":true,"source":"external-db"}
+{"id":"malik:45.3","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:47.3","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:48.3","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:49.3","by":"unattributed","text":"صحيح.","general":"sahih","source":"external-db"}
+{"id":"malik:50.3","by":"unattributed","text":"إسناده منقطع، فإن زيد بن أسلم لم يدرك عمر رضي الله عنه، وله شاهد.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:51.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:52.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:55.3","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:57.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:59.3","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:61.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:63.3","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:65.3","by":"unattributed","text":"حسنه شعيب لشواهده. (مسند أحمد).","source":"external-db"}
+{"id":"malik:66.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:67.3","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:68.3","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:69.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:70.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:71.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:72.2","by":"unattributed","text":"لم يختلف الرواة عن مالك في إرسال هذا الحديث عن النعمان بن مرة، وهو حديث صحيح يستند من وجوه من حديث أبي هريرة وأبي سعيد.","hadith":"sahih","source":"external-db"}
+{"id":"malik:73.2","by":"unattributed","text":"هذا الحديث مرسل في الموطأ عند جميعهم.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:74.2","by":"nawawi","text":"صحيح، رواه مالك في \" الموطأ \" عن نافع. ورفعه بعضهم، ورفعه ضعيف.","general":"sahih","ref":"الخلاصة (1/ 340).","source":"external-db"}
+{"id":"malik:74.2","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:76.2","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:81.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:82.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:83.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:84.2","by":"unattributed","text":"هكذا رواه سائر رواة الموطأ عن مالك، إلا روح بن عبادة فإنه رواه عن مالك متصلا مسندا.","qualified":true,"source":"external-db"}
+{"id":"malik:85.2","by":"unattributed","text":"لا خلاف عن مالك في إرسال هذا الحديث.","source":"external-db"}
+{"id":"malik:86.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:87.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:87.2","by":"unattributed","text":"صحيح الإسناد عن عثمان","isnad":"sahih","source":"external-db"}
+{"id":"malik:88.2","by":"unattributed","text":"هذا إسناد ضعيف","isnad":"daif","source":"external-db"}
+{"id":"malik:90.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:91.2","by":"unattributed","text":"أما قصة الأخوين فليست تحفظ من حديث سعد بن أبي وقاص إلا في مرسل مالك هذا.","flaws":["mursal"],"qualified":true,"source":"external-db"}
+{"id":"malik:93.2","by":"unattributed","text":"أخرجه عن مالك متصلا: أبو مصعب الزهري، وسويد بن سعيد.","source":"external-db"}
+{"id":"malik:94.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:95.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.10","by":"nawawi","text":"الأثر صحيح، رواه مالك في الموطأ عن نافع، ورواه الشافعي، وغيره عن مالك، عن نافع.","hadith":"sahih","ref":"المجموع (5/ 6). | الخلاصة (2/ 819).","source":"external-db"}
+{"id":"malik:2.10","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:3.10","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:4.9","by":"unattributed","text":"إسناده معضل","flaws":["mudal"],"source":"external-db"}
+{"id":"malik:5.9","by":"nawawi","text":"هذا المنقول عن علي، وعثمان رضي الله عنهما، صحيح رواه مالك في \"الموطأ\" في باب صلاة العيد، ورواه الشافعي في \"الأم\" بإسناده الصحيح.","ref":"المجموع (4/ 583).","source":"external-db"}
+{"id":"malik:5.9","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:8.8","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:9.8","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:10.8","by":"unattributed","text":"حسن صحيح","general":"hasan_sahih","source":"external-db"}
+{"id":"malik:u567","by":"unattributed","text":"حسن صحيح","general":"hasan_sahih","source":"external-db"}
+{"id":"malik:1.11","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:2.11","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:3.11","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:1.12","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.12","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:3.12","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:4.11","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:1.13","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.13","by":"nawawi","text":"رواه أبو داود بإسناد حسن متصلا، ورواه مالك في الموطأ مرسلا.","flaws":["mursal"],"qualified":true,"ref":"الخلاصة (2/ 880).","source":"external-db"}
+{"id":"malik:2.13","by":"unattributed","text":"حسن","general":"hasan","source":"external-db"}
+{"id":"malik:3.13","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:4.12","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:6.10","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:1.14","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.14","by":"unattributed","text":"صحيح لغيره.","hadith":"sahih","source":"external-db"}
+{"id":"malik:3.14","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:4.13","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:5.11","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:6.11","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:7.10","by":"unattributed","text":"هو مرسل ومعناه ثابت من حديث البراء","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:8.9","by":"unattributed","text":"إسناده منقطع ولكن يشهد له الذي قبله","flaws":["munqati"],"qualified":true,"source":"external-db"}
+{"id":"malik:9.9","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:10.9","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:11.9","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:12.9","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:13.9","by":"unattributed","text":"سنده منقطع، وقد وصله مسلم والنسائي عن زينب امرأة عبد الله بن مسعود فهو حديث حسن","hadith":"hasan","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:15.8","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:1.15","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:2.15","by":"unattributed","text":"رجاله ثقات، لكن ابن سيرين لم يسمع من عمر","qualified":true,"source":"external-db"}
+{"id":"malik:3.15","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:5.12","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:6.12","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:7.11","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:8.10","by":"unattributed","text":"هذا الحديث لم يختلف الرواة عن مالك في إرساله.","source":"external-db"}
+{"id":"malik:9.10","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:10.10","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:12.10","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:13.10","by":"unattributed","text":"في سنده جهالة رجل من أهل مصر، ولكن له شواهد بمعناه يقوى بها","flaws":["majhul"],"qualified":true,"source":"external-db"}
+{"id":"malik:14.9","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:16.8","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:17.8","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:18.8","by":"unattributed","text":"صحيح.","general":"sahih","source":"external-db"}
+{"id":"malik:19.8","by":"unattributed","text":"إسناده منقطع ولكن له شواهد بمعناه يقوى بها","flaws":["munqati"],"qualified":true,"source":"external-db"}
+{"id":"malik:20.8","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:21.8","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:22.7","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:24.7","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:25.7","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:26.7","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:27.7","by":"unattributed","text":"إسناده معضل، ولكن لفقراته شواهد بالمعنى يقوى بها","flaws":["mudal"],"qualified":true,"source":"external-db"}
+{"id":"malik:28.7","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:29.7","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:30.7","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:31.6","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:32.6","by":"unattributed","text":"لا خلاف عن مالك في إرسال هذا الحديث كما رأيت، ولا أحفظه بهذا الإسناد مسندا من وجه يحتج بمثله.","source":"external-db"}
+{"id":"malik:33.6","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:34.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:35.5","by":"unattributed","text":"هكذا روى يحيى هذا الحديث بهذا الإسناد وقد اضطربت فيه رواة الموطأ عن مالك اضطرابا شديدا ورواية يحيى هذه أولى بالصواب عندي وقد صحح البخاري وأبو حاتم سماع عبد الله بن عبد الله بن جابر بن عتيك من ابن عمر.","flaws":["mudtarib"],"source":"external-db"}
+{"id":"malik:36.5","by":"unattributed","text":"مثل هذا يستحيل أن يكون رأيا واجتهادا، وإنما هو موقوف، وهو خبر محفوظ عن النبي صلى الله عليه وسلم.","flaws":["mawquf"],"source":"external-db"}
+{"id":"malik:37.5","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:44.4","by":"ibnhajar","text":"حديث مرسل، مع قوة رجاله.","flaws":["mursal"],"ref":"الفتح (63/2).","source":"external-db"}
+{"id":"malik:44.4","by":"unattributed","text":"صحيح، إلا قوله: \"فإذا استوت قارنها فإذا زالت فارقها\".","general":"sahih","qualified":true,"source":"external-db"}
+{"id":"malik:45.4","by":"unattributed","text":"هكذا أرسله مالك، ولا يصح عنه إلا مرسلا.","flaws":["mursal"],"qualified":true,"source":"external-db"}
+{"id":"malik:46.4","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:47.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:48.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:49.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:50.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:1.16","by":"unattributed","text":"هكذا رواه سائر رواة الموطأ مرسلا إلا سعيد بن عفير فإنه جعله عن مالك عن جعفر بن محمد عن أبيه عن عائشة فإن صحت روايته فهو متصل والحكم عندي فيه أنه مرسل عند مالك لرواية الجماعة له عن مالك كذلك","flaws":["mursal"],"qualified":true,"source":"external-db"}
+{"id":"malik:2.16","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:3.16","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:4.15","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:5.13","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:6.13","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:7.12","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:8.11","by":"unattributed","text":"هكذا هذا الحديث في الموطأ مرسل عند الرواة عند مالك للموطأ، وقد وصله عن مالك قوم، والصحيح فيه عن مالك الإرسال.","flaws":["mursal"],"qualified":true,"source":"external-db"}
+{"id":"malik:12.11","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:13.11","by":"unattributed","text":"ضعيف","general":"daif","source":"external-db"}
+{"id":"malik:14.10","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:15.10","by":"unattributed","text":"لم يختلف على مالك في الموطأ في إرسال هذا الحديث وهو حديث مسند متصل صحيح من غير حديث مالك.","source":"external-db"}
+{"id":"malik:17.9","by":"unattributed","text":"سنده موقوف صحيح جدا","flaws":["mawquf"],"source":"external-db"}
+{"id":"malik:18.9","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:19.9","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:20.9","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:21.9","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:22.8","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:23.8","by":"unattributed","text":"إسناده صحيح كالشمس","isnad":"sahih","source":"external-db"}
+{"id":"malik:24.8","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:25.8","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:26.8","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:27.8","by":"unattributed","text":"لا أعلمه يروى على هذا النسق بوجه من الوجوه غير بلاغ مالك هذا ولكنه صحيح من وجوه مختلفة وأحاديث شتى جمعها مالك والله أعلم.","source":"external-db"}
+{"id":"malik:28.8","by":"unattributed","text":"لم يختلف عن مالك في إرسال هذا الحديث.","source":"external-db"}
+{"id":"malik:29.8","by":"unattributed","text":"لم يختلف عن مالك في إرسال هذا الحديث.","source":"external-db"}
+{"id":"malik:30.8","by":"unattributed","text":"رجاله ثقات، إلا أن يحيى بن سعيد لم يدرك عائشة، فهو منقطع","flaws":["munqati"],"qualified":true,"source":"external-db"}
+{"id":"malik:31.7","by":"unattributed","text":"رجاله ثقات، إلا أن يحيى بن سعيد لم يدرك عائشة، فهو منقطع","flaws":["munqati"],"qualified":true,"source":"external-db"}
+{"id":"malik:33.7","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:34.6","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:36.6","by":"nawawi","text":"صحيح، رواه مالك في \"الموطأ\"، والشافعي، وأحمد، وأبو داود، والنسائي، بأسانيد صحيحة.","isnad":"sahih","general":"sahih","ref":"الخلاصة (2/ 1056).","source":"external-db"}
+{"id":"malik:36.6","by":"unattributed","text":"صحيح.","general":"sahih","source":"external-db"}
+{"id":"malik:37.6","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:38.6","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:39.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:40.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:41.5","by":"unattributed","text":"مرسل صحيح","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:42.5","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:43.5","by":"unattributed","text":"إسناده إلى محمد بن كعب القرظي صحيح","source":"external-db"}
+{"id":"malik:44.5","by":"unattributed","text":"روي هذا الحديث مسندا من حديث مالك وغيره.","source":"external-db"}
+{"id":"malik:45.5","by":"unattributed","text":"روي هذا الحديث مسندا من حديث مالك وغيره.","source":"external-db"}
+{"id":"malik:46.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:u742","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:47.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:48.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:49.5","by":"unattributed","text":"صحيح.","general":"sahih","source":"external-db"}
+{"id":"malik:50.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:51.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:52.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:53.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:54.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:u751","by":"unattributed","text":"هكذا هو في الموطأ عند جماعة الرواة مرسلا مقطوعا لم يختلفوا في ذلك عن مالك وقد رويناه متصلا مسندا من وجه صالح حسن.","flaws":["maqtu","mursal"],"source":"external-db"}
+{"id":"malik:55.4","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:56.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:1.17","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.17","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:3.17","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:4.16","by":"unattributed","text":"في سنده إنقطاع","source":"external-db"}
+{"id":"malik:5.14","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:6.14","by":"unattributed","text":"صحيح الإسناد موقوف، وهو في حكم المرفوع","isnad":"sahih","flaws":["mawquf"],"source":"external-db"}
+{"id":"malik:7.13","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:8.12","by":"unattributed","text":"يروى متصلا مرفوعا عند أحمد وأبي داود والبيهقي ولا يصح.","source":"external-db"}
+{"id":"malik:9.12","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:10.12","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:11.12","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:12.12","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:13.12","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:14.11","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:21.10","by":"nawawi","text":"رواه مالك في \"الموطأ\" بإسناده الصحيح.","ref":"المجموع (6/ 13).","source":"external-db"}
+{"id":"malik:21.10","by":"ibnhajar","text":"روي مرفوعا وموقوفا، عن ابن عمر. أخرجه مالك، عن عبد الله بن دينار، عنه، موقوفا. وكذا أخرجه الشافعي، عنه. ووصله البيهقي، والطبراني، من طريق الثوري، عن عبد الله بن دينار، وقال: إنه ليس بمحفوظ. وأخرجه البيهقي أيضا، من رواية عبد الله بن نمير، عن عبيد الله بن عمر، عن نافع، عن ابن عمر، أورده مرفوعا، ثم قال: ليس بمحفوظ، والمشهور وقفه.","flaws":["mawquf"],"ref":"الفتح (272/3).","source":"external-db"}
+{"id":"malik:21.10","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:22.9","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:23.9","by":"unattributed","text":"حديث حسن","hadith":"hasan","source":"external-db"}
+{"id":"malik:24.9","by":"ibnhajar","text":"حديث معاذ، أخرجه أصحاب السنن. وقال الترمذي: حسن، وأخرجه الحاكم في المستدرك. وفي الحكم بصحته نظر؛ لأن مسروقا، لم يلق معاذا. وإنما حسنه الترمذي لشواهده؛ ففي الموطأ من طريق طاوس عن معاذ نحوه، وطاوس عن معاذ منقطع أيضا. وفي الباب عن علي عند أبي داود.","flaws":["munqati"],"ref":"الفتح (324/3).","source":"external-db"}
+{"id":"malik:26.9","by":"nawawi","text":"صحيح. رواه مالك في \"الموطأ\" بإسناد صحيح.","isnad":"sahih","general":"sahih","ref":"المجموع (5/ 397).","source":"external-db"}
+{"id":"malik:26.9","by":"unattributed","text":"فيه جهالة ابن عبد الله بن سفيان","general":"daif","flaws":["majhul"],"source":"external-db"}
+{"id":"malik:28.9","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:u799","by":"unattributed","text":"فيه جهالة الرجلين من أشجع، ولكن يشهد له الأحاديث التي قبله، فهو بها حسن","general":"daif","flaws":["majhul"],"qualified":true,"source":"external-db"}
+{"id":"malik:29.9","by":"unattributed","text":"هكذا رواه مالك مرسلا، وتابعه على إرساله ابن عيينة، وإسماعيل بن أمية.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:30.9","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:31.8","by":"unattributed","text":"ضعيف","general":"daif","source":"external-db"}
+{"id":"malik:32.8","by":"unattributed","text":"ضعيف","general":"daif","source":"external-db"}
+{"id":"malik:33.8","by":"unattributed","text":"هذا الحديث يتصل من وجوه صحاح ثابتة عن النبي صلى الله عليه وسلم من حديث ابن عمر وجابر ومعاذ.","source":"external-db"}
+{"id":"malik:37.7","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:41.6","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:42.6","by":"unattributed","text":"هذا حديث منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:43.6","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:44.6","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:45.6","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:46.6","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:47.6","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:49.6","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:50.6","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:51.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:52.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:53.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:55.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:1.18","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.18","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:4.17","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:5.15","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:6.15","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:7.14","by":"unattributed","text":"لم يختلف الرواة عن مالك في إرسال هذا الحديث بهذا الإسناد وهو متصل في الموطأ من حديث مالك عن أبي حازم عن سهل بن سعد.","source":"external-db"}
+{"id":"malik:8.13","by":"nawawi","text":"رواه مالك، والشافعي، والبيهقي بأسانيدهم الصحيحة.","ref":"المجموع (6/ 361).","source":"external-db"}
+{"id":"malik:8.13","by":"unattributed","text":"إسناده منقطع، ولكن يشهد له معنى الحديث الذي قبله، فهو حديث حسن","hadith":"hasan","flaws":["munqati"],"qualified":true,"source":"external-db"}
+{"id":"malik:9.13","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:10.13","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:11.13","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:12.13","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:13.13","by":"unattributed","text":"صحيح بما بعده","general":"sahih","source":"external-db"}
+{"id":"malik:14.12","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:15.12","by":"unattributed","text":"إسناده منقطع، ولكن له شواهد بمعناه","flaws":["munqati"],"qualified":true,"source":"external-db"}
+{"id":"malik:16.11","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:17.11","by":"unattributed","text":"إسناده منقطع، ولكن له شواهد بمعناه","flaws":["munqati"],"qualified":true,"source":"external-db"}
+{"id":"malik:18.11","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:19.11","by":"nawawi","text":"رواه مالك، والشافعي، والبيهقي باسانيدهم الصحيحة.","ref":"المجموع (6/ 354).","source":"external-db"}
+{"id":"malik:19.11","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:20.11","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:21.11","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:22.10","by":"unattributed","text":"هذا حديث مسند صحيح.","source":"external-db"}
+{"id":"malik:23.10","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:24.10","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:25.10","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:27.10","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:28.10","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:29.10","by":"unattributed","text":"هكذا هذا الحديث في الموطأ عند جماعة الرواة مرسلا وقد روي معناه متصلا من وجوه صحاح.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:30.10","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:31.9","by":"unattributed","text":"إسناده منقطع، ولكن له شواهد بمعناه","flaws":["munqati"],"qualified":true,"source":"external-db"}
+{"id":"malik:33.9","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:34.8","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:35.8","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:36.8","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:37.8","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:38.8","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:39.7","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:44.7","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:46.7","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:47.7","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:50.7","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:51.6","by":"unattributed","text":"إسناده منقطع، ولكن له شواهد بمعناه","flaws":["munqati"],"qualified":true,"source":"external-db"}
+{"id":"malik:52.6","by":"unattributed","text":"إسناده منقطع، ولكن له شواهد بمعناه","flaws":["munqati"],"qualified":true,"source":"external-db"}
+{"id":"malik:54.6","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:56.6","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:57.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:58.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:60.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:1.19","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.19","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:8.14","by":"unattributed","text":"مرسلا؛ وحديث عائشة المتقدم يشهد له","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:9.14","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:10.14","by":"unattributed","text":"هكذا رواه مالك مرسلا، وهو عند غيره موصول.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:11.14","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:12.14","by":"unattributed","text":"هذا حديث منقطع، ولم يلق أبو النضر عبد الله بن أنيس ولا رآه، ولكنه يتصل من وجوه شتى صحاح ثابتة.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:13.14","by":"unattributed","text":"لا خلاف عن مالك في سنده ومتنه، وإنما هو لأنس عن عبادة بن الصامت.","source":"external-db"}
+{"id":"malik:15.13","by":"unattributed","text":"لا أعلم هذا الحديث يروى مسندا من وجه من الوجوه، ولا أعلمه في غير الموطأ مرسلا ولا مسندا وهذا أحد الأحاديث التي انفرد بها مالك.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:16.12","by":"unattributed","text":"قول ابن المسيب لا يكون رأيا ولا يؤخذ إلا توقيفا ومراسيله أصح المراسيل.","qualified":true,"source":"external-db"}
+{"id":"malik:1.20","by":"nawawi","text":"حديث صحيح، رواه مالك في الموطأ هكذا مرسلا عن القاسم أن أسماء ولدت، فذكره بكماله، وهذا اللفظ يقتضي إرسال الحديث، فإن القاسم تابعي، وهو القاسم بن محمد بن أبي بكر الصديق -رضي الله عنه- ورواه ابن ماجه كذلك في رواية له، ورواه مسلم في صحيحه عن القاسم عن عائشة أن أسماء ولدت... فذكره بلفظه هكذا متصلا بذكر عائشة، وكذلك رواه أبو داود في سننه، والدارمي، وابن ماجه في روايته الأخرى، وغيرهم، فالحديث متصل صحيح، وكفى به صحة رواية مسلم له في صحيحه، ووصله ثابت في صحيح مسلم من رواية عبيد الله بن عمر العمري، عن عبد الرحمن بن قاسم، عن أبيه، عن عائشة، وناهيك بهذا صحة، وثبت هذا الحديث في صحيح مسلم أيضا من رواية جابر بن عبد الله -رضي الله عنه-.","hadith":"sahih","flaws":["mursal"],"ref":"المجموع (7/ 211).","source":"external-db"}
+{"id":"malik:1.20","by":"unattributed","text":"هكذا هذا الحديث في الموطأ مرسلا عند جماعة الرواة عن مالك لم يختلفوا فيه فيما علمت إلا أن بعض الرواة يقول فيه: عن مالك عن عبد الرحمن بن القاسم عن أبيه أن أسماء، وبعضهم يقول فيه: عن أسماء أنها ولدت.","flaws":["mursal"],"qualified":true,"source":"external-db"}
+{"id":"malik:2.20","by":"unattributed","text":"وقد روي عن سعيد بن المسيب أيضا من وجوه صحاح وهو أيضا مرسل.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:3.20","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:4.19","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:5.17","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:6.17","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:8.15","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:9.15","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:10.15","by":"nawawi","text":"أثر صحيح. رواه مالك في \"الموطأ\" باسناد على شرط البخاري ومسلم.","hadith":"sahih","ref":"المجموع (7/ 351، 352).","source":"external-db"}
+{"id":"malik:11.15","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:12.15","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:13.16","by":"unattributed","text":"في سنده الفرافصة ابن عمير الحنفي، لم يوثقه غير ابن حبان والعجلي","source":"external-db"}
+{"id":"malik:13.17","by":"nawawi","text":"رواه مالك، والبيهقي، وهو صحيح عنه.","ref":"المجموع (7/ 268).","source":"external-db"}
+{"id":"malik:13.17","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:14.14","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:15.14","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:16.13","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:17.12","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:18.12","by":"unattributed","text":"هذا حديث مرسل عند جميع رواة الموطأ فيما علمت ولكنه يتصل من غير رواية مالك من طرق صحيحة عن عطاء بن أبي رباح.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:19.12","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:20.12","by":"unattributed","text":"في سنده جهالة الذين روى عنهم من أهله، ولكن يشهد له الذي بعده","flaws":["majhul"],"qualified":true,"source":"external-db"}
+{"id":"malik:22.11","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:23.11","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:24.11","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:25.11","by":"nawawi","text":"رواه مالك في الموطأ بإسناده الصحيح.","ref":"المجموع (7/ 204).","source":"external-db"}
+{"id":"malik:25.11","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:26.11","by":"unattributed","text":"إسناده صحيح إن كان الثقة عنده نافعا","isnad":"sahih","source":"external-db"}
+{"id":"malik:27.11","by":"unattributed","text":"إسناده صحيح إن كان الثقة عنده نافعا","isnad":"sahih","source":"external-db"}
+{"id":"malik:28.11","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:29.11","by":"unattributed","text":"لم يختلف الرواة عن مالك في إرسال هذا الحديث بهذا الإسناد وقد روي معناه مسندا من حديث ابن عمر وأنس من وجوه ثابتة.","source":"external-db"}
+{"id":"malik:30.11","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:31.10","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:32.10","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:34.9","by":"ibnhajar","text":"رواه مالك في \"الموطأ\"، وأصحاب السنن. وصححه الترمذي وابن خزيمة والحاكم، من طريق خلاد بن السائب، عن أبيه، مرفوعا. ورجاله ثقات، إلا أنه اختلف على التابعي في صحابيه.","qualified":true,"ref":"الفتح (408/3).","source":"external-db"}
+{"id":"malik:34.9","by":"unattributed","text":"هذا حديث اختلف في إسناده اختلافا كثيرا وأرجو أن تكون رواية مالك فيه أصح ذلك إن شاء الله.","source":"external-db"}
+{"id":"malik:36.9","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:37.9","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:38.9","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:40.8","by":"unattributed","text":"في سنده إنقطاع، فإن محمد بن علي بن الحسين لم يدرك المقداد ولا عليا. والحديث بمعناه في الصحيحين وغيرهما","source":"external-db"}
+{"id":"malik:42.8","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:43.8","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:44.8","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:46.8","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:47.8","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:48.8","by":"unattributed","text":"في إسناده مرجانة والدة علقمة تكنى أم علقمة، لم يوثقها غير ابن حبان، وباقي رجاله ثقات","source":"external-db"}
+{"id":"malik:49.8","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:50.8","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:51.7","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:53.7","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:54.7","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:55.7","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:56.7","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:57.5","by":"unattributed","text":"هو مرسل، وأخرجه البخاري موصولا عن ابن عمر","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:58.5","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:60.5","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:61.4","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:62.4","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:65.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:66.4","by":"unattributed","text":"هكذا روى هذا الحديث جماعة الرواة للموطأ، وهو مرسل في ظاهره، إلا أنه قد صح أن أبا بكر سمعه من تلك المرأة فصار مسندا بذلك، والحديث صحيح مشهور من رواية أبي بكر وغيره.","hadith":"sahih","flaws":["mursal"],"qualified":true,"source":"external-db"}
+{"id":"malik:67.4","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:68.4","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:69.4","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:70.4","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:71.3","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:72.3","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:74.3","by":"unattributed","text":"هذا مرسل في الموطأ عند جماعة الرواة وقد روي مسندا من وجوه صحاح من حديث ابن عباس، وجابر، وعبد الله بن بحينة، وأنس.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:75.3","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:76.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:77.3","by":"nawawi","text":"رواه مالك في الموطأ بإسناده الصحيح.","ref":"المجموع (7/ 327).","source":"external-db"}
+{"id":"malik:77.3","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:78.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:79.3","by":"nawawi","text":"رواه مالك، وأحمد، والنسائي، والبيهقي وإسناده صحيح.","isnad":"sahih","ref":"المجموع (7/ 327).","source":"external-db"}
+{"id":"malik:79.3","by":"unattributed","text":"صحيح الإسناد.","isnad":"sahih","source":"external-db"}
+{"id":"malik:80.3","by":"nawawi","text":"رواه مالك في الموطأ بإسناده الصحيح.","ref":"المجموع (7/ 327).","source":"external-db"}
+{"id":"malik:80.3","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:81.3","by":"nawawi","text":"رواه مالك في الموطأ بإسناده الصحيح.","ref":"المجموع (7/ 327).","source":"external-db"}
+{"id":"malik:81.3","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:82.3","by":"unattributed","text":"إسناده إلى كعب الأحبار صحيح.","source":"external-db"}
+{"id":"malik:83.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:84.3","by":"nawawi","text":"رواه مالك، والبيهقي بالإسناد الصحيح.","ref":"المجموع (7/ 268).","source":"external-db"}
+{"id":"malik:84.3","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:85.3","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:88.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:89.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:90.3","by":"unattributed","text":"هذا الحديث يتصل عن النبي صلى الله عليه وسلم ويستند من حديث ابن عمر وعائشة وكلاهما قد سمع منه عروة.","source":"external-db"}
+{"id":"malik:91.3","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:92.3","by":"unattributed","text":"إسناده حسن","isnad":"hasan","source":"external-db"}
+{"id":"malik:93.3","by":"unattributed","text":"في سنده مرجانة أم علقمة لم يوثقها عن ابن حبان والعجلي، وبقية رجاله ثقات","source":"external-db"}
+{"id":"malik:94.3","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:95.3","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:97.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:99.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:101.2","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:102.2","by":"unattributed","text":"في سنده جهالة الرجل من أهل البصرة. وصححه لطرق أخرى انظر:","flaws":["majhul"],"source":"external-db"}
+{"id":"malik:103.2","by":"nawawi","text":"رواه مالك في الموطأ والشافعي والبيهقي بالأسانيد الصحيحة على شرط البخاري ومسلم.","ref":"المجموع (8/ 309).","source":"external-db"}
+{"id":"malik:u1088","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:104.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:105.2","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:107.2","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:108.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:110.2","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:111.2","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:113.2","by":"unattributed","text":"قد رواه بعضهم عن الثوري مثل رواية مالك والرواية المرسلة أصح فقد تابع مالكا عليها غير واحد من أصحاب هشام منهم: معمر بن راشد، وسفيان بن عيينة، وابن جريج.","source":"external-db"}
+{"id":"malik:115.2","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:117","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:118","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:120","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:121","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:123","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:124","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:125","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:126","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:127","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:128","by":"nawawi","text":"رواه مالك في الموطأ، وإسناده صحيح على شرط البخاري، ومسلم.","isnad":"sahih","ref":"المجموع (8/ 68).","source":"external-db"}
+{"id":"malik:128","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:129","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:131","by":"unattributed","text":"صحيح.","general":"sahih","source":"external-db"}
+{"id":"malik:132","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:133","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:134","by":"unattributed","text":"لم يختلف عن مالك في إسناده هذا الحديث وإرساله.","source":"external-db"}
+{"id":"malik:135","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:136","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:137","by":"unattributed","text":"صحيح.","general":"sahih","source":"external-db"}
+{"id":"malik:138","by":"unattributed","text":"هذا الحديث يستند من حديث ابن عباس.","source":"external-db"}
+{"id":"malik:139","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:140","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:143","by":"nawawi","text":"هذا أثر صحيح، رواه مالك في الموطأ بإسناده الصحيح، وهو مالك عن نافع.","hadith":"sahih","ref":"المجموع (8/ 363).","source":"external-db"}
+{"id":"malik:145","by":"nawawi","text":"رواه مالك في الموطأ عن نافع، فهو صحيح بالإجماع.","ref":"المجموع (8/ 539).","source":"external-db"}
+{"id":"malik:145","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:146","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:u1146","by":"nawawi","text":"رواه مالك، والبيهقي، وغيرهما بالإسناد الصحيح.","ref":"المجموع (8/ 359).","source":"external-db"}
+{"id":"malik:u1146","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:u1147","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:u1148","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:147","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:u1150","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:u1151","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:148","by":"unattributed","text":"هذا الحديث المرسل عند مالك أسنده جماعة الرواة الحفاظ من أصحاب هشام بن عروة عن عروة عن ناجية الأسلمي صاحب بدن رسول الله فمن رواه مسندا : حفص بن غياث، والسفيانان.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:150","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:151","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:153","by":"nawawi","text":"رواه مالك في \"الموطأ\"، والشافعي، والبيهقي، وغيرهم بأسانيدهم الصحيحة.","ref":"المجموع (8/ 291).","source":"external-db"}
+{"id":"malik:153","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:154","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:155","by":"nawawi","text":"رواه مالك في \"الموطأ\" بإسناد صحيح.","isnad":"sahih","ref":"المجموع (7/ 386).","source":"external-db"}
+{"id":"malik:155","by":"unattributed","text":"رجاله ثقات إلا أن أبا الزبير يدلس، وعطاء كثير الإرسال","qualified":true,"source":"external-db"}
+{"id":"malik:156","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:157","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:159","by":"unattributed","text":"فيه إنقطاع، ولكن يشهد له الذي بعده","qualified":true,"source":"external-db"}
+{"id":"malik:160","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:162","by":"unattributed","text":"رجاله ثقات، إلا أن صدقة بن يسار لم يدرك ابن عمر فهو منقطع","flaws":["munqati"],"qualified":true,"source":"external-db"}
+{"id":"malik:163","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:165","by":"unattributed","text":"في سنده يعقوب بن خالد المخزومي، وأبو أسماء مولى عبد الله بن جعفر، لم يوثقهما غير ابن حبان. وله شاهد من جهة المعنى","source":"external-db"}
+{"id":"malik:166","by":"unattributed","text":"إسناده منقطع وله شاهد","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:167","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:169","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:171","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:172","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:173","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:174","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:175","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:176","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:177","by":"nawawi","text":"هذا صحيح عن ابن عمر، رواه مالك في الموطأ، ورواه البيهقي أيضا عن عائشة.","ref":"المجموع (8/ 146).","source":"external-db"}
+{"id":"malik:177","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:179","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:180","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:181","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:182","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:184","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:186","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:187","by":"nawawi","text":"روام مالك، والشافعي، والبيهقي، بالإسناد الصحيح.","ref":"المجموع (8/ 201).","source":"external-db"}
+{"id":"malik:187","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:189","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:190","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:191","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:192","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:193","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:194","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:195","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:196","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:197","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:198","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:199","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:201","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:202","by":"nawawi","text":"رواه مالك في الموطأ بإسناده الصحيح.","ref":"المجموع (8/ 92).","source":"external-db"}
+{"id":"malik:202","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:203","by":"nawawi","text":"رواه مالك في الموطأ بإسناده الصحيح.","ref":"المجموع (8/ 92).","source":"external-db"}
+{"id":"malik:203","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:205","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:206","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:207","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:208","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:209","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:211","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:212","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:213","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:214","by":"nawawi","text":"ثبت في الموطإ وغيره عن ابن عمر، وهو ثابت عن عمر كما حكاه ابن المنذر.","ref":"المجموع (8/ 248).","source":"external-db"}
+{"id":"malik:214","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:214","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:215","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:217","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:218","by":"unattributed","text":"صحيح.","general":"sahih","source":"external-db"}
+{"id":"malik:220","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:221","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:222","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:223","by":"unattributed","text":"أخرجه الشيخان","source":"external-db"}
+{"id":"malik:224","by":"unattributed","text":"أخرجه الشيخان","source":"external-db"}
+{"id":"malik:225","by":"unattributed","text":"أخرجه الشيخان","source":"external-db"}
+{"id":"malik:226","by":"unattributed","text":"أخرجه الشيخان","source":"external-db"}
+{"id":"malik:227","by":"unattributed","text":"أخرجه الشيخان","source":"external-db"}
+{"id":"malik:228","by":"unattributed","text":"أخرجه الشيخان","source":"external-db"}
+{"id":"malik:229","by":"unattributed","text":"هكذا هذا الحديث في الموطأ عند جماعة الرواة عن مالك فيما علمت ولا أحفظه عن أم سليم إلا من هذا الوجه وهو منقطع.","flaws":["munqati"],"qualified":true,"source":"external-db"}
+{"id":"malik:230","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:231","by":"unattributed","text":"في سنده إنقطاع، فإن محمد بن سيرين لم يدرك عمر، والرجل الذي بينه وبين عمر مجهول.","flaws":["majhul"],"source":"external-db"}
+{"id":"malik:235","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:236","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:237","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:238","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:239","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:240","by":"nawawi","text":"رواه مالك، والبيهقي، وغيرهما بأسانيد صحيحة عن ابن عباس موقوفا عليه لا مرفوعا.","isnad":"sahih","flaws":["mawquf"],"ref":"المجموع (8/ 99).","source":"external-db"}
+{"id":"malik:240","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:242","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:243","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:244","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:245","by":"unattributed","text":"هو حديث مرسل.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:246","by":"unattributed","text":"لا خلاف عن مالك في إرسال هذا الحديث كما رأيت ولا أحفظه بهذا الإسناد مسندا من وجه يحتج بمثله.","source":"external-db"}
+{"id":"malik:247","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:248","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:u1288","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:249","by":"unattributed","text":"إسناد الحديث ضعيف.","hadith":"daif","source":"external-db"}
+{"id":"malik:250","by":"unattributed","text":"في سنده إنقطاع","source":"external-db"}
+{"id":"malik:251","by":"unattributed","text":"في سنده إنقطاع","source":"external-db"}
+{"id":"malik:252","by":"unattributed","text":"في سنده إنقطاع","source":"external-db"}
+{"id":"malik:255","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:u1298","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:1.21","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.21","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:3.21","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:4.20","by":"unattributed","text":"هذا حديث مرسل من رواية مالك لا خلاف عنه فيه وقد يتصل من وجوه ثابتة عن النبي صلى الله عليه وسلم من حديث عطاء بن يسار وغيره.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:5.18","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:6.18","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:7.17","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:8.16","by":"unattributed","text":"اتفق الرواة كلهم وجماعة رواة الموطأ على رواية هذا الحديث مرسلا عن مالك في كل رواية عنه من جميع رواته إلا الوليد بن مسلم فإنه قال فيه: عن عبد الرحمن بن كعب بن مالك عن كعب بن مالك.","flaws":["mursal"],"qualified":true,"source":"external-db"}
+{"id":"malik:9.16","by":"unattributed","text":"هكذا رواه يحيى عن مالك عن نافع مرسلا وتابعه أكثر رواة الموطأ.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:10.16","by":"unattributed","text":"فيه إنقطاع، لأن يحيى بن سعيد لم يدرك أبا بكر","source":"external-db"}
+{"id":"malik:11.16","by":"unattributed","text":"فيه إنقطاع، لأن يحيى بن سعيد لم يدرك أبا بكر","source":"external-db"}
+{"id":"malik:12.16","by":"unattributed","text":"في سنده مجهول","flaws":["majhul"],"source":"external-db"}
+{"id":"malik:13.18","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:14.15","by":"unattributed","text":"إسناده صحيح إلى سعيد بن المسيب","isnad":"sahih","source":"external-db"}
+{"id":"malik:15.15","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:17.13","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:18.13","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:19.13","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:22.12","by":"unattributed","text":"لا خلاف عن مالك في إرسال هذا الحديث عن عمرو بن شعيب وقد روى متصلا عن عمرو بن شعيب عن أبيه عن جده عن النبي صلى الله عليه وسلم بأكمل من هذا المساق وأتم ألفاظ من رواية الثقات.","source":"external-db"}
+{"id":"malik:23.12","by":"unattributed","text":"ضعيف.","general":"daif","source":"external-db"}
+{"id":"malik:24.12","by":"unattributed","text":"هذا الحديث لا أعلمه في حفظي أنه روي مسندا بوجه من الوجوه والله أعلم.","source":"external-db"}
+{"id":"malik:25.12","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:26.12","by":"unattributed","text":"ضعيف موقوف","general":"daif","flaws":["mawquf"],"source":"external-db"}
+{"id":"malik:27.12","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:28.12","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:29.12","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:30.12","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:31.11","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:32.11","by":"unattributed","text":"هذا الحديث مرسل هكذا منقطع عند جميع الرواة للموطأ ولكن معناه يستند من وجوه صحاح كثيرة.","flaws":["munqati","mursal"],"qualified":true,"source":"external-db"}
+{"id":"malik:33.11","by":"unattributed","text":"هذا الحديث لا أحفظه مسندا ولكن معناه موجود من رواية مالك وغيره.","qualified":true,"source":"external-db"}
+{"id":"malik:34.10","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:35.10","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:36.10","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:37.10","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:38.10","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:39.9","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:40.9","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:41.9","by":"unattributed","text":"هذا الحديث لا أحفظه ولا أعرفه إلا عند أهل السير فهو عندهم مشهور معروف.","qualified":true,"source":"external-db"}
+{"id":"malik:42.9","by":"unattributed","text":"هو حديث موصول معروف مشهور من حديث جابر بن عبد الله الأنصاري.","source":"external-db"}
+{"id":"malik:43.9","by":"unattributed","text":"موقوفا على معاذ، وهو في معنى رواية أبي داود والنسائي","flaws":["mawquf"],"source":"external-db"}
+{"id":"malik:44.9","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:45.9","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:47.9","by":"unattributed","text":"روي عن مالك مسندا عن يحيى بن سعيد عن أنس ولا يصح.","source":"external-db"}
+{"id":"malik:48.10","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:49.9","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:50.9","by":"unattributed","text":"هذا الحديث يتصل من وجوه ثابتة عن جابر.","source":"external-db"}
+{"id":"malik:1.22","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.22","by":"unattributed","text":"رجاله ثقات","source":"external-db"}
+{"id":"malik:4.21","by":"unattributed","text":"رجاله ثقات","source":"external-db"}
+{"id":"malik:6.19","by":"unattributed","text":"هذا الحديث يتصل عن النبي صلى الله عليه وسلم من وجوه منها: حديث جابر، وابن عباس.","source":"external-db"}
+{"id":"malik:7.18","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:8.17","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:9.17","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:10.17","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:11.17","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:12.17","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:13.19","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:14.16","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:15.16","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:16.15","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:17.14","by":"unattributed","text":"رجاله ثقات","source":"external-db"}
+{"id":"malik:1.23","by":"unattributed","text":"هذا منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:2.23","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:3.23","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:4.22","by":"unattributed","text":"صحيح الإسناد.","isnad":"sahih","source":"external-db"}
+{"id":"malik:5.20","by":"unattributed","text":"صحيح.","general":"sahih","source":"external-db"}
+{"id":"malik:6.20","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:7.19","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:8.18","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:9.18","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:10.18","by":"nawawi","text":"هذا حديث صحيح، رواه مالك في الموطأ، والصحيح أن هذه الصيغة تقتضي أنه حديث مرفوع.","hadith":"sahih","qualified":true,"ref":"المجموع (8/ 384، 385).","source":"external-db"}
+{"id":"malik:10.18","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:11.18","by":"unattributed","text":"إسناده صحيح إلى ابن شهاب","isnad":"sahih","source":"external-db"}
+{"id":"malik:12.18","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:u1419","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:13.20","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:1.24","by":"unattributed","text":"هكذا رواه جميع رواة الموطأ عن مالك مرسلا.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:3.24","by":"unattributed","text":"هكذا رواه جماعة رواة الموطأ مرسلا ومعناه متصل من وجوه ثابتة عن النبي صلى الله عليه وسلم ولا أعلم أحدا أسنده عن زيد بن أسلم إلا جرير بن حازم عن أيوب عن زيد بن أسلم عن عطاء بن يسار عن أبي سعيد الخدري.","flaws":["mursal"],"qualified":true,"source":"external-db"}
+{"id":"malik:4.23","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:5.21","by":"unattributed","text":"هو مرسل، فإن ثور بن زيد الديلي لم يدرك ابن عباس","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:6.21","by":"unattributed","text":"هو مرسل، فإن ثور بن زيد الديلي لم يدرك ابن عباس","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:7.20","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:8.19","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:1.25","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:3.25","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:4.24","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:8.20","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:9.20","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:10.19","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:11.19","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:12.19","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:13.21","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:14.17","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:16.16","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:17.15","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:18.14","by":"nawawi","text":"حديث حسن، رواه مالك، وأبو داود، والنسائي، وآخرون بأسانيد حسنة.","hadith":"hasan","isnad":"hasan","ref":"الخلاصة (1/ 74).","source":"external-db"}
+{"id":"malik:18.14","by":"unattributed","text":"ضعيف.","general":"daif","source":"external-db"}
+{"id":"malik:1.26","by":"unattributed","text":"لا أعلمه روي معنى هذا الحديث عن النبي صلى الله عليه وسلم إلا من هذا الوجه ومن حديث عمرو بن شعيب عن أبيه عن جده عن النبي صلى الله عليه وسلم.","qualified":true,"source":"external-db"}
+{"id":"malik:2.26","by":"nawawi","text":"رواه مالك، والبيهقي، وغيرهما مرسلا، ورواه البيهقي مرفوعا من رواية علي رضي الله عنه: أن رسول الله صلى الله عليه وسلم أمر فاطمة أن تتصدق بزنة شعر الحسين فضة، وفي إسناده ضعف، وفي رواية أخرى ضعيفة: تصدقوا بزنته فضة.","flaws":["mursal"],"ref":"المجموع (8/ 433).","source":"external-db"}
+{"id":"malik:2.26","by":"unattributed","text":"مرسلا، وفي سنده إنقطاع، وله شاهد فهو حديث حسن بشواهده","hadith":"hasan","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:3.26","by":"nawawi","text":"رواه مالك، والبيهقي، وغيرهما مرسلا، ورواه البيهقي مرفوعا من رواية علي رضي الله عنه: أن رسول الله صلى الله عليه وسلم أمر فاطمة أن تتصدق بزنة شعر الحسين فضة، وفي إسناده ضعف، وفي رواية أخرى ضعيفة: تصدقوا بزنته فضة.","flaws":["mursal"],"ref":"المجموع (8/ 433).","source":"external-db"}
+{"id":"malik:3.26","by":"unattributed","text":"مرسلا، وفي سنده إنقطاع، وله شاهد فهو حديث حسن بشواهده","hadith":"hasan","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:4.25","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:1.27","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:2.27","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:3.27","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:4.26","by":"unattributed","text":"هذا الحديث مما اختلف فيه على الزهري ورواية قبيصة عن أبي بكر منقطعة.","source":"external-db"}
+{"id":"malik:5.24","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:7.23","by":"unattributed","text":"هكذا رواه يحيى مرسلا وتابعه أكثر الرواة على إرساله، ووصله القعنبي.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:8.21","by":"unattributed","text":"في سنده جهالة","flaws":["majhul"],"source":"external-db"}
+{"id":"malik:9.21","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:10.20","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:12.20","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:1.28","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.28","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:3.28","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:4.27","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:5.25","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:8.22","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:9.22","by":"unattributed","text":"رجاله ثقات","source":"external-db"}
+{"id":"malik:10.21","by":"unattributed","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
+{"id":"malik:12.21","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:13.23","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:14.19","by":"unattributed","text":"هذا حديث ظاهره الانقطاع وهو متصل مسند صحيح.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:15.19","by":"unattributed","text":"هو حديث مرفوع من حديث أنس وهو في الصحيحين من طريق أبي قلابة.","source":"external-db"}
+{"id":"malik:17.16","by":"unattributed","text":"هكذا روى يحيى هذا الحديث عن مالك عن المسور عن الزبير وهو مرسل في روايته.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:20.14","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:22.13","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:23.13","by":"unattributed","text":"في سنده جهالة.","flaws":["majhul"],"source":"external-db"}
+{"id":"malik:24.13","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:25.13","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:26.13","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:27.13","by":"unattributed","text":"رجال إسناده ثقات.","source":"external-db"}
+{"id":"malik:30.13","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:33.12","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:36.11","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:41.10","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:42.10","by":"unattributed","text":"الخبر من رواية عمر منقطع وقد رويناه متصلا.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:44.10","by":"unattributed","text":"هذا الحديث لا أعلمه يتصل من وجه صحيح وهو حديث مشهور وشهرة هذا الحديث أقوى من إسناده إن شاء الله.","source":"external-db"}
+{"id":"malik:45.10","by":"unattributed","text":"مرسل.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:46.10","by":"unattributed","text":"مرسل.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:47.10","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:48.11","by":"unattributed","text":"صححه الألباني من حديث أنس بن مالك.","source":"external-db"}
+{"id":"malik:49.11","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:50.10","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:51.8","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:52.8","by":"unattributed","text":"مرسل عند جميع الرواة للموطأ.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:53.8","by":"unattributed","text":"في سنده جهالة وانقطاع.","flaws":["majhul","munqati"],"source":"external-db"}
+{"id":"malik:1.29","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:2.29","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:5.26","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:6.26","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:7.25","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:11.22","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:12.22","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:14.20","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:17.17","by":"unattributed","text":"الخبر عن علي - رضي الله عنه - يوقف المولي وإن كان منقطعا في ) فإنه متصل عنه من طرق كثيرة صحاح منها.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:18.16","by":"unattributed","text":"هذا حديث صحيح","hadith":"sahih","source":"external-db"}
+{"id":"malik:u1611","by":"unattributed","text":"روي بزيادة عمر بن الخطاب، وقد قال البيهقي عن هذه الراوية أنها أصح.","source":"external-db"}
+{"id":"malik:20.15","by":"unattributed","text":"هذا منقطع فإن القاسم بن محمد لم يدرك عمر رضي الله عنه.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:25.14","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:26.14","by":"unattributed","text":"صحيح.","general":"sahih","source":"external-db"}
+{"id":"malik:27.14","by":"unattributed","text":"هذا حديث صحيح.","hadith":"sahih","source":"external-db"}
+{"id":"malik:31.13","by":"unattributed","text":"صحيح.","general":"sahih","source":"external-db"}
+{"id":"malik:33.13","by":"unattributed","text":"صححه ابن عبد البر في التمهيد","source":"external-db"}
+{"id":"malik:34.12","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:35.12","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:37.12","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:38.12","by":"unattributed","text":"بين الرافعي في شرح مسند الشافعي أن مسلما بين أن إدخال النعمان بن أبي عياش في الإسناد وهم من مالك.","source":"external-db"}
+{"id":"malik:39.11","by":"unattributed","text":"إسناده صحيح. ورجاله كلهم رجال الصحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:40.11","by":"unattributed","text":"وهذا سند صحيح على شرط البخارى.","source":"external-db"}
+{"id":"malik:41.11","by":"unattributed","text":"إسناده منقطع","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:43.11","by":"unattributed","text":"ضعيف.","general":"daif","source":"external-db"}
+{"id":"malik:45.11","by":"unattributed","text":"بلاغا وإسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:u1651","by":"unattributed","text":"موقوف صحيح.","flaws":["mawquf"],"source":"external-db"}
+{"id":"malik:47.11","by":"unattributed","text":"وهو حديث صحيح.","hadith":"sahih","source":"external-db"}
+{"id":"malik:50.11","by":"unattributed","text":"صححه الدلاارقطني والبيهقي.","source":"external-db"}
+{"id":"malik:51.9","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:52.9","by":"unattributed","text":"هذا الأثر صحيح.","hadith":"sahih","source":"external-db"}
+{"id":"malik:52.9","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:53.9","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:54.9","by":"unattributed","text":"صححه ابن الملقن. (البدر المنير)","source":"external-db"}
+{"id":"malik:55.9","by":"unattributed","text":"صححه العيني (نخب الأفكار)","source":"external-db"}
+{"id":"malik:56.9","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:63.5","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:64.5","by":"unattributed","text":"رجاله ثقات.","source":"external-db"}
+{"id":"malik:65.5","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:67.5","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:70.5","by":"unattributed","text":"اختلف في سماع سعيد بن المسيب من عمر، والأكثر على عدم سماعه منه.","source":"external-db"}
+{"id":"malik:71.4","by":"unattributed","text":"صححه حسين سليم أسد. (مسند الدارمي)","source":"external-db"}
+{"id":"malik:72.4","by":"unattributed","text":"موقوف ضعيف.","flaws":["mawquf"],"source":"external-db"}
+{"id":"malik:73.4","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:76.4","by":"unattributed","text":"الأحاديث المروية في هذا الباب كلها معلولة، وليست أسانيدها بالقوية.","source":"external-db"}
+{"id":"malik:77.4","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:78.4","by":"unattributed","text":"حديث صحيح.","hadith":"sahih","source":"external-db"}
+{"id":"malik:79.4","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:80.4","by":"unattributed","text":"ضعيف.","general":"daif","source":"external-db"}
+{"id":"malik:83.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:84.4","by":"unattributed","text":"هذا الأثر صحيح.","hadith":"sahih","source":"external-db"}
+{"id":"malik:85.4","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:86.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:87.4","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:88.4","by":"unattributed","text":"هذا إسناد رجاله ثقات على الخلاف فى سماع سعيد من عمر.","source":"external-db"}
+{"id":"malik:u1711","by":"unattributed","text":"ضعفه الألباني في الإرواء.","source":"external-db"}
+{"id":"malik:90.4","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:95.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:96.3","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:97.3","by":"unattributed","text":"رجاله ثقات.","source":"external-db"}
+{"id":"malik:98.3","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:99.3","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:100.3","by":"unattributed","text":"حديث صحيح.","hadith":"sahih","source":"external-db"}
+{"id":"malik:101.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:102.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:103.3","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:104.3","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:105.3","by":"unattributed","text":"قال ابن عبد البر مرسل (التمهيد)","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:108.3","by":"unattributed","text":"ضعيف.","general":"daif","source":"external-db"}
+{"id":"malik:1.30","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.30","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:3.30","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:4.29","by":"unattributed","text":"لم يسمع ثور من ابن عباس، بينهما عكرمة.","source":"external-db"}
+{"id":"malik:5.27","by":"unattributed","text":"صحيح الإسناد.","isnad":"sahih","source":"external-db"}
+{"id":"malik:6.27","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:7.26","by":"unattributed","text":"إسناد صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:12.23","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:14.21","by":"unattributed","text":"هذا منقطع ويتصل من وجوه.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:15.21","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:16.20","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:17.18","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:1.31","by":"nawawi","text":"حديث ضعيف، رواه مالك في الموطأ، قال: أخبرني الثقة عن عمرو بن شعيب، فذكره، ومثل هذا لا يحتج به عند أصحابنا، ولا عند جماهير العلماء. ورواه أبو داود في سننه عن العقبي عن مالك: أنه بلغه عن عمرو بن شعيب، وهذا أيضا منقطع لا يحتج به. ورواه ابن ماجه عن الفضل بن يعقوب الرخامي، عن حبيب بن أبي ثابت كاتب مالك، عن عبد الله بن عامر الأسلمي، عن عمرو بن شعيب. وحبيب بن أبي ثابت هذا، وعبد الله بن عامر الأسلمي هذا، ضعيفان باتفاق المحدثين.","hadith":"daif","ref":"المجموع (9/ 334، 335).","source":"external-db"}
+{"id":"malik:1.31","by":"unattributed","text":"ضعيف","general":"daif","source":"external-db"}
+{"id":"malik:2.31","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:5.28","by":"nawawi","text":"صحيح. رواه مالك في \"الموطأ\"، والبيهقي.","general":"sahih","ref":"المجموع (9/ 367).","source":"external-db"}
+{"id":"malik:5.28","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:7.27","by":"unattributed","text":"رجاله ثقات رجال الشيخين.","source":"external-db"}
+{"id":"malik:8.25","by":"unattributed","text":"رجاله ثقات.","source":"external-db"}
+{"id":"malik:9.25","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:10.24","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:11.24","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:12.24","by":"unattributed","text":"إسناده حسن.","isnad":"hasan","source":"external-db"}
+{"id":"malik:13.26","by":"unattributed","text":"سنده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:14.22","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:14.23","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:15.22","by":"unattributed","text":"أخرجه البخاري ومسلم موصولا من طريق سليمان بن بلال.","source":"external-db"}
+{"id":"malik:18.17","by":"unattributed","text":"مقطوع ضعيف.","flaws":["maqtu"],"source":"external-db"}
+{"id":"malik:20.16","by":"unattributed","text":"هكذا رواه في الموطأ مرسلا، ومعناه عند مالك متصل من حديثه عن عبد المجيد بن سهيل.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:21.16","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:22.15","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:23.15","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:24.15","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:25.15","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:28.15","by":"unattributed","text":"مرسلا.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:29.15","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:30.15","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:31.14","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:32.14","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:33.14","by":"unattributed","text":"ظاهر هذا الحديث الانقطاع لأن عطاء لا أحفظ له سماعا من أبي الدرداء.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:34.13","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:35.13","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:37.13","by":"unattributed","text":"إسناده صحيح على شرط الشيخين.","isnad":"sahih","source":"external-db"}
+{"id":"malik:38.13","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:40.12","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:41.12","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:42.12","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:43.12","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:49.13","by":"unattributed","text":"أخرجه البخاري تعليقا بصيغة الجزم.","source":"external-db"}
+{"id":"malik:50.12","by":"unattributed","text":"وفي سنده انقطاع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:52.10","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:56.10","by":"unattributed","text":"موقوف ضعيف.","flaws":["mawquf"],"source":"external-db"}
+{"id":"malik:57.8","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:58.7","by":"unattributed","text":"موقوف ضعيف.","flaws":["mawquf"],"source":"external-db"}
+{"id":"malik:59.7","by":"nawawi","text":"رواه مالك في \"الموطأ\"، والشافعي في \"مسنده\"، وفي \"الأم\" بإسناد صحيح؛ لكن في إسناده انقطاع من طريق حسين بن محمد بن علي فلم يدركه.","isnad":"sahih","flaws":["munqati"],"qualified":true,"ref":"المجموع (9/ 400).","source":"external-db"}
+{"id":"malik:59.7","by":"unattributed","text":"هذا إسناد منقطع، الحسن بن محمد بن علي لم يسمع من جده.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:60.7","by":"nawawi","text":"صحيح. رواه مالك في \"الموطأ\"، والشافعي عن مالك عن نافع وذكره البخاري في \"صحيحه\" تعليقا.","general":"sahih","ref":"المجموع (9/ 400).","source":"external-db"}
+{"id":"malik:60.7","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:62.6","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:63.6","by":"unattributed","text":"الصحيح غير مرفوع من قول سعيد غير متصل.","source":"external-db"}
+{"id":"malik:64.6","by":"unattributed","text":"لا أعلمه يتصل من وجه ثابت","source":"external-db"}
+{"id":"malik:68.6","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:69.6","by":"unattributed","text":"هذا الحديث محفوظ من حديث عمرو بن شعيب عن أبيه عن جده عن النبي صلى الله عليه وسلم وهو حديث صحيح.","hadith":"sahih","source":"external-db"}
+{"id":"malik:70.6","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:72.5","by":"unattributed","text":"حسنه الألباني من حديث أبي هريرة (صحيح سنن أبي داود).","source":"external-db"}
+{"id":"malik:75.5","by":"unattributed","text":"هو حديث يتصل ويستند من حديث أبي هريرة بنقل الثقات الأثبات.","source":"external-db"}
+{"id":"malik:80.5","by":"unattributed","text":"هذا الحديث وإن كان في إسناده مقال من جهة الانقطاع مرة وضعف بعض نقلته أخرى فإن شهرته عند العلماء بالحجاز والعراق يكفي ويغني.","flaws":["munqati"],"qualified":true,"source":"external-db"}
+{"id":"malik:81.5","by":"unattributed","text":"مجهول لا يعرف بغير هذا.","flaws":["majhul"],"source":"external-db"}
+{"id":"malik:82.5","by":"unattributed","text":"موقوف حسن.","flaws":["mawquf"],"source":"external-db"}
+{"id":"malik:84.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:87.5","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:88.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:89.5","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:93.5","by":"unattributed","text":"إسناد صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:95.5","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:96.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:97.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:98.4","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:1.32","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:2.32","by":"unattributed","text":"رجاله ثقات رجال مسلم غير جد عبد الرحمن بن العلاء، واسمه يعقوب المدنى مولى الحرقة. قال الحافظ: \" مقبول \".","source":"external-db"}
+{"id":"malik:1.33","by":"unattributed","text":"روى بعض الضعفاء هذا الحديث: عن الزهري عن سعيد عن أبي هريرة عن النبي صلى الله عليه وسلم موصولا ولا يصح والصحيح مرسل.","flaws":["mursal"],"qualified":true,"source":"external-db"}
+{"id":"malik:2.33","by":"unattributed","text":"هكذا مرسل في جميع الموطآت.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:1.34","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.34","by":"unattributed","text":"صحيح مقطوع.","general":"sahih","flaws":["maqtu"],"source":"external-db"}
+{"id":"malik:3.34","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:4.32","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:1.35","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:4.33","by":"unattributed","text":"موقوف ضعيف.","flaws":["mawquf"],"source":"external-db"}
+{"id":"malik:1.36","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:3.36","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:4.34","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:u1970","by":"unattributed","text":"هذا موقوف معضل.","flaws":["mawquf","mudal"],"source":"external-db"}
+{"id":"malik:5.31","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:9.27","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:10.26","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:11.26","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:12.26","by":"unattributed","text":"هذا حديث صحيح.","hadith":"sahih","source":"external-db"}
+{"id":"malik:13.28","by":"unattributed","text":"هكذا رواه كل من روى الموطأ عن مالك، إلا ما روى عن معن بن عيسى من أنه وصله... المرسل هو الأصح.","flaws":["mursal"],"qualified":true,"source":"external-db"}
+{"id":"malik:15.24","by":"unattributed","text":"هكذا رواه جماعة رواة الموطأ مرسلا ولا يصح فيه عن مالك غير هذا الحديث المرسل عن زيد بن أسلم.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:16.23","by":"unattributed","text":"منقطع؛ لأن محمد بن عبد الله والد عبد الرحمن من أتباع التابعين.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:17.20","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:18.18","by":"unattributed","text":"رجاله ثقات، لكن سعيد بن المسيب مختلف فى سماعه من على.","qualified":true,"source":"external-db"}
+{"id":"malik:19.18","by":"unattributed","text":"هذا الأثر صحيح.","hadith":"sahih","source":"external-db"}
+{"id":"malik:20.17","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:21.17","by":"unattributed","text":"رجاله ثقات.","source":"external-db"}
+{"id":"malik:22.16","by":"unattributed","text":"إسناد منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:23.16","by":"unattributed","text":"إسناد منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:24.16","by":"unattributed","text":"هذا إسناد صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:25.16","by":"nawawi","text":"رواه مالك، والبيهقي، وغيرهما بالأسانيد الصحيحة.","ref":"المجموع (9/ 243).","source":"external-db"}
+{"id":"malik:26.16","by":"nawawi","text":"أخرجه أبو داود، والترمذي، وأخرجه مالك في الموطأ، عن هشام بن عروة مرسلا، فلم يذكر فيه سعيدا، وإسناد أبي داود صحيح رجاله رجال الصحيح.","flaws":["mursal"],"ref":"تهذيب الأسماء (3/ 14).","source":"external-db"}
+{"id":"malik:26.16","by":"unattributed","text":"هذا الحديث مرسل عند جماعة الرواة عن مالك لا يختلفون في ذلك.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:27.16","by":"unattributed","text":"هذا إسناد صحيح على شرط الشيخين موقوف.","isnad":"sahih","flaws":["mawquf"],"source":"external-db"}
+{"id":"malik:28.16","by":"unattributed","text":"قال ابن عبد البر: حديث سيل مهزور ومذينيب حديث مدني مشهور عند أهل المدينة مستعمل عندهم معروف معمول به.","source":"external-db"}
+{"id":"malik:29.16","by":"unattributed","text":"أخرجه الشيخان","source":"external-db"}
+{"id":"malik:30.16","by":"unattributed","text":"لا أعلم أحدا من رواة الموطأ عن مالك أسند عنه هذا الحديث وهو مرسل عند جميعهم.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:31.15","by":"nawawi","text":"حديث حسن، رواه ابن ماجه، والدارقطني، وغيرهما مسندا. ورواه مالك في الموطأ عن عمرو بن يحيى عن أبيه، عن النبي صلى الله عليه وسلم مرسلا، فأسقط أبا سعيد، وله طرق يقوي بعضها بعضا.","hadith":"hasan","flaws":["mursal"],"ref":"الأربعين النووية (ص 21).","source":"external-db"}
+{"id":"malik:31.15","by":"nawawi","text":"حديث حسن، رواه مالك في الموطأ مرسلا، والدارقطني في سننه، وغيره من طرق متصلا.","hadith":"hasan","flaws":["mursal"],"ref":"الأذكار (ص 351).","source":"external-db"}
+{"id":"malik:31.15","by":"unattributed","text":"معنى هذا الحديث صحيح في الأصول.","hadith":"sahih","source":"external-db"}
+{"id":"malik:32.15","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:33.15","by":"unattributed","text":"هذا مرسل.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:34.14","by":"unattributed","text":"هو أيضا مرسل.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:35.14","by":"unattributed","text":"هكذا هذا الحديث في الموطأ لم يتجاوز به ثور بن زيد أنه بلغه عند جماعة رواة الموطأ والله أعلم.","source":"external-db"}
+{"id":"malik:36.14","by":"unattributed","text":"هكذا هذا الحديث في الموطأ لم يتجاوز به ثور بن زيد أنه بلغه عند جماعة رواة الموطأ والله أعلم.","source":"external-db"}
+{"id":"malik:37.15","by":"unattributed","text":"هذا الحديث وإن كان مرسلا فهو حديث مشهور أرسله الأئمة وحدث به الثقات واستعمله فقهاء الحجاز وتلقوه بالقبول.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:38.14","by":"unattributed","text":"إسناده منقطع، فإن يحيى بن عبد الرحمن بن حاطب بن أبي بلتعة لم يدرك جده حاطب.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:39.13","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:40.13","by":"unattributed","text":"هذا إسناد صحيح على شرط الشيخين.","isnad":"sahih","source":"external-db"}
+{"id":"malik:42.13","by":"unattributed","text":"هذا سند صحيح على شرط مسلم.","source":"external-db"}
+{"id":"malik:43.13","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:46.13","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:47.13","by":"unattributed","text":"ضعفه الألباني. (الإرواء)","source":"external-db"}
+{"id":"malik:48.14","by":"unattributed","text":"رجاله ثقات.","source":"external-db"}
+{"id":"malik:49.14","by":"unattributed","text":"صحح ابن الملقن. (نخب الأفكار)","source":"external-db"}
+{"id":"malik:50.13","by":"unattributed","text":"هو حديث صحيح بشواهده.","hadith":"sahih","source":"external-db"}
+{"id":"malik:51.11","by":"unattributed","text":"هو صحيح.","source":"external-db"}
+{"id":"malik:52.11","by":"unattributed","text":"حسن صحيح.","general":"hasan_sahih","source":"external-db"}
+{"id":"malik:53.11","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:54.11","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:1.37","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.37","by":"unattributed","text":"هذا وإن كان مرسلا من جهة أن عمرو بن سليم لم يدرك أيام عمر ففيه قوة من حيث أنها كانت أم عمرو.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:3.37","by":"unattributed","text":"هذا وإن كان مرسلا من جهة أن عمرو بن سليم لم يدرك أيام عمر ففيه قوة من حيث أنها كانت أم عمرو.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:4.35","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:5.32","by":"unattributed","text":"هكذا روى هذا الحديث جمهور الرواة عن مالك مرسلا.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:6.31","by":"unattributed","text":"في سنده انقطاع، فإن القاسم بن محمد بن أبي بكر لم يدرك عمر بن الخطاب رضي الله عنه.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:7.30","by":"unattributed","text":"مع كونه موقوفا منقطع.","flaws":["mawquf","munqati"],"source":"external-db"}
+{"id":"malik:8.28","by":"unattributed","text":"الإسناد منقطع، فهو ضعيف.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:1.38","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:3.38","by":"unattributed","text":"هكذا روى يحيى هذا الحديث عن مالك عن يحيى بن سعيد وغير واحد، وروته أيضا جماعة عن مالك عن يحيى بن سعيد عن غير واحد عن الحسن وابن سيرين مثله مرسلا.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:6.32","by":"unattributed","text":"هذا اسناد صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:7.31","by":"unattributed","text":"هذا اسناد صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:8.29","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:9.29","by":"unattributed","text":"لم يختلف رواة الموطأ في إرسال هذا الحديث وهذا الحديث وإن كان ظاهره الانقطاع في رواية مالك فإنه محمول على الاتصال للقاء عبيد الله جماعة من الصحابة.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:10.27","by":"unattributed","text":"لم يختلف رواة الموطأ في إرسال هذا الحديث وهذا الحديث وإن كان ظاهره الانقطاع في رواية مالك فإنه محمول على الاتصال للقاء عبيد الله جماعة من الصحابة.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:11.27","by":"unattributed","text":"لم يختلف رواة الموطأ في إرسال هذا الحديث وهذا الحديث وإن كان ظاهره الانقطاع في رواية مالك فإنه محمول على الاتصال للقاء عبيد الله جماعة من الصحابة.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:12.27","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:13.29","by":"unattributed","text":"هذا حديث منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:14.26","by":"unattributed","text":"إسناده منقطع، فإن يحيى بن سعيد لم يدرك عبد الرحمن بن أبي بكر الصديق.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:15.25","by":"unattributed","text":"حديث أبي مراوح الليثي عن أبي ذر هو المحفوظ المعروف المشهور وهو في الصحيحين فتبين أن رواية مالك المرفوعة خطأ.","source":"external-db"}
+{"id":"malik:17.21","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:18.19","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:19.19","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:20.18","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:21.18","by":"unattributed","text":"إسناده منقطع، فإن ربيعة بن أبي عبد الرحمن لم يدرك الزبير بن العوام رضي الله عنه.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:22.17","by":"unattributed","text":"رجاله ثقات.","source":"external-db"}
+{"id":"malik:5.34","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:4.38","by":"unattributed","text":"هذا حديث موقوف صحيح.","flaws":["mawquf"],"source":"external-db"}
+{"id":"malik:1.41","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.41","by":"unattributed","text":"هذا الحديث مرسل عند جماعة الرواة عن مالك.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:3.41","by":"unattributed","text":"هذا الحديث لا خلاف في إسناده في الموطأ على الإرسال كما ترى وهو يستند من طرق صحاح.","source":"external-db"}
+{"id":"malik:4.39","by":"unattributed","text":"رجاله ثقات، إلا أنه مرسل.","flaws":["mursal"],"qualified":true,"source":"external-db"}
+{"id":"malik:5.36","by":"unattributed","text":"هذا الحديث معروف مشهور وهو صحيح من حديث أبي المهلب عن عمران بن الحصين.","source":"external-db"}
+{"id":"malik:6.35","by":"unattributed","text":"أخرجه الشيخان","source":"external-db"}
+{"id":"malik:7.34","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:8.32","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:10.29","by":"unattributed","text":"هذا حديث مسند صحيح.","source":"external-db"}
+{"id":"malik:11.29","by":"unattributed","text":"هذا حديث مسند صحيح.","source":"external-db"}
+{"id":"malik:12.29","by":"unattributed","text":"هكذا روى هذا الحديث مرسلا جماعة الرواة للموطأ ولا أعلمه يستند بهذا اللفظ من وجه من الوجوه.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:13.31","by":"unattributed","text":"لا أظن صفية أدركت أبا بكر رضي الله عنه فإن لم تكن أدركته فالحديث مرسل.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:14.28","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:16.25","by":"unattributed","text":"هذا إسناد حسن رجاله ثقات.","isnad":"hasan","source":"external-db"}
+{"id":"malik:17.22","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:19.20","by":"unattributed","text":"رجاله ثقات.","source":"external-db"}
+{"id":"malik:u2190","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:20.19","by":"unattributed","text":"رجال إسناده ثقات، إلا أنه مرسل؛ لأن ربيعة لم يدرك عمر بن الخطاب رضي الله عنه.","flaws":["mursal"],"qualified":true,"source":"external-db"}
+{"id":"malik:21.19","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:22.18","by":"unattributed","text":"لم يختلف الراوة فيما علمت في إرسال هذا الحديث في الموطأ.","source":"external-db"}
+{"id":"malik:23.18","by":"unattributed","text":"هذا الأثر صحيح.","hadith":"sahih","source":"external-db"}
+{"id":"malik:24.18","by":"unattributed","text":"قال ابن عبد البر: هذا حديث مسند بالدليل الصحيح","source":"external-db"}
+{"id":"malik:25.18","by":"unattributed","text":"صحيح.","general":"sahih","source":"external-db"}
+{"id":"malik:28.17","by":"unattributed","text":"هذا إسناد معضل..والحديث صحيح بطرقه وشاهده.","hadith":"sahih","flaws":["mudal"],"source":"external-db"}
+{"id":"malik:29.17","by":"unattributed","text":"ربيعة لم يدرك الزبير. وكذا ابن حجر","source":"external-db"}
+{"id":"malik:30.17","by":"unattributed","text":"مرسل وهو من صحاح المراسيل.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:32.16","by":"unattributed","text":"هذا حديث منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:33.16","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:34.15","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:1.42","by":"unattributed","text":"هذا إسناد صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:2.42","by":"unattributed","text":"الحديث مرسل ولكنه من صحاح المراسيل.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:3.42","by":"unattributed","text":"ضعيف الإسناد لأن ابن شهاب لم يدرك المذكورين من الصحابة.","isnad":"daif","source":"external-db"}
+{"id":"malik:5.37","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:6.36","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:7.35","by":"unattributed","text":"هكذا رواه مالك بإسناده هذا مرسلا لا خلاف عنه في ذلك فيما علمت.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:8.33","by":"unattributed","text":"هكذا رواه مالك بإسناده هذا مرسلا لا خلاف عنه في ذلك فيما علمت.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:9.32","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:10.30","by":"unattributed","text":"هكذا رواه أكثر رواة الموطإ مرسلا وما علمت أحدا أسنده عن مالك إلا ابن وهب.","flaws":["mursal"],"qualified":true,"source":"external-db"}
+{"id":"malik:11.30","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:12.30","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:13.32","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:14.29","by":"unattributed","text":"صححه شعيب الأرنؤوط (صحيح ابن حبان).","source":"external-db"}
+{"id":"malik:15.28","by":"unattributed","text":"صحح ابن حجر (فتح الباري)","source":"external-db"}
+{"id":"malik:1.43","by":"unattributed","text":"لا خلاف عن مالك في إرسال هذا الحديث بهذا الإسناد وقد روي مسندا من وجه صالح.","source":"external-db"}
+{"id":"malik:2.43","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:3.43","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:4.41","by":"unattributed","text":"هو منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:5.38","by":"unattributed","text":"أخرجه الشيخان","source":"external-db"}
+{"id":"malik:6.37","by":"unattributed","text":"صححه الألباني بشواهده (النسائي)","source":"external-db"}
+{"id":"malik:u2258","by":"unattributed","text":"صحيح عن سعيد.","general":"sahih","source":"external-db"}
+{"id":"malik:u2261","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:9.33","by":"unattributed","text":"هذا الحديث عند جماعة أهل العلم صحيح معمول به غير مختلف فيه سنة مسنونة عندهم.","source":"external-db"}
+{"id":"malik:10.31","by":"unattributed","text":"لم يختلف على مالك في هذا الحديث وإرساله.","source":"external-db"}
+{"id":"malik:u2277","by":"unattributed","text":"لم يختلف على مالك في هذا الحديث وإرساله.","source":"external-db"}
+{"id":"malik:12.31","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:13.33","by":"unattributed","text":"هذا الأثر صحيح.","hadith":"sahih","source":"external-db"}
+{"id":"malik:14.30","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:u2287","by":"unattributed","text":"إسناده معضل.","flaws":["mudal"],"source":"external-db"}
+{"id":"malik:1.44","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.44","by":"unattributed","text":"لم يختلف الرواة عن مالك في إرسال هذا الحديث.","source":"external-db"}
+{"id":"malik:1.45","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.45","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:3.44","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:4.42","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:5.39","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:6.38","by":"unattributed","text":"هذا الحديث قد وصله معن بن عيسى وأسنده عن مالك عن هشام عن أبيه عن عائشة في الموطأ ولم يسنده غيره في الموطأ.","source":"external-db"}
+{"id":"malik:7.37","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:8.35","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:9.34","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:10.32","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:11.32","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:12.32","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:13.34","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:14.31","by":"ibnhajar","text":"الزيادة في قول عامر بن فهيرة: قد رأيت الموت قبل ذوقه ...إلخ إسنادها منقطع.","flaws":["munqati"],"ref":"الفتح (263/7).","source":"external-db"}
+{"id":"malik:14.31","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:16.27","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:17.23","by":"unattributed","text":"هكذا جاء هذا الحديث عن مالك في الموطآت مقطوعا وهو يتصل من وجوه صحيحة.","flaws":["maqtu"],"source":"external-db"}
+{"id":"malik:18.21","by":"unattributed","text":"مرسلا، وهو موصول في \" الصحيحين \" من حديث ابن عباس رضي الله عنه.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:19.21","by":"unattributed","text":"مرسلا، وهو موصول في \" الصحيحين \" من حديث ابن عباس رضي الله عنه.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:20.20","by":"unattributed","text":"هذا مرسل في الموطأ عند جماعة الرواة وهو مسند عن مالك من حديثه عن عمرو بن أبي عمرو عن أنس بن مالك.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:22.19","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:23.19","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:24.19","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:25.19","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:26.18","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:1.46","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.46","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:4.43","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:5.40","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:7.38","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:8.36","by":"unattributed","text":"هذا حديث مسند صحيح وإن كان ظاهره في هذا الإسناد الانقطاع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:9.35","by":"unattributed","text":"هذا حديث مسند صحيح وإن كان ظاهره في هذا الإسناد الانقطاع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:10.33","by":"unattributed","text":"هذا حديث مسند صحيح وإن كان ظاهره في هذا الإسناد الانقطاع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:1.47","by":"unattributed","text":"هو مع هذا منقطع جدا ولا يوجد مسندا عن النبي صلى الله عليه وسلم من حديث معاذ ولا غيره بهذا اللفظ والله أعلم.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:2.47","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:3.46","by":"unattributed","text":"لا يصح فيه عن الزهري إلا إسنادان أحدهما ما رواه مالك ومن تابعه وهم أكثر أصحاب الزهري عن علي بن حسين مرسلا والآخر ما رواه الأوزاعي عن قرة بن حيوئيل عن الزهري عن أبي سلمة عن أبي هريرة مسندا والمرسل عن علي بن حسين أشهر وأكثر.","flaws":["mursal"],"qualified":true,"source":"external-db"}
+{"id":"malik:4.44","by":"unattributed","text":"لا يصح فيه عن الزهري إلا إسنادان أحدهما ما رواه مالك ومن تابعه وهم أكثر أصحاب الزهري عن علي بن حسين مرسلا والآخر ما رواه الأوزاعي عن قرة بن حيوئيل عن الزهري عن أبي سلمة عن أبي هريرة مسندا والمرسل عن علي بن حسين أشهر وأكثر.","flaws":["mursal"],"qualified":true,"source":"external-db"}
+{"id":"malik:6.40","by":"unattributed","text":"هذا لا يجوز أن يكون رأيا ولا يكون مثله إلا توقيفا وقد روي مرفوعا عن النبي صلى الله عليه وسلم مسندا من وجوه حسان.","qualified":true,"source":"external-db"}
+{"id":"malik:7.39","by":"unattributed","text":"هكذا هذا الحديث موقوفا على سعيد في الموطأ لم يختلف على مالك فيه الرواة إلا إسحاق بن بشر الكاهلي وهو ضعيف متروك الحديث.","flaws":["mawquf"],"qualified":true,"source":"external-db"}
+{"id":"malik:8.37","by":"unattributed","text":"هكذا هذا الحديث موقوفا على سعيد في الموطأ لم يختلف على مالك فيه الرواة إلا إسحاق بن بشر الكاهلي وهو ضعيف متروك الحديث.","flaws":["mawquf"],"qualified":true,"source":"external-db"}
+{"id":"malik:9.36","by":"unattributed","text":"لا أعلم أحدا قال فيه عن أبيه عن مالك إلا وكيع فإن صحت رواية وكيع فالحديث مسند من هذا الطريق وأما معناه فمتصل مستند من وجوه عن النبي صلى الله عليه وسلم","qualified":true,"source":"external-db"}
+{"id":"malik:10.34","by":"unattributed","text":"هكذا روى هذا الحديث كل من رواه عن مالك فيما علمت في الموطأ وغيره بهذا الإسناد إلا رواية جاءت عن أبي مصعب الزهري وعبد الله بن يوسف التنيسي مرسلة والصحيح عندنا ما في إسناده الإيصال.","qualified":true,"source":"external-db"}
+{"id":"malik:11.33","by":"unattributed","text":"هكذا رواه جماعة الرواة عن مالك في الموطأ مرسلا وهو الصحيح فيه عن مالك.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:12.33","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:13.35","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:14.32","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:15.31","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:16.28","by":"unattributed","text":"هذا يتصل من وجوه شتى حسان كلها.","source":"external-db"}
+{"id":"malik:17.24","by":"unattributed","text":"أخرجه مسلم","source":"external-db"}
+{"id":"malik:18.22","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:1.48","by":"unattributed","text":"استظهر بشار إرساله.","source":"external-db"}
+{"id":"malik:4.45","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:5.42","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:6.41","by":"unattributed","text":"هو حديث حسن.","hadith":"hasan","source":"external-db"}
+{"id":"malik:7.40","by":"unattributed","text":"روي عن ابن بكير عن مالك مسندا وهذا إسناد لا مطعن فيه عن ابن بكير وكذلك رواية ابن نافع.","source":"external-db"}
+{"id":"malik:8.38","by":"unattributed","text":"هذا الحديث لم يقمه يحيى بن سعيد فرواه عن الزهري هكذا مرسلا.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:9.37","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:10.35","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:11.34","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:12.34","by":"iraqi","text":"أخرجه مالك، وأبو داود، والنسائي، وابن حبان من حديث أبي سعيد، ورواه أيضا النسائي من حديث أبي هريرة، قال محمد بن يحيى الذهلي: كلا الحديثين محفوظ.","ref":"المغني (4044).","source":"external-db"}
+{"id":"malik:12.34","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:13.36","by":"unattributed","text":"صحيح.","general":"sahih","source":"external-db"}
+{"id":"malik:14.33","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:15.32","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:17.25","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:18.23","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:1.49","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.49","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:3.48","by":"unattributed","text":"أخرجه الشيخان مرفوعا.","source":"external-db"}
+{"id":"malik:4.46","by":"unattributed","text":"هو مرسل صحيح.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:5.43","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:6.42","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:7.41","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:8.39","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:9.38","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:10.36","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:11.35","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:12.35","by":"unattributed","text":"حسن.","general":"hasan","source":"external-db"}
+{"id":"malik:13.37","by":"unattributed","text":"إسناده منقطع، ولكن له شواهد بمعناه.","flaws":["munqati"],"qualified":true,"source":"external-db"}
+{"id":"malik:14.34","by":"unattributed","text":"هو مرسل، فإن محمد بن شهاب الزهري لم يدرك عائشة ولا سعد بن أبي وقاص، ولكن له شواهد بمعناه.","flaws":["mursal"],"qualified":true,"source":"external-db"}
+{"id":"malik:15.33","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:16.30","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:17.26","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:18.24","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:19.23","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:20.21","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:21.21","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:22.20","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:23.20","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:24.20","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:25.20","by":"unattributed","text":"حديث صحيح لغيره، وهذا إسناد ضعيف لجهالة عمرو بن معاذ الأشهلي.","hadith":"sahih","isnad":"daif","flaws":["majhul"],"source":"external-db"}
+{"id":"malik:26.19","by":"unattributed","text":"هذا الحديث قد روي عن النبي صلى الله عليه وسلم مسندا متصلا من وجوه شتى كلها ثابتة عن النبي صلى الله عليه وسلم من حديث عمر وأبي هريرة وابن عباس وجابر وغيرهم.","source":"external-db"}
+{"id":"malik:27.18","by":"unattributed","text":"هذا الحديث قد روي عن النبي صلى الله عليه وسلم مسندا متصلا من وجوه شتى كلها ثابتة عن النبي صلى الله عليه وسلم من حديث عمر وأبي هريرة وابن عباس وجابر وغيرهم.","source":"external-db"}
+{"id":"malik:28.18","by":"unattributed","text":"هذا الحديث قد روي عن النبي صلى الله عليه وسلم مسندا متصلا من وجوه شتى كلها ثابتة عن النبي صلى الله عليه وسلم من حديث عمر وأبي هريرة وابن عباس وجابر وغيرهم.","source":"external-db"}
+{"id":"malik:29.18","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:u2439","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:32.17","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:33.17","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:34.16","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:35.16","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:36.15","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:u2447","by":"unattributed","text":"إسناده منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:37.16","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:39.14","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:1.50","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:2.50","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:3.49","by":"unattributed","text":"هو مع هذا كله منقطع ولكنه محفوظ لأسماء بنت عميس الخثعمية عن النبي صلى الله عليه وسلم من وجوه ثابتة متصلة صحاح.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:4.47","by":"unattributed","text":"هذا حديث مرسل عند جميع الرواة عن مالك في الموطأ وهو حديث صحيح يستند معناه من طرق ثابتة.","hadith":"sahih","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:5.44","by":"iraqi","text":"أخرجه مالك في الموطأ مرسلا من حديث عطاء بن يسار، ووصله ابن عبد البر في التمهيد من روايته عن أبي سعيد الخدري، وفيه عباد بن كثير الثقفي ضعيف الحديث، وللبيهقي من حديث أبي هريرة: \"قال الله تعالى: إذا ابتليت عبدي المؤمن فلم يشكني إلى عواده؛ أطلقته من إساري ثم أبدله لحما خيرا من لحمه، ودما خيرا من دمه، ثم يستأنف العمل\"، وإسناده جيد.","isnad":"jayyid","flaws":["mursal"],"ref":"المغني (1997).","source":"external-db"}
+{"id":"malik:5.44","by":"unattributed","text":"هكذا رواه جماعة الرواة عن مالك مرسلا وقد أسنده عباد بن كثير عن زيد بن أسلم عن عطاء بن يسار عن أبي سعيد الخدري.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:6.43","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:7.42","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:8.40","by":"unattributed","text":"لا أعلم هذا الخبر بهذا اللفظ يستند عن النبي صلى الله عليه وسلم من وجه محفوظ.","source":"external-db"}
+{"id":"malik:9.39","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:10.37","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:11.36","by":"unattributed","text":"رجال إسناده ثقات.","source":"external-db"}
+{"id":"malik:12.36","by":"unattributed","text":"هكذا هذا الحديث في الموطأ منقطعا عن زيد بن أسلم.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:14.35","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:15.34","by":"unattributed","text":"إأخرجه مسلم.","source":"external-db"}
+{"id":"malik:16.31","by":"unattributed","text":"هكذا هذا الحديث في الموطأ مرسلا إلا عند معن بن عيسى فإنه رواه مسندا في الموطأ.","flaws":["mursal"],"qualified":true,"source":"external-db"}
+{"id":"malik:17.27","by":"unattributed","text":"هذا حديث محفوط عن النبي صلى الله عليه وسلم من حديث جابر وهو حديث مدني صحيح.","source":"external-db"}
+{"id":"malik:18.25","by":"unattributed","text":"هكذا رواه يحيى مرسلا.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:1.51","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.51","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:3.50","by":"unattributed","text":"هكذا رواه الرواة كلهم عن مالك مرسلا، إلا حماد بن خالد الخياط، فإنه وصله وأسنده، والصواب فيه من رواية مالك الإرسال.","flaws":["mursal"],"qualified":true,"source":"external-db"}
+{"id":"malik:5.45","by":"unattributed","text":"هذا الحديث قد رواه جماعة عن النبي عليه الصلاة والسلام من وجوه صحاح وحديث صفوان هذا يتصل من وجوه.","source":"external-db"}
+{"id":"malik:6.44","by":"unattributed","text":"لا أعلم بين رواة الموطأ اختلاف في إسناد هذا الحديث وهو عند جميعهم هكذا مرسل منقطع.","flaws":["munqati","mursal"],"source":"external-db"}
+{"id":"malik:7.43","by":"unattributed","text":"هكذا رواه أصحاب مالك مرسلا.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:9.40","by":"unattributed","text":"هذا حديث مشهور مسندا وغير مسند.","source":"external-db"}
+{"id":"malik:10.38","by":"unattributed","text":"مرسلا.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:11.37","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:13.39","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:14.36","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:15.35","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:16.32","by":"nawawi","text":"حديث صحيح، رواه مالك في الموطأ بإسناده الصحيح,","hadith":"sahih","ref":"رياض الصالحين (ص 151، 152).","source":"external-db"}
+{"id":"malik:16.32","by":"unattributed","text":"حديث صحيح.","hadith":"sahih","source":"external-db"}
+{"id":"malik:17.28","by":"unattributed","text":"قد روي مرفوعا وقال شعيب الأرنؤوط: حسن لغيره. (مسند أحمد)","hadith":"hasan","source":"external-db"}
+{"id":"malik:1.52","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.52","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:3.51","by":"unattributed","text":"حديث عطاء بن يسار المذكور في هذا الباب يتصل معناه من وجوه ثابتة من حديث ابن عباس وحذيفة وابن عمر وعائشة وأم كرز الخزاعية.","source":"external-db"}
+{"id":"malik:4.49","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:5.46","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:6.45","by":"unattributed","text":"حسن","general":"hasan","source":"external-db"}
+{"id":"malik:u2512","by":"unattributed","text":"حسن الإسناد موقوفا.","isnad":"hasan","flaws":["mawquf"],"source":"external-db"}
+{"id":"malik:7.44","by":"unattributed","text":"حسن الإسناد موقوفا.","isnad":"hasan","flaws":["mawquf"],"source":"external-db"}
+{"id":"malik:1.53","by":"nawawi","text":"رواه مالك في \"الموطأ\"؛ وهو مرسل صحيح الإسناد.","isnad":"sahih","flaws":["mursal"],"ref":"الأذكار (ص 247).","source":"external-db"}
+{"id":"malik:1.53","by":"unattributed","text":"لا خلاف بين رواة الموطأ في إرسال هذا الحديث هكذا.","source":"external-db"}
+{"id":"malik:2.53","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:3.52","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:4.50","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:5.47","by":"iraqi","text":"أخرجه الطبراني في الدعاء من رواية الفضيل بن عمرو مرفوعا نحوه ( قال في الثالثة بخير أحمد الله ) وهذا معضل، ورواه في المعجم الكبير من حديث عبد الله بن عمرو وليس فيه تكرار السؤال وقال: ( أحمد الله إليك ) وفيه رشدين بن سعد ضعفه الجمهور لسوء حفظه، ورواه مالك في الموطأ موقوفا على عمر بإسناد صحيح.","ref":"المغني (3715).","source":"external-db"}
+{"id":"malik:5.47","by":"unattributed","text":"صحيح الإسناد موقوفا ثبت مرفوعا.","isnad":"sahih","flaws":["mawquf"],"source":"external-db"}
+{"id":"malik:6.46","by":"nawawi","text":"رواه مالك في الموطأ بإسناد صحيح.","isnad":"sahih","ref":"رياض الصالحين (ص 286).","source":"external-db"}
+{"id":"malik:6.46","by":"unattributed","text":"صحيح.","general":"sahih","source":"external-db"}
+{"id":"malik:7.45","by":"unattributed","text":"إسناده منقطع بين يحيى وابن عمر.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:8.42","by":"unattributed","text":"إسناده منقطع بين يحيى وابن عمر.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:1.54","by":"unattributed","text":"هذا الحديث لا أعلم يستند من وجه صحيح بهذا اللفظ وهو مرسل صحيح مجتمع على صحة معناه.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:2.54","by":"unattributed","text":"هذا الحديث لا أعلم يستند من وجه صحيح بهذا اللفظ وهو مرسل صحيح مجتمع على صحة معناه.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:3.53","by":"unattributed","text":"روي هذا الحديث متصلا مسندا عن النبي صلى الله عليه وسلم من وجوه من حديث أبي موسى وحديث أبي بن كعب وحديث أبي سعيد الخدري.","source":"external-db"}
+{"id":"malik:4.51","by":"unattributed","text":"لا خلاف عن مالك في إرسال هذا الحديث وهو حديث يتصل عن النبي صلى الله عليه وسلم من وجوه.","source":"external-db"}
+{"id":"malik:5.48","by":"unattributed","text":"صحيح.","general":"sahih","source":"external-db"}
+{"id":"malik:6.47","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:7.46","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:8.43","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:9.41","by":"unattributed","text":"قد روي موصولا عن سليمان بن يسار عن ميمونة وفيه نظر.","source":"external-db"}
+{"id":"malik:10.39","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:11.38","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:12.38","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:13.40","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:14.37","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:15.36","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:16.33","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:17.29","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:18.26","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:19.24","by":"unattributed","text":"أخرجه الشيخان بمعناه.","source":"external-db"}
+{"id":"malik:20.22","by":"unattributed","text":"هكذا روى يحيى هذا الحديث فجود إسناده وأتقنه عن مالك عن ابن شهاب عن عبيد الله عن ابن عباس عن ميمونة.","source":"external-db"}
+{"id":"malik:21.22","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:22.21","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:23.21","by":"unattributed","text":"هذا محفوظ من وجوه : منها حديث أنس... ومنها حديث ابن عمر.","source":"external-db"}
+{"id":"malik:24.21","by":"unattributed","text":"هو مرسل أو معضل.","flaws":["mudal","mursal"],"source":"external-db"}
+{"id":"malik:25.21","by":"unattributed","text":"هو منقطع.","flaws":["munqati"],"source":"external-db"}
+{"id":"malik:26.20","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:27.19","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:28.19","by":"nawawi","text":"رواه مالك، وأبو داود، والترمذي، وابن ماجه، وغيرهم بأسانيدهم الصحيحة. قال الترمذي: \"هو حديث حسن\".","ref":"المجموع (9/ 60).","source":"external-db"}
+{"id":"malik:28.19","by":"unattributed","text":"الحديث مرسل.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:29.19","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:30.19","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:31.18","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:32.18","by":"unattributed","text":"هكذا روى هذا الحديث يحيى عن مالك عن نافع عن سائبة مرسلا لم يذكر عائشة.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:33.18","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:34.17","by":"unattributed","text":"هذا يستند من وجوه صحاح من حديث عبد الله ابن سرجس ومن حديث أبي هريرة وحديث ابن عمر وغيرهم.","source":"external-db"}
+{"id":"malik:u2574","by":"unattributed","text":"هذا يستند من وجوه صحاح من حديث عبد الله ابن سرجس ومن حديث أبي هريرة وحديث ابن عمر وغيرهم.","source":"external-db"}
+{"id":"malik:35.17","by":"unattributed","text":"حسن","general":"hasan","source":"external-db"}
+{"id":"malik:36.16","by":"unattributed","text":"هذا مرسل باتفاق رواة الموطأ.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:37.17","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:38.16","by":"unattributed","text":"هذا الحديث يستند من وجوه كثيرة وهي أحاديث شتى محفوظة.","source":"external-db"}
+{"id":"malik:39.15","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:40.14","by":"unattributed","text":"وصله مسلم.","source":"external-db"}
+{"id":"malik:41.14","by":"unattributed","text":"وصله مسلم.","source":"external-db"}
+{"id":"malik:42.14","by":"unattributed","text":"إسناد صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:43.14","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:44.14","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:1.55","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.55","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:3.54","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:1.56","by":"unattributed","text":"الحديث لمالك عنهما جميعا عن ابن عمر عن النبي صلى الله عليه وسلم صحيح.","source":"external-db"}
+{"id":"malik:2.56","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:3.55","by":"unattributed","text":"أخرجه مسلم.","source":"external-db"}
+{"id":"malik:5.49","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"malik:6.48","by":"unattributed","text":"هكذا هذا الحديث موقوفا في الموطأ على أبي هريرة وقد أسنده عن مالك من لا يوثق به.","flaws":["mawquf"],"source":"external-db"}
+{"id":"malik:7.47","by":"unattributed","text":"هكذا رواه يحيى عن مالك عن زيد بن أسلم مرسلا.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:8.44","by":"unattributed","text":"هكذا رواه يحيى عن مالك عن زيد بن أسلم مرسلا.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:9.42","by":"unattributed","text":"هكذا رواه يحيى عن مالك عن زيد بن أسلم مرسلا.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:10.40","by":"unattributed","text":"قد روي موصولا من حديث العلاء بن عبد الرحمن الحرقي عن أبيه عن أبي هريرة عن النبي صلى الله عليه وسلم.","source":"external-db"}
+{"id":"malik:11.39","by":"unattributed","text":"لا أعلم عن مالك خلافا في إرسال هذاالحديث وقد روي معناه متصلا من طرق حسان عن جابر وغيره.","source":"external-db"}
+{"id":"malik:12.39","by":"unattributed","text":"صححه الألباني (الترغيب والترهيب)","source":"external-db"}
+{"id":"malik:13.41","by":"unattributed","text":"صحيح.","general":"sahih","source":"external-db"}
+{"id":"malik:14.38","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:15.37","by":"unattributed","text":"هذا الحديث لا أحفظه بهذا اللفظ عن النبي صلى الله عليه وسلم مسندا.","source":"external-db"}
+{"id":"malik:16.34","by":"unattributed","text":"هذا الحديث لا أحفظه بهذا اللفظ عن النبي صلى الله عليه وسلم مسندا.","source":"external-db"}
+{"id":"malik:17.30","by":"unattributed","text":"هذا الحديث لا أحفظه بهذا اللفظ عن النبي صلى الله عليه وسلم مسندا.","source":"external-db"}
+{"id":"malik:18.27","by":"unattributed","text":"هذا الحديث لا أحفظه بهذا اللفظ عن النبي صلى الله عليه وسلم مسندا.","source":"external-db"}
+{"id":"malik:19.25","by":"unattributed","text":"لا أحفظ هذا الحديث مسندا بهذا اللفظ من وجه ثابت وهو حديث حسن.","hadith":"hasan","source":"external-db"}
+{"id":"malik:20.23","by":"unattributed","text":"هكذا روى يحيى هذا الحديث مرسلا لم يذكر أبا هريرة.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:21.23","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:22.22","by":"unattributed","text":"هذا الحديث لا يعرف لأم سلمة بهذا اللفظ عن النبي صلى الله عليه وسلم إلا من وجه ليس بالقوي.","qualified":true,"source":"external-db"}
+{"id":"malik:24.22","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:25.22","by":"unattributed","text":"إسناده صحيح.","isnad":"sahih","source":"external-db"}
+{"id":"malik:26.21","by":"nawawi","text":"رواه مالك في الموطأ بإسناده الصحيح.","ref":"المجموع (5/ 93). | الخلاصة (2/ 888). | الأذكار (ص 154).","source":"external-db"}
+{"id":"malik:26.21","by":"iraqi","text":"رواه مالك في الموطأ عن عبد الله بن الزبير موقوفا، ولم أجده مرفوعا.","flaws":["mawquf"],"ref":"المغني (1125).","source":"external-db"}
+{"id":"malik:26.21","by":"unattributed","text":"صحيح.","general":"sahih","source":"external-db"}
+{"id":"malik:27.20","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:28.20","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:1.57","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:2.57","by":"unattributed","text":"صححه الألباني (الضعيفة)","source":"external-db"}
+{"id":"malik:1.58","by":"unattributed","text":"هكذا روى يحيى هذا الحديث عن مالك في الموطأ مرسلا.","flaws":["mursal"],"source":"external-db"}
+{"id":"malik:2.58","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:3.56","by":"unattributed","text":"لا أعلم في إرسال هذا الحديث خلافا بين رواة مالك وليس في هذا اللفظ مسند يحتج به فيما علمت.","source":"external-db"}
+{"id":"malik:4.53","by":"unattributed","text":"حديث صحيح لغيره، وهذا إسناد ضعيف لجهالة عمرو بن معاذ الأشهلي.","hadith":"sahih","isnad":"daif","flaws":["majhul"],"source":"external-db"}
+{"id":"malik:5.50","by":"unattributed","text":"حديث صحيح لغيره، وهذا إسناد ضعيف لجهالة عمرو بن معاذ الأشهلي.","hadith":"sahih","isnad":"daif","flaws":["majhul"],"source":"external-db"}
+{"id":"malik:6.49","by":"unattributed","text":"حديث صحيح لغيره، وهذا إسناد ضعيف لجهالة عمرو بن معاذ الأشهلي.","hadith":"sahih","isnad":"daif","flaws":["majhul"],"source":"external-db"}
+{"id":"malik:7.48","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:8.45","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:9.43","by":"unattributed","text":"لا خلاف علمته بين رواة الموطإ عن مالك في إرسال هذا الحديث هكذا.","source":"external-db"}
+{"id":"malik:10.41","by":"unattributed","text":"أخرجه الشيخان.","source":"external-db"}
+{"id":"malik:11.40","by":"unattributed","text":"هكذا رواه مالك وتابعه هشام بن سعد وغيره وهو حديث صحيح.","hadith":"sahih","source":"external-db"}
+{"id":"malik:12.40","by":"unattributed","text":"أخرجه مسلم مرفوعا.","source":"external-db"}
+{"id":"malik:14.39","by":"unattributed","text":"هذا حديث يرويه مالك مسندا رواه عنه سعيد بن داود بن أبي زند وجويرية بن أسماء.","source":"external-db"}
+{"id":"malik:15.38","by":"unattributed","text":"صحيح موقوف.","general":"sahih","flaws":["mawquf"],"source":"external-db"}
+{"id":"malik:1.60","by":"unattributed","text":"أخرجه البخاري.","source":"external-db"}
+{"id":"malik:1.61","by":"unattributed","text":"هكذا روى هذا الحديث يحيى مرسلا... وتابعه على ذلك أكثر الرواة للموطأ.","flaws":["mursal"],"source":"external-db"}

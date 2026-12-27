@@ -1,0 +1,685 @@
+{"id": "bukhari:28", "ext": "bukhari/48", "by": "bab", "lemma": ["علي من عرفت ومن لم تعرف"]}
+{"id": "bukhari:51", "ext": "bukhari/6638", "by": "repeat", "lemma": ["يزيدون ام ينقصون", "هل يرتد", "كذلك الايمان"], "near": "bukhari:4553"}
+{"id": "bukhari:270", "ext": "bukhari/462", "by": "bab", "lemma": ["طاف في نسايه"]}
+{"id": "bukhari:273", "ext": "bukhari/466", "by": "lemma", "lemma": ["نغرف"], "near": "bukhari:272"}
+{"id": "bukhari:295", "ext": "bukhari/8928", "by": "repeat", "lemma": ["كنت ارجل راس رسول الله انا حايض"], "near": "bukhari:5925"}
+{"id": "bukhari:305", "ext": "bukhari/517", "by": "bab", "lemma": ["طمثت"]}
+{"id": "bukhari:310", "ext": "bukhari/525", "by": "lemma", "lemma": ["امراه من ازواجه"], "near": "bukhari:309"}
+{"id": "bukhari:311", "ext": "bukhari/525", "by": "lemma", "lemma": ["بعض امهات المومنين"], "near": "bukhari:309"}
+{"id": "bukhari:355", "ext": "bukhari/601", "by": "bab", "lemma": ["طرفيه"]}
+{"id": "bukhari:381", "ext": "bukhari/645", "by": "bab", "lemma": ["علي الخمره"]}
+{"id": "bukhari:390", "ext": "bukhari/1304", "by": "repeat", "lemma": ["فرج بين يديه", "بياض ابطيه"], "near": "bukhari:807"}
+{"id": "bukhari:410", "ext": "bukhari/684", "by": "repeat", "lemma": ["حتها", "حصاه"], "near": "bukhari:408"}
+{"id": "bukhari:415", "ext": "bukhari/691", "by": "bab", "lemma": ["البزاق في المسجد خطييه كفارتها دفنها", "البزاق في المسجد خطييه", "كفارتها دفنها"]}
+{"id": "bukhari:420", "ext": "bukhari/700", "by": "bab", "lemma": ["الي مسجد بني زريق", "مسجد بني", "الثنيه"]}
+{"id": "bukhari:426", "ext": "bukhari/712", "by": "bab", "lemma": ["التيمن"]}
+{"id": "bukhari:431", "ext": "bukhari/721", "by": "bab", "lemma": ["اريت النار"]}
+{"id": "bukhari:437", "ext": "bukhari/730", "by": "lemma", "lemma": ["قبور انبيايهم"], "near": "bukhari:435"}
+{"id": "bukhari:438", "ext": "bukhari/732", "by": "bab", "lemma": ["جعلت لي الارض مسجدا", "جعلت لي الارض"]}
+{"id": "bukhari:469", "ext": "bukhari/3833", "by": "repeat", "lemma": ["ربطوه بساريه من سواري المسجد"], "near": "bukhari:2422"}
+{"id": "bukhari:513", "ext": "bukhari/846", "by": "bab", "lemma": ["البيوت يوميذ ليس يها مصابيح"]}
+{"id": "bukhari:544", "ext": "bukhari/893", "by": "bab", "lemma": ["حجرتها"]}
+{"id": "bukhari:556", "ext": "bukhari/909", "by": "bab", "lemma": ["اذا ادرك احدكم سجده من صلاه العصر قبل ان تغرب الشمس ليتم صلاته", "سجده من صلاه العصر", "ليتم صلاته"]}
+{"id": "bukhari:558", "ext": "bukhari/911", "by": "lemma", "lemma": ["لا حاجه لنا الي اجرك"], "near": "bukhari:557"}
+{"id": "bukhari:593", "ext": "bukhari/958", "by": "lemma", "lemma": ["ياتيني في يوم بعد العصر الا صلي ركعتين"], "near": "bukhari:590"}
+{"id": "bukhari:594", "ext": "bukhari/962", "by": "bab", "lemma": ["من ترك صلاه العصر حبط عمله", "بكروا بالصلاه"]}
+{"id": "bukhari:627", "ext": "bukhari/1017", "by": "bab", "lemma": ["بين كل اذانين صلاه"]}
+{"id": "bukhari:668", "ext": "bukhari/1079", "by": "bab", "lemma": ["نظر بعضهم الي بعض", "انها عزمه", "الصلاه في الرحال"]}
+{"id": "bukhari:697", "ext": "bukhari/206", "by": "repeat", "lemma": ["بت في بيت", "ثم صلي ركعتين", "خطيطه"], "near": "bukhari:117"}
+{"id": "bukhari:714", "ext": "bukhari/10868", "by": "repeat", "lemma": ["قال له ذو اليدين اقصرت الصلاه", "اصدق ذو اليدين قال الناس نعم"], "near": "bukhari:7250"}
+{"id": "bukhari:732", "ext": "bukhari/1181", "by": "bab", "lemma": ["انما جعل الامام ليوتم به", "قولوا ربنا ولك الحمد", "اذا سجد اسجدوا"]}
+{"id": "bukhari:733", "ext": "bukhari/1181", "by": "bab", "lemma": ["انما جعل الامام ليوتم به", "اذا سجد اسجدوا", "ربنا لك الحمد"]}
+{"id": "bukhari:734", "ext": "bukhari/1181", "by": "bab", "lemma": ["انما جعل الامام ليوتم به", "قولوا ربنا ولك الحمد", "اذا سجد اسجدوا"]}
+{"id": "bukhari:773", "ext": "bukhari/1245", "by": "bab", "lemma": ["وهو يصلي باصحابه صلاه الفجر لما سمعوا القران استمعوا له"]}
+{"id": "bukhari:779", "ext": "bukhari/1257", "by": "bab", "lemma": ["يطول في الركعه الاولي"]}
+{"id": "bukhari:810", "ext": "bukhari/1308", "by": "bab", "lemma": ["علي سبعه اعظم"]}
+{"id": "bukhari:811", "ext": "bukhari/1309", "by": "lemma", "lemma": ["جبهته علي الارض"], "near": "bukhari:809"}
+{"id": "bukhari:823", "ext": "bukhari/1330", "by": "bab", "lemma": ["في وتر من صلاته"]}
+{"id": "bukhari:833", "ext": "bukhari/1347", "by": "lemma", "lemma": ["من تنه الدجال"], "near": "bukhari:832"}
+{"id": "bukhari:845", "ext": "bukhari/1364", "by": "bab", "lemma": ["كان النبي اذا صلي صلاه اقبل علينا بوجهه"]}
+{"id": "bukhari:846", "ext": "bukhari/1674", "by": "repeat", "lemma": ["مومن بي كافر", "بنو كذا كذا", "اصبح من عبادي"], "near": "bukhari:1038"}
+{"id": "bukhari:847", "ext": "bukhari/1364", "by": "bab", "lemma": ["اقبل علينا بوجهه", "لما صلي اقبل"]}
+{"id": "bukhari:871", "ext": "bukhari/1396", "by": "bab", "lemma": ["قمت يتيم خلفه"]}
+{"id": "bukhari:886", "ext": "bukhari/1423", "by": "bab", "lemma": ["اخا له بمكه مشركا"]}
+{"id": "bukhari:888", "ext": "bukhari/1425", "by": "bab", "lemma": ["اكثرت عليكم في السواك"]}
+{"id": "bukhari:889", "ext": "bukhari/1425", "by": "bab", "lemma": ["اذا قام من الليل يشوص فاه"]}
+{"id": "bukhari:895", "ext": "bukhari/1412", "by": "repeat", "lemma": ["اجب علي كل محتلم", "غسل يوم الجمعه", "علي كل محتلم"], "near": "bukhari:879"}
+{"id": "bukhari:908", "ext": "bukhari/1452", "by": "bab", "lemma": ["عليكم السكينه"]}
+{"id": "bukhari:910", "ext": "bukhari/1456", "by": "bab", "lemma": ["بين اثنين", "يفرق"]}
+{"id": "bukhari:911", "ext": "bukhari/1458", "by": "bab", "lemma": ["يقيم الرجل اخاه"]}
+{"id": "bukhari:913", "ext": "bukhari/1462", "by": "bab", "lemma": ["ولم يكن للنبي موذن غير احد", "موذن"]}
+{"id": "bukhari:921", "ext": "bukhari/1476", "by": "bab", "lemma": ["ان النبي جلس ذات يوم علي المنبر جلسنا حوله"]}
+{"id": "bukhari:922", "ext": "bukhari/158", "by": "repeat", "lemma": ["قلت ما شان الناس", "حتي الجنه النار", "اريته"], "near": "bukhari:86"}
+{"id": "bukhari:929", "ext": "bukhari/1487", "by": "bab", "lemma": ["اذا خرج الامام طووا صحفهم يستمعون الذكر"]}
+{"id": "bukhari:937", "ext": "bukhari/1503", "by": "bab", "lemma": ["كان لا يصلي بعد الجمعه حتي ينصرف يصلي ركعتين", "يصلي بعد الجمعه", "ركعتين في بيته"]}
+{"id": "bukhari:939", "ext": "bukhari/1506", "by": "lemma", "lemma": ["ما كنا نقيل", "الا بعد الجمعه"], "near": "bukhari:938"}
+{"id": "bukhari:952", "ext": "bukhari/1529", "by": "bab", "lemma": ["هذا عيدنا", "يوم عيد قال"]}
+{"id": "bukhari:954", "ext": "bukhari/1534", "by": "bab", "lemma": ["هذا يوم يشتهي فيه اللحم"]}
+{"id": "bukhari:958", "ext": "bukhari/1539", "by": "bab", "lemma": ["بدا بالصلاه قبل الخطبه"]}
+{"id": "bukhari:960", "ext": "bukhari/1542", "by": "lemma", "lemma": ["لم يكن يوذن"], "near": "bukhari:959"}
+{"id": "bukhari:961", "ext": "bukhari/1539", "by": "bab", "lemma": ["بدا بالصلاه"]}
+{"id": "bukhari:963", "ext": "bukhari/1545", "by": "bab", "lemma": ["قبل الخطبه"]}
+{"id": "bukhari:968", "ext": "bukhari/1549", "by": "repeat", "lemma": ["اول ما نبدا به في يومنا هذا ان نصلي ثم نرجع ننحر", "ان اول ما نبدا به", "ثم نرجع ننحر"], "near": "bukhari:965"}
+{"id": "bukhari:983", "ext": "bukhari/1536", "by": "repeat", "lemma": ["ومن نسك قبل الصلاه", "شاه لحم"], "near": "bukhari:955"}
+{"id": "bukhari:993", "ext": "bukhari/1595", "by": "lemma", "lemma": ["يوترون بثلاث وان كلا لواسع", "اذا اردت ان تنصرف اركع ركعه", "اركع ركعه"], "near": "bukhari:992"}
+{"id": "bukhari:994", "ext": "bukhari/1595", "by": "lemma", "lemma": ["احدي عشره ركعه", "ركعتين قبل صلاه"], "near": "bukhari:992"}
+{"id": "bukhari:1003", "ext": "bukhari/4867", "by": "repeat", "lemma": ["رعل ذكوان"], "near": "bukhari:3064"}
+{"id": "bukhari:1014", "ext": "bukhari/1628", "by": "bab", "lemma": ["يوم جمعه"]}
+{"id": "bukhari:1017", "ext": "bukhari/1634", "by": "bab", "lemma": ["انقطعت السبل"]}
+{"id": "bukhari:1018", "ext": "bukhari/1636", "by": "bab", "lemma": ["ولم يذكر انه حول رداه"]}
+{"id": "bukhari:1021", "ext": "bukhari/1642", "by": "bab", "lemma": ["تمطر بالمدينه قطره", "حوالينا ولا علينا"]}
+{"id": "bukhari:1026", "ext": "bukhari/1624", "by": "repeat", "lemma": ["قلب رداه"], "near": "bukhari:1011"}
+{"id": "bukhari:1034", "ext": "bukhari/1666", "by": "bab", "lemma": ["اذا هبت"]}
+{"id": "bukhari:1037", "ext": "bukhari/1671", "by": "lemma", "lemma": ["اللهم بارك لنا في شامنا", "هناك الزلازل الفتن", "قالوا وفي نجدنا قال"], "near": "bukhari:1036"}
+{"id": "bukhari:1055", "ext": "bukhari/1694", "by": "repeat", "lemma": ["عايذا بالله من ذلك"], "near": "bukhari:1049"}
+{"id": "bukhari:1056", "ext": "bukhari/1694", "by": "repeat", "lemma": ["بين ظهراني"], "near": "bukhari:1050"}
+{"id": "bukhari:1060", "ext": "bukhari/1682", "by": "repeat", "lemma": ["يوم مات ابراهيم"], "near": "bukhari:1043"}
+{"id": "bukhari:1068", "ext": "bukhari/1724", "by": "bab", "lemma": ["تنزيل السجده"]}
+{"id": "bukhari:1074", "ext": "bukhari/1735", "by": "bab", "lemma": ["اذا السما انشقت"]}
+{"id": "bukhari:1112", "ext": "bukhari/1790", "by": "bab", "lemma": ["زاغت الشمس قبل ان يرتحل صلي الظهر ثم ركب", "صلي الظهر ثم ركب", "زاغت الشمس"]}
+{"id": "bukhari:1114", "ext": "bukhari/1300", "by": "repeat", "lemma": ["انما جعل الامام ليوتم به", "شقه الايمن", "خدش"], "near": "bukhari:805"}
+{"id": "bukhari:1116", "ext": "bukhari/1796", "by": "bab", "lemma": ["ومن صلي نايما فله نصف اجر القاعد", "نايما"]}
+{"id": "bukhari:1118", "ext": "bukhari/1800", "by": "bab", "lemma": ["حتي اسن"]}
+{"id": "bukhari:1126", "ext": "bukhari/1812", "by": "bab", "lemma": ["من يوقظ صواحب"]}
+{"id": "bukhari:1147", "ext": "bukhari/3184", "by": "repeat", "lemma": ["يزيد في رمضان"], "near": "bukhari:2013"}
+{"id": "bukhari:1180", "ext": "bukhari/1892", "by": "bab", "lemma": ["قبل الظهر ركعتين"]}
+{"id": "bukhari:1202", "ext": "bukhari/1924", "by": "bab", "lemma": ["يسلم بعضنا علي بعض"]}
+{"id": "bukhari:1214", "ext": "bukhari/1944", "by": "lemma", "lemma": ["فلا يبزقن بين يديه", "فلا يبزقن"], "near": "bukhari:1213"}
+{"id": "bukhari:1216", "ext": "bukhari/1920", "by": "repeat", "lemma": ["ان في الصلاه شغلا"], "near": "bukhari:1199"}
+{"id": "bukhari:1225", "ext": "bukhari/1962", "by": "lemma", "lemma": ["لما قضي صلاته"], "near": "bukhari:1224"}
+{"id": "bukhari:1257", "ext": "bukhari/2006", "by": "repeat", "lemma": ["نزع من حقوه ازاره", "اذا رغتن اذنني", "ثلاثا او خمسا او"], "near": "bukhari:1253"}
+{"id": "bukhari:1264", "ext": "bukhari/2025", "by": "bab", "lemma": ["في ثلاثه اثواب"]}
+{"id": "bukhari:1267", "ext": "bukhari/2031", "by": "bab", "lemma": ["ملبدا"]}
+{"id": "bukhari:1269", "ext": "bukhari/2034", "by": "bab", "lemma": ["قميصه قال اذني اصلي عليه اذنه لما اراد ان يصلي عليه جذبه عمر", "قال يا رسول الله اعطني قميصك اكفنه فيه"]}
+{"id": "bukhari:1270", "ext": "bukhari/2034", "by": "bab", "lemma": ["البسه قميصه", "بعدما دفن"]}
+{"id": "bukhari:1272", "ext": "bukhari/2041", "by": "repeat", "lemma": ["ثلاثه اثواب"], "near": "bukhari:1273"}
+{"id": "bukhari:1302", "ext": "bukhari/2084", "by": "bab", "lemma": ["الصبر عند الصدمه الاولي"]}
+{"id": "bukhari:1317", "ext": "bukhari/2109", "by": "bab", "lemma": ["كنت في الصف الثاني او الثالث"]}
+{"id": "bukhari:1322", "ext": "bukhari/2117", "by": "bab", "lemma": ["امنا صففنا خلفه"]}
+{"id": "bukhari:1331", "ext": "bukhari/2130", "by": "bab", "lemma": ["ماتت في نفاسها"]}
+{"id": "bukhari:1345", "ext": "bukhari/2155", "by": "bab", "lemma": ["كان يجمع بين الرجلين من قتلي احد"]}
+{"id": "bukhari:1359", "ext": "bukhari/2173", "by": "lemma", "lemma": ["يولد علي الفطره"], "near": "bukhari:1358"}
+{"id": "bukhari:1366", "ext": "bukhari/6855", "by": "repeat", "lemma": ["ان زدت علي السبعين", "تبسم رسول الله قال اخر عني", "لما اكثرت عليه قال"], "near": "bukhari:4671"}
+{"id": "bukhari:1380", "ext": "bukhari/2108", "by": "repeat", "lemma": ["يسمع صوتها كل شي", "فان كانت صالحه قالت", "اذا ضعت الجنازه"], "near": "bukhari:1316"}
+{"id": "bukhari:1383", "ext": "bukhari/2209", "by": "bab", "lemma": ["اعلم بما كانوا عاملين", "بما كانوا عاملين", "عن اولاد المشركين قال"]}
+{"id": "bukhari:1384", "ext": "bukhari/2209", "by": "bab", "lemma": ["قال الله اعلم بما كانوا عاملين", "الله اعلم بما كانوا عاملين", "اعلم بما كانوا عاملين"]}
+{"id": "bukhari:1394", "ext": "bukhari/7055", "by": "repeat", "lemma": ["نزلت تبت يدا ابي لهب وتب", "تبت يدا ابي لهب"], "near": "bukhari:4770"}
+{"id": "bukhari:1425", "ext": "bukhari/2275", "by": "bab", "lemma": ["اذا انفقت المراه من طعام بيتها"]}
+{"id": "bukhari:1441", "ext": "bukhari/2297", "by": "bab", "lemma": ["للزوج بما اكتسب", "اذا انفقت المراه من", "للخازن مثل ذلك"]}
+{"id": "bukhari:1444", "ext": "bukhari/2303", "by": "lemma", "lemma": ["قال حنظله عن طاوس"], "near": "bukhari:1443.2"}
+{"id": "bukhari:1449", "ext": "bukhari/2311", "by": "bab", "lemma": ["جعلت المراه تلقي اشار ايوب الي اذنه", "جعلت المراه تلقي"]}
+{"id": "bukhari:1450", "ext": "bukhari/2314", "by": "bab", "lemma": ["ولا يفرق بين مجتمع", "ولا يجمع بين متفرق", "خشيه الصدقه"]}
+{"id": "bukhari:1453", "ext": "bukhari/2320", "by": "bab", "lemma": ["بنت مخاض", "من بلغت عنده"]}
+{"id": "bukhari:1456", "ext": "bukhari/2326", "by": "bab", "lemma": ["لو منعوني عناقا"]}
+{"id": "bukhari:1458", "ext": "bukhari/2328", "by": "bab", "lemma": ["توق كرايم اموال الناس", "كرايم اموال الناس"]}
+{"id": "bukhari:1463", "ext": "bukhari/2337", "by": "bab", "lemma": ["ليس علي المسلم في رسه", "ليس علي المسلم في", "غلامه"]}
+{"id": "bukhari:1484", "ext": "bukhari/2367", "by": "bab", "lemma": ["ليس يما دون خمسه اوسق صدقه", "ليس يما اقل"]}
+{"id": "bukhari:1487", "ext": "bukhari/2371", "by": "bab", "lemma": ["حتي يبدو صلاحها"]}
+{"id": "bukhari:1488", "ext": "bukhari/3474", "by": "repeat", "lemma": ["حتي تزهي", "تزهي"], "near": "bukhari:2198"}
+{"id": "bukhari:1505", "ext": "bukhari/2404", "by": "bab", "lemma": ["كنا نطعم الصدقه"]}
+{"id": "bukhari:1512", "ext": "bukhari/2417", "by": "bab", "lemma": ["علي الصغير الكبير", "صدقه الفطر"]}
+{"id": "bukhari:1513", "ext": "bukhari/2943", "by": "repeat", "lemma": ["شيخا كبيرا لا يثبت علي الراحله", "وجه الفضل الي الشق الاخر", "ادركت ابي شيخا كبيرا"], "near": "bukhari:1855"}
+{"id": "bukhari:1519", "ext": "bukhari/45", "by": "repeat", "lemma": ["حج مبرور", "قيل ثم ماذا قال"], "near": "bukhari:26"}
+{"id": "bukhari:1530", "ext": "bukhari/2438", "by": "repeat", "lemma": ["لاهل نجد قرن المنازل", "ممن اراد الحج العمره", "لاهل اليمن يلملم"], "near": "bukhari:1524"}
+{"id": "bukhari:1541", "ext": "bukhari/2465", "by": "bab", "lemma": ["مسجد ذي الحليفه", "ما اهل رسول الله الا من عند المسجد"]}
+{"id": "bukhari:1543", "ext": "bukhari/2686", "by": "repeat", "lemma": ["حتي رمي جمره العقبه", "جمره العقبه", "كلاهما"], "near": "bukhari:1686"}
+{"id": "bukhari:1552", "ext": "bukhari/2483", "by": "bab", "lemma": ["حين استوت به راحلته قايمه"]}
+{"id": "bukhari:1554", "ext": "bukhari/2486", "by": "lemma", "lemma": ["اذا استوت به راحلته قايمه"], "near": "bukhari:1553"}
+{"id": "bukhari:1569", "ext": "bukhari/2501", "by": "lemma", "lemma": ["ان تنهي عن امر عله", "بهما جميعا", "الا ان تنهي"], "near": "bukhari:1563"}
+{"id": "bukhari:1574", "ext": "bukhari/2516", "by": "bab", "lemma": ["بذي طوي حتي"]}
+{"id": "bukhari:1575", "ext": "bukhari/2518", "by": "bab", "lemma": ["كان رسول الله يدخل من الثنيه العليا يخرج من الثنيه السفلي"]}
+{"id": "bukhari:1580", "ext": "bukhari/2524", "by": "lemma", "lemma": ["اكثر ما يدخل من كدا", "اقربهما الي منزله"], "near": "bukhari:1579"}
+{"id": "bukhari:1581", "ext": "bukhari/2524", "by": "lemma", "lemma": ["قال ابو عبد الله كدا كدا موضعان", "اكثر ما يدخل من كدا", "اقربهما الي منزله"], "near": "bukhari:1579"}
+{"id": "bukhari:1606", "ext": "bukhari/2566", "by": "lemma", "lemma": ["ابن عمر يمشي بين الركنين"], "near": "bukhari:1605.2"}
+{"id": "bukhari:1609", "ext": "bukhari/2571", "by": "lemma", "lemma": ["لم ار النبي يستلم من البيت الا الركنين اليمانيين"], "near": "bukhari:1608"}
+{"id": "bukhari:1617", "ext": "bukhari/2624", "by": "repeat", "lemma": ["كان يسعي بطن المسيل", "الطواف الاول"], "near": "bukhari:1644"}
+{"id": "bukhari:1621", "ext": "bukhari/2589", "by": "bab", "lemma": ["راي رجلا يطوف بالكعبه بزمام او غيره قطعه"]}
+{"id": "bukhari:1625", "ext": "bukhari/2596", "by": "bab", "lemma": ["يقرب الكعبه"]}
+{"id": "bukhari:1627", "ext": "bukhari/2600", "by": "bab", "lemma": ["خلف المقام", "المقام ركعتين"]}
+{"id": "bukhari:1629", "ext": "bukhari/2602", "by": "bab", "lemma": ["طلوع الشمس"]}
+{"id": "bukhari:1633", "ext": "bukhari/2606", "by": "bab", "lemma": ["طوفي من ورا الناس", "اني اشتكي"]}
+{"id": "bukhari:1638", "ext": "bukhari/2615", "by": "bab", "lemma": ["طاف الذين اهلوا بالعمره ثم حلوا", "اما الذين جمعوا بين الحج العمره", "طوافا اخر بعد ان رجعوا من مني"]}
+{"id": "bukhari:1640", "ext": "bukhari/2617", "by": "lemma", "lemma": ["بطوافه الاول"], "near": "bukhari:1639"}
+{"id": "bukhari:1642", "ext": "bukhari/2581", "by": "repeat", "lemma": ["لما مسحوا الركن حلوا", "وقد اخبرتني امي"], "near": "bukhari:1614"}
+{"id": "bukhari:1645", "ext": "bukhari/2842", "by": "repeat", "lemma": ["طاف بين الصفا المروه", "عن رجل طاف بالبيت في عمره", "اياتي امراته"], "near": "bukhari:1793"}
+{"id": "bukhari:1646", "ext": "bukhari/2842", "by": "repeat", "lemma": ["لا يقربنها"], "near": "bukhari:1794"}
+{"id": "bukhari:1661", "ext": "bukhari/2647", "by": "bab", "lemma": ["وهو اقف علي بعيره"]}
+{"id": "bukhari:1663", "ext": "bukhari/2651", "by": "bab", "lemma": ["السنه اليوم اقصر الخطبه", "ان كنت تريد"]}
+{"id": "bukhari:1668", "ext": "bukhari/2660", "by": "lemma", "lemma": ["ينتفض"], "near": "bukhari:1667"}
+{"id": "bukhari:1692", "ext": "bukhari/2693", "by": "lemma", "lemma": ["بالعمره الي الحج", "تمتع"], "near": "bukhari:1691"}
+{"id": "bukhari:1696", "ext": "bukhari/2696", "by": "bab", "lemma": ["ثم قلدها اشعرها", "حرم عليه شي"]}
+{"id": "bukhari:1697", "ext": "bukhari/2699", "by": "bab", "lemma": ["ما شان الناس حلوا"]}
+{"id": "bukhari:1698", "ext": "bukhari/2699", "by": "bab", "lemma": ["يهدي من المدينه افتل قلايد هديه"]}
+{"id": "bukhari:1708", "ext": "bukhari/2717", "by": "bab", "lemma": ["عام حجه الحروريه", "الحروريه في عهد ابن الزبير"]}
+{"id": "bukhari:1712", "ext": "bukhari/2724", "by": "bab", "lemma": ["نحر النبي بيده سبع بدن"]}
+{"id": "bukhari:1725", "ext": "bukhari/2745", "by": "bab", "lemma": ["اني لبدت راسي"]}
+{"id": "bukhari:1735", "ext": "bukhari/2758", "by": "bab", "lemma": ["رميت بعدما امسيت"]}
+{"id": "bukhari:1763", "ext": "bukhari/2798", "by": "bab", "lemma": ["صلي العصر يوم النفر", "الظهر يوم الترويه"]}
+{"id": "bukhari:1764", "ext": "bukhari/2798", "by": "bab", "lemma": ["انه صلي الظهر"]}
+{"id": "bukhari:1783", "ext": "bukhari/2826", "by": "bab", "lemma": ["لما كان ليله الحصبه ارسل معي عبد الرحمن الي التنعيم", "ليله الحصبه"]}
+{"id": "bukhari:1797", "ext": "bukhari/9633", "by": "repeat", "lemma": ["من غزو او حج او عمره", "هزم الاحزاب حده", "ايبون تايبون"], "near": "bukhari:6385"}
+{"id": "bukhari:1798", "ext": "bukhari/2847", "by": "bab", "lemma": ["اغيلمه"]}
+{"id": "bukhari:1801", "ext": "bukhari/2853", "by": "bab", "lemma": ["ان يطرق اهله ليلا", "يطرق اهله"]}
+{"id": "bukhari:1805", "ext": "bukhari/2861", "by": "bab", "lemma": ["اذا جد به السير"]}
+{"id": "bukhari:1811", "ext": "bukhari/2870", "by": "bab", "lemma": ["ان رسول الله نحر قبل ان يحلق امر اصحابه بذلك"]}
+{"id": "bukhari:1820", "ext": "bukhari/2432", "by": "repeat", "lemma": ["رجع كيوم لدته امه", "من حج هذا البيت", "لدته امه"], "near": "bukhari:1521"}
+{"id": "bukhari:1827", "ext": "bukhari/2898", "by": "bab", "lemma": ["يقتل المحرم"]}
+{"id": "bukhari:1828", "ext": "bukhari/2899", "by": "lemma", "lemma": ["الفاره العقرب", "الكلب العقور", "خمس من الدواب"], "near": "bukhari:1826"}
+{"id": "bukhari:1842", "ext": "bukhari/2922", "by": "lemma", "lemma": ["ليقطعهما حتي يكونا اسفل من الكعبين"], "near": "bukhari:1841"}
+{"id": "bukhari:1843", "ext": "bukhari/2924", "by": "bab", "lemma": ["لم يجد الازار ليلبس السراويل"]}
+{"id": "bukhari:1844", "ext": "bukhari/6257", "by": "repeat", "lemma": ["اعتمر النبي في ذي القعده", "حتي قاضاهم", "في القراب"], "near": "bukhari:4251"}
+{"id": "bukhari:1848", "ext": "bukhari/2932", "by": "lemma", "lemma": ["وعض رجل يد رجل"], "near": "bukhari:1847"}
+{"id": "bukhari:1849", "ext": "bukhari/2933", "by": "bab", "lemma": ["وقصته او قال اقعصته", "وقصته او قال"]}
+{"id": "bukhari:1850", "ext": "bukhari/2933", "by": "bab", "lemma": ["وقصته او قال اوقصته", "ولا تمسوه طيبا", "وقصته او قال"]}
+{"id": "bukhari:1872", "ext": "bukhari/2965", "by": "bab", "lemma": ["طابه"]}
+{"id": "bukhari:1873", "ext": "bukhari/2967", "by": "bab", "lemma": ["لو رايت الظبا", "ما ذعرتها", "ترتع"]}
+{"id": "bukhari:1891", "ext": "bukhari/10442", "by": "repeat", "lemma": ["ان اعرابيا جا الي رسول الله ثاير الراس", "افلح ان صدق"], "near": "bukhari:6956"}
+{"id": "bukhari:1902", "ext": "bukhari/3013", "by": "bab", "lemma": ["كان النبي اجود الناس بالخير", "يكون في رمضان"]}
+{"id": "bukhari:1909", "ext": "bukhari/3022", "by": "lemma", "lemma": ["صوموا لرويته افطروا لرويته فان", "اكملوا عده شعبان ثلاثين", "اكملوا عده شعبان"], "near": "bukhari:1906"}
+{"id": "bukhari:1922", "ext": "bukhari/3045", "by": "bab", "lemma": ["اظل"]}
+{"id": "bukhari:1929", "ext": "bukhari/3055", "by": "lemma", "lemma": ["كان يقبلها وهو صايم", "وهو صايم"], "near": "bukhari:1928"}
+{"id": "bukhari:1934", "ext": "bukhari/3062", "by": "bab", "lemma": ["من توضا ضويي هذا"]}
+{"id": "bukhari:1939", "ext": "bukhari/3071", "by": "bab", "lemma": ["وهو صايم"]}
+{"id": "bukhari:1949", "ext": "bukhari/3089", "by": "bab", "lemma": ["ديه طعام"]}
+{"id": "bukhari:1951", "ext": "bukhari/3093", "by": "bab", "lemma": ["اليس اذا حاضت لم تصل ولم تصم"]}
+{"id": "bukhari:1963", "ext": "bukhari/3111", "by": "lemma", "lemma": ["قالوا انك تواصل", "لست كهييتكم", "لا تواصلوا"], "near": "bukhari:1961"}
+{"id": "bukhari:1970", "ext": "bukhari/3123", "by": "lemma", "lemma": ["انه كان يصوم شعبان كله", "كان يصوم شعبان", "يصوم شعبان"], "near": "bukhari:1969"}
+{"id": "bukhari:2002", "ext": "bukhari/3169", "by": "lemma", "lemma": ["فمن شا صامه ومن شا تركه", "امر بصيامه لما فرض رمضان ترك", "شا صامه ومن شا"], "near": "bukhari:2000"}
+{"id": "bukhari:2042", "ext": "bukhari/10048", "by": "repeat", "lemma": ["اوف"], "near": "bukhari:6697"}
+{"id": "bukhari:2058", "ext": "bukhari/1502", "by": "repeat", "lemma": ["اثنا عشر رجلا", "بينما نحن نصلي", "التفتوا اليها"], "near": "bukhari:936"}
+{"id": "bukhari:2064", "ext": "bukhari/3269", "by": "bab", "lemma": ["اذا راوا تجاره او لهوا انفضوا اليها"]}
+{"id": "bukhari:2082", "ext": "bukhari/3349", "by": "repeat", "lemma": ["محقت بركه بيعهما", "فان صدقا بينا", "ما لم يتفرقا"], "near": "bukhari:2110"}
+{"id": "bukhari:2083", "ext": "bukhari/3300", "by": "bab", "lemma": ["علي الناس زمان"]}
+{"id": "bukhari:2084", "ext": "bukhari/3302", "by": "bab", "lemma": ["لما نزلت اخر البقره قراهن النبي", "ثم حرم التجاره في الخمر"]}
+{"id": "bukhari:2085", "ext": "bukhari/3302", "by": "bab", "lemma": ["اكل الربا"]}
+{"id": "bukhari:2092", "ext": "bukhari/8106", "by": "repeat", "lemma": ["قرب الي رسول الله خبزا مرقا فيه دبا قديد", "فلم ازل احب الدبا من يوميذ", "لطعام صنعه"], "near": "bukhari:5379"}
+{"id": "bukhari:2093", "ext": "bukhari/3318", "by": "bab", "lemma": ["محتاجا اليها"]}
+{"id": "bukhari:2095", "ext": "bukhari/3320", "by": "bab", "lemma": ["قال بكت علي ما كانت تسمع من الذكر", "الذي يسكت"]}
+{"id": "bukhari:2097", "ext": "bukhari/3325", "by": "bab", "lemma": ["ام ثيبا", "يحجنه"]}
+{"id": "bukhari:2098", "ext": "bukhari/3247", "by": "repeat", "lemma": ["في مواسم الحج", "تاثموا"], "near": "bukhari:2050"}
+{"id": "bukhari:2104", "ext": "bukhari/3338", "by": "bab", "lemma": ["لتستمتع بها", "من لا خلاق له", "انما بعثت"]}
+{"id": "bukhari:2105", "ext": "bukhari/11255", "by": "repeat", "lemma": ["يقال لهم احيوا ما خلقتم", "خلقتم"], "near": "bukhari:7557"}
+{"id": "bukhari:2116", "ext": "bukhari/3357", "by": "lemma", "lemma": ["سقته الي ارض ثمود بثلاث ليال", "كانت السنه ان المتبايعين بالخيار حتي يتفرقا", "ساقني الي المدينه بثلاث ليال"], "near": "bukhari:2115"}
+{"id": "bukhari:2121", "ext": "bukhari/3364", "by": "lemma", "lemma": ["باسمي ولا"], "near": "bukhari:2120"}
+{"id": "bukhari:2130", "ext": "bukhari/3375", "by": "bab", "lemma": ["مدهم"]}
+{"id": "bukhari:2133", "ext": "bukhari/3385", "by": "repeat", "lemma": ["حتي يقبضه"], "near": "bukhari:2136"}
+{"id": "bukhari:2134", "ext": "bukhari/3442", "by": "repeat", "lemma": ["البر بالبر", "الا ها وها", "الذهب بالذهب"], "near": "bukhari:2174"}
+{"id": "bukhari:2138", "ext": "bukhari/3388", "by": "bab", "lemma": ["قد اخذتها بالثمن", "اخذتها بالثمن"]}
+{"id": "bukhari:2153", "ext": "bukhari/3412", "by": "lemma", "lemma": ["اذا زنت"], "near": "bukhari:2152"}
+{"id": "bukhari:2155", "ext": "bukhari/3414", "by": "bab", "lemma": ["يشترطون شروطا"]}
+{"id": "bukhari:2161", "ext": "bukhari/3422", "by": "bab", "lemma": ["يبيع حاضر لباد", "حاضر لباد"]}
+{"id": "bukhari:2167", "ext": "bukhari/3431", "by": "lemma", "lemma": ["الطعام في اعلي السوق", "في اعلي السوق"], "near": "bukhari:2166"}
+{"id": "bukhari:2168", "ext": "bukhari/4070", "by": "repeat", "lemma": ["ما بال رجال يشترطون شروطا", "اشترطي لهم الولا", "شرط الله اوثق"], "near": "bukhari:2563"}
+{"id": "bukhari:2170", "ext": "bukhari/3442", "by": "repeat", "lemma": ["البر بالبر", "الا ها وها", "ها وها"], "near": "bukhari:2174"}
+{"id": "bukhari:2171", "ext": "bukhari/3438", "by": "bab", "lemma": ["بيع الزبيب"]}
+{"id": "bukhari:2175", "ext": "bukhari/3443", "by": "bab", "lemma": ["بيعوا الذهب بالفضه الفضه بالذهب كيف شيتم", "الذهب بالفضه", "الذهب بالذهب"]}
+{"id": "bukhari:2182", "ext": "bukhari/3452", "by": "bab", "lemma": ["الفضه بالذهب كيف"]}
+{"id": "bukhari:2205", "ext": "bukhari/3482", "by": "bab", "lemma": ["زرعا ان يبيعه بكيل طعام"]}
+{"id": "bukhari:2206", "ext": "bukhari/3484", "by": "bab", "lemma": ["ايما امري ابر نخلا ثم باع اصلها"]}
+{"id": "bukhari:2209", "ext": "bukhari/3489", "by": "bab", "lemma": ["شجره كالرجل المومن"]}
+{"id": "bukhari:2213", "ext": "bukhari/3560", "by": "repeat", "lemma": ["اذا قعت الحدود صرفت الطرق فلا شفعه", "كل مال لم يقسم", "اذا قعت الحدود"], "near": "bukhari:2257"}
+{"id": "bukhari:2214", "ext": "bukhari/3497", "by": "bab", "lemma": ["كل مال لم يقسم", "كل ما لم يقسم", "بالشفعه في"]}
+{"id": "bukhari:2215", "ext": "bukhari/3499", "by": "bab", "lemma": ["الفرق زرعته حتي اشتريت منه بقرا راعيها", "اني استاجرت اجيرا بفرق من ذره اعطيته ابي", "يتضاغون"]}
+{"id": "bukhari:2216", "ext": "bukhari/3501", "by": "bab", "lemma": ["ام هبه", "مشعان"]}
+{"id": "bukhari:2222", "ext": "bukhari/3510", "by": "bab", "lemma": ["يقتل الخنزير", "الخنزير"]}
+{"id": "bukhari:2226", "ext": "bukhari/3517", "by": "bab", "lemma": ["حرمت التجاره في الخمر", "التجاره في الخمر"]}
+{"id": "bukhari:2229", "ext": "bukhari/3524", "by": "bab", "lemma": ["انه بينما هو جالس عند النبي قال يا رسول الله انا نصيب سبيا", "نحب الاثمان", "بينما هو جالس عند النبي"]}
+{"id": "bukhari:2234", "ext": "bukhari/3412", "by": "repeat", "lemma": ["ليبعها ولو بحبل من شعر", "ولو بحبل من شعر", "اذا زنت"], "near": "bukhari:2152"}
+{"id": "bukhari:2237", "ext": "bukhari/3534", "by": "bab", "lemma": ["نهي عن ثمن الكلب مهر البغي حلوان الكاهن", "نهي عن ثمن الكلب", "مهر البغي"]}
+{"id": "bukhari:2238", "ext": "bukhari/3534", "by": "bab", "lemma": ["نهي عن ثمن الدم ثمن الكلب كسب الامه", "ثمن الكلب", "كسب الامه"]}
+{"id": "bukhari:2249", "ext": "bukhari/3547", "by": "lemma", "lemma": ["بيع النخل حتي", "بيع الثمر"], "near": "bukhari:2247"}
+{"id": "bukhari:2251", "ext": "bukhari/3549", "by": "bab", "lemma": ["رهنه درعا", "طعاما من يهودي"]}
+{"id": "bukhari:2254", "ext": "bukhari/3553", "by": "bab", "lemma": ["الي اجل مسمي"]}
+{"id": "bukhari:2260", "ext": "bukhari/3566", "by": "bab", "lemma": ["الخازن الامين"]}
+{"id": "bukhari:2264", "ext": "bukhari/5897", "by": "repeat", "lemma": ["براحلتيهما صبح ثلاث", "هاديا خريتا", "من بني الديل"], "near": "bukhari:3905"}
+{"id": "bukhari:2267", "ext": "bukhari/3578", "by": "bab", "lemma": ["يريد ان ينقض"]}
+{"id": "bukhari:2270", "ext": "bukhari/3584", "by": "bab", "lemma": ["باع حرا"]}
+{"id": "bukhari:2278", "ext": "bukhari/3600", "by": "bab", "lemma": ["احتجم النبي اعطي الحجام اجره", "الحجام"]}
+{"id": "bukhari:2279", "ext": "bukhari/3600", "by": "bab", "lemma": ["احتجم النبي اعطي الحجام اجره", "ولو علم كراهيه لم يعطه", "الحجام"]}
+{"id": "bukhari:2288", "ext": "bukhari/3615", "by": "repeat", "lemma": ["مطل الغني ظلم", "علي ملي ليتبع", "مطل الغني"], "near": "bukhari:2287"}
+{"id": "bukhari:2292", "ext": "bukhari/6688", "by": "repeat", "lemma": ["النصر الرفاده النصيحه وقد ذهب الميراث يوصي له", "لما نزلت لكل جعلنا موالي نسخت", "الانصاري دون ذوي رحمه للاخوه"], "near": "bukhari:4580"}
+{"id": "bukhari:2305", "ext": "bukhari/3645", "by": "bab", "lemma": ["سن من الابل جاه يتقاضاه قال اعطوه"]}
+{"id": "bukhari:2307", "ext": "bukhari/3649", "by": "bab", "lemma": ["حتي نعطيه اياه من اول ما يفي الله علينا", "اني قد رايت ان ارد اليهم سبيهم"]}
+{"id": "bukhari:2314", "ext": "bukhari/3661", "by": "bab", "lemma": ["اغد يا انيس الي امراه هذا فان اعترفت ارجمها"]}
+{"id": "bukhari:2317", "ext": "bukhari/2705", "by": "repeat", "lemma": ["قلايد هدي", "حتي نحر الهدي"], "near": "bukhari:1700"}
+{"id": "bukhari:2324", "ext": "bukhari/3678", "by": "bab", "lemma": ["خلقت للحراثه", "لم اخلق لهذا", "يوم السبع"]}
+{"id": "bukhari:2329", "ext": "bukhari/3687", "by": "repeat", "lemma": ["بشطر ما يخرج منها من", "بشطر ما يخرج منها"], "near": "bukhari:2328"}
+{"id": "bukhari:2337", "ext": "bukhari/3703", "by": "lemma", "lemma": ["ان صل في هذا الوادي المبارك", "اتاني ات من ربي"], "near": "bukhari:2336"}
+{"id": "bukhari:2354", "ext": "bukhari/3725", "by": "lemma", "lemma": ["لا تمنعوا فضل الما", "لا تمنعوا", "فضل الما"], "near": "bukhari:2353"}
+{"id": "bukhari:2401", "ext": "bukhari/3799", "by": "bab", "lemma": ["لصاحب الحق"]}
+{"id": "bukhari:2403", "ext": "bukhari/3394", "by": "repeat", "lemma": ["من يشتريه مني"], "near": "bukhari:2141"}
+{"id": "bukhari:2438", "ext": "bukhari/3752", "by": "repeat", "lemma": ["معها سقاوها حذاوها ترد الما تاكل الشجر"], "near": "bukhari:2372"}
+{"id": "bukhari:2447", "ext": "bukhari/3883", "by": "bab", "lemma": ["الظلم ظلمات يوم القيامه", "الظلم"]}
+{"id": "bukhari:2448", "ext": "bukhari/3885", "by": "bab", "lemma": ["دعوه المظلوم"]}
+{"id": "bukhari:2451", "ext": "bukhari/8473", "by": "repeat", "lemma": ["اتاذن لي ان اعطي هولا", "اتاذن لي", "تله"], "near": "bukhari:5620"}
+{"id": "bukhari:2457", "ext": "bukhari/3900", "by": "bab", "lemma": ["الالد الخصم", "ان ابغض الرجال"]}
+{"id": "bukhari:2458", "ext": "bukhari/3902", "by": "bab", "lemma": ["لعل بعضكم ان يكون ابلغ من بعض", "انما هي قطعه من النار"]}
+{"id": "bukhari:2459", "ext": "bukhari/3904", "by": "bab", "lemma": ["اذا خاصم فجر"]}
+{"id": "bukhari:2470", "ext": "bukhari/3924", "by": "bab", "lemma": ["عقلت الجمل في ناحيه البلاط"]}
+{"id": "bukhari:2471", "ext": "bukhari/3926", "by": "bab", "lemma": ["سباطه قوم"]}
+{"id": "bukhari:2476", "ext": "bukhari/5359", "by": "repeat", "lemma": ["الصليب يقتل الخنزير يضع الجزيه", "يكسر الصليب يقتل الخنزير", "حكما مقسطا"], "near": "bukhari:3448"}
+{"id": "bukhari:2487", "ext": "bukhari/3953", "by": "bab", "lemma": ["كان من خليطين انهما يتراجعان بينهما بالسويه"]}
+{"id": "bukhari:2495", "ext": "bukhari/3967", "by": "bab", "lemma": ["الشفعه في كل ما لم يقسم"]}
+{"id": "bukhari:2496", "ext": "bukhari/3560", "by": "repeat", "lemma": ["اذا قعت الحدود صرفت الطرق فلا شفعه", "اذا قعت الحدود", "كل ما لم يقسم"], "near": "bukhari:2257"}
+{"id": "bukhari:2499", "ext": "bukhari/3612", "by": "repeat", "lemma": ["خيبر اليهود"], "near": "bukhari:2285"}
+{"id": "bukhari:2500", "ext": "bukhari/8383", "by": "repeat", "lemma": ["قال ضح به انت", "بقي عتود", "اعطاه غنما"], "near": "bukhari:5555"}
+{"id": "bukhari:2523.2", "ext": "bukhari/4012", "by": "lemma", "lemma": ["اختصره"], "near": "bukhari:2523"}
+{"id": "bukhari:2535", "ext": "bukhari/4028", "by": "bab", "lemma": ["بيع الولا"]}
+{"id": "bukhari:2546", "ext": "bukhari/4044", "by": "bab", "lemma": ["نصح سيده", "احسن عباده ربه", "عباده ربه"]}
+{"id": "bukhari:2547", "ext": "bukhari/176", "by": "repeat", "lemma": ["فله اجران", "ايما رجل"], "near": "bukhari:97"}
+{"id": "bukhari:2551", "ext": "bukhari/4050", "by": "lemma", "lemma": ["يودي الي سيده"], "near": "bukhari:2550"}
+{"id": "bukhari:2583", "ext": "bukhari/4100", "by": "bab", "lemma": ["سبيهم فمن احب منكم ان يطيب ذلك ليفعل", "اني رايت ان ارد", "طيبنا لك"]}
+{"id": "bukhari:2588", "ext": "bukhari/4108", "by": "bab", "lemma": ["ان يمرض في"]}
+{"id": "bukhari:2589", "ext": "bukhari/4108", "by": "bab", "lemma": ["العايد في هبته كالكلب", "يعود في قييه"]}
+{"id": "bukhari:2633", "ext": "bukhari/4172", "by": "lemma", "lemma": ["فهل تمنح منها شييا قال نعم", "لن يترك"], "near": "bukhari:2632"}
+{"id": "bukhari:2635", "ext": "bukhari/4175", "by": "bab", "lemma": ["اخدمها هاجر", "اخدم ليده", "اعطوها"]}
+{"id": "bukhari:2636", "ext": "bukhari/4177", "by": "bab", "lemma": ["حملت علي فرس"]}
+{"id": "bukhari:2643", "ext": "bukhari/4190", "by": "bab", "lemma": ["ثم لم نساله عن الواحد"]}
+{"id": "bukhari:2646", "ext": "bukhari/7675", "by": "repeat", "lemma": ["انها سمعت صوت رجل يستاذن في بيت حفصه", "لانا لعم حفصه", "الرضاعه تحرم ما"], "near": "bukhari:5099"}
+{"id": "bukhari:2650", "ext": "bukhari/4201", "by": "bab", "lemma": ["عن الشعبي لا اشهد علي جور", "لا تشهدني علي جور", "اشهد علي جور"]}
+{"id": "bukhari:2666", "ext": "bukhari/4227", "by": "bab", "lemma": ["ارض جحدني", "الك بينه", "كان بيني بين رجل"]}
+{"id": "bukhari:2671", "ext": "bukhari/4233", "by": "bab", "lemma": ["يلتمس البينه"]}
+{"id": "bukhari:2672", "ext": "bukhari/4235", "by": "bab", "lemma": ["بسلعه بعد العصر حلف", "ثلاثه لا يكلمهم الله", "رجل ساوم"]}
+{"id": "bukhari:2715", "ext": "bukhari/101", "by": "repeat", "lemma": ["النصح لكل مسلم"], "near": "bukhari:57"}
+{"id": "bukhari:2717", "ext": "bukhari/4067", "by": "repeat", "lemma": ["فان احبوا ان اقضي عنك كتابتك يكون لاوك لي علت", "يكون لاوك لي علت", "ابتاعي اعتقي"], "near": "bukhari:2561"}
+{"id": "bukhari:2721", "ext": "bukhari/7754", "by": "repeat", "lemma": ["احق الشروط ان توفوا به", "ما استحللتم به الفروج", "الشروط ان توفوا به"], "near": "bukhari:5151"}
+{"id": "bukhari:2724", "ext": "bukhari/10251", "by": "repeat", "lemma": ["علي ابنك جلد مايه تغريب عام", "ان علي ابني الرجم افتديت منه", "اعترفت امر بها رسول الله رجمت"], "near": "bukhari:6827"}
+{"id": "bukhari:2728", "ext": "bukhari/4322", "by": "bab", "lemma": ["كانت الاولي نسيانا الوسطي شرطا الثالثه عمدا"]}
+{"id": "bukhari:2729", "ext": "bukhari/4070", "by": "repeat", "lemma": ["ما بال رجال يشترطون شروطا", "في كل عام اوقيه", "اشترطي لهم الولا"], "near": "bukhari:2563"}
+{"id": "bukhari:2733", "ext": "bukhari/4329", "by": "lemma", "lemma": ["لما ابي الكفار ان يقروا بادا ما انفق المسلمون علي ازواجهم", "وما نعلم احدا من المهاجرات ارتدت بعد ايمانها", "احدا من المهاجرات ارتدت بعد ايمانها"], "near": "bukhari:2731"}
+{"id": "bukhari:2734", "ext": "bukhari/4330", "by": "bab", "lemma": ["في القرض"]}
+{"id": "bukhari:2745", "ext": "bukhari/10131", "by": "repeat", "lemma": ["لما كان عام الفتح اخذه سعد قال ابن اخي", "الولد للفراش للعاهر الحجر", "فما راها حتي لقي الله"], "near": "bukhari:6749"}
+{"id": "bukhari:2749", "ext": "bukhari/4357", "by": "bab", "lemma": ["اذا اوتمن خان", "ايه المنافق ثلاث", "ايه المنافق"]}
+{"id": "bukhari:2755", "ext": "bukhari/2690", "by": "repeat", "lemma": ["يلك في الثانيه او في الثالثه", "انها بدنه قال اركبها", "اركبها يلك"], "near": "bukhari:1689"}
+{"id": "bukhari:2759", "ext": "bukhari/4377", "by": "bab", "lemma": ["ان ناسا يزعمون ان هذه الايه نسخت", "ان ناسا يزعمون"]}
+{"id": "bukhari:2762", "ext": "bukhari/4382", "by": "bab", "lemma": ["اشهدك ان حايطي المخراف صدقه", "اشهدك"]}
+{"id": "bukhari:2766", "ext": "bukhari/4390", "by": "bab", "lemma": ["اكل مال اليتيم"]}
+{"id": "bukhari:2779", "ext": "bukhari/4414", "by": "bab", "lemma": ["لا نطلب ثمنه الا الي الله"]}
+{"id": "bukhari:2831", "ext": "bukhari/4497", "by": "bab", "lemma": ["لا يستوي القاعدون من المومنين غير اولي الضرر"]}
+{"id": "bukhari:2832", "ext": "bukhari/4497", "by": "bab", "lemma": ["لا يستوي القاعدون من المومنين", "غير اولي الضرر"]}
+{"id": "bukhari:2834", "ext": "bukhari/6112", "by": "repeat", "lemma": ["لما راي ما بهم من النصب الجوع", "اللهم ان العيش عيش الاخره", "علي الجهاد ما بقينا ابدا"], "near": "bukhari:4099"}
+{"id": "bukhari:2837", "ext": "bukhari/6117", "by": "repeat", "lemma": ["ان الالي قد بغوا علينا", "اذا ارادوا تنه ابينا", "تنه ابينا"], "near": "bukhari:4104"}
+{"id": "bukhari:2848", "ext": "bukhari/4525", "by": "bab", "lemma": ["اذنا اقيما"]}
+{"id": "bukhari:2852", "ext": "bukhari/4531", "by": "bab", "lemma": ["الخيل معقود في نواصيها الخير", "الخيل معقود", "في نواصيها الخير"]}
+{"id": "bukhari:2879", "ext": "bukhari/7020", "by": "repeat", "lemma": ["في غزوه غزاها", "اذا اراد ان يخرج", "اقرع بين"], "near": "bukhari:4750"}
+{"id": "bukhari:2883", "ext": "bukhari/4584", "by": "bab", "lemma": ["الجرحي القتلي"]}
+{"id": "bukhari:2884", "ext": "bukhari/6330", "by": "repeat", "lemma": ["رمي ابو عامر في ركبته", "نزا منه الما"], "near": "bukhari:4323"}
+{"id": "bukhari:2910", "ext": "bukhari/4624", "by": "bab", "lemma": ["علق بها سيفه"]}
+{"id": "bukhari:2918", "ext": "bukhari/4638", "by": "bab", "lemma": ["ذهب يخرج يديه من كميه كانا ضيقين", "عليه جبه شاميه"]}
+{"id": "bukhari:2919", "ext": "bukhari/4640", "by": "bab", "lemma": ["من حكه كانت بهما"]}
+{"id": "bukhari:2920", "ext": "bukhari/4640", "by": "bab", "lemma": ["يعني القمل"]}
+{"id": "bukhari:2923", "ext": "bukhari/4644", "by": "bab", "lemma": ["القي السكين"]}
+{"id": "bukhari:2937", "ext": "bukhari/4666", "by": "bab", "lemma": ["اللهم اهد دوسا"]}
+{"id": "bukhari:2945", "ext": "bukhari/4674", "by": "lemma", "lemma": ["لما اصبح خرجت يهود"], "near": "bukhari:2944"}
+{"id": "bukhari:2948", "ext": "bukhari/4677", "by": "bab", "lemma": ["وري بغيرها", "وري"]}
+{"id": "bukhari:2950", "ext": "bukhari/4678", "by": "lemma", "lemma": ["ان يخرج يوم الخميس"], "near": "bukhari:2947"}
+{"id": "bukhari:2951", "ext": "bukhari/2477", "by": "repeat", "lemma": ["سمعتهم يصرخون بهما جميعا"], "near": "bukhari:1548"}
+{"id": "bukhari:2987", "ext": "bukhari/8543", "by": "repeat", "lemma": ["علي حمار علي اكاف"], "near": "bukhari:5663"}
+{"id": "bukhari:2993", "ext": "bukhari/4750", "by": "bab", "lemma": ["كنا اذا صعدنا كبرنا اذا نزلنا سبحنا"]}
+{"id": "bukhari:3002", "ext": "bukhari/4764", "by": "bab", "lemma": ["حمل علي فرس"]}
+{"id": "bukhari:3010", "ext": "bukhari/4779", "by": "bab", "lemma": ["عجب الله من قوم يدخلون الجنه في السلاسل", "في السلاسل"]}
+{"id": "bukhari:3023", "ext": "bukhari/6039", "by": "repeat", "lemma": ["بعث رسول الله رهطا"], "near": "bukhari:4038"}
+{"id": "bukhari:3027", "ext": "bukhari/4807", "by": "bab", "lemma": ["الحرب خدعه", "خدعه"]}
+{"id": "bukhari:3029", "ext": "bukhari/4807", "by": "bab", "lemma": ["الحرب خدعه", "خدعه"]}
+{"id": "bukhari:3030", "ext": "bukhari/4807", "by": "bab", "lemma": ["الحرب خدعه", "خدعه"]}
+{"id": "bukhari:3031", "ext": "bukhari/4811", "by": "bab", "lemma": ["قد عنانا", "سالنا الصدقه", "عنانا"]}
+{"id": "bukhari:3037", "ext": "bukhari/4821", "by": "bab", "lemma": ["الدم عن جهه"]}
+{"id": "bukhari:3054", "ext": "bukhari/1526", "by": "repeat", "lemma": ["استبرق تباع في السوق", "تجمل بها", "تصيب بها"], "near": "bukhari:948"}
+{"id": "bukhari:3062", "ext": "bukhari/4862", "by": "bab", "lemma": ["الدين بالرجل الفاجر", "انه من اهل النار", "الله ليويد"]}
+{"id": "bukhari:3069", "ext": "bukhari/4873", "by": "lemma", "lemma": ["يوم لقي المسلمون"], "near": "bukhari:3067"}
+{"id": "bukhari:3086", "ext": "bukhari/9309", "by": "repeat", "lemma": ["يا نبي الله جعلني الله داك هل اصابك", "جعلني الله داك"], "near": "bukhari:6185"}
+{"id": "bukhari:3088", "ext": "bukhari/4902", "by": "bab", "lemma": ["اذا قدم من سفر"]}
+{"id": "bukhari:3095", "ext": "bukhari/5426", "by": "repeat", "lemma": ["قدم وفد عبد القيس"], "near": "bukhari:3510"}
+{"id": "bukhari:3128", "ext": "bukhari/4955", "by": "bab", "lemma": ["كان الرجل يجعل للنبي النخلات حتي افتتح قريظه النضير", "قريظه النضير"]}
+{"id": "bukhari:3147", "ext": "bukhari/8835", "by": "repeat", "lemma": ["حدث رسول الله بمقالتهم ارسل الي الانصار جمعهم في قبه من ادم", "حين افا الله علي رسوله من اموال هوازن ما افا", "ارسل الي الانصار جمعهم في قبه من ادم"], "near": "bukhari:5860"}
+{"id": "bukhari:3157", "ext": "bukhari/4993", "by": "lemma", "lemma": ["من مجوس هجر"], "near": "bukhari:3156"}
+{"id": "bukhari:3160", "ext": "bukhari/4995", "by": "lemma", "lemma": ["ربما اشهدك الله مثلها", "حتي تهب الارواح", "تحضر الصلوات"], "near": "bukhari:3159"}
+{"id": "bukhari:3165", "ext": "bukhari/4842", "by": "repeat", "lemma": ["اعطني اني اديت نفسي", "بمال من البحرين قال", "اديت نفسي"], "near": "bukhari:3049"}
+{"id": "bukhari:3169", "ext": "bukhari/8708", "by": "repeat", "lemma": ["كذبتم بل ابوكم لان قالوا صدقت", "اني سايلكم عن شي فهل انتم", "وان كنت نبيا لم يضرك"], "near": "bukhari:5777"}
+{"id": "bukhari:3172", "ext": "bukhari/5015", "by": "bab", "lemma": ["ذمه المسلمين احده فمن اخفر مسلما عليه مثل ذلك", "ذمه المسلمين"]}
+{"id": "bukhari:3185", "ext": "bukhari/5039", "by": "bab", "lemma": ["لقد رايتهم قتلوا يوم بدر القوا في بير"]}
+{"id": "bukhari:3203", "ext": "bukhari/1690", "by": "repeat", "lemma": ["ثم سجد سجودا طويلا"], "near": "bukhari:1047"}
+{"id": "bukhari:3257", "ext": "bukhari/5120", "by": "bab", "lemma": ["في الجنه ثمانيه ابواب"]}
+{"id": "bukhari:3312", "ext": "bukhari/5177", "by": "lemma", "lemma": ["كان يقتل الحيات"], "near": "bukhari:3311"}
+{"id": "bukhari:3315", "ext": "bukhari/5179", "by": "bab", "lemma": ["خمس من الدواب"]}
+{"id": "bukhari:3343", "ext": "bukhari/5066", "by": "repeat", "lemma": ["نصرت بالصبا"], "near": "bukhari:3205"}
+{"id": "bukhari:3400", "ext": "bukhari/138", "by": "repeat", "lemma": ["قال ابن عباس هو خضر", "الحوت في البحر", "بلي عبدنا"], "near": "bukhari:74"}
+{"id": "bukhari:3401", "ext": "bukhari/10010", "by": "repeat", "lemma": ["قلت لابن عباس ان نوفا البكالي", "كانت الاولي من موسي نسيانا", "قال لا تواخذني بما نسيت"], "near": "bukhari:6672"}
+{"id": "bukhari:3412", "ext": "bukhari/5313", "by": "bab", "lemma": ["لا يقولن احدكم اني خير من يونس", "اني خير من يونس"]}
+{"id": "bukhari:3413", "ext": "bukhari/5313", "by": "bab", "lemma": ["نسبه الي ابيه"]}
+{"id": "bukhari:3416", "ext": "bukhari/5313", "by": "bab", "lemma": ["لا ينبغي لعبد ان يقول"]}
+{"id": "bukhari:3419", "ext": "bukhari/3140", "by": "repeat", "lemma": ["صوم الدهر", "نفهت"], "near": "bukhari:1979"}
+{"id": "bukhari:3420", "ext": "bukhari/5323", "by": "bab", "lemma": ["احب الصلاه الي الله صلاه داود", "ينام سدسه"]}
+{"id": "bukhari:3422", "ext": "bukhari/1727", "by": "repeat", "lemma": ["يسجد يها"], "near": "bukhari:1069"}
+{"id": "bukhari:3484", "ext": "bukhari/5396", "by": "lemma", "lemma": ["ان مما ادرك الناس من كلام النبوه", "من كلام النبوه", "اصنع ما شيت"], "near": "bukhari:3483"}
+{"id": "bukhari:3506", "ext": "bukhari/5419", "by": "bab", "lemma": ["بلسان قريش"]}
+{"id": "bukhari:3507", "ext": "bukhari/5421", "by": "bab", "lemma": ["قال ارموا بني اسماعيل"]}
+{"id": "bukhari:3522", "ext": "bukhari/5442", "by": "bab", "lemma": ["اسلام ابي ذر"]}
+{"id": "bukhari:3530", "ext": "bukhari/5452", "by": "bab", "lemma": ["بني ارفده"]}
+{"id": "bukhari:3535", "ext": "bukhari/5460", "by": "lemma", "lemma": ["الا موضع لبنه من زاويه", "مثلي مثل الانبيا", "اللبنه"], "near": "bukhari:3534"}
+{"id": "bukhari:3548", "ext": "bukhari/5478", "by": "lemma", "lemma": ["ليس في راسه لحيته عشرون شعره بيضا", "ولا بالابيض الامهق ليس بالادم", "ليس بالطويل الباين ولا بالقصير"], "near": "bukhari:3547"}
+{"id": "bukhari:3573", "ext": "bukhari/5504", "by": "lemma", "lemma": ["وضع رسول الله يده"], "near": "bukhari:3572"}
+{"id": "bukhari:3575", "ext": "bukhari/340", "by": "repeat", "lemma": ["صغر المخضب", "بقي قوم", "صغر"], "near": "bukhari:195"}
+{"id": "bukhari:3625", "ext": "bukhari/5653", "by": "repeat", "lemma": ["سارها بشي بكت"], "near": "bukhari:3715"}
+{"id": "bukhari:3637", "ext": "bukhari/5563", "by": "bab", "lemma": ["ايه اراهم انشقاق القمر"]}
+{"id": "bukhari:3657", "ext": "bukhari/5590", "by": "lemma", "lemma": ["لو كنت متخذا خليلا", "لكن اخوه الاسلام افضل"], "near": "bukhari:3656"}
+{"id": "bukhari:3710", "ext": "bukhari/5647", "by": "bab", "lemma": ["اذا قحطوا استسقي بالعباس"]}
+{"id": "bukhari:3743", "ext": "bukhari/5683", "by": "lemma", "lemma": ["اجاره الله علي لسان نبيه يعني من الشيطان", "اليس يكم او منكم", "لي جليسا صالحا"], "near": "bukhari:3742"}
+{"id": "bukhari:3765", "ext": "bukhari/5712", "by": "lemma", "lemma": ["انه قيه"], "near": "bukhari:3764"}
+{"id": "bukhari:3781", "ext": "bukhari/9173", "by": "repeat", "lemma": ["اولم ولو بشاه"], "near": "bukhari:6082"}
+{"id": "bukhari:3784", "ext": "bukhari/5738", "by": "lemma", "lemma": ["ايه الايمان حب الانصار"], "near": "bukhari:3783"}
+{"id": "bukhari:3788", "ext": "bukhari/5744", "by": "lemma", "lemma": ["اللهم اجعل اتباعهم منهم", "ان يجعل اتباعنا منا"], "near": "bukhari:3787"}
+{"id": "bukhari:3795", "ext": "bukhari/5754", "by": "bab", "lemma": ["اصلح الانصار المهاجره", "اصلح"]}
+{"id": "bukhari:3796", "ext": "bukhari/5754", "by": "bab", "lemma": ["الانصار المهاجره", "اكرم"]}
+{"id": "bukhari:3807", "ext": "bukhari/5772", "by": "bab", "lemma": ["كان ذا قدم في الاسلام"]}
+{"id": "bukhari:3858", "ext": "bukhari/5666", "by": "repeat", "lemma": ["لقد مكثت سبعه ايام اني لثلث الاسلام", "ما اسلم احد الا في اليوم الذي اسلمت فيه", "في اليوم الذي اسلمت فيه"], "near": "bukhari:3727"}
+{"id": "bukhari:3871", "ext": "bukhari/5851", "by": "lemma", "lemma": ["انشق القمر"], "near": "bukhari:3868"}
+{"id": "bukhari:3903", "ext": "bukhari/5894", "by": "lemma", "lemma": ["بمكه ثلاث عشره"], "near": "bukhari:3902"}
+{"id": "bukhari:3913", "ext": "bukhari/5889", "by": "lemma", "lemma": ["هاجرنا مع"], "near": "bukhari:3897"}
+{"id": "bukhari:3918", "ext": "bukhari/5907", "by": "lemma", "lemma": ["مضطجعه قد اصابتها حمي رايت اباها", "خدها قال كيف انت يا بنيه", "قال البرا دخلت مع ابي بكر علي اهله اذا"], "near": "bukhari:3917"}
+{"id": "bukhari:3958", "ext": "bukhari/5958", "by": "lemma", "lemma": ["عده اصحاب طالوت", "جاوزوا"], "near": "bukhari:3957"}
+{"id": "bukhari:3959", "ext": "bukhari/5957", "by": "lemma", "lemma": ["بضعه عشر", "بدر ثلاثمايه"], "near": "bukhari:3956"}
+{"id": "bukhari:3980", "ext": "bukhari/5979", "by": "lemma", "lemma": ["انهم الان يسمعون", "ليعلمون"], "near": "bukhari:3979"}
+{"id": "bukhari:4034", "ext": "bukhari/6034", "by": "lemma", "lemma": ["افا الله علي رسوله"], "near": "bukhari:4033"}
+{"id": "bukhari:4041", "ext": "bukhari/5996", "by": "repeat", "lemma": ["هذا جبريل اخذ"], "near": "bukhari:3995"}
+{"id": "bukhari:4053", "ext": "bukhari/6055", "by": "lemma", "lemma": ["ست بنات", "ترك دينا"], "near": "bukhari:4052"}
+{"id": "bukhari:4068", "ext": "bukhari/6072", "by": "bab", "lemma": ["كنت يمن تغشاه النعاس"]}
+{"id": "bukhari:4071", "ext": "bukhari/6076", "by": "bab", "lemma": ["ام سليط"]}
+{"id": "bukhari:4076", "ext": "bukhari/6084", "by": "lemma", "lemma": ["اشتد غضب الله علي"], "near": "bukhari:4075"}
+{"id": "bukhari:4084", "ext": "bukhari/6094", "by": "lemma", "lemma": ["قال هذا جبل يحبنا نحبه", "هذا جبل يحبنا نحبه", "يحبنا نحبه"], "near": "bukhari:4083"}
+{"id": "bukhari:4085", "ext": "bukhari/5526", "by": "repeat", "lemma": ["اعطيت مفاتيح خزاين", "مفاتيح خزاين", "ان تنافسوا يها"], "near": "bukhari:3596"}
+{"id": "bukhari:4095", "ext": "bukhari/6105", "by": "lemma", "lemma": ["ببير معونه", "بير معونه"], "near": "bukhari:4093"}
+{"id": "bukhari:4110", "ext": "bukhari/6122", "by": "lemma", "lemma": ["نغزوهم ولا يغزوننا", "الان نغزوهم", "حين اجلي"], "near": "bukhari:4109"}
+{"id": "bukhari:4133", "ext": "bukhari/6143", "by": "lemma", "lemma": ["ثم قام هولا قضوا ركعتهم قام هولا قضوا ركعتهم", "صلي باحدي الطايفتين الطايفه الاخري مواجهه العدو"], "near": "bukhari:4132"}
+{"id": "bukhari:4140", "ext": "bukhari/6150", "by": "bab", "lemma": ["رايت النبي في غزوه انمار يصلي علي راحلته"]}
+{"id": "bukhari:4151", "ext": "bukhari/6163", "by": "lemma", "lemma": ["بصق دعا ثم قال دعوها ساعه", "ثم قال ايتوني بدلو من مايها", "ارووا انفسهم ركابهم"], "near": "bukhari:4150"}
+{"id": "bukhari:4218", "ext": "bukhari/6226", "by": "lemma", "lemma": ["اكل لحوم الحمر"], "near": "bukhari:4216"}
+{"id": "bukhari:4250", "ext": "bukhari/6254", "by": "bab", "lemma": ["فقد طعنتم في اماره ابيه من قبله"]}
+{"id": "bukhari:4291", "ext": "bukhari/6294", "by": "bab", "lemma": ["من اعلي مكه"]}
+{"id": "bukhari:4316", "ext": "bukhari/6323", "by": "lemma", "lemma": ["اوليتم مع النبي يوم حنين", "قال انا النبي لا كذب انا ابن عبد المطلب", "انا النبي لا كذب انا ابن عبد المطلب"], "near": "bukhari:4315"}
+{"id": "bukhari:4369", "ext": "bukhari/6384", "by": "bab", "lemma": ["بيننا بينك كفار مضر", "وفد عبد القيس"]}
+{"id": "bukhari:4381", "ext": "bukhari/6396", "by": "bab", "lemma": ["اهل نجران"]}
+{"id": "bukhari:4390", "ext": "bukhari/6408", "by": "lemma", "lemma": ["الفقه يمان الحكمه يمانيه", "الفقه يمان", "ارق افيده"], "near": "bukhari:4389"}
+{"id": "bukhari:4403.2", "ext": "bukhari/9283", "by": "repeat", "lemma": ["يلكم او يحكم", "يحكم"], "near": "bukhari:6166"}
+{"id": "bukhari:4427", "ext": "bukhari/6452", "by": "lemma", "lemma": ["مع الصبيان", "مقدمه من"], "near": "bukhari:4426"}
+{"id": "bukhari:4437", "ext": "bukhari/6461", "by": "lemma", "lemma": ["كان رسول الله وهو صحيح يقول انه لم يقبض نبي قط حتي يري مقعده من الجنه ثم", "في الرفيق الاعلي", "الرفيق الاعلي"], "near": "bukhari:4435"}
+{"id": "bukhari:4440", "ext": "bukhari/8558", "by": "repeat", "lemma": ["الحقني بالرفيق"], "near": "bukhari:5674"}
+{"id": "bukhari:4443", "ext": "bukhari/8768", "by": "repeat", "lemma": ["طفق يطرح خميصه له علي جهه", "اذا اغتم كشفها"], "near": "bukhari:5815"}
+{"id": "bukhari:4469", "ext": "bukhari/10775", "by": "repeat", "lemma": ["ان تطعنوا في امارته فقد كنتم تطعنون في اماره ابيه", "ان كان لخليقا", "ان تطعنوا"], "near": "bukhari:7187"}
+{"id": "bukhari:4471", "ext": "bukhari/6496", "by": "bab", "lemma": ["كم غزا النبي"]}
+{"id": "bukhari:4472", "ext": "bukhari/6496", "by": "bab", "lemma": ["غزوت مع النبي خمس عشره"]}
+{"id": "bukhari:4491", "ext": "bukhari/677", "by": "repeat", "lemma": ["قد انزل عليه الليله قران", "وقد امر ان يستقبل الكعبه", "امر ان يستقبل الكعبه"], "near": "bukhari:403"}
+{"id": "bukhari:4494", "ext": "bukhari/677", "by": "repeat", "lemma": ["وقد امر ان يستقبل الكعبه", "امر ان يستقبل الكعبه", "قد انزل عليه الليله"], "near": "bukhari:403"}
+{"id": "bukhari:4504", "ext": "bukhari/6557", "by": "lemma", "lemma": ["لما نزل رمضان"], "near": "bukhari:4503"}
+{"id": "bukhari:4510", "ext": "bukhari/6566", "by": "bab", "lemma": ["الخيط الابيض من الخيط الاسود"]}
+{"id": "bukhari:4511", "ext": "bukhari/6566", "by": "bab", "lemma": ["كلوا اشربوا حتي يتبين لكم الخيط الابيض من الخيط الاسود"]}
+{"id": "bukhari:4519", "ext": "bukhari/2810", "by": "repeat", "lemma": ["ليس عليكم جناح ان تبتغوا ضلا من ربكم في مواسم الحج", "اسواقا في الجاهليه", "في مواسم الحج"], "near": "bukhari:1770"}
+{"id": "bukhari:4534", "ext": "bukhari/6602", "by": "bab", "lemma": ["قوموا لله قانتين"]}
+{"id": "bukhari:4536", "ext": "bukhari/6606", "by": "bab", "lemma": ["الذين يتوفون منكم يذرون ازواجا"]}
+{"id": "bukhari:4551", "ext": "bukhari/6633", "by": "bab", "lemma": ["ان الذين يشترون بعهد الله ايمانهم ثمنا قليلا"]}
+{"id": "bukhari:4555", "ext": "bukhari/6640", "by": "lemma", "lemma": ["ولم يجعل لي منها شييا", "جعلها لحسان ابي", "انا اقرب اليه"], "near": "bukhari:4554"}
+{"id": "bukhari:4564", "ext": "bukhari/6656", "by": "lemma", "lemma": ["ابراهيم حين القي في النار"], "near": "bukhari:4563"}
+{"id": "bukhari:4569", "ext": "bukhari/11121", "by": "repeat", "lemma": ["لما كان ثلث الليل"], "near": "bukhari:7452"}
+{"id": "bukhari:4570", "ext": "bukhari/6667", "by": "bab", "lemma": ["قرا الايات العشر الاواخر من ال عمران حتي ختم"]}
+{"id": "bukhari:4571", "ext": "bukhari/6669", "by": "bab", "lemma": ["باذني"]}
+{"id": "bukhari:4572", "ext": "bukhari/1595", "by": "repeat", "lemma": ["ثم اضطجع حتي جاه الموذن قام صلي ركعتين", "انه بات عند ميمونه", "ثم قام الي شن"], "near": "bukhari:992"}
+{"id": "bukhari:4586", "ext": "bukhari/6699", "by": "bab", "lemma": ["في شكواه الذي قبض فيه"]}
+{"id": "bukhari:4624", "ext": "bukhari/6766", "by": "lemma", "lemma": ["رايت جهنم يحطم بعضها بعضا رايت عمرا يجر قصبه", "وهو اول من سيب السوايب", "اول من سيب السوايب"], "near": "bukhari:4623"}
+{"id": "bukhari:4626", "ext": "bukhari/9835", "by": "repeat", "lemma": ["اقول كما قال العبد الصالح كنت عليهم شهيدا", "يوخذ بهم ذات الشمال", "محشورون"], "near": "bukhari:6526"}
+{"id": "bukhari:4630", "ext": "bukhari/11231", "by": "repeat", "lemma": ["ما ينبغي لعبد"], "near": "bukhari:7539"}
+{"id": "bukhari:4631", "ext": "bukhari/5287", "by": "repeat", "lemma": ["ينبغي لعبد"], "near": "bukhari:3395"}
+{"id": "bukhari:4633", "ext": "bukhari/6784", "by": "bab", "lemma": ["عليهم شحومها", "قاتل الله اليهود"]}
+{"id": "bukhari:4636", "ext": "bukhari/6791", "by": "bab", "lemma": ["لا ينفع نفسا ايمانها"]}
+{"id": "bukhari:4649", "ext": "bukhari/6815", "by": "repeat", "lemma": ["وما لهم الا يعذبهم الله وهم يصدون عن المسجد الحرام الايه", "وما كان الله معذبهم وهم يستغفرون", "وما كان الله ليعذبهم انت يهم"], "near": "bukhari:4648"}
+{"id": "bukhari:4678", "ext": "bukhari/6868", "by": "bab", "lemma": ["كونوا مع الصادقين"]}
+{"id": "bukhari:4682", "ext": "bukhari/6878", "by": "lemma", "lemma": ["الا انهم يثنون صدورهم", "الا انهم يثنون"], "near": "bukhari:4681"}
+{"id": "bukhari:4688", "ext": "bukhari/5277", "by": "repeat", "lemma": ["الكريم ابن الكريم"], "near": "bukhari:3390"}
+{"id": "bukhari:4696", "ext": "bukhari/6904", "by": "lemma", "lemma": ["قلت لعلها كذبوا مخففه قالت معاذ الله", "مخففه قالت معاذ الله"], "near": "bukhari:4695"}
+{"id": "bukhari:4699", "ext": "bukhari/6911", "by": "bab", "lemma": ["يثبت الله الذين امنوا بالقول الثابت"]}
+{"id": "bukhari:4701", "ext": "bukhari/11155", "by": "repeat", "lemma": ["فلا ادري سمعه هكذا ام لا", "ضربت الملايكه باجنحتها", "قال غيره صفوان ينفذهم"], "near": "bukhari:7481"}
+{"id": "bukhari:4702", "ext": "bukhari/6918", "by": "bab", "lemma": ["الا ان تكونوا باكين"]}
+{"id": "bukhari:4709", "ext": "bukhari/6934", "by": "bab", "lemma": ["اتي رسول الله ليله اسري به بايليا بقدحين"]}
+{"id": "bukhari:4735", "ext": "bukhari/6986", "by": "bab", "lemma": ["نرثه ما يقول ياتينا ردا"]}
+{"id": "bukhari:4740", "ext": "bukhari/6997", "by": "bab", "lemma": ["انكم محشورون الي الله حفاه عراه"]}
+{"id": "bukhari:4746", "ext": "bukhari/8003", "by": "repeat", "lemma": ["فارقها كانت سنه ان يفرق بين المتلاعنين كانت حاملا", "ثم جرت السنه في", "كان ابنها يدعي"], "near": "bukhari:5309"}
+{"id": "bukhari:4748", "ext": "bukhari/7015", "by": "bab", "lemma": ["ان رجلا رمي امراته انتفي من لدها"]}
+{"id": "bukhari:4752", "ext": "bukhari/7023", "by": "bab", "lemma": ["اذ تلقونه بالسنتكم"]}
+{"id": "bukhari:4766", "ext": "bukhari/7046", "by": "bab", "lemma": ["عن هاتين الايتين ومن يقتل مومنا متعمدا سالته قال لم ينسخها شي وعن الذين", "يدعون مع الله الها اخر قال نزلت في اهل الشرك", "يقتل مومنا متعمدا"]}
+{"id": "bukhari:4767", "ext": "bukhari/7048", "by": "bab", "lemma": ["سوف يكون لزاما"]}
+{"id": "bukhari:4776", "ext": "bukhari/7070", "by": "bab", "lemma": ["ان الشرك لظلم عظيم"]}
+{"id": "bukhari:4777", "ext": "bukhari/7072", "by": "bab", "lemma": ["خمس لا يعلمهن الا الله", "ان الله عنده علم الساعه"]}
+{"id": "bukhari:4781", "ext": "bukhari/7080", "by": "bab", "lemma": ["النبي اولي بالمومنين من انفسهم", "ما من مومن الا انا اولي"]}
+{"id": "bukhari:4790", "ext": "bukhari/7096", "by": "bab", "lemma": ["يا رسول الله يدخل عليك البر الفاجر فلو امرت امهات المومنين بالحجاب انزل الله ايه الحجاب"]}
+{"id": "bukhari:4792", "ext": "bukhari/7098", "by": "lemma", "lemma": ["انا اعلم الناس بهذه الايه ايه الحجاب لما اهديت زينب", "يخرج ثم يرجع وهم قعود يتحدثون", "يا ايها الذين امنوا لا تدخلوا بيوت النبي"], "near": "bukhari:4791"}
+{"id": "bukhari:4796", "ext": "bukhari/7103", "by": "bab", "lemma": ["ايذني له انه عمك"]}
+{"id": "bukhari:4799", "ext": "bukhari/7108", "by": "bab", "lemma": ["لا تكونوا كالذين اذوا موسي"]}
+{"id": "bukhari:4801", "ext": "bukhari/7113", "by": "bab", "lemma": ["نذير لكم بين يدي عذاب شديد"]}
+{"id": "bukhari:4802", "ext": "bukhari/7117", "by": "bab", "lemma": ["النبي في المسجد عند غروب الشمس قال يا ابا ذر اتدري اين تغرب الشمس", "الشمس تجري لمستقر لها ذلك تقدير العزيز العليم", "تسجد تحت العرش ذلك قوله"]}
+{"id": "bukhari:4804", "ext": "bukhari/7121", "by": "bab", "lemma": ["ينبغي لاحد ان يكون خيرا من"]}
+{"id": "bukhari:4805", "ext": "bukhari/6732", "by": "repeat", "lemma": ["فقد كذب"], "near": "bukhari:4604"}
+{"id": "bukhari:4809", "ext": "bukhari/7130", "by": "bab", "lemma": ["وما انا من المتكلفين"]}
+{"id": "bukhari:4818", "ext": "bukhari/7153", "by": "bab", "lemma": ["قوله الا الموده في القربي"]}
+{"id": "bukhari:4847", "ext": "bukhari/6383", "by": "repeat", "lemma": ["قدم ركب من بني تميم", "قال ابو بكر امر القعقاع"], "near": "bukhari:4367"}
+{"id": "bukhari:4865", "ext": "bukhari/7237", "by": "bab", "lemma": ["انشق القمر"]}
+{"id": "bukhari:4870", "ext": "bukhari/7244", "by": "repeat", "lemma": ["كان يقرا فهل من مدكر", "فهل من مدكر"], "near": "bukhari:4869"}
+{"id": "bukhari:4872", "ext": "bukhari/5221", "by": "repeat", "lemma": ["فهل من مدكر"], "near": "bukhari:3345"}
+{"id": "bukhari:4874", "ext": "bukhari/5260", "by": "repeat", "lemma": ["النبي فهل من مدكر"], "near": "bukhari:3376"}
+{"id": "bukhari:4881", "ext": "bukhari/9865", "by": "repeat", "lemma": ["ان شيتم وظل ممدود", "يسير الراكب في", "يسير الراكب"], "near": "bukhari:6552"}
+{"id": "bukhari:4884", "ext": "bukhari/7274", "by": "bab", "lemma": ["ما قطعتم من لينه"]}
+{"id": "bukhari:4887", "ext": "bukhari/7279", "by": "lemma", "lemma": ["يقال لها ام يعقوب"], "near": "bukhari:4886"}
+{"id": "bukhari:4896", "ext": "bukhari/5457", "by": "repeat", "lemma": ["انا الماحي الذي يمحو الله بي الكفر", "انا الحاشر الذي يحشر الناس علي قدمي", "انا الماحي"], "near": "bukhari:3532"}
+{"id": "bukhari:4919", "ext": "bukhari/7343", "by": "bab", "lemma": ["يكشف ربنا عن ساقه", "يكشف"]}
+{"id": "bukhari:4925", "ext": "bukhari/7360", "by": "bab", "lemma": ["قبل ان تفرض الصلاه"]}
+{"id": "bukhari:4926", "ext": "bukhari/9352", "by": "repeat", "lemma": ["رفعت بصري"], "near": "bukhari:6214"}
+{"id": "bukhari:4943", "ext": "bukhari/7410", "by": "bab", "lemma": ["النهار اذا تجلي"]}
+{"id": "bukhari:4946", "ext": "bukhari/11248", "by": "repeat", "lemma": ["كتب مقعده من النار او من الجنه", "منكم من احد الا"], "near": "bukhari:7552"}
+{"id": "bukhari:4947", "ext": "bukhari/9917", "by": "repeat", "lemma": ["الا وقد كتب مقعده من الجنه مقعده من النار", "ثم قرا اما من اعطي اتقي", "اعملوا فكل ميسر"], "near": "bukhari:6605"}
+{"id": "bukhari:4948", "ext": "bukhari/2180", "by": "repeat", "lemma": ["من نفس منفوسه الا كتب مكانها من الجنه النار", "قعد قعدنا حوله"], "near": "bukhari:1362"}
+{"id": "bukhari:4949", "ext": "bukhari/11248", "by": "repeat", "lemma": ["كتب مقعده من النار", "منكم من احد الا"], "near": "bukhari:7552"}
+{"id": "bukhari:4954", "ext": "bukhari/7437", "by": "lemma", "lemma": ["قال رسول الله وهو يحدث عن تره الوحي قال في حديثه بينا انا امشي", "اذا الملك الذي جاني بحرا جالس علي كرسي", "قال ابو سلمه وهي الاوثان التي كان اهل الجاهليه يعبدون"], "near": "bukhari:4953"}
+{"id": "bukhari:4955", "ext": "bukhari/7438", "by": "bab", "lemma": ["خلق الانسان من علق", "اول ما بدي به رسول الله", "الرويا الصالحه"]}
+{"id": "bukhari:4957", "ext": "bukhari/7442", "by": "bab", "lemma": ["رجع النبي الي خديجه قال زملوني زملوني"]}
+{"id": "bukhari:4960", "ext": "bukhari/7449", "by": "repeat", "lemma": ["قال قتاده انبيت انه قرا عليه لم يكن الذين كفروا من اهل الكتاب", "قرا عليه لم يكن الذين كفروا", "ان الله امرني ان اقرا عليك القران قال"], "near": "bukhari:4959"}
+{"id": "bukhari:4968", "ext": "bukhari/6301", "by": "repeat", "lemma": ["يقول في ركوعه سجوده سبحانك اللهم ربنا بحمدك اللهم اغفر لي"], "near": "bukhari:4293"}
+{"id": "bukhari:4973", "ext": "bukhari/7487", "by": "bab", "lemma": ["قال ابو لهب تبا لك الهذا جمعتنا نزلت تبت يدا ابي لهب"]}
+{"id": "bukhari:5010", "ext": "bukhari/7539", "by": "lemma", "lemma": ["صدقك وهو كذوب", "ولا يقربك شيطان", "يقربك شيطان"], "near": "bukhari:5009"}
+{"id": "bukhari:5017", "ext": "bukhari/7548", "by": "bab", "lemma": ["قل هو الله احد و قل اعوذ برب الفلق و قل اعوذ برب الناس"]}
+{"id": "bukhari:5030", "ext": "bukhari/7570", "by": "bab", "lemma": ["اتقروهن عن ظهر قلبك قال نعم", "اتقروهن عن ظهر"]}
+{"id": "bukhari:5036", "ext": "bukhari/7579", "by": "lemma", "lemma": ["قلت له وما المحكم"], "near": "bukhari:5035"}
+{"id": "bukhari:5056", "ext": "bukhari/7609", "by": "lemma", "lemma": ["ان اسمعه من غيري"], "near": "bukhari:5055"}
+{"id": "bukhari:5066", "ext": "bukhari/7625", "by": "bab", "lemma": ["عليه بالصوم", "لم يستطع"]}
+{"id": "bukhari:5070", "ext": "bukhari/7631", "by": "bab", "lemma": ["العمل بالنيه انما لامري ما نوي", "هجرته الي ما هاجر اليه"]}
+{"id": "bukhari:5072", "ext": "bukhari/7635", "by": "bab", "lemma": ["عرض عليه ان يناصفه اهله ماله"]}
+{"id": "bukhari:5086", "ext": "bukhari/7654", "by": "bab", "lemma": ["جعل عتقها صداقها"]}
+{"id": "bukhari:5087", "ext": "bukhari/7714", "by": "repeat", "lemma": ["صعد النظر", "ثم طاطا"], "near": "bukhari:5126"}
+{"id": "bukhari:5093", "ext": "bukhari/4541", "by": "repeat", "lemma": ["الشوم في", "الشوم"], "near": "bukhari:2858"}
+{"id": "bukhari:5095", "ext": "bukhari/4542", "by": "repeat", "lemma": ["ان كان في شي ففي", "في شي ففي"], "near": "bukhari:2859"}
+{"id": "bukhari:5097", "ext": "bukhari/7960", "by": "repeat", "lemma": ["علي بريره انت لا تاكل الصدقه", "هو عليها صدقه لنا هديه", "قرب اليه خبز ادم"], "near": "bukhari:5279"}
+{"id": "bukhari:5107", "ext": "bukhari/7688", "by": "bab", "lemma": ["فلا تعرضن علي بناتكن ولا اخواتكن"]}
+{"id": "bukhari:5109", "ext": "bukhari/7691", "by": "lemma", "lemma": ["عمتها ولا", "عمتها"], "near": "bukhari:5108"}
+{"id": "bukhari:5135", "ext": "bukhari/7727", "by": "bab", "lemma": ["زوجناكها بما معك من القران", "زوجناكها"]}
+{"id": "bukhari:5155", "ext": "bukhari/7761", "by": "bab", "lemma": ["قال اني تزوجت امراه", "اني تزوجت امراه", "قال بارك الله لك"]}
+{"id": "bukhari:5160", "ext": "bukhari/5885", "by": "repeat", "lemma": ["فلم يرعني"], "near": "bukhari:3894"}
+{"id": "bukhari:5161", "ext": "bukhari/7773", "by": "bab", "lemma": ["انماط", "ستكون"]}
+{"id": "bukhari:5171", "ext": "bukhari/7790", "by": "bab", "lemma": ["اولم عليها"]}
+{"id": "bukhari:5183", "ext": "bukhari/8434", "by": "repeat", "lemma": ["اسيد الساعدي دعا", "دعا النبي لعرسه"], "near": "bukhari:5591"}
+{"id": "bukhari:5194", "ext": "bukhari/7828", "by": "lemma", "lemma": ["اذا باتت المراه مهاجره راش زوجها", "لعنتها الملايكه حتي", "اذا باتت المراه"], "near": "bukhari:5193"}
+{"id": "bukhari:5196", "ext": "bukhari/7832", "by": "bab", "lemma": ["علي باب النار اذا عامه من دخلها النسا"]}
+{"id": "bukhari:5200", "ext": "bukhari/7839", "by": "bab", "lemma": ["المراه راعيه", "بيت زوجها"]}
+{"id": "bukhari:5206", "ext": "bukhari/7850", "by": "bab", "lemma": ["وان امراه خافت من بعلها نشوزا او اعراضا", "او اعراضا"]}
+{"id": "bukhari:5215", "ext": "bukhari/7864", "by": "bab", "lemma": ["كان يطوف علي نسايه في الليله الواحده"]}
+{"id": "bukhari:5217", "ext": "bukhari/6475", "by": "repeat", "lemma": ["قبضه الله وان راسه لبين نحري سحري"], "near": "bukhari:4450"}
+{"id": "bukhari:5218", "ext": "bukhari/7331", "by": "repeat", "lemma": ["لا يغرنك هذه التي اعجبها حسنها حب رسول الله"], "near": "bukhari:4913"}
+{"id": "bukhari:5239", "ext": "bukhari/7903", "by": "bab", "lemma": ["جا عمي من الرضاعه استاذن علي"]}
+{"id": "bukhari:5241", "ext": "bukhari/7906", "by": "lemma", "lemma": ["تنعتها لزوجها كانه ينظر اليها", "لا تباشر المراه المراه"], "near": "bukhari:5240"}
+{"id": "bukhari:5270", "ext": "bukhari/7950", "by": "lemma", "lemma": ["هل بك جنون", "قد زني"], "near": "bukhari:5269"}
+{"id": "bukhari:5277", "ext": "bukhari/7954", "by": "lemma", "lemma": ["ان جميله"], "near": "bukhari:5273"}
+{"id": "bukhari:5282", "ext": "bukhari/7962", "by": "lemma", "lemma": ["كان زوج بريره عبدا اسود يقال له مغيث", "عبدا اسود"], "near": "bukhari:5280"}
+{"id": "bukhari:5306", "ext": "bukhari/7996", "by": "bab", "lemma": ["احلفهما"]}
+{"id": "bukhari:5313", "ext": "bukhari/8010", "by": "bab", "lemma": ["فرق بين رجل امراه قذفها احلفهما", "فرق بين", "بين رجل امراه"]}
+{"id": "bukhari:5314", "ext": "bukhari/8010", "by": "bab", "lemma": ["بين رجل امراه"]}
+{"id": "bukhari:5356", "ext": "bukhari/8064", "by": "lemma", "lemma": ["ابدا بمن تعول"], "near": "bukhari:5355"}
+{"id": "bukhari:5358", "ext": "bukhari/8067", "by": "lemma", "lemma": ["ينفق علي اهله نفقه"], "near": "bukhari:5357"}
+{"id": "bukhari:5359", "ext": "bukhari/9968", "by": "repeat", "lemma": ["رجل مسيك", "قال لا الا بالمعروف"], "near": "bukhari:6641"}
+{"id": "bukhari:5360", "ext": "bukhari/8070", "by": "bab", "lemma": ["اذا انفقت المراه من كسب زوجها"]}
+{"id": "bukhari:5361", "ext": "bukhari/8073", "by": "bab", "lemma": ["تشكو اليه ما تلقي في يدها من الرحي", "الا ادلكما علي خير مما سالتما"]}
+{"id": "bukhari:5368", "ext": "bukhari/9179", "by": "repeat", "lemma": ["حتي بدت انيابه"], "near": "bukhari:6087"}
+{"id": "bukhari:5369", "ext": "bukhari/2345", "by": "repeat", "lemma": ["اجر ما انفقت عليهم"], "near": "bukhari:1467"}
+{"id": "bukhari:5392", "ext": "bukhari/8125", "by": "bab", "lemma": ["الثلاثه طعام الثلاثه", "طعام الاثنين"]}
+{"id": "bukhari:5399", "ext": "bukhari/8134", "by": "lemma", "lemma": ["قال لرجل عنده لا اكل انا متكي"], "near": "bukhari:5398"}
+{"id": "bukhari:5419", "ext": "bukhari/8164", "by": "bab", "lemma": ["الثريد"]}
+{"id": "bukhari:5421", "ext": "bukhari/8168", "by": "bab", "lemma": ["ولا راي شاه", "راي شاه"]}
+{"id": "bukhari:5422", "ext": "bukhari/8168", "by": "bab", "lemma": ["يحتز من كتف شاه"]}
+{"id": "bukhari:5426", "ext": "bukhari/8176", "by": "bab", "lemma": ["في انيه الذهب الفضه"]}
+{"id": "bukhari:5436", "ext": "bukhari/8193", "by": "bab", "lemma": ["قرب خبز شعير مرقا فيه دبا قديد"]}
+{"id": "bukhari:5438", "ext": "bukhari/8195", "by": "bab", "lemma": ["ما عله الا في عام جاع الناس اراد ان يطعم الغني الفقير"]}
+{"id": "bukhari:5455", "ext": "bukhari/8227", "by": "bab", "lemma": ["قال سفيان كانك تسمعه من يحيي", "لكناه"]}
+{"id": "bukhari:5473", "ext": "bukhari/8256", "by": "bab", "lemma": ["لا فرع ولا عتيره", "الفرع"]}
+{"id": "bukhari:5480", "ext": "bukhari/8271", "by": "bab", "lemma": ["ليس بكلب ماشيه او ضاريه", "من اقتني كلبا ليس بكلب", "ماشيه او"]}
+{"id": "bukhari:5481", "ext": "bukhari/8271", "by": "bab", "lemma": ["لصيد او كلب ماشيه", "من اقتني كلبا"]}
+{"id": "bukhari:5482", "ext": "bukhari/8271", "by": "bab", "lemma": ["الا كلب ماشيه او", "من اقتني كلبا", "كلب ماشيه"]}
+{"id": "bukhari:5483", "ext": "bukhari/8275", "by": "bab", "lemma": ["فلا تاكل"]}
+{"id": "bukhari:5486", "ext": "bukhari/8279", "by": "bab", "lemma": ["كلبا اخر"]}
+{"id": "bukhari:5502", "ext": "bukhari/8303", "by": "lemma", "lemma": ["اصيبت شاه", "بسلع", "ذبحتها"], "near": "bukhari:5501"}
+{"id": "bukhari:5511", "ext": "bukhari/8318", "by": "lemma", "lemma": ["ذبحنا"], "near": "bukhari:5510"}
+{"id": "bukhari:5512", "ext": "bukhari/8318", "by": "lemma", "lemma": ["تابعه كيع ابن عيينه عن هشام في النحر", "نحرنا"], "near": "bukhari:5510"}
+{"id": "bukhari:5552", "ext": "bukhari/8377", "by": "bab", "lemma": ["يذبح ينحر بالمصلي"]}
+{"id": "bukhari:5586", "ext": "bukhari/8425", "by": "lemma", "lemma": ["وهو نبيذ العسل كان اهل اليمن يشربونه", "كل شراب اسكر فهو حرام", "شراب اسكر فهو حرام"], "near": "bukhari:5585"}
+{"id": "bukhari:5589", "ext": "bukhari/8429", "by": "lemma", "lemma": ["الزبيب التمر الحنطه الشعير", "الحنطه الشعير"], "near": "bukhari:5588"}
+{"id": "bukhari:5597", "ext": "bukhari/8441", "by": "bab", "lemma": ["انقعت له تمرات"]}
+{"id": "bukhari:5619", "ext": "bukhari/8470", "by": "bab", "lemma": ["الايمن الايمن"]}
+{"id": "bukhari:5621", "ext": "bukhari/8474", "by": "bab", "lemma": ["وهو يحول"]}
+{"id": "bukhari:5622", "ext": "bukhari/8476", "by": "bab", "lemma": ["كنت قايما علي الحي اسقيهم", "انا اصغرهم"]}
+{"id": "bukhari:5623", "ext": "bukhari/8478", "by": "bab", "lemma": ["خمروا انيتكم", "خمروا"]}
+{"id": "bukhari:5624", "ext": "bukhari/8478", "by": "bab", "lemma": ["خمروا الطعام الشراب", "خمروا"]}
+{"id": "bukhari:5626", "ext": "bukhari/8482", "by": "lemma", "lemma": ["او غيره هو الشرب من افواهها", "ينهي عن اختناث الاسقيه", "عن اختناث الاسقيه"], "near": "bukhari:5625"}
+{"id": "bukhari:5629", "ext": "bukhari/8484", "by": "bab", "lemma": ["من في السقا"]}
+{"id": "bukhari:5662", "ext": "bukhari/8539", "by": "bab", "lemma": ["حمي تفور"]}
+{"id": "bukhari:5679", "ext": "bukhari/8568", "by": "bab", "lemma": ["نسقي القوم نخدمهم نرد القتلي الجرحي الي المدينه", "نرد القتلي", "كنا نغزو"]}
+{"id": "bukhari:5681", "ext": "bukhari/8571", "by": "lemma", "lemma": ["انهي امتي عن الكي", "شرطه محجم", "الشفا في"], "near": "bukhari:5680"}
+{"id": "bukhari:5714", "ext": "bukhari/8617", "by": "bab", "lemma": ["هريقوا علي من سبع قرب لم تحلل اوكيتهن", "ان يمرض في بيتي", "اشتد به جعه"]}
+{"id": "bukhari:5756", "ext": "bukhari/8679", "by": "lemma", "lemma": ["يعجبني الفال الصالح الكلمه الحسنه", "الفال"], "near": "bukhari:5755"}
+{"id": "bukhari:5760", "ext": "bukhari/8684", "by": "lemma", "lemma": ["انما هذا من اخوان الكهان", "كيف اغرم", "قال الذي قضي عليه"], "near": "bukhari:5758"}
+{"id": "bukhari:5803", "ext": "bukhari/8748", "by": "bab", "lemma": ["البرانس"]}
+{"id": "bukhari:5804", "ext": "bukhari/8751", "by": "bab", "lemma": ["من لم يجد ازارا ليلبس سراويل"]}
+{"id": "bukhari:5805", "ext": "bukhari/8751", "by": "bab", "lemma": ["السراويل"]}
+{"id": "bukhari:5813", "ext": "bukhari/8764", "by": "lemma", "lemma": ["كان احب الثياب الي النبي ان يلبسها الحبره", "الحبره"], "near": "bukhari:5812"}
+{"id": "bukhari:5849", "ext": "bukhari/8817", "by": "bab", "lemma": ["لبس الحرير الديباج", "امرنا النبي بسبع", "القسي"]}
+{"id": "bukhari:5875", "ext": "bukhari/10736", "by": "repeat", "lemma": ["لما اراد النبي ان يكتب الي الروم", "اتخذ خاتما"], "near": "bukhari:7162"}
+{"id": "bukhari:5893", "ext": "bukhari/8889", "by": "bab", "lemma": ["اعفوا اللحي", "اعفوا", "اللحي"]}
+{"id": "bukhari:5905", "ext": "bukhari/8902", "by": "lemma", "lemma": ["بين اذنيه عاتقه"], "near": "bukhari:5903"}
+{"id": "bukhari:5916", "ext": "bukhari/8911", "by": "lemma", "lemma": ["اني لبدت راسي قلدت هديي"], "near": "bukhari:5915"}
+{"id": "bukhari:5921", "ext": "bukhari/8919", "by": "lemma", "lemma": ["نهي عن القزع", "عن القزع"], "near": "bukhari:5920"}
+{"id": "bukhari:5939", "ext": "bukhari/8948", "by": "bab", "lemma": ["المتنمصات", "المتفلجات"]}
+{"id": "bukhari:5961", "ext": "bukhari/8974", "by": "repeat", "lemma": ["اتوب الي الله الي رسوله ماذا اذنبت", "اشتريتها لتقعد عليها", "ان اصحاب هذه الصور"], "near": "bukhari:5957"}
+{"id": "bukhari:5962", "ext": "bukhari/8052", "by": "repeat", "lemma": ["الكلب كسب البغي لعن", "نهي عن ثمن"], "near": "bukhari:5347"}
+{"id": "bukhari:5967", "ext": "bukhari/9801", "by": "repeat", "lemma": ["هل تدري ما حق العباد علي الله اذا علوه", "ليس بيني بينه الا اخره الرحل", "ان يعبدوه ولا يشركوا به شييا"], "near": "bukhari:6500"}
+{"id": "bukhari:5981", "ext": "bukhari/9018", "by": "bab", "lemma": ["راي عمر حله سيرا تباع", "لكن تبيعها"]}
+{"id": "bukhari:5986", "ext": "bukhari/9025", "by": "lemma", "lemma": ["ان يبسط له في رزقه", "ينسا"], "near": "bukhari:5985"}
+{"id": "bukhari:6007", "ext": "bukhari/9060", "by": "bab", "lemma": ["كالمجاهد في سبيل الله احسبه قال يشك القعنبي", "كالقايم لا يفتر", "الساعي علي"]}
+{"id": "bukhari:6019", "ext": "bukhari/9077", "by": "lemma", "lemma": ["ومن كان يومن بالله اليوم الاخر ليقل خيرا او ليصمت", "ومن كان يومن بالله اليوم الاخر ليكرم ضيفه", "وما جايزته يا رسول الله قال يوم ليله الضيافه ثلاثه ايام"], "near": "bukhari:6018"}
+{"id": "bukhari:6021", "ext": "bukhari/9081", "by": "bab", "lemma": ["كل معروف صدقه"]}
+{"id": "bukhari:6053", "ext": "bukhari/9126", "by": "bab", "lemma": ["خير دور الانصار"]}
+{"id": "bukhari:6138", "ext": "bukhari/9243", "by": "lemma", "lemma": ["من كان يومن بالله اليوم الاخر ليكرم ضيفه", "ليقل خيرا او ليصمت", "او ليصمت"], "near": "bukhari:6135"}
+{"id": "bukhari:6155", "ext": "bukhari/9268", "by": "lemma", "lemma": ["لان يمتلي جوف", "قيحا يريه", "من ان يمتلي شعرا"], "near": "bukhari:6154"}
+{"id": "bukhari:6172", "ext": "bukhari/9290", "by": "bab", "lemma": ["فما هو قال الدخ قال اخسا", "قد خبات لك خبييا"]}
+{"id": "bukhari:6178", "ext": "bukhari/9296", "by": "lemma", "lemma": ["له لوا", "ينصب"], "near": "bukhari:6177"}
+{"id": "bukhari:6188", "ext": "bukhari/9312", "by": "bab", "lemma": ["سموا باسمي ولا", "ولا تكتنوا"]}
+{"id": "bukhari:6189", "ext": "bukhari/9313", "by": "lemma", "lemma": ["ولد لرجل منا غلام سماه القاسم قالوا لا نكنيك", "لا نكنيك بابي القاسم ولا ننعمك عينا", "لا نكنيك"], "near": "bukhari:6187"}
+{"id": "bukhari:6200", "ext": "bukhari/5273", "by": "repeat", "lemma": ["اجعلها عليهم سنين كسني يوسف", "اللهم انج"], "near": "bukhari:3386"}
+{"id": "bukhari:6201", "ext": "bukhari/9331", "by": "bab", "lemma": ["عايش"]}
+{"id": "bukhari:6210", "ext": "bukhari/9345", "by": "lemma", "lemma": ["بالقوارير"], "near": "bukhari:6209"}
+{"id": "bukhari:6212", "ext": "bukhari/9345", "by": "lemma", "lemma": ["جدناه لبحرا"], "near": "bukhari:6209"}
+{"id": "bukhari:6225", "ext": "bukhari/9365", "by": "repeat", "lemma": ["قال الرجل يا رسول الله شمت هذا ولم تشمتني", "شمت", "عطس"], "near": "bukhari:6221"}
+{"id": "bukhari:6233", "ext": "bukhari/9388", "by": "bab", "lemma": ["الماشي علي القاعد", "يسلم الراكب علي"]}
+{"id": "bukhari:6252", "ext": "bukhari/9419", "by": "lemma", "lemma": ["ثم ارفع حتي تطمين جالسا", "حتي تطمين جالسا"], "near": "bukhari:6251"}
+{"id": "bukhari:6253", "ext": "bukhari/9420", "by": "bab", "lemma": ["يقريك السلام"]}
+{"id": "bukhari:6254", "ext": "bukhari/9422", "by": "bab", "lemma": ["في مجلس فيه اخلاط من المسلمين المشركين", "فيه اخلاط من المسلمين المشركين"]}
+{"id": "bukhari:6260", "ext": "bukhari/9432", "by": "bab", "lemma": ["السلام علي من اتبع الهدي", "بسم الله الرحمن الرحيم"]}
+{"id": "bukhari:6267", "ext": "bukhari/9445", "by": "bab", "lemma": ["انا رديف النبي قال يا معاذ قلت لبيك سعديك", "لبيك سعديك"]}
+{"id": "bukhari:6268", "ext": "bukhari/9445", "by": "bab", "lemma": ["علي ليله او ثلاث عندي منه دينار", "يمكث عندي فوق ثلاث", "قلت لبيك سعديك"]}
+{"id": "bukhari:6271", "ext": "bukhari/9452", "by": "bab", "lemma": ["اخذ كانه يتهيا للقيام فلم يقوموا لما راي ذلك قام لما قام قام من قام معه من الناس بقي ثلاثه"]}
+{"id": "bukhari:6285", "ext": "bukhari/9474", "by": "bab", "lemma": ["عزمت عليك بما لي عليك من الحق", "ما كنت لافشي"]}
+{"id": "bukhari:6339", "ext": "bukhari/9558", "by": "lemma", "lemma": ["اللهم ارحمني ان شيت", "ليعزم المساله", "انه لا مكره له"], "near": "bukhari:6338"}
+{"id": "bukhari:6359", "ext": "bukhari/2389", "by": "repeat", "lemma": ["علي ال ابي اوفي", "قال اللهم صل علي"], "near": "bukhari:1497"}
+{"id": "bukhari:6375", "ext": "bukhari/9615", "by": "bab", "lemma": ["عذاب النار"]}
+{"id": "bukhari:6376", "ext": "bukhari/9618", "by": "bab", "lemma": ["من تنه الغني"]}
+{"id": "bukhari:6377", "ext": "bukhari/9605", "by": "repeat", "lemma": ["شر تنه المسيح الدجال", "بما الثلج البرد", "اعوذ بك من تنه"], "near": "bukhari:6368"}
+{"id": "bukhari:6380", "ext": "bukhari/9623", "by": "lemma", "lemma": ["قال اللهم اكثر ماله ولده", "قالت ام سليم"], "near": "bukhari:6378"}
+{"id": "bukhari:6397", "ext": "bukhari/6412", "by": "repeat", "lemma": ["اللهم اهد دوسا"], "near": "bukhari:4392"}
+{"id": "bukhari:6409", "ext": "bukhari/9671", "by": "bab", "lemma": ["لا حول ولا قوه الا بالله"]}
+{"id": "bukhari:6415", "ext": "bukhari/9682", "by": "bab", "lemma": ["موضع سوط في الجنه خير من الدنيا وما يها"]}
+{"id": "bukhari:6431", "ext": "bukhari/9702", "by": "lemma", "lemma": ["وهو يبني حايطا له قال ان"], "near": "bukhari:6430"}
+{"id": "bukhari:6479", "ext": "bukhari/9766", "by": "bab", "lemma": ["رجل ذكر الله فاضت عيناه"]}
+{"id": "bukhari:6486", "ext": "bukhari/9775", "by": "bab", "lemma": ["لو تعلمون ما اعلم"]}
+{"id": "bukhari:6525", "ext": "bukhari/9833", "by": "lemma", "lemma": ["انكم ملاقو الله", "يخطب علي المنبر", "حفاه"], "near": "bukhari:6524"}
+{"id": "bukhari:6574", "ext": "bukhari/9885", "by": "lemma", "lemma": ["هذا لك عشره امثاله", "لا يغير عليه شييا", "عشره امثاله قال"], "near": "bukhari:6573"}
+{"id": "bukhari:6597", "ext": "bukhari/9908", "by": "bab", "lemma": ["الله اعلم بما كانوا عاملين", "اولاد المشركين"]}
+{"id": "bukhari:6607", "ext": "bukhari/9918", "by": "bab", "lemma": ["انما الاعمال بالخواتيم", "بالخواتيم"]}
+{"id": "bukhari:6609", "ext": "bukhari/9921", "by": "bab", "lemma": ["لكن يلقيه القدر", "يلقيه القدر", "يلقيه"]}
+{"id": "bukhari:6630", "ext": "bukhari/9957", "by": "lemma", "lemma": ["اذا هلك كسري"], "near": "bukhari:6629"}
+{"id": "bukhari:6648", "ext": "bukhari/9975", "by": "lemma", "lemma": ["لا تحلفوا بابايكم", "تحلفوا بابايكم", "لا تحلفوا"], "near": "bukhari:6647"}
+{"id": "bukhari:6650", "ext": "bukhari/9978", "by": "bab", "lemma": ["باللات العزي"]}
+{"id": "bukhari:6684", "ext": "bukhari/10025", "by": "bab", "lemma": ["تسعا عشرين"]}
+{"id": "bukhari:6700", "ext": "bukhari/10052", "by": "bab", "lemma": ["من نذر ان يطيع الله ليطعه"]}
+{"id": "bukhari:6703", "ext": "bukhari/10055", "by": "lemma", "lemma": ["مر وهو يطوف بالكعبه بانسان يقود انسانا بخزامه في انفه قطعها", "ثم امره ان يقوده بيده", "يطوف بالكعبه"], "near": "bukhari:6702"}
+{"id": "bukhari:6705", "ext": "bukhari/10058", "by": "bab", "lemma": ["لقد كان لكم في رسول الله اسوه حسنه لم يكن يصوم يوم الاضحي الفطر ولا يري صيامهما", "عن رجل نذر"]}
+{"id": "bukhari:6711", "ext": "bukhari/10070", "by": "bab", "lemma": ["اطعمه اهلك"]}
+{"id": "bukhari:6719", "ext": "bukhari/10083", "by": "lemma", "lemma": ["يميني اتيت الذي هو خير او اتيت الذي هو خير كفرت", "يميني اتيت الذي", "خير كفرت"], "near": "bukhari:6718"}
+{"id": "bukhari:6743", "ext": "bukhari/10119", "by": "bab", "lemma": ["انما لي اخوات"]}
+{"id": "bukhari:6744", "ext": "bukhari/10121", "by": "bab", "lemma": ["اخر ايه نزلت خاتمه سوره النسا يستفتونك قل الله يفتيكم في الكلاله", "يستفتونك قل الله يفتيكم في الكلاله"]}
+{"id": "bukhari:6759", "ext": "bukhari/10145", "by": "bab", "lemma": ["ان تشتري بريره"]}
+{"id": "bukhari:6760", "ext": "bukhari/10145", "by": "bab", "lemma": ["الولا لمن اعطي الورق ولي النعمه", "الولا لمن اعطي الورق", "ولي النعمه"]}
+{"id": "bukhari:6762", "ext": "bukhari/10149", "by": "lemma", "lemma": ["ابن اخت القوم منهم او من انفسهم", "القوم منهم او من انفسهم", "ابن اخت القوم منهم"], "near": "bukhari:6761"}
+{"id": "bukhari:6763", "ext": "bukhari/10151", "by": "bab", "lemma": ["من ترك مالا لورثته"]}
+{"id": "bukhari:6769", "ext": "bukhari/10161", "by": "bab", "lemma": ["بينهما قالت الصغري", "قال ايتوني بالسكين", "قالت الصغري لا"]}
+{"id": "bukhari:6782", "ext": "bukhari/10183", "by": "bab", "lemma": ["وهو مومن ولا", "حين يسرق", "ولا يسرق"]}
+{"id": "bukhari:6786", "ext": "bukhari/10191", "by": "bab", "lemma": ["بين امرين الا اختار ايسرهما", "ما لم ياثم"]}
+{"id": "bukhari:6794", "ext": "bukhari/10201", "by": "lemma", "lemma": ["كان كل احد منهما ذا ثمن", "كان كل احد منهما"], "near": "bukhari:6792.2"}
+{"id": "bukhari:6796", "ext": "bukhari/10204", "by": "lemma", "lemma": ["في مجن ثمنه ثلاثه دراهم", "ثمنه ثلاثه دراهم", "ثلاثه دراهم"], "near": "bukhari:6795"}
+{"id": "bukhari:6797", "ext": "bukhari/10204", "by": "lemma", "lemma": ["في مجن ثمنه ثلاثه دراهم", "ثمنه ثلاثه دراهم", "ثلاثه دراهم"], "near": "bukhari:6795"}
+{"id": "bukhari:6798", "ext": "bukhari/10204", "by": "lemma", "lemma": ["في مجن ثمنه ثلاثه دراهم", "قطع النبي يد سارق", "ثمنه ثلاثه دراهم"], "near": "bukhari:6795"}
+{"id": "bukhari:6803", "ext": "bukhari/10215", "by": "bab", "lemma": ["قطع العرنيين ولم يحسمهم"]}
+{"id": "bukhari:6817", "ext": "bukhari/10235", "by": "bab", "lemma": ["الولد للفراش", "للعاهر الحجر"]}
+{"id": "bukhari:6842", "ext": "bukhari/9961", "by": "repeat", "lemma": ["اما الذي نفسي بيده لاقضين"], "near": "bukhari:6633"}
+{"id": "bukhari:6849", "ext": "bukhari/10280", "by": "lemma", "lemma": ["لا عقوبه فوق عشر ضربات", "الا في حد من حدود الله", "فوق عشر"], "near": "bukhari:6848"}
+{"id": "bukhari:6850", "ext": "bukhari/10280", "by": "lemma", "lemma": ["فوق عشره اسواط الا في حد", "فوق عشره اسواط", "الا في حد من حدود الله"], "near": "bukhari:6848"}
+{"id": "bukhari:6909", "ext": "bukhari/10367", "by": "bab", "lemma": ["وان العقل علي"]}
+{"id": "bukhari:6926", "ext": "bukhari/10394", "by": "bab", "lemma": ["السام عليك"]}
+{"id": "bukhari:6927", "ext": "bukhari/10394", "by": "bab", "lemma": ["السام عليك"]}
+{"id": "bukhari:6948", "ext": "bukhari/10427", "by": "bab", "lemma": ["كرها"]}
+{"id": "bukhari:6955", "ext": "bukhari/10440", "by": "bab", "lemma": ["ولا يجمع بين متفرق", "يفرق بين مجتمع", "خشيه الصدقه"]}
+{"id": "bukhari:6963", "ext": "bukhari/10450", "by": "bab", "lemma": ["نهي عن النجش"]}
+{"id": "bukhari:6965", "ext": "bukhari/10454", "by": "bab", "lemma": ["انزل الله يستفتونك في النسا", "ثم استفتي الناس رسول الله"]}
+{"id": "bukhari:6966", "ext": "bukhari/10456", "by": "bab", "lemma": ["لكل غادر لوا"]}
+{"id": "bukhari:6973", "ext": "bukhari/8640", "by": "repeat", "lemma": ["فلا تخرجوا رارا منه", "اذا وقع بارض", "فلا تقدموا عليه"], "near": "bukhari:5730"}
+{"id": "bukhari:7049", "ext": "bukhari/10589", "by": "lemma", "lemma": ["انا رطكم علي الحوض ليرفعن الي", "لا تدري ما احدثوا بعدك"], "near": "bukhari:7048"}
+{"id": "bukhari:7054", "ext": "bukhari/10594", "by": "lemma", "lemma": ["مات الا مات ميته جاهليه", "من ارق الجماعه شبرا", "مات ميته جاهليه"], "near": "bukhari:7053"}
+{"id": "bukhari:7071", "ext": "bukhari/10612", "by": "lemma", "lemma": ["من حمل علينا السلاح", "علينا السلاح"], "near": "bukhari:7070"}
+{"id": "bukhari:7078.2", "ext": "bukhari/10621", "by": "lemma", "lemma": ["لو دخلوا علي", "ما بهشت", "حدثتني امي"], "near": "bukhari:7078"}
+{"id": "bukhari:7082", "ext": "bukhari/10625", "by": "lemma", "lemma": ["الماشي يها خير من الساعي", "القاعد يها خير من القايم", "ستكون فتن"], "near": "bukhari:7081"}
+{"id": "bukhari:7091", "ext": "bukhari/10639", "by": "lemma", "lemma": ["من شر الفتن", "عايذا بالله", "عايذا"], "near": "bukhari:7090"}
+{"id": "bukhari:7093", "ext": "bukhari/10641", "by": "lemma", "lemma": ["من حيث يطلع قرن الشيطان", "حيث يطلع قرن الشيطان", "وهو مستقبل المشرق"], "near": "bukhari:7092"}
+{"id": "bukhari:7147", "ext": "bukhari/9948", "by": "repeat", "lemma": ["اذا حلفت علي يمين"], "near": "bukhari:6622"}
+{"id": "bukhari:7182", "ext": "bukhari/10766", "by": "lemma", "lemma": ["احتجبي منه"], "near": "bukhari:7181"}
+{"id": "bukhari:7184", "ext": "bukhari/10768", "by": "bab", "lemma": ["في نزلت وفي رجل خاصمته في بير"]}
+{"id": "bukhari:7203", "ext": "bukhari/10798", "by": "lemma", "lemma": ["اني اقر بالسمع الطاعه لعبد الله عبد الملك", "وان بني قد اقروا بمثل ذلك", "اني اقر بالسمع الطاعه"], "near": "bukhari:7202"}
+{"id": "bukhari:7204", "ext": "bukhari/10795", "by": "bab", "lemma": ["علي السمع الطاعه"]}
+{"id": "bukhari:7205", "ext": "bukhari/10798", "by": "lemma", "lemma": ["اني اقر بالسمع الطاعه لعبد الله عبد الملك", "اني اقر بالسمع الطاعه", "اقر بالسمع الطاعه"], "near": "bukhari:7202"}
+{"id": "bukhari:7227", "ext": "bukhari/10834", "by": "lemma", "lemma": ["في سبيل الله اقتل", "ددت اني", "لاقاتل"], "near": "bukhari:7226"}
+{"id": "bukhari:7229", "ext": "bukhari/10838", "by": "bab", "lemma": ["لو استقبلت من امري ما استدبرت ما", "لو استقبلت من امري ما استدبرت", "ما سقت الهدي"]}
+{"id": "bukhari:7230", "ext": "bukhari/10838", "by": "bab", "lemma": ["اني لو استقبلت من امري ما استدبرت ما اهديت", "لو استقبلت من امري ما استدبرت", "لولا ان معي الهدي"]}
+{"id": "bukhari:7313", "ext": "bukhari/10944", "by": "bab", "lemma": ["او يلبسكم شيعا"]}
+{"id": "bukhari:7314", "ext": "bukhari/10946", "by": "bab", "lemma": ["ان امراتي لدت غلاما اسود"]}
+{"id": "bukhari:7315", "ext": "bukhari/2939", "by": "repeat", "lemma": ["ان امي نذرت ان تحج", "اكنت قاضيته", "قال نعم حجي عنها"], "near": "bukhari:1852"}
+{"id": "bukhari:7377", "ext": "bukhari/11025", "by": "lemma", "lemma": ["في قلوب عباده انما يرحم الله من عباده الرحما", "هذه رحمه جعلها الله", "فاضت عيناه"], "near": "bukhari:7376"}
+{"id": "bukhari:7380", "ext": "bukhari/11029", "by": "bab", "lemma": ["ومن حدثك انه يعلم الغيب فقد كذب وهو يقول لا يعلم الغيب الا الله", "من حدثك ان محمدا راي ربه", "ومن حدثك انه يعلم"]}
+{"id": "bukhari:7406", "ext": "bukhari/11067", "by": "bab", "lemma": ["اعوذ بوجهك", "هذا ايسر"]}
+{"id": "bukhari:7408", "ext": "bukhari/11070", "by": "lemma", "lemma": ["ليس باعور"], "near": "bukhari:7407"}
+{"id": "bukhari:7413", "ext": "bukhari/11077", "by": "lemma", "lemma": ["يقبض الله الارض"], "near": "bukhari:7412"}
+{"id": "bukhari:7415", "ext": "bukhari/11079", "by": "lemma", "lemma": ["الثري علي اصبع", "حتي بدت نواجذه", "ان الله يمسك السماوات"], "near": "bukhari:7414"}
+{"id": "bukhari:7421", "ext": "bukhari/11088", "by": "lemma", "lemma": ["كانت تفخر علي نسا النبي كانت تقول ان الله انكحني في السما", "اطعم عليها يوميذ خبزا لحما", "كانت تقول ان الله انكحني في السما"], "near": "bukhari:7420"}
+{"id": "bukhari:7435", "ext": "bukhari/11102", "by": "lemma", "lemma": ["انكم سترون ربكم عيانا", "انكم سترون ربكم", "عيانا"], "near": "bukhari:7434"}
+{"id": "bukhari:7436", "ext": "bukhari/11102", "by": "lemma", "lemma": ["خرج علينا رسول الله ليله البدر قال", "انكم سترون ربكم", "لا تضامون"], "near": "bukhari:7434"}
+{"id": "bukhari:7521", "ext": "bukhari/11203", "by": "bab", "lemma": ["تعالي وما كنتم تستترون ان يشهد عليكم سمعكم ولا ابصاركم", "يسمع ان جهرنا ولا يسمع ان اخفينا", "اجتمع عند البيت"]}
+{"id": "bukhari:7558", "ext": "bukhari/11255", "by": "lemma", "lemma": ["يقال لهم احيوا ما خلقتم", "خلقتم"], "near": "bukhari:7557"}
