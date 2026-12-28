@@ -17,7 +17,7 @@ from hadith_ids import COLLECTIONS, load, load_extras  # noqa: E402
 ISNAD = re.compile(rf"^(?:{G}) الإسناد(?!\w)")
 
 
-NEW = ("differs", "also", "ref", "source")   # حقول أُضيفت 2026-12-28
+NEW = ("differs", "also", "ref", "source", "scope", "part")   # حقول أُضيفت 2026-12-28
 
 
 @cache
@@ -106,7 +106,7 @@ class Files(unittest.TestCase):
     def test_class_has_its_word_in_the_text(self):
         """تصنيف لا توجد كلمته في نص الحكم خطأ، إلا المقتطع وما صُحّح بقيد."""
         fixed = {k for k, f in load_fixes().items() if "set" in f}
-        also = {"daif": r"|ليس\b.*\bب(?:القوي|ذاك)|له بالضعف", "sahih": "|له بالصحة", "hasan": "|له بالحسن"}   # الرموز من الجامع الصغير
+        also = {"daif": r"|ليس\b.*\bب(?:القوي|ذاك)|له بالضعف|ضغيف", "sahih": "|له بالصحة", "hasan": "|له بالحسن"}   # الرموز من الجامع الصغير
         word = {k: re.compile(p + also.get(k, "")) for p, k in GRADES}
         bad = []
         for r in rows():
@@ -197,8 +197,11 @@ class Files(unittest.TestCase):
             self.assertIn(f"`{v}`", readme)
         self.assertLessEqual({r["by"] for r in rows()}, set(BY))
 
+    def test_scope_and_part_are_only_on_rulings_from_other_works(self):
+        self.assertEqual([r["id"] for r in rows() if ("scope" in r or "part" in r) and r.get("source") in (None, "external-db")], [])
+
     def test_classical_rows_come_from_the_extracted_files(self):
-        want = Counter(r["id"].split(":")[0] + " " + r["by"] for p in (ROOT / "decisions" / "gradings-classical").glob("*.jsonl.gz") for r in read_gz(p))
+        want = Counter(r["id"].split(":")[0] + " " + r["by"] for d in ("gradings-classical", "gradings-albani") for p in (ROOT / "decisions" / d).glob("*.jsonl.gz") for r in read_gz(p))
         got = Counter(r["id"].split(":")[0] + " " + r["by"] for r in rows() if r.get("source") not in (None, "external-db"))
         self.assertEqual(got, want)
 

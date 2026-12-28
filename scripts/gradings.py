@@ -5,8 +5,9 @@
 المصادر، بهذا الترتيب في الملف الواحد لكل حديث:
 1. أحكام طبعاتنا (حقل grades في text/، وكلام الترمذي في سننه). وصفوفها بلا حقل source.
 2. أحكام المتقدمين المستخرجة من كتبهم: decisions/gradings-classical/ (scripts/gradings_classical.py).
-3. القاعدة الخارجية: external/rulings وrulings-modern وrulings-unattributed. وصفوفها source=external-db.
-ولا يُحذف من المصدر الثالث حكم: إما صف، وإما عبارة في also، وإما مرجع في ref، وإما تكرار لعبارة موجودة. والعدّ في account().
+3. أحكام الألباني المستخرجة من كتبه: decisions/gradings-albani/ (scripts/gradings_albani.py وscripts/gradings_albani_works.py).
+4. القاعدة الخارجية: external/rulings وrulings-modern وrulings-unattributed. وصفوفها source=external-db.
+ولا يُحذف من المصدر الرابع حكم: إما صف، وإما عبارة في also، وإما مرجع في ref، وإما تكرار لعبارة موجودة. والعدّ في account().
 
 لا يُصدر المشروع حكمًا من عنده. `text` عبارة العالم كما هي، والحقول `hadith` و`isnad` و`general`
 تصنيف آلي لها يسهّل البحث. وقولهم «إسناده ضعيف» ليس حكمًا على الحديث كله، ولذلك فُصل الحقلان.
@@ -418,21 +419,20 @@ def merge_external(book, rows, full, tally, moved):
     return added
 
 
-def classical(book):
-    """أحكام المتقدمين المستخرجة من كتبهم (scripts/gradings_classical.py)."""
+def extracted(book, folder):
+    """أحكام مستخرجة من كتب أصحابها: المتقدمون (gradings-classical) والألباني (gradings-albani)."""
     out = defaultdict(list)
-    for p in sorted((ROOT / "decisions" / "gradings-classical").glob("*.jsonl.gz")):
+    for p in sorted((ROOT / "decisions" / folder).glob("*.jsonl.gz")):
         for r in read_gz(p):
             if r["id"].split(":")[0] == book:
                 x = put({"id": r["id"], "by": r["by"], "text": r["text"]}, *(r.get(k) for k in CLASSES), r.get("flaws"), r.get("qualified"))
                 x["source"] = r["source"]
-                if r.get("ref"):
-                    x["ref"] = r["ref"]
+                x.update({k: r[k] for k in ("ref", "scope", "part") if r.get(k)})
                 out[r["id"]].append(x)
     return out
 
 
-ORDER = ("id", "by", "text", "truncated", "hadith", "isnad", "general", "flaws", "qualified", "differs", "also", "ref", "source")
+ORDER = ("id", "by", "text", "truncated", "hadith", "isnad", "general", "flaws", "qualified", "differs", "also", "scope", "part", "ref", "source")
 
 
 def account(tally, moved):
@@ -505,7 +505,7 @@ def main():
                 c[by] += 1
                 c["بلا تصنيف"] += not (had or isn or gen or flaws)
                 c["مقتطع"] += "truncated" in o
-        said_by = classical(book)
+        said_by, albani = extracted(book, "gradings-classical"), extracted(book, "gradings-albani")
         added = merge_external(book, rows, full, tally, moved)
         own = defaultdict(list)
         for o in rows:
@@ -515,10 +515,10 @@ def main():
             place[i] = len(place)
         for e in load_extras(book):   # نص بلا رقم: موضعه بعد الحديث الذي قبله
             place.setdefault(e["id"], place.get(e["after"], -1) + .5)
-        lost = (set(own) | set(said_by) | set(added)) - set(place)
+        lost = (set(own) | set(said_by) | set(albani) | set(added)) - set(place)
         if lost:
             sys.exit(f"خطأ: معرّفات ليست في الكتاب: {sorted(lost)[:5]}")
-        rows = [o for i in sorted(place, key=place.get) for o in own[i] + said_by[i] + added[i]]
+        rows = [o for i in sorted(place, key=place.get) for o in own[i] + said_by[i] + added[i] + albani[i]]
         for o in rows:
             c[o["by"], o.get("source", "edition")] += "source" in o
         if rows:
