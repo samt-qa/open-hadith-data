@@ -65,7 +65,7 @@ class AddedEditions(unittest.TestCase):
     def test_owner_fixes_are_applied_and_recorded(self):
         """كل تصحيح وافق عليه المالك في نص حديثه، ومثبت في corrections، ولم يبق اللفظ القديم حيث لا يقع في الجديد."""
         fixes = [f for f in json.loads((ROOT / "decisions/source-fixes.json").read_text(encoding="utf-8"))["fixes"] if "id" in f]
-        self.assertEqual(len(fixes), 136)
+        self.assertEqual(len(fixes), 137)
         for f in fixes:
             r = next(r for r in self.books[f["collection"]] if r["id"] == f["id"])
             self.assertIn(f["replace"], r["text"], f["id"])
