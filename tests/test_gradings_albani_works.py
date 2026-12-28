@@ -10,6 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
+from gradings import load_finals  # noqa: E402
 from gradings_albani_works import BOOKS, GOOD, HELD, MARKS, SAHIHAYN, SUNAN, WORKS, compare, grade_of, hidaya_verdict  # noqa: E402
 from hadith_ids import load, load_extras  # noqa: E402
 
@@ -58,7 +59,10 @@ class Rows(unittest.TestCase):
                 r = json.loads(line)
                 if r["by"] == "albani" and r.get("source") != "albani-works":
                     have.add(r["id"])
-        self.assertEqual(have & set(by_id()), set())
+        # إلا ما أضافه المالك من حكم يخالف الموجود
+        more = {i: set(f["add"]) for i, f in load_finals().items() if "add" in f}
+        self.assertEqual(have & set(by_id()), set(more))
+        self.assertEqual({i: refs(i) for i in more}, more)
 
     def test_every_row_says_where_it_is_from(self):
         titles = "|".join(re.escape(t) for _, t in WORKS.values())

@@ -1,4 +1,5 @@
 """يستخرج أحكام الألباني من كتبه على أحاديث كتبنا التي ليس له فيها حكم، إلى decisions/gradings-albani/works.jsonl.gz.
+ومعها أحكام خالف بها حكمه الموجود عندنا، سمّاها المالك في decisions/albani-final.json (`add`).
 
     python -X utf8 -I scripts/gradings_albani_works.py             # البناء
     python -X utf8 -I scripts/gradings_albani_works.py --report    # ومعه ملفات المراجعة في work/albani/agent/
@@ -37,6 +38,7 @@ from hadith_ids import load  # noqa: E402
 from matn import split  # noqa: E402
 
 OUT = ROOT / "decisions" / "gradings-albani" / "works.jsonl.gz"
+FINAL = ROOT / "decisions" / "albani-final.json"
 SCRATCH = ROOT / "work" / "albani" / "agent"
 SUNAN = ("abudawud", "tirmidhi", "nasai", "ibnmajah")
 BOOKS = SUNAN + ("bukhari", "muslim", "ahmad", "malik", "darimi", "tabaranikabir", "tabaraniawsat", "tabaranisaghir", "hakim", "bazzar", "bayhaqi", "nasaikubra", "abuyala",
@@ -999,6 +1001,19 @@ def merge(hits):
     return list(rows.values())
 
 
+def disagreeing(old):
+    """أحكام قرر المالك إضافتها إلى حكم له موجود عندنا (`add` في decisions/albani-final.json)، بلفظها في كتابه."""
+    out = {}
+    for f in json.loads(FINAL.read_text(encoding="utf-8"))["rulings"]:
+        if "add" not in f:
+            continue
+        hits = [h for h in old.get(f["id"], []) if f"{WORKS[h['work']][1]} ({h['n']})" in f["add"]]
+        if len(hits) != len(f["add"]):
+            sys.exit(f"خطأ: حكم لم يوجد في كتابه: {f['id']}: {f['add']}")
+        out[f["id"]] = hits
+    return out
+
+
 def order(i):
     b, n = i.split(":")
     return BOOKS.index(b), [int(x) if x.isdigit() else 0 for x in re.findall(r"\d+|\D+", n)], n
@@ -1008,6 +1023,10 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8", line_buffering=True)
     es, res = build()
     new, doubt, old, why = collect(es, res)
+    more = disagreeing(old)
+    if set(more) & set(new):
+        sys.exit(f"خطأ: ليس له حكم آخر عندنا: {sorted(set(more) & set(new))}")
+    new.update(more)
     rows = [o for i in sorted(new, key=order) for o in merge(new[i])]
     OUT.parent.mkdir(parents=True, exist_ok=True)
     data = "".join(json.dumps(o, ensure_ascii=False, separators=(",", ":")) + "\n" for o in rows).encode("utf-8")

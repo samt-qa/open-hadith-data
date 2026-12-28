@@ -1518,6 +1518,7 @@
 {"id":"nasai:1195","by":"albani","text":"ضعيف","hadith":"daif","ref":"ضعيف ، مضى قريبا ص ( 6 ) // كذا الأصل ، و لعل الشيخ ناصر يريد الحديث الذي قبله // // و انظر ، ضعيف أبي داود ( 194 / 909 ) //","source":"external-db"}
 {"id":"nasai:1195","by":"nawawi","text":"رواه أبو داود، والنسائي بإسناد فيه رجل فيه جهالة.","flaws":["majhul"],"ref":"المجموع (4/ 96). | الخلاصة (1/ 480).","source":"external-db"}
 {"id":"nasai:1195","by":"iraqi","text":"أخرجه أبو داود، والنسائي، والحاكم وصحح إسناده من حديث أبي ذر.","ref":"المغني (458).","source":"external-db"}
+{"id":"nasai:1195","by":"albani","text":"حسن لغيره","hadith":"hasan","differs":true,"final":{"basis":"later-work","verdict":"حسن لغيره","evidence":"صحيح الترغيب 554"},"scope":"matn","ref":"صحيح الترغيب والترهيب (554)","source":"albani-works"}
 {"id":"nasai:1196","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، صحيح أبي داود ( 844 ) ، الإرواء ( 370 )","source":"external-db"}
 {"id":"nasai:1196","by":"albani","text":"صحيح موقوف","hadith":"sahih","flaws":["mawquf"],"source":"external-db"}
 {"id":"nasai:1197","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، صحيح أبي داود ( 844 ) ، الإرواء ( 370 )","source":"external-db"}
@@ -1587,9 +1588,9 @@
 {"id":"nasai:1249","by":"nawawi","text":"رواه أبو داود، والنسائي. ضعفوه. قال البيهقي: \" لا بأس به \". الخلاصة (2/ 641، 642).","source":"external-db"}
 {"id":"nasai:1250","by":"albani","text":"ضعيف","hadith":"daif","ref":"ضعيف ، انظر ما قبله ( 1249 )","source":"external-db"}
 {"id":"nasai:1250","by":"nawawi","text":"رواه أبو داود، والنسائي. ضعفوه. قال البيهقي: \" لا بأس به \". الخلاصة (2/ 641، 642).","source":"external-db"}
-{"id":"nasai:1251","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"ref":"ضعيف ، انظر ما قبله ( 1250 )","source":"external-db"}
+{"id":"nasai:1251","by":"albani","text":"ضعيف","hadith":"daif","ref":"ضعيف ، انظر ما قبله ( 1250 )","source":"external-db"}
 {"id":"nasai:1251","by":"nawawi","text":"رواه أبو داود، والنسائي. ضعفوه. قال البيهقي: \" لا بأس به \". الخلاصة (2/ 641، 642).","source":"external-db"}
-{"id":"nasai:1252","by":"albani","text":"ضعيف","hadith":"daif","ref":"صحيح الترمذي ( 398 )","source":"external-db"}
+{"id":"nasai:1252","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح الترمذي ( 398 )","source":"external-db"}
 {"id":"nasai:1253","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، انظر ما قبله ( 1252 )","source":"external-db"}
 {"id":"nasai:1254","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، مضى ( 3 / 29 ) // ( 1183 ) //","source":"external-db"}
 {"id":"nasai:1255","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح الترمذي ( 393 )","source":"external-db"}
@@ -1837,8 +1838,9 @@
 {"id":"nasai:1422","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، صحيح أبي داود ( 1030 ) ، صفة الصلاة","source":"external-db"}
 {"id":"nasai:1423","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 1119 )","source":"external-db"}
 {"id":"nasai:1424","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 1281 )","source":"external-db"}
-{"id":"nasai:1425","by":"albani","text":"شاذ بذكر الجمعة ، و المحفوظ \" الصلاة \"","hadith":"shadh","ref":"شاذ بذكر الجمعة ، و المحفوظ \" الصلاة \" كما تقدم ( 1 / 274 ) في الكتاب الآخر // أي : صحيح النسائ","source":"external-db"}
+{"id":"nasai:1425","by":"albani","text":"شاذ بذكر الجمعة ، و المحفوظ \" الصلاة \"","hadith":"shadh","final":{"basis":"likely","verdict":"شاذ بذكر الجمعة","evidence":"حكمه على السنن"},"ref":"شاذ بذكر الجمعة ، و المحفوظ \" الصلاة \" كما تقدم ( 1 / 274 ) في الكتاب الآخر // أي : صحيح النسائ","source":"external-db"}
 {"id":"nasai:1425","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (8365).","source":"external-db"}
+{"id":"nasai:1425","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"scope":"matn","ref":"صحيح الجامع (5999)","source":"albani-works"}
 {"id":"nasai:1426","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 1132 )","source":"external-db"}
 {"id":"nasai:1426","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (722).","source":"external-db"}
 {"id":"nasai:1427","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 1130 )","source":"external-db"}
@@ -2491,7 +2493,8 @@
 {"id":"nasai:1901","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح الأحكام ( 160 )","source":"external-db"}
 {"id":"nasai:1902","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح الأحكام ( 160 )","source":"external-db"}
 {"id":"nasai:1903","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح الأحكام ( 57 )","source":"external-db"}
-{"id":"nasai:1904","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح الأحكام ( 12 - 13 )","source":"external-db"}
+{"id":"nasai:1904","by":"albani","text":"صحيح","hadith":"sahih","final":{"basis":"likely","verdict":"صحيح","evidence":"حكمه على السنن"},"ref":"صحيح الأحكام ( 12 - 13 )","source":"external-db"}
+{"id":"nasai:1904","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"ضعيف الجامع (985)","source":"albani-works"}
 {"id":"nasai:1905","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح // صحيح الجامع ( 1032 ) //","source":"external-db"}
 {"id":"nasai:1905","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (1121).","source":"external-db"}
 {"id":"nasai:1906","by":"albani","text":"صحيح الإسناد","isnad":"sahih","source":"external-db"}
@@ -3472,7 +3475,8 @@
 {"id":"nasai:2623","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، انظر ما قبله ( 2622 )","source":"external-db"}
 {"id":"nasai:2624","by":"albani","text":"صحيح","hadith":"sahih","source":"external-db"}
 {"id":"nasai:2625","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، المشكاة ( 2537 / التحقيق الثاني ) ، التعليق الرغيب ( 2 / 105 ) // صحيح الجامع ( 7112 ) //","source":"external-db"}
-{"id":"nasai:2626","by":"albani","text":"حسن ، و فقرة المرأة صحيحة من حديث عائشة","hadith":"hasan","ref":"حسن ، و فقرة المرأة صحيحة من حديث عائشة ، التعليق الرغيب ( 2 / 106 / التحقيق الثاني )","source":"external-db"}
+{"id":"nasai:2626","by":"albani","text":"حسن ، و فقرة المرأة صحيحة من حديث عائشة","hadith":"hasan","final":{"basis":"likely","verdict":"حسن","evidence":"حكمه على السنن"},"ref":"حسن ، و فقرة المرأة صحيحة من حديث عائشة ، التعليق الرغيب ( 2 / 106 / التحقيق الثاني )","source":"external-db"}
+{"id":"nasai:2626","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"ضعيف الجامع (2638)","source":"albani-works"}
 {"id":"nasai:2627","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح // صحيح الجامع الصغير ( 6197 ) نحوه //","source":"external-db"}
 {"id":"nasai:2627","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (8626).","source":"external-db"}
 {"id":"nasai:2628","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، التعليق الرغيب ( 2 / 106 )","source":"external-db"}
@@ -4116,13 +4120,15 @@
 {"id":"nasai:3162","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (8727).","source":"external-db"}
 {"id":"nasai:3163","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح أحكام الجنائز ( 36 - 42 ) ، التعليق الرغيب ( 2 / 202 )","source":"external-db"}
 {"id":"nasai:3163","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (3961).","source":"external-db"}
+{"id":"nasai:3163","by":"albani","text":"منكر","hadith":"munkar","differs":true,"final":{"basis":"later-work","verdict":"منكر بتكرار «في سبيل الله»","evidence":"ضعيف الترغيب 857"},"scope":"matn","ref":"ضعيف الترغيب والترهيب (857)","source":"albani-works"}
 {"id":"nasai:3164","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، التعليق الرغيب ( 2 / 203 - 204 ) // صحيح الجامع الصغير ( 8046 ) ، و هناك ( حسنه أستاذنا - حفظه الله - ) ، و أحكام الجنائز ( 37 ) //","source":"external-db"}
 {"id":"nasai:3165","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 191 )","source":"external-db"}
 {"id":"nasai:3166","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، انظر ما قبله ( 3165 )","source":"external-db"}
 {"id":"nasai:3167","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، الإرواء ( 1200 ) ، التعليق الرغيب ( 2 / 150 ) // صحيح الجامع ( 6259 ) //","source":"external-db"}
 {"id":"nasai:3168","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، انظر ما قبله ( 3167 )","source":"external-db"}
-{"id":"nasai:3169","by":"albani","text":"حسن","hadith":"hasan","ref":"حسن ، انظر ما بعده ( 3170 )","source":"external-db"}
+{"id":"nasai:3169","by":"albani","text":"حسن","hadith":"hasan","final":{"basis":"later-work","verdict":"حسن لغيره","evidence":"صحيح الترغيب 1224"},"ref":"حسن ، انظر ما بعده ( 3170 )","source":"external-db"}
 {"id":"nasai:3169","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (4397).","source":"external-db"}
+{"id":"nasai:3169","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"ضعيف الجامع (3084)","source":"albani-works"}
 {"id":"nasai:3170","by":"albani","text":"حسن","hadith":"hasan","ref":"حسن ، ( تنبيه هام ) : وقع في الترمذي تحت هذا الحديث ( 1734 ) تضعيفه جدا ... و هو سهو أرجو أن ي ، التعليق الرغيب ( 2 / 152 / التحقيق الثاني ) ، التعليق على الأحاديث المختارة ( 305 - 310 )","source":"external-db"}
 {"id":"nasai:3171","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 2776 ) // مختصر مسلم ( 1074 ) ، صحيح الجامع ( 3473 و 3987 و 6744 ) //","source":"external-db"}
 {"id":"nasai:3172","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، انظر ما قبله ( 3171 )","source":"external-db"}
@@ -4238,8 +4244,9 @@
 {"id":"nasai:3261","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (3109).","source":"external-db"}
 {"id":"nasai:3262","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، انظر ما قبله ( 3261 )","source":"external-db"}
 {"id":"nasai:3262","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (3109).","source":"external-db"}
-{"id":"nasai:3263","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، انظر ما قبله ( 3262 )","source":"external-db"}
+{"id":"nasai:3263","by":"albani","text":"صحيح","hadith":"sahih","final":{"basis":"likely","verdict":"صحيح","evidence":"حكمه على السنن"},"ref":"صحيح ، انظر ما قبله ( 3262 )","source":"external-db"}
 {"id":"nasai:3263","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (7660).","source":"external-db"}
+{"id":"nasai:3263","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"ضعيف الجامع (4924)","source":"albani-works"}
 {"id":"nasai:3264","by":"albani","text":"صحيح ، لكن قوله : \" أبوها \" غير محفوظ","hadith":"sahih","qualified":true,"ref":"صحيح ، لكن قوله : \" أبوها \" غير محفوظ ، انظر ما قبله ( 3263 ) // صحيح الجامع ( 3083 ) ، و من أجل الكلمة غير المحفوظة جعلته في الضعيف أيضا //","source":"external-db"}
 {"id":"nasai:3264","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (3109).","source":"external-db"}
 {"id":"nasai:3265","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 1871 ) // ، الإرواء ( 1836 ) //","source":"external-db"}
@@ -5580,6 +5587,7 @@
 {"id":"nasai:4348","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، الإرواء ( 2488 )","source":"external-db"}
 {"id":"nasai:4348","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (9419).","source":"external-db"}
 {"id":"nasai:4349","by":"albani","text":"ضعيف","hadith":"daif","ref":"ضعيف غاية المرام ( 46 و 47 ) ، تخريج الترغيب ( 2 / 104 ) // ضعيف الجامع الصغير ( 5157 ) //","source":"external-db"}
+{"id":"nasai:4349","by":"albani","text":"حسن لغيره","hadith":"hasan","differs":true,"final":{"basis":"later-work","verdict":"حسن لغيره","evidence":"صحيح الترغيب 1092"},"scope":"matn","ref":"صحيح الترغيب والترهيب (1092)","source":"albani-works"}
 {"id":"nasai:4350","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، مضى ( 1 / 50 و 176 )","source":"external-db"}
 {"id":"nasai:4350","by":"nawawi","text":"حديث صحيح. رواه مالك في \"الموطأ\"، والشافعي، وأبو داود، والترمذي، والنسائي، وغيرهم. قال البخاري في غير صحيحه: \"هو حديث صحيح\". وقال الترمذي: \"حديث حسن صحيح\".","hadith":"sahih","ref":"المجموع (1/ 82).","source":"external-db"}
 {"id":"nasai:4351","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 4159 )","source":"external-db"}
@@ -6544,7 +6552,8 @@
 {"id":"nasai:5075","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، المشكاة ( 4452 ) ، غاية المرام ( 107 )","source":"external-db"}
 {"id":"nasai:5075","by":"iraqi","text":"أخرجه أبو داود، والنسائي من حديث ابن عباس بإسناد جيد.","isnad":"jayyid","ref":"المغني (350).","source":"external-db"}
 {"id":"nasai:5076","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 3624 ) // مختصر مسلم ( 1347 ) ، الصحيحة ( 496 ) //","source":"external-db"}
-{"id":"nasai:5077","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 3622 ) // غاية المرام ( 107 ) //","source":"external-db"}
+{"id":"nasai:5077","by":"albani","text":"صحيح","hadith":"sahih","final":{"basis":"likely","verdict":"صحيح","evidence":"حكمه على السنن"},"ref":"صحيح ، ابن ماجة ( 3622 ) // غاية المرام ( 107 ) //","source":"external-db"}
+{"id":"nasai:5077","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"ضعيف الجامع (1051)","source":"albani-works"}
 {"id":"nasai:5078","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، انظر ما قبله ( 5077 ) // صحيح الجامع الصغير ( 1546 ) //","source":"external-db"}
 {"id":"nasai:5079","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، انظر ما قبله ( 5078 )","source":"external-db"}
 {"id":"nasai:5080","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، انظر ما قبله ( 5079 )","source":"external-db"}
@@ -6728,6 +6737,7 @@
 {"id":"nasai:5220","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، انظر ما قبله ( 5219 )","source":"external-db"}
 {"id":"nasai:5221","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، انظر ما قبله ( 5220 )","source":"external-db"}
 {"id":"nasai:5222","by":"albani","text":"حسن","hadith":"hasan","source":"external-db"}
+{"id":"nasai:5222","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"final":{"basis":"later-work","verdict":"ضعيف","evidence":"ضعيف الترغيب 1818"},"scope":"matn","ref":"ضعيف الترغيب والترهيب (1818)","source":"albani-works"}
 {"id":"nasai:5223","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، المشكاة ( 4352 ) ، الروض النضير ( 852 ) ، غاية المرام ( 75 )","source":"external-db"}
 {"id":"nasai:5224","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، انظر ما قبله ( 5223 )","source":"external-db"}
 {"id":"nasai:5225","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، مضى ( 1 / 13 - 14 ) // ( 9 ) //","source":"external-db"}
@@ -7024,8 +7034,8 @@
 {"id":"nasai:5460","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، الصحيحة ( 1445 ) ، الإرواء ( 860 ) ، صحيح أبي داود ( 1381 )","source":"external-db"}
 {"id":"nasai:5461","by":"albani","text":"ضعيف","hadith":"daif","ref":"ضعيف ، ابن ماجة ( 3842 )","source":"external-db"}
 {"id":"nasai:5461","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (1546).","source":"external-db"}
-{"id":"nasai:5462","by":"albani","text":"ضعيف","hadith":"daif","source":"external-db"}
-{"id":"nasai:5463","by":"albani","text":"صحيح","hadith":"sahih","source":"external-db"}
+{"id":"nasai:5462","by":"albani","text":"صحيح","hadith":"sahih","source":"external-db"}
+{"id":"nasai:5463","by":"albani","text":"ضعيف","hadith":"daif","source":"external-db"}
 {"id":"nasai:5464","by":"albani","text":"ضعيف","hadith":"daif","source":"external-db"}
 {"id":"nasai:5464","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (1546).","source":"external-db"}
 {"id":"nasai:5465","by":"albani","text":"صحيح الإسناد","isnad":"sahih","ref":"صحيح الإسناد ، مضى ( 3 / 74 ) // ( 1276 ) //","source":"external-db"}

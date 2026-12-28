@@ -65,13 +65,24 @@ class AddedEditions(unittest.TestCase):
     def test_owner_fixes_are_applied_and_recorded(self):
         """كل تصحيح وافق عليه المالك في نص حديثه، ومثبت في corrections، ولم يبق اللفظ القديم حيث لا يقع في الجديد."""
         fixes = [f for f in json.loads((ROOT / "decisions/source-fixes.json").read_text(encoding="utf-8"))["fixes"] if "id" in f]
-        self.assertEqual(len(fixes), 137)
+        self.assertEqual(len(fixes), 150)
         for f in fixes:
             r = next(r for r in self.books[f["collection"]] if r["id"] == f["id"])
             self.assertIn(f["replace"], r["text"], f["id"])
             if f["find"] not in f["replace"]:
                 self.assertNotIn(f["find"], r["text"], f["id"])
             self.assertIn((f["find"], f["replace"]), [(c["from"], c["to"]) for c in r["corrections"]])
+
+    def test_an_error_of_the_print_is_not_called_a_copying_error(self):
+        """قوبلت المواضع بالمطبوع: ما كان لفظه القديم لفظ المطبوع نفسه فوصفه «خطأ في المطبوع»، ومعه الجزء والصفحة."""
+        fixes = [f for f in json.loads((ROOT / "decisions/source-fixes.json").read_text(encoding="utf-8"))["fixes"] if "id" in f]
+        reads = Counter((f.get("print") or {}).get("reads") for f in fixes)
+        self.assertEqual(reads, {"find": 84, "replace": 41, None: 25})
+        for f in fixes:
+            if f.get("print"):
+                self.assertEqual(f["item"].startswith(f"خطأ في المطبوع ({f['print']['loc']}): "), f["print"]["reads"] == "find", f["id"])
+        text = next(r["text"] for r in self.books["abdurrazzaq"] if r["id"] == "abdurrazzaq:20812")
+        self.assertIn("بينكم وبين هؤلاء ردة", text)      # أُرجع إلى لفظ المطبوع
 
     def test_fix_that_does_not_match_stops_the_build(self):
         f = {"id": "x:1", "find": "أ ب", "replace": "أ ج", "item": "", "witnesses": [], "decision": {}}

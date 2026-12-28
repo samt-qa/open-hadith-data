@@ -930,8 +930,8 @@
 {"id":"ahmad:422","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ahmad:423","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ahmad:423","by":"haythami","text":"رواه عبد الله بن أحمد في زياداته، وأبو يعلى إلا أنه قال: \" «حق مكتوب واجب» \"، والبزار بنحوه، ورجاله موثقون.","qualified":true,"ref":"مجمع الزوائد (1595)","source":"majma-zawaid"}
-{"id":"ahmad:423","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (382)","source":"albani-works"}
-{"id":"ahmad:423","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (5705)","source":"albani-works"}
+{"id":"ahmad:423","by":"albani","text":"حسن لغيره","hadith":"hasan","differs":true,"final":{"basis":"later-work","verdict":"حسن لغيره","evidence":"صحيح الترغيب 382"},"scope":"matn","ref":"صحيح الترغيب والترهيب (382)","source":"albani-works"}
+{"id":"ahmad:423","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"ضعيف الجامع (5705)","source":"albani-works"}
 {"id":"ahmad:424","by":"arnaout","text":"حديث حسن لغيره","hadith":"hasan"}
 {"id":"ahmad:424","by":"unattributed","text":"حديث حسن لغيره","hadith":"hasan","source":"external-db"}
 {"id":"ahmad:425","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
@@ -2808,8 +2808,8 @@
 {"id":"ahmad:1756","by":"arnaout","text":"إسناده ضعيف لاختلاط المسعودي- واسمه عبد الرحمن بن عبد الله بن عتبة- وجهالة الشيخ الذي حدثه","isnad":"daif","flaws":["majhul"]}
 {"id":"ahmad:1756","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (1124).","source":"external-db"}
 {"id":"ahmad:1757","by":"arnaout","text":"صحيح لغيره","hadith":"sahih","also":["صحيح لغيره، وهذا سند رجاله ثقات رجال الصحيح غير محمد بن إسحاق، فقد روى له مسلم متابعة"]}
-{"id":"ahmad:1757","by":"albani","text":"منكر بلفظ: \" نبي\"","hadith":"munkar","qualified":true,"scope":"matn","ref":"السلسلة الضعيفة (6957)","source":"albani-works"}
-{"id":"ahmad:1757","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5821)","source":"albani-works"}
+{"id":"ahmad:1757","by":"albani","text":"منكر بلفظ: \" نبي\"","hadith":"munkar","qualified":true,"differs":true,"final":{"basis":"later-work","verdict":"منكر بلفظ «نبي»، والمحفوظ «لعبد»","evidence":"الضعيفة 6957. وقال: «والمحفوظ في هذا الحديث بلفظ: \" ... لعبد \"»"},"scope":"matn","ref":"السلسلة الضعيفة (6957)","source":"albani-works"}
+{"id":"ahmad:1757","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"scope":"matn","ref":"صحيح الجامع (5821)","source":"albani-works"}
 {"id":"ahmad:1758","by":"arnaout","text":"حديث صحيح، وهذا إسناد حسن","hadith":"sahih","isnad":"hasan"}
 {"id":"ahmad:1758","by":"haythami","text":"رواه أحمد، وأبو يعلى، والطبراني، ورجال أحمد رجال الصحيح غير محمد بن إسحاق وقد صرع بالسماع.","qualified":true,"ref":"مجمع الزوائد (15272)","source":"majma-zawaid"}
 {"id":"ahmad:1758","by":"suyuti","text":"رمز له بالضعف.","hadith":"daif","ref":"الجامع الصغير (1636).","source":"external-db"}
@@ -9613,9 +9613,9 @@
 {"id":"ahmad:6652","by":"haythami","text":"رواه أحمد والطبراني، وإسنادهما حسن.","isnad":"hasan","qualified":true,"ref":"مجمع الزوائد (18123)","source":"majma-zawaid"}
 {"id":"ahmad:6652","by":"haythami","text":"رواه أحمد، والطبراني في الكبير، وفيه ابن لهيعة، وحديثه حسن، وبقية رجاله رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (6706)","source":"majma-zawaid"}
 {"id":"ahmad:6652","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (912).","source":"external-db"}
-{"id":"ahmad:6652","by":"albani","text":"وهذا سند حسن","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (733)","source":"albani-works"}
-{"id":"ahmad:6652","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (1718)","source":"albani-works"}
-{"id":"ahmad:6652","by":"albani","text":"إسناده ضعيف","isnad":"daif","scope":"matn","ref":"هداية الرواة (5150)","source":"albani-works"}
+{"id":"ahmad:6652","by":"albani","text":"وهذا سند حسن","isnad":"hasan","differs":true,"scope":"matn","ref":"السلسلة الصحيحة (733)","source":"albani-works"}
+{"id":"ahmad:6652","by":"albani","text":"صحيح","hadith":"sahih","final":{"basis":"later-work","verdict":"صحيح","evidence":"صحيح الترغيب 1718. وتضعيفه في الهداية لإسناد بعينه"},"scope":"matn","ref":"صحيح الترغيب والترهيب (1718)","source":"albani-works"}
+{"id":"ahmad:6652","by":"albani","text":"إسناده ضعيف","isnad":"daif","differs":true,"scope":"matn","ref":"هداية الرواة (5150)","source":"albani-works"}
 {"id":"ahmad:6653","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف","hadith":"sahih","isnad":"daif"}
 {"id":"ahmad:6653","by":"haythami","text":"رواه أحمد، وفيه ابن لهيعة، وحديثه حسن، وفيه ضعف.","ref":"مجمع الزوائد (9494)","source":"majma-zawaid"}
 {"id":"ahmad:6653","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (4396).","source":"external-db"}
@@ -13047,8 +13047,8 @@
 {"id":"ahmad:8921","by":"arnaout","text":"إسناده قوي","isnad":"jayyid"}
 {"id":"ahmad:8921","by":"haythami","text":"رواه أحمد، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (18575)","source":"majma-zawaid"}
 {"id":"ahmad:8921","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (9580).","source":"external-db"}
-{"id":"ahmad:8921","by":"albani","text":"شاذ","hadith":"shadh","scope":"matn","ref":"ضعيف الترغيب والترهيب (2129)","source":"albani-works"}
-{"id":"ahmad:8921","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (7006)","source":"albani-works"}
+{"id":"ahmad:8921","by":"albani","text":"شاذ","hadith":"shadh","differs":true,"final":{"basis":"later-work","verdict":"شاذ","evidence":"ضعيف الترغيب 2129"},"scope":"matn","ref":"ضعيف الترغيب والترهيب (2129)","source":"albani-works"}
+{"id":"ahmad:8921","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"scope":"matn","ref":"صحيح الجامع (7006)","source":"albani-works"}
 {"id":"ahmad:8922","by":"arnaout","text":"إسناده قوي","isnad":"jayyid"}
 {"id":"ahmad:8923","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:8923","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (2061)٠","source":"external-db"}
@@ -13446,8 +13446,8 @@
 {"id":"ahmad:9181","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (374)","source":"albani-works"}
 {"id":"ahmad:9182","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:9182","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (782).","source":"external-db"}
-{"id":"ahmad:9182","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (453)","source":"albani-works"}
-{"id":"ahmad:9182","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (619)","source":"albani-works"}
+{"id":"ahmad:9182","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"scope":"matn","ref":"إرواء الغليل (453)","source":"albani-works"}
+{"id":"ahmad:9182","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"final":{"basis":"stated","verdict":"المرفوع ضعيف، والراجح الوقف","evidence":"الصحيحة 3199، وضعيف أبي داود 240. وقال: «ثم ترجح عندي الوقف لسببين اثنين»"},"scope":"matn","ref":"ضعيف الجامع (619)","source":"albani-works"}
 {"id":"ahmad:9183","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:9184","by":"arnaout","text":"حديث حسن، وهذا إسناد ضعيف لضعف مسلم بن خالد الزنجي","hadith":"hasan","isnad":"daif"}
 {"id":"ahmad:9184","by":"haythami","text":"رواه أحمد، وأبو يعلى، وفيه مسلم بن خالد الزنجي وثقه ابن معين وغيره وضعفه أحمد وغيره، وبقية رجالهما رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (13632)","source":"majma-zawaid"}
@@ -23522,8 +23522,8 @@
 {"id":"ahmad:16007","by":"arnaout","text":"حديث حسن لغيره، وهذا إسناد ضعيف لضعف ليث: وهو ابن أبي سُلَيم","hadith":"hasan","isnad":"daif"}
 {"id":"ahmad:16007","by":"haythami","text":"رواه أحمد والطبراني في الكبير، وفيه: ليث بن أبي سليم وهو ثقة مدلس وقد عنعنه.","qualified":true,"ref":"مجمع الزوائد (2559)","source":"majma-zawaid"}
 {"id":"ahmad:16007","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (1633).","source":"external-db"}
-{"id":"ahmad:16007","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"ضعيف الترغيب والترهيب (145)","source":"albani-works"}
-{"id":"ahmad:16007","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (1376)","source":"albani-works"}
+{"id":"ahmad:16007","by":"albani","text":"منكر","hadith":"munkar","differs":true,"final":{"basis":"later-work","verdict":"منكر","evidence":"ضعيف الترغيب 145"},"scope":"matn","ref":"ضعيف الترغيب والترهيب (145)","source":"albani-works"}
+{"id":"ahmad:16007","by":"albani","text":"حسن","hadith":"hasan","differs":true,"scope":"matn","ref":"صحيح الجامع (1376)","source":"albani-works"}
 {"id":"ahmad:16008","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih","also":["إسناده صحيح على شرط مسلم، رجاله ثقات"]}
 {"id":"ahmad:16009","by":"arnaout","text":"حديث صحيح لغيره، وهذا إسناد ضعيف لضعف أبي فضالة الفرج بن فضالة الحمصي","hadith":"sahih","isnad":"daif"}
 {"id":"ahmad:16010","by":"arnaout","text":"إسناده ضعيف لانقطاعه","isnad":"daif","flaws":["munqati"]}
@@ -25643,8 +25643,8 @@
 {"id":"ahmad:17419","by":"haythami","text":"رواه أحمد، ورجاله رجال الصحيح، غير ابن لهيعة، وحديثه حسن.","ref":"مجمع الزوائد (13609)","source":"majma-zawaid"}
 {"id":"ahmad:17419","by":"iraqi","text":"أخرجه أحمد من حديث عقبة بن عامر، وفيه ابن لهيعة.","ref":"المغني (1347).","source":"external-db"}
 {"id":"ahmad:17419","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (9883).","source":"external-db"}
-{"id":"ahmad:17419","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (1543)","source":"albani-works"}
-{"id":"ahmad:17419","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (7492)","source":"albani-works"}
+{"id":"ahmad:17419","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"ضعيف الترغيب والترهيب (1543)","source":"albani-works"}
+{"id":"ahmad:17419","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"scope":"matn","ref":"صحيح الجامع (7492)","source":"albani-works"}
 {"id":"ahmad:17420","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ahmad:17420","by":"iraqi","text":"أخرجه الطبراني، وابن حبان في الضعفاء من حديث سهل بن سعد، ولأحمد، والدارمي، والطبراني، والبيهقي في الشعب من حديث عصمة بن مالك بإسناد ضعيف.","isnad":"daif","ref":"المغني (859).","source":"external-db"}
 {"id":"ahmad:17421","by":"arnaout","text":"حديث حسن","hadith":"hasan"}
@@ -28914,13 +28914,13 @@
 {"id":"ahmad:19697","by":"arnaout","text":"حسن لغيره، وهذا إسناد ضعيف لانقطاعه","hadith":"hasan","isnad":"daif","flaws":["munqati"]}
 {"id":"ahmad:19697","by":"iraqi","text":"أخرجه أحمد، والبزار، والطبراني، وابن حبان، والحاكم وصححه على شرط الشيخين، قلت: وهو منقطع بين المطلب بن عبد الله، وبين أبي موسى.","flaws":["munqati"],"ref":"المغني (3193).","source":"external-db"}
 {"id":"ahmad:19697","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (8313).","source":"external-db"}
-{"id":"ahmad:19697","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (5650) | ضعيف الجامع (5340)","source":"albani-works"}
-{"id":"ahmad:19697","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (3247)","source":"albani-works"}
+{"id":"ahmad:19697","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"السلسلة الضعيفة (5650) | ضعيف الجامع (5340)","source":"albani-works"}
+{"id":"ahmad:19697","by":"albani","text":"صحيح لغيره","hadith":"sahih","differs":true,"final":{"basis":"stated","verdict":"صحيح لغيره","evidence":"ضعفه في الضعيفة 5650، ثم وجد له شاهدا في الصحيحة 3287، وصحيح الترغيب 3247. وقال: «ثم وقفت على هذا الشاهد العزيز القوي»"},"scope":"matn","ref":"صحيح الترغيب والترهيب (3247)","source":"albani-works"}
 {"id":"ahmad:19698","by":"arnaout","text":"حسن لغيره، وهذا إسناد ضعيف لانقطاعه كسابقه","hadith":"hasan","isnad":"daif","flaws":["munqati"]}
 {"id":"ahmad:19698","by":"iraqi","text":"أخرجه أحمد، والبزار، والطبراني، وابن حبان، والحاكم وصححه على شرط الشيخين، قلت: وهو منقطع بين المطلب بن عبد الله، وبين أبي موسى.","flaws":["munqati"],"ref":"المغني (3193).","source":"external-db"}
 {"id":"ahmad:19698","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (8313).","source":"external-db"}
-{"id":"ahmad:19698","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (5650) | ضعيف الجامع (5340)","source":"albani-works"}
-{"id":"ahmad:19698","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (3247)","source":"albani-works"}
+{"id":"ahmad:19698","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"السلسلة الضعيفة (5650) | ضعيف الجامع (5340)","source":"albani-works"}
+{"id":"ahmad:19698","by":"albani","text":"صحيح لغيره","hadith":"sahih","differs":true,"final":{"basis":"stated","verdict":"صحيح لغيره","evidence":"ضعفه في الضعيفة 5650، ثم وجد له شاهدا في الصحيحة 3287، وصحيح الترغيب 3247. وقال: «ثم وقفت على هذا الشاهد العزيز القوي»"},"scope":"matn","ref":"صحيح الترغيب والترهيب (3247)","source":"albani-works"}
 {"id":"ahmad:19699","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
 {"id":"ahmad:19700","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:19701","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
@@ -31558,8 +31558,8 @@
 {"id":"ahmad:21507","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (9771).","source":"external-db"}
 {"id":"ahmad:21507","by":"albani","text":"منكر بهذا التمام","hadith":"munkar","qualified":true,"scope":"matn","part":true,"ref":"إرواء الغليل (917)","source":"albani-works"}
 {"id":"ahmad:21508","by":"arnaout","text":"صحيح لغيره، وهذا إسناد محتمل للتحسين من أجل أبي الأحوص","hadith":"sahih","isnad":"hasan"}
-{"id":"ahmad:21508","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (554)","source":"albani-works"}
-{"id":"ahmad:21508","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (6345)","source":"albani-works"}
+{"id":"ahmad:21508","by":"albani","text":"حسن لغيره","hadith":"hasan","differs":true,"final":{"basis":"later-work","verdict":"حسن لغيره","evidence":"صحيح الترغيب 554"},"scope":"matn","ref":"صحيح الترغيب والترهيب (554)","source":"albani-works"}
+{"id":"ahmad:21508","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"ضعيف الجامع (6345)","source":"albani-works"}
 {"id":"ahmad:21509","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ahmad:21509","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (9777).","source":"external-db"}
 {"id":"ahmad:21509","by":"albani","text":"وإسناده صحيح","isnad":"sahih","scope":"matn","part":true,"ref":"هداية الرواة (1798)","source":"albani-works"}
@@ -31659,8 +31659,8 @@
 {"id":"ahmad:21572","by":"haythami","text":"رواه أحمد، ورجاله رجال الصحيح غير ابن لهيعة وهو حسن الحديث وفيه ضعف.","ref":"مجمع الزوائد (10762)","source":"majma-zawaid"}
 {"id":"ahmad:21572","by":"haythami","text":"رواه أحمد. وفيه ابن لهيعة، وفيه ضعف، وبقية رجاله رجال الصحيح.","ref":"مجمع الزوائد (12804)","source":"majma-zawaid"}
 {"id":"ahmad:21572","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (2985).","source":"external-db"}
-{"id":"ahmad:21572","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (2728)","source":"albani-works"}
-{"id":"ahmad:21572","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (2240)","source":"albani-works"}
+{"id":"ahmad:21572","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"final":{"basis":"stated","verdict":"صحيح","evidence":"الصحيحة 3463، وصحيح الترغيب 2728. وقال: «وقد كنت ضعفته في بعض التخريجات القديمة»"},"scope":"matn","ref":"صحيح الترغيب والترهيب (2728)","source":"albani-works"}
+{"id":"ahmad:21572","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"ضعيف الجامع (2240)","source":"albani-works"}
 {"id":"ahmad:21573","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ahmad:21573","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (2792).","source":"external-db"}
 {"id":"ahmad:21573","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"صحيح الجامع (2544)","source":"albani-works"}
@@ -32064,8 +32064,8 @@
 {"id":"ahmad:21845","by":"arnaout","text":"إسناده حسن","isnad":"hasan","also":["إسناده حسن، رجاله ثقات"]}
 {"id":"ahmad:21846","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف","hadith":"sahih","isnad":"daif"}
 {"id":"ahmad:21846","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (1073).","source":"external-db"}
-{"id":"ahmad:21846","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (570)","source":"albani-works"}
-{"id":"ahmad:21846","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (1008)","source":"albani-works"}
+{"id":"ahmad:21846","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"final":{"basis":"stated","verdict":"ضعيف بهذا اللفظ","evidence":"ضعيف الترغيب 570، والضعيفة 5339. وقال: «فإذا وجد في مكان آخر مصححا فقد رجعت عنه»"},"scope":"matn","ref":"ضعيف الترغيب والترهيب (570)","source":"albani-works"}
+{"id":"ahmad:21846","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"scope":"matn","ref":"صحيح الجامع (1008)","source":"albani-works"}
 {"id":"ahmad:21847","by":"arnaout","text":"صحيح لغيره، وهذا إسناد رجاله ثقات رجال الصحيح","hadith":"sahih"}
 {"id":"ahmad:21847","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (1073).","source":"external-db"}
 {"id":"ahmad:21848","by":"arnaout","text":"حديث صحيح، وهذا إسناد حسن من أجل عاصم بن أبي النَّجود","hadith":"sahih","isnad":"hasan"}
@@ -33947,8 +33947,8 @@
 {"id":"ahmad:22962","by":"arnaout","text":"رجاله ثقات رجال الشيخين غير أن الأعمش -وهو سليمان بن مهران- لم يسمع من ابن بريدة فيما يظن أبو معاوية -وهو محمد بن خازم الضرير- في هذا الحديث","qualified":true}
 {"id":"ahmad:22962","by":"haythami","text":"رواه أحمد، والبزار، والطبراني في الأوسط، ورجاله ثقات.","qualified":true,"ref":"مجمع الزوائد (4601)","source":"majma-zawaid"}
 {"id":"ahmad:22962","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (8124).","source":"external-db"}
-{"id":"ahmad:22962","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (6823)","source":"albani-works"}
-{"id":"ahmad:22962","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5814)","source":"albani-works"}
+{"id":"ahmad:22962","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"final":{"basis":"later-work","verdict":"ضعيف","evidence":"الضعيفة 6823. وصححه في الصحيحة 1268"},"scope":"matn","ref":"السلسلة الضعيفة (6823)","source":"albani-works"}
+{"id":"ahmad:22962","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"scope":"matn","ref":"صحيح الجامع (5814)","source":"albani-works"}
 {"id":"ahmad:22963","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ahmad:22963","by":"haythami","text":"رواه أحمد، ورجاله موثقون.","ref":"مجمع الزوائد (218)","source":"majma-zawaid"}
 {"id":"ahmad:22963","by":"ibnhajar","text":"رواه أحمد، وإسناده حسن.","isnad":"hasan","ref":"الفتح (94/1).","source":"external-db"}
@@ -34782,8 +34782,8 @@
 {"id":"ahmad:23494","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف لضعف مجالدٍ","hadith":"sahih","isnad":"daif"}
 {"id":"ahmad:23494","by":"haythami","text":"رواه أحمد، وفيه مجالد وقد اختلط.","ref":"مجمع الزوائد (10799)","source":"majma-zawaid"}
 {"id":"ahmad:23494","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (8460).","source":"external-db"}
-{"id":"ahmad:23494","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4552) | ضعيف الجامع (5436)","source":"albani-works"}
-{"id":"ahmad:23494","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (2461)","source":"albani-works"}
+{"id":"ahmad:23494","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"السلسلة الضعيفة (4552) | ضعيف الجامع (5436)","source":"albani-works"}
+{"id":"ahmad:23494","by":"albani","text":"حسن لغيره","hadith":"hasan","differs":true,"final":{"basis":"later-work","verdict":"حسن لغيره","evidence":"صحيح الترغيب 2461"},"scope":"matn","ref":"صحيح الترغيب والترهيب (2461)","source":"albani-works"}
 {"id":"ahmad:23495","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف","hadith":"sahih","isnad":"daif"}
 {"id":"ahmad:23496","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ahmad:23497","by":"arnaout","text":"إسناده صحيح","isnad":"sahih","also":["إسناده صحيح، رجاله ثقات"]}

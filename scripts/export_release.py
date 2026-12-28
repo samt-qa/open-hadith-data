@@ -318,7 +318,7 @@ CREATE TABLE gradings (
   hadith_id TEXT NOT NULL, scholar TEXT NOT NULL, text TEXT NOT NULL, hadith TEXT, isnad TEXT, general TEXT,
   flaws TEXT, qualified INTEGER NOT NULL, truncated INTEGER NOT NULL,
   ref TEXT, source TEXT, also TEXT, differs INTEGER NOT NULL,
-  scope TEXT, part INTEGER NOT NULL);  -- source: NULL من طبعة الكتاب نفسها. scope=matn: الحكم على المتن لا على إسناد هذا الكتاب
+  scope TEXT, part INTEGER NOT NULL, final TEXT);  -- source: NULL من طبعة الكتاب نفسها. scope=matn: الحكم على المتن لا على إسناد هذا الكتاب
 CREATE INDEX gradings_h ON gradings(hadith_id);
 CREATE TABLE narrators (  -- vowels/names/<collection>.jsonl؛ المعرّف قد يدل في كتابين على شخصين، فالمفتاح مركّب
   collection TEXT NOT NULL, id INTEGER NOT NULL,  -- عدد، أو نص taqrib-<رقم> أو ext-<رقم>
@@ -500,11 +500,11 @@ def main():
                    [(k, o, t, s) for k, d in lk.items() for t in ("same", "unknown") for o, s in d.get(t, {}).items()]
                    + [(k, o, "shahid", None) for k, d in lk.items() for o in d.get("shahid", [])])
     texts = ids_seen | extra_ids
-    db.executemany("INSERT INTO gradings VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+    db.executemany("INSERT INTO gradings VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                    [(k, g["by"], g["text"], g.get("hadith"), g.get("isnad"), g.get("general"),
                      j(g["flaws"]) if g.get("flaws") else None, int(g.get("qualified", False)), int(g.get("truncated", False)),
                      g.get("ref"), g.get("source"), j(g["also"]) if g.get("also") else None, int(g.get("differs", False)),
-                     g.get("scope"), int(g.get("part", False)))
+                     g.get("scope"), int(g.get("part", False)), j(g["final"]) if g.get("final") else None)
                     for k, L in gradings.items() if k in texts for g in L])
     db.executemany("INSERT INTO disputes VALUES (?,?,?,?,?,?,?,?,?)",
                    [(k, x["kind"], x["quote"], x["occurrence"], x["verdict"], int(x["reviewed"]), j(x["adopted"]),

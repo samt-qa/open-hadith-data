@@ -800,8 +800,8 @@
 {"id":"bayhaqi:17359","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"إرواء الغليل (1516)","source":"albani-works"}
 {"id":"bayhaqi:17380","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"إرواء الغليل (2423)","source":"albani-works"}
 {"id":"bayhaqi:17393","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2196)","source":"albani-works"}
-{"id":"bayhaqi:17421","by":"albani","text":"منكر بجملة: (إسقاء الصغير)","hadith":"munkar","qualified":true,"scope":"matn","ref":"السلسلة الضعيفة (6328)","source":"albani-works"}
-{"id":"bayhaqi:17421","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (4548)","source":"albani-works"}
+{"id":"bayhaqi:17421","by":"albani","text":"منكر بجملة: (إسقاء الصغير)","hadith":"munkar","qualified":true,"differs":true,"scope":"matn","ref":"السلسلة الضعيفة (6328)","source":"albani-works"}
+{"id":"bayhaqi:17421","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"final":{"basis":"stated","verdict":"صحيح، إلا جملة إسقاء الصغير فمنكرة","evidence":"الضعيفة 6328، وضعيف الترغيب 1424. وقال: «فأستغفر الله وأتوب إليه»"},"scope":"matn","ref":"صحيح الجامع (4548)","source":"albani-works"}
 {"id":"bayhaqi:17450","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2373)","source":"albani-works"}
 {"id":"bayhaqi:17465","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2375)","source":"albani-works"}
 {"id":"bayhaqi:17471","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4732)","source":"albani-works"}

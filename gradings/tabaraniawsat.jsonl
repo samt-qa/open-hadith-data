@@ -322,8 +322,8 @@
 {"id":"tabaraniawsat:841","by":"haythami","text":"رواه الطبراني في الأوسط وفيه عبد الرحمن بن عبد الله بن عمر العمري وهو ضعيف جدا.","ref":"مجمع الزوائد (2637)","source":"majma-zawaid"}
 {"id":"tabaraniawsat:842","by":"haythami","text":"رواه البزار والطبراني في الأوسط وفيه إبراهيم بن قدامة قال البزار: ليس بحجة إذا تفرد بحديث وقد تفرد بهذا قلت: ذكره ابن حبان في الثقات.","qualified":true,"ref":"مجمع الزوائد (3036)","source":"majma-zawaid"}
 {"id":"tabaraniawsat:843","by":"haythami","text":"رواه الطبراني في الأوسط وإسناده حسن.","isnad":"hasan","ref":"مجمع الزوائد (2080)","source":"majma-zawaid"}
-{"id":"tabaraniawsat:843","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (317)","source":"albani-works"}
-{"id":"tabaraniawsat:843","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (1657)","source":"albani-works"}
+{"id":"tabaraniawsat:843","by":"albani","text":"صحيح لغيره","hadith":"sahih","differs":true,"final":{"basis":"later-work","verdict":"صحيح لغيره","evidence":"صحيح الترغيب 317"},"scope":"matn","ref":"صحيح الترغيب والترهيب (317)","source":"albani-works"}
+{"id":"tabaraniawsat:843","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"ضعيف الجامع (1657)","source":"albani-works"}
 {"id":"tabaraniawsat:844","by":"haythami","text":"رواه البزار والطبراني في الأوسط، وفيه إبراهيم بن قدامة وقد ذكره ابن حبان في الثقات وقال البزار: إذا تفرد بحديث فلا يحتج به.","qualified":true,"ref":"مجمع الزوائد (3295)","source":"majma-zawaid"}
 {"id":"tabaraniawsat:845","by":"haythami","text":"رواه الطبراني في الأوسط، وفيه عبد الله بن المؤمل ضعفه أحمد وغيره، وقد وثق.","ref":"مجمع الزوائد (5604)","source":"majma-zawaid"}
 {"id":"tabaraniawsat:846","by":"haythami","text":"رواه الطبراني في الأوسط، وفيه عبد الله بن المؤمل، وثقه ابن حبان، وقال: يخطئ، وابن معين في روايتين، وضعفه الأئمة، وبقية رجاله ثقات.","ref":"مجمع الزوائد (6152)","source":"majma-zawaid"}
@@ -1816,8 +1816,8 @@
 {"id":"tabaraniawsat:5340","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"ضعيف الترغيب والترهيب (2126)","source":"albani-works"}
 {"id":"tabaraniawsat:5344","by":"haythami","text":"رواه الطبراني في الأوسط وفيه أحمد بن عبيد الله العبري ولم أعرفه، وبقية رجاله ثقات.","ref":"مجمع الزوائد (8654)","source":"majma-zawaid"}
 {"id":"tabaraniawsat:5345","by":"haythami","text":"رواه الطبراني في الأوسط، وفيه المسيب بن شريك، وهو متروك.","ref":"مجمع الزوائد (13521)","source":"majma-zawaid"}
-{"id":"tabaraniawsat:5345","by":"albani","text":"وجملة القول أن الحديث صحيح","hadith":"sahih","scope":"matn","ref":"السلسلة الصحيحة (2882)","source":"albani-works"}
-{"id":"tabaraniawsat:5345","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"ضعيف الجامع (5681)","source":"albani-works"}
+{"id":"tabaraniawsat:5345","by":"albani","text":"وجملة القول أن الحديث صحيح","hadith":"sahih","differs":true,"final":{"basis":"later-work","verdict":"صحيح","evidence":"الصحيحة 2882. وقال: «وجملة القول أن الحديث صحيح»"},"scope":"matn","ref":"السلسلة الصحيحة (2882)","source":"albani-works"}
+{"id":"tabaraniawsat:5345","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","differs":true,"scope":"matn","ref":"ضعيف الجامع (5681)","source":"albani-works"}
 {"id":"tabaraniawsat:5351","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (344)","source":"albani-works"}
 {"id":"tabaraniawsat:5352","by":"haythami","text":"رواه الطبراني في الأوسط، وفيه محمد بن عمرو، وحديثه حسن.","ref":"مجمع الزوائد (4900)","source":"majma-zawaid"}
 {"id":"tabaraniawsat:5353","by":"haythami","text":"رواه الطبراني في الأوسط، وفيه حفص بن عمرو الأيلي، وهو ضعيف.","ref":"مجمع الزوائد (4807)","source":"majma-zawaid"}
@@ -3391,8 +3391,8 @@
 {"id":"tabaraniawsat:9448","by":"haythami","text":"رواه الطبراني في الأوسط، ورجاله رجال الصحيح غير عبد الله بن محمد، أبي عبد الرحمن الأذرمي، وهو ثقة.","ref":"مجمع الزوائد (17267)","source":"majma-zawaid"}
 {"id":"tabaraniawsat:9450","by":"haythami","text":"رواه الطبراني في الأوسط ورجاله موثقون.","ref":"مجمع الزوائد (2829)","source":"majma-zawaid"}
 {"id":"tabaraniawsat:9452","by":"haythami","text":"رواه الطبراني في الأوسط والصغير، وقال: تفرد به يحيى بن زهير القرشي. قلت: ولم أجد من ذكره إلا أنه روى عن أزهر بن سعد السمان، وروى عنه يعقوب بن إسحاق المخرمي، وبقية رجاله رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (1659)","source":"majma-zawaid"}
-{"id":"tabaraniawsat:9452","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (3057)","source":"albani-works"}
-{"id":"tabaraniawsat:9452","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (358)","source":"albani-works"}
+{"id":"tabaraniawsat:9452","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"السلسلة الضعيفة (3057)","source":"albani-works"}
+{"id":"tabaraniawsat:9452","by":"albani","text":"حسن لغيره","hadith":"hasan","differs":true,"final":{"basis":"later-work","verdict":"حسن لغيره","evidence":"صحيح الترغيب 358"},"scope":"matn","ref":"صحيح الترغيب والترهيب (358)","source":"albani-works"}
 {"id":"tabaraniawsat:9454","by":"haythami","text":"رواه الطبراني في الأوسط، وفيه محمد بن الجعد، وهو متروك.","ref":"مجمع الزوائد (504)","source":"majma-zawaid"}
 {"id":"tabaraniawsat:9454","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (5156)","source":"albani-works"}
 {"id":"tabaraniawsat:9454","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"ضعيف الترغيب والترهيب (49)","source":"albani-works"}

@@ -70,6 +70,11 @@
         "flaws": {"type": "array", "items": {"type": "string"}}, "qualified": {"type": "boolean"},
         "also": {"type": "array", "items": {"type": "string"}, "description": "Other wordings by the same scholar on this hadith with the same grade."},
         "differs": {"type": "boolean", "description": "This grade differs from another ruling by the same scholar on this hadith; show both."},
+        "final": {"type": "object", "required": ["basis", "verdict", "evidence"], "additionalProperties": false,
+          "description": "al-Albani only: where his books disagree, this row is his last ruling. verdict: the ruling with its limits; evidence: where he says it. The other rulings are kept.",
+          "properties": {
+            "basis": {"type": "string", "enum": ["stated", "later-work", "likely"], "description": "stated: he says he changed his ruling, or moved the hadith; later-work: ruling of his later book, no statement; likely: his Sunan ruling over the earlier al-Jami, by date only."},
+            "verdict": {"type": "string"}, "evidence": {"type": "string"}}},
         "scope": {"type": "string", "enum": ["matn"], "description": "The ruling is on the text of the hadith in one of the scholar's compilations, not on this book's own chain."},
         "part": {"type": "boolean", "description": "The ruling covers only part of this hadith."},
         "ref": {"type": "string", "description": "Where the scholar gives the ruling."},

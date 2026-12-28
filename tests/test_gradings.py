@@ -11,13 +11,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from gradings import BY, G, GRADES, MARKS, OURS, classify, classify_quote, classify_tirmidhi, key, load_attribution, load_fixes, read_external, tirmidhi  # noqa: E402
+from gradings import BY, G, GRADES, MARKS, OURS, classify, classify_quote, classify_tirmidhi, key, load_attribution, load_finals, load_fixes, load_misplaced, mark_final, read_external, tirmidhi  # noqa: E402
 from hadith_ids import COLLECTIONS, load, load_extras  # noqa: E402
 
 ISNAD = re.compile(rf"^(?:{G}) الإسناد(?!\w)")
 
 
-NEW = ("differs", "also", "ref", "source", "scope", "part")   # حقول أُضيفت 2026-12-28
+NEW = ("differs", "also", "ref", "source", "scope", "part", "final")   # حقول أُضيفت 2026-12-28
 
 
 @cache
@@ -186,11 +186,43 @@ class Files(unittest.TestCase):
         self.assertEqual([k for k, n in same.items() if n > 1], [])
 
     def test_differs_has_what_it_differs_from(self):
-        mine = {(r["id"], r["by"]): r for r in rows() if "source" not in r}
+        his = defaultdict(list)
+        for r in rows():
+            his[r["id"], r["by"]].append(r)
         for r in rows():
             if r.get("differs"):
-                o = mine[r["id"], r["by"]]
-                self.assertTrue(any(o.get(k) and r.get(k) and o[k] != r[k] for k in ("hadith", "isnad", "general")), r["id"])
+                self.assertTrue(any(o.get(k) and r.get(k) and o[k] != r[k] for o in his[r["id"], r["by"]] for k in ("hadith", "isnad", "general")), r["id"])
+
+    def test_final_ruling_of_albani(self):
+        """حيث اختلفت كتبه: سطر واحد معلَّم بحكمه الأخير، والحكم الآخر باقٍ، وما لم يُحسم بلا علامة."""
+        want = {i: {k: f["final"][k] for k in ("basis", "verdict", "evidence")} for i, f in load_finals().items() if "final" in f}
+        got = [r for r in rows() if "final" in r]
+        self.assertEqual({r["id"]: r["final"] for r in got}, want)
+        self.assertEqual((len(got), {r["by"] for r in got}), (96, {"albani"}))
+        self.assertEqual(Counter(f["basis"] for f in want.values()), {"stated": 25, "later-work": 50, "likely": 21})
+        his = defaultdict(list)
+        for r in rows():
+            if r["by"] == "albani" and r["id"] in load_finals():
+                his[r["id"]].append(r)
+        self.assertEqual([i for i, L in his.items() if len(L) < 2], ["abudawud:457"])   # الحكم المخالف فيه لفظ قديم في الكتاب نفسه
+        by = {r["id"]: r for r in got}
+        self.assertEqual((by["abudawud:4782"]["hadith"], by["tirmidhi:811"]["hadith"], by["abudawud:3680"]["hadith"]), ("daif", "shadh", "sahih"))
+        self.assertNotIn("ibnmajah:2306", by)
+        self.assertEqual(len(set(load_finals()) - set(by)), 11)
+        self.assertEqual([i for i, L in his.items() if i not in by and not any(r.get("differs") for r in L)], [])
+
+    def test_final_must_name_one_row(self):
+        L = [{"id": "x:1", "by": "albani", "hadith": "sahih"}, {"id": "x:1", "by": "albani", "hadith": "daif", "ref": "أ (1) | ب (2)", "source": "albani-works"}]
+        f = {"id": "x:1", "final": {"row": "ب (2)", "basis": "stated", "verdict": "ضعيف", "evidence": "ب 2"}}
+        mark_final(f, L)
+        self.assertEqual([("final" in o, o.get("differs")) for o in L], [(False, None), (True, True)])
+        with self.assertRaises(SystemExit):
+            mark_final({**f, "final": {**f["final"], "row": "ج (3)"}}, L)
+
+    def test_rulings_put_on_the_neighbour_are_moved_back(self):
+        """النسائي 1251 و1252، و5462 و5463: وضعت القاعدة حكم كل منهما على الآخر."""
+        got = {r["id"]: r["hadith"] for r in rows() if r["by"] == "albani" and r["id"] in {f["id"] for f in load_misplaced().values()}}
+        self.assertEqual(got, {"nasai:1251": "daif", "nasai:1252": "sahih", "nasai:5462": "sahih", "nasai:5463": "daif"})
 
     def test_every_scholar_and_source_is_documented(self):
         readme = (ROOT / "gradings" / "README.md").read_text(encoding="utf-8")

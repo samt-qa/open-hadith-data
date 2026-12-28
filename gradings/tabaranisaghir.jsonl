@@ -462,8 +462,8 @@
 {"id":"tabaranisaghir:1127","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (2294) | ضعيف الترغيب والترهيب (1174)","source":"albani-works"}
 {"id":"tabaranisaghir:1134","by":"haythami","text":"رواه الطبراني في الصغير والأوسط عن شيخه يعقوب بن إسحاق بن الزبير الحلبي ولم أعرفه، وبقية رجاله ثقات.","qualified":true,"ref":"مجمع الزوائد (11541)","source":"majma-zawaid"}
 {"id":"tabaranisaghir:1135","by":"haythami","text":"رواه الطبراني في الأوسط والصغير، وقال: تفرد به يحيى بن زهير القرشي. قلت: ولم أجد من ذكره إلا أنه روى عن أزهر بن سعد السمان، وروى عنه يعقوب بن إسحاق المخرمي، وبقية رجاله رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (1659)","source":"majma-zawaid"}
-{"id":"tabaranisaghir:1135","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (3057)","source":"albani-works"}
-{"id":"tabaranisaghir:1135","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (358)","source":"albani-works"}
+{"id":"tabaranisaghir:1135","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"السلسلة الضعيفة (3057)","source":"albani-works"}
+{"id":"tabaranisaghir:1135","by":"albani","text":"حسن لغيره","hadith":"hasan","differs":true,"final":{"basis":"later-work","verdict":"حسن لغيره","evidence":"صحيح الترغيب 358"},"scope":"matn","ref":"صحيح الترغيب والترهيب (358)","source":"albani-works"}
 {"id":"tabaranisaghir:1137","by":"haythami","text":"رواه الطبراني في الصغير والأوسط، وفيه يحيى بن عبد الحميد الحماني وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (11481)","source":"majma-zawaid"}
 {"id":"tabaranisaghir:1138","by":"haythami","text":"رواه الطبراني في الصغير والأوسط، وفيه الحسن بن أبي جعفر الجفري، وهو ضعيف من قبل حفظه، وهو في نفسه صدوق، وبقية رجاله رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (16948)","source":"majma-zawaid"}
 {"id":"tabaranisaghir:1143","by":"haythami","text":"رواه الطبراني في الكبير والصغير، وفيه زكريا بن منظور، وقد وثق.","qualified":true,"ref":"مجمع الزوائد (7258)","source":"majma-zawaid"}

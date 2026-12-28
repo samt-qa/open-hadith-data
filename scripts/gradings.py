@@ -12,7 +12,8 @@
 لا يُصدر المشروع حكمًا من عنده. `text` عبارة العالم كما هي، والحقول `hadith` و`isnad` و`general`
 تصنيف آلي لها يسهّل البحث. وقولهم «إسناده ضعيف» ليس حكمًا على الحديث كله، ولذلك فُصل الحقلان.
 وما أخطأ فيه التصنيف الآلي، كأن يأخذه من كلام عالم آخر منقول في العبارة، يُصحَّح بقيد في
-decisions/grading-fixes.json. وفيه أيضًا (attribution) ما نسبته القاعدة الخارجية إلى غير صاحبه.
+decisions/grading-fixes.json. وفيه أيضًا (attribution) ما نسبته القاعدة الخارجية إلى غير صاحبه، و(misplaced) ما وضعته على حديث
+وهو لجاره. وما اختلف فيه حكم الألباني وعُرف آخره يعلَّم بحقل `final` من decisions/albani-final.json، ولا يُحذف الحكم الآخر.
 """
 import gzip
 import json
@@ -177,10 +178,24 @@ def load_attribution():
     return {(f["ext"], f["from"], f["ref"]): f for f in data["attribution"]["fixes"]}
 
 
+def load_misplaced():
+    """أحكام وضعتها القاعدة الخارجية على حديث وهي لجاره: {(رقم الحديث في القاعدة، والعالم): القيد}."""
+    data = json.loads((ROOT / "decisions" / "grading-fixes.json").read_text(encoding="utf-8"))
+    return {(f["ext"], f["by"]): f for f in data["misplaced"]["fixes"]}
+
+
 def read_external(path, moved, seen=None):
-    """أحكام ملف من external/ بعد تصحيح النسبة. ولا يُمس الملف نفسه، فهو على ما في القاعدة. و`seen` يجمع ما طُبّق من القيود."""
-    out = read_gz(path)
+    """أحكام ملف من external/ بعد تصحيح النسبة والموضع. ولا يُمس الملف نفسه، فهو على ما في القاعدة. و`seen` يجمع ما طُبّق من القيود."""
+    out, misplaced = read_gz(path), load_misplaced()
     for r in out:
+        k = r["ext"], r["by"]
+        if k in misplaced:
+            f = misplaced[k]
+            if r["ids"] != [f["id"]] or r["text"] != f["from"]:
+                sys.exit(f"خطأ: قيد الموضع لا يطابق الحكم: {k}")
+            r["text"] = f["to"]
+            if seen is not None:
+                seen.add(k)
         k = r["ext"], r["by"], r.get("ref")
         if k in moved:
             if r["ids"] != [moved[k]["id"]]:
@@ -432,7 +447,27 @@ def extracted(book, folder):
     return out
 
 
-ORDER = ("id", "by", "text", "truncated", "hadith", "isnad", "general", "flaws", "qualified", "differs", "also", "scope", "part", "ref", "source")
+ORDER = ("id", "by", "text", "truncated", "hadith", "isnad", "general", "flaws", "qualified", "differs", "final", "also", "scope", "part", "ref", "source")
+
+
+def load_finals():
+    """أحكام الألباني التي اختلفت في كتبه: {المعرّف: القيد} من decisions/albani-final.json."""
+    data = json.loads((ROOT / "decisions" / "albani-final.json").read_text(encoding="utf-8"))
+    return {f["id"]: f for f in data["rulings"]}
+
+
+def mark_final(f, rows):
+    """يعلّم الحكم الأخير للألباني بدليله، ويضع `differs` على ما خالف غيره من أحكامه المستخرجة من كتبه. ولا يغيّر عبارة ولا تصنيفًا."""
+    his = [o for o in rows if o["by"] == "albani"]
+    for o in his:
+        if o.get("source") == "albani-works" and any(x is not o and any(x.get(k) and o.get(k) and x[k] != o[k] for k in ("hadith", "isnad", "general")) for x in his):
+            o["differs"] = True
+    if "final" in f:
+        want = f["final"]["row"]
+        hit = [o for o in his if (o.get("source") != "albani-works" if want == "own" else want in o.get("ref", "").split(" | "))]
+        if len(hit) != 1:
+            sys.exit(f"خطأ: الحكم الأخير لا يعيّن سطرًا واحدًا: {f['id']}: {want}")
+        hit[0]["final"] = {k: f["final"][k] for k in ("basis", "verdict", "evidence")}
 
 
 def account(tally, moved):
@@ -444,8 +479,9 @@ def account(tally, moved):
                 want[kind, r["by"] or "unattributed"] += len(r["ids"])
                 if not r["ids"]:
                     sys.exit(f"خطأ: حكم بلا معرّف: {r['ext']}")
-    if set(moved) - seen:
-        sys.exit(f"خطأ: قيود نسبة لم تُطبَّق: {sorted(set(moved) - seen)}")
+    left = (set(moved) | set(load_misplaced())) - seen
+    if left:
+        sys.exit(f"خطأ: قيود على القاعدة الخارجية لم تُطبَّق: {sorted(left, key=str)}")
     got = Counter()
     for (kind, by, fate), n in tally.items():
         got[kind, by] += n
@@ -459,8 +495,8 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8", line_buffering=True)
     out = ROOT / "gradings"
     out.mkdir(exist_ok=True)
-    fixes, moved = load_fixes(), load_attribution()
-    used, tally = set(), Counter()
+    fixes, moved, finals = load_fixes(), load_attribution(), load_finals()
+    used, marked, tally = set(), set(), Counter()
     for book in COLLECTIONS:
         rows, c, order, full = [], Counter(), [], {}
         for r in load(book):
@@ -519,6 +555,13 @@ def main():
         if lost:
             sys.exit(f"خطأ: معرّفات ليست في الكتاب: {sorted(lost)[:5]}")
         rows = [o for i in sorted(place, key=place.get) for o in own[i] + said_by[i] + added[i] + albani[i]]
+        his = defaultdict(list)
+        for o in rows:
+            if o["id"] in finals:
+                his[o["id"]].append(o)
+        for i, L in his.items():
+            mark_final(finals[i], L)
+            marked.add(i)
         for o in rows:
             c[o["by"], o.get("source", "edition")] += "source" in o
         if rows:
@@ -526,6 +569,8 @@ def main():
                                                encoding="utf-8", newline="\n")
             print(book, len(rows), {k if isinstance(k, str) else ":".join(k): n for k, n in c.items() if n})
     account(tally, moved)
+    if set(finals) - marked:
+        sys.exit(f"خطأ: أحكام أخيرة لم تُعلَّم: {sorted(set(finals) - marked)}")
     if set(fixes) - used:
         sys.exit(f"خطأ: قيود لم تُطبَّق: {sorted(set(fixes) - used)}")
 

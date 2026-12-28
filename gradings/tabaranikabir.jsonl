@@ -686,8 +686,8 @@
 {"id":"tabaranikabir:2458","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (3676)","source":"albani-works"}
 {"id":"tabaranikabir:2459","by":"haythami","text":"رواه الطبراني، وفيه بكر بن خنيس وهو متروك.","ref":"مجمع الزوائد (11317)","source":"majma-zawaid"}
 {"id":"tabaranikabir:2464","by":"haythami","text":"رواه الطبراني بطرق، ورجال بعضها رجال الصحيح.","ref":"مجمع الزوائد (15999)","source":"majma-zawaid"}
-{"id":"tabaranikabir:2497","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (2255)","source":"albani-works"}
-{"id":"tabaranikabir:2497","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (5885)","source":"albani-works"}
+{"id":"tabaranikabir:2497","by":"albani","text":"صحيح لغيره","hadith":"sahih","differs":true,"final":{"basis":"later-work","verdict":"صحيح لغيره","evidence":"صحيح الترغيب 2255"},"scope":"matn","ref":"صحيح الترغيب والترهيب (2255)","source":"albani-works"}
+{"id":"tabaranikabir:2497","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"ضعيف الجامع (5885)","source":"albani-works"}
 {"id":"tabaranikabir:2502","by":"haythami","text":"رواه الطبراني، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (13672)","source":"majma-zawaid"}
 {"id":"tabaranikabir:2502","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (896)","source":"albani-works"}
 {"id":"tabaranikabir:2505","by":"haythami","text":"رواه الطبراني، وفيه بشر بن حرب، وهو لين، ومن لم أعرفه أيضا.","ref":"مجمع الزوائد (14623)","source":"majma-zawaid"}
@@ -4498,8 +4498,8 @@
 {"id":"tabaranikabir:28.2","by":"haythami","text":"رواه الطبراني في الكبير، وفيه روح بن صلاح ضعفه ابن عدي ووثقه ابن حبان وقال الحاكم: ثقة مأمون.","ref":"مجمع الزوائد (3542)","source":"majma-zawaid"}
 {"id":"tabaranikabir:29.2","by":"haythami","text":"رواه الطبراني، ورجاله وثقوا.","ref":"مجمع الزوائد (17924)","source":"majma-zawaid"}
 {"id":"tabaranikabir:29.2","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (2627)","source":"albani-works"}
-{"id":"tabaranikabir:31.2","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (2817)","source":"albani-works"}
-{"id":"tabaranikabir:31.2","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (1012)","source":"albani-works"}
+{"id":"tabaranikabir:31.2","by":"albani","text":"صحيح لغيره","hadith":"sahih","differs":true,"final":{"basis":"stated","verdict":"صحيح لغيره","evidence":"الصحيحة 2639، وصحيح الترغيب 2817. وقال: «حملني قديما على إيراده في \" ضعيف الجامع \" برقم (1110)»، «فلينقل منه إلى \" صحيح الجامع \"، وقد فعلت»"},"scope":"matn","ref":"صحيح الترغيب والترهيب (2817)","source":"albani-works"}
+{"id":"tabaranikabir:31.2","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"ضعيف الجامع (1012)","source":"albani-works"}
 {"id":"tabaranikabir:33.2","by":"haythami","text":"رواه الطبراني في الكبير والأوسط، ورجاله موثقون.","qualified":true,"ref":"مجمع الزوائد (743)","source":"majma-zawaid"}
 {"id":"tabaranikabir:37.2","by":"haythami","text":"رواه الطبراني، وإسناده حسن.","isnad":"hasan","ref":"مجمع الزوائد (17154)","source":"majma-zawaid"}
 {"id":"tabaranikabir:38.2","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (6264)","source":"albani-works"}
@@ -4514,8 +4514,8 @@
 {"id":"tabaranikabir:65.2","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5854)","source":"albani-works"}
 {"id":"tabaranikabir:66.2","by":"haythami","text":"رواه الطبراني وفيه عبد الرحمن بن زياد بن أنعم وهو ضعيف.","ref":"مجمع الزوائد (9550)","source":"majma-zawaid"}
 {"id":"tabaranikabir:67.2","by":"haythami","text":"رواه الطبراني، وفيه عبد الرحمن بن زياد بن أنعم، وهو ضعيف.","ref":"مجمع الزوائد (9518)","source":"majma-zawaid"}
-{"id":"tabaranikabir:69.2","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (2817)","source":"albani-works"}
-{"id":"tabaranikabir:69.2","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (1012)","source":"albani-works"}
+{"id":"tabaranikabir:69.2","by":"albani","text":"صحيح لغيره","hadith":"sahih","differs":true,"final":{"basis":"stated","verdict":"صحيح لغيره","evidence":"الصحيحة 2639، وصحيح الترغيب 2817. وقال: «حملني قديما على إيراده في \" ضعيف الجامع \" برقم (1110)»، «فلينقل منه إلى \" صحيح الجامع \"، وقد فعلت»"},"scope":"matn","ref":"صحيح الترغيب والترهيب (2817)","source":"albani-works"}
+{"id":"tabaranikabir:69.2","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"ضعيف الجامع (1012)","source":"albani-works"}
 {"id":"tabaranikabir:70.2","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (5867)","source":"albani-works"}
 {"id":"tabaranikabir:74.2","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"ضعيف الجامع (841)","source":"albani-works"}
 {"id":"tabaranikabir:76.2","by":"haythami","text":"رواه الطبراني، ورجاله رجال الصحيح غير عبد الرحمن بن زياد بن أنعم، وقد ضعفه جماعة، ووثقه غير واحد.","ref":"مجمع الزوائد (17605)","source":"majma-zawaid"}
@@ -4799,8 +4799,8 @@
 {"id":"tabaranikabir:490.2","by":"haythami","text":"رواه الطبراني، وفيه الفضل بن المختار، وهو ضعيف.","ref":"مجمع الزوائد (14511)","source":"majma-zawaid"}
 {"id":"tabaranikabir:490.2","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","part":true,"ref":"السلسلة الضعيفة (3985)","source":"albani-works"}
 {"id":"tabaranikabir:491.2","by":"haythami","text":"رواه الطبراني، وفيه الفضل بن المختار، وهو ضعيف.","ref":"مجمع الزوائد (9359)","source":"majma-zawaid"}
-{"id":"tabaranikabir:492.2","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"ضعيف الترغيب والترهيب (1113)","source":"albani-works"}
-{"id":"tabaranikabir:492.2","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (3070)","source":"albani-works"}
+{"id":"tabaranikabir:492.2","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","differs":true,"final":{"basis":"later-work","verdict":"ضعيف جدا","evidence":"ضعيف الترغيب 1113"},"scope":"matn","ref":"ضعيف الترغيب والترهيب (1113)","source":"albani-works"}
+{"id":"tabaranikabir:492.2","by":"albani","text":"حسن","hadith":"hasan","differs":true,"scope":"matn","ref":"صحيح الجامع (3070)","source":"albani-works"}
 {"id":"tabaranikabir:493.2","by":"haythami","text":"رواه الطبراني، وفيه الفضل بن المختار، وهو ضعيف.","ref":"مجمع الزوائد (9028)","source":"majma-zawaid"}
 {"id":"tabaranikabir:494.2","by":"haythami","text":"رواه الطبراني، وفيه الفضل بن المختار، وهو ضعيف.","ref":"مجمع الزوائد (15475)","source":"majma-zawaid"}
 {"id":"tabaranikabir:496.2","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (3986)","source":"albani-works"}
@@ -4845,8 +4845,8 @@
 {"id":"tabaranikabir:786.2","by":"haythami","text":"رواه الطبراني في الثلاثة وفيه محمد بن معاوية النيسابوري، وثقه أحمد وضعفه الجمهور، وبقية رجاله ثقات.","qualified":true,"ref":"مجمع الزوائد (9717)","source":"majma-zawaid"}
 {"id":"tabaranikabir:786.2","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"ضعيف الجامع (5415)","source":"albani-works"}
 {"id":"tabaranikabir:788.2","by":"haythami","text":"رواه الطبراني في الكبير، وفيه ابن لهيعة، وفيه كلام.","ref":"مجمع الزوائد (4614)","source":"majma-zawaid"}
-{"id":"tabaranikabir:788.2","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (873)","source":"albani-works"}
-{"id":"tabaranikabir:788.2","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (1488)","source":"albani-works"}
+{"id":"tabaranikabir:788.2","by":"albani","text":"حسن","hadith":"hasan","differs":true,"final":{"basis":"stated","verdict":"حسن","evidence":"الصحيحة 3484، وصحيح الترغيب 873. وقال: «فقد قررت إيداعه في «صحيح الترغيب»»"},"scope":"matn","ref":"صحيح الترغيب والترهيب (873)","source":"albani-works"}
+{"id":"tabaranikabir:788.2","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"ضعيف الجامع (1488)","source":"albani-works"}
 {"id":"tabaranikabir:790.2","by":"haythami","text":"رواه الطبراني، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (11073)","source":"majma-zawaid"}
 {"id":"tabaranikabir:794.2","by":"haythami","text":"رواه الطبراني، وفيه إبراهيم بن يزيد المصري ولم أعرفه، وبقية رجاله ثقات.","ref":"مجمع الزوائد (12497)","source":"majma-zawaid"}
 {"id":"tabaranikabir:796.2","by":"albani","text":"هذا إسناد حسن","isnad":"hasan","ref":"السلسلة الصحيحة (4035)","source":"albani-works"}
@@ -4882,9 +4882,9 @@
 {"id":"tabaranikabir:892.2","by":"haythami","text":"رواه الطبراني ورجاله ثقات.","ref":"مجمع الزوائد (9558)","source":"majma-zawaid"}
 {"id":"tabaranikabir:892.2","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6336)","source":"albani-works"}
 {"id":"tabaranikabir:895.2","by":"haythami","text":"رواه الطبراني، وإسناده حسن.","isnad":"hasan","ref":"مجمع الزوائد (17096)","source":"majma-zawaid"}
-{"id":"tabaranikabir:895.2","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (6688)","source":"albani-works"}
-{"id":"tabaranikabir:895.2","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (1816)","source":"albani-works"}
-{"id":"tabaranikabir:895.2","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (5706)","source":"albani-works"}
+{"id":"tabaranikabir:895.2","by":"albani","text":"منكر","hadith":"munkar","differs":true,"final":{"basis":"later-work","verdict":"منكر","evidence":"الضعيفة 6688، وضعيف الترغيب 1816"},"scope":"matn","ref":"السلسلة الضعيفة (6688)","source":"albani-works"}
+{"id":"tabaranikabir:895.2","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"ضعيف الترغيب والترهيب (1816)","source":"albani-works"}
+{"id":"tabaranikabir:895.2","by":"albani","text":"حسن","hadith":"hasan","differs":true,"scope":"matn","ref":"صحيح الجامع (5706)","source":"albani-works"}
 {"id":"tabaranikabir:901.2","by":"haythami","text":"رواه الطبراني في الكبير، وفيه جماعة لم أجد من ذكرهم.","ref":"مجمع الزوائد (4834)","source":"majma-zawaid"}
 {"id":"tabaranikabir:913.2","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (561)","source":"albani-works"}
 {"id":"tabaranikabir:918.2","by":"haythami","text":"رواه أحمد، وأبو يعلى والطبراني، ورجاله رجال الصحيح خلا قيسا الجذامي، ولم يضعفه أحد.","qualified":true,"ref":"مجمع الزوائد (7253)","source":"majma-zawaid"}
@@ -5055,8 +5055,8 @@
 {"id":"tabaranikabir:627.3","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (3088)","source":"albani-works"}
 {"id":"tabaranikabir:628.3","by":"haythami","text":"رواه البزار، وأحمد في حديث طويل، والطبراني، وفيه الحارث بن زياد ولم أجد من وثقه، ولم يرو عنه غير يونس بن سيف، وبقية رجاله ثقات وفي بعضهم خلاف.","qualified":true,"ref":"مجمع الزوائد (15917)","source":"majma-zawaid"}
 {"id":"tabaranikabir:632.3","by":"haythami","text":"رواه الطبراني بإسنادين، وأحدهما حسن.","qualified":true,"ref":"مجمع الزوائد (18476)","source":"majma-zawaid"}
-{"id":"tabaranikabir:632.3","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (5725)","source":"albani-works"}
-{"id":"tabaranikabir:632.3","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (5068)","source":"albani-works"}
+{"id":"tabaranikabir:632.3","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"final":{"basis":"stated","verdict":"ضعيف","evidence":"الضعيفة 5725. وقال: «كنت ضعفت إسناد الحديث لما خرجته»، «وغلب على الظن أن الإسناد الذي أشار إلى ضعفه»"},"scope":"matn","ref":"السلسلة الضعيفة (5725)","source":"albani-works"}
+{"id":"tabaranikabir:632.3","by":"albani","text":"حسن","hadith":"hasan","differs":true,"scope":"matn","ref":"صحيح الجامع (5068)","source":"albani-works"}
 {"id":"tabaranikabir:635.3","by":"haythami","text":"رواه الطبراني، ورجاله وثقوا.","ref":"مجمع الزوائد (17350)","source":"majma-zawaid"}
 {"id":"tabaranikabir:641.3","by":"haythami","text":"رواه الطبراني بإسنادين رجال أحدهما ثقات.","qualified":true,"ref":"مجمع الزوائد (9505)","source":"majma-zawaid"}
 {"id":"tabaranikabir:641.3","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (1220)","source":"albani-works"}

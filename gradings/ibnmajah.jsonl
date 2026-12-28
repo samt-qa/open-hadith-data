@@ -677,6 +677,7 @@
 {"id":"ibnmajah:342","by":"albani","text":"ضعيف","hadith":"daif"}
 {"id":"ibnmajah:342","by":"nawawi","text":"هذا حديث حسن، رواه أحمد، وأبو داود، وغيرهما بإسناد حسن. ورواه الحاكم في المستدرك، وقال: هو حديث صحيح. وفي رواية للحاكم، قال أبو سعيد: قال النبي صلى الله عليه وسلم، في المتغوطين أن يتحدثا فإن الله يمقت على ذلك.","hadith":"hasan","qualified":true,"ref":"المجموع (2/ 87، 88).","source":"external-db"}
 {"id":"ibnmajah:342","by":"nawawi","text":"حديث حسن، رواه أبو داود، وابن ماجه، والحاكم، وقال: هو صحيح.","hadith":"hasan","ref":"الخلاصة (1/ 159).","source":"external-db"}
+{"id":"ibnmajah:342","by":"albani","text":"صحيح لغيره","hadith":"sahih","differs":true,"final":{"basis":"stated","verdict":"صحيح لغيره","evidence":"الصحيحة 3120، وصحيح الترغيب 155. وقال: «فقد وجب نقله من \"ضعيف أبي داود\"»"},"scope":"matn","ref":"صحيح الترغيب والترهيب (155)","source":"albani-works"}
 {"id":"ibnmajah:343","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:343","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (9512).","source":"external-db"}
 {"id":"ibnmajah:344","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -773,9 +774,10 @@
 {"id":"ibnmajah:393","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:394","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:394","by":"busiri","text":"هذا إسناد صحيح على شرط مسلم. رواه الدارقطني في سننه، وقال: \"إسناد حسن\".","isnad":"sahih","ref":"مصباح الزجاجة (161).","source":"external-db"}
-{"id":"ibnmajah:395","by":"albani","text":"منكر بزيادة ولا على ما وضعها وهو في م دونها","hadith":"munkar","ref":"منكر - بزيادة : \" و لا على ما وضعها \" - ، صحيح أبي داود ( 93 )"}
+{"id":"ibnmajah:395","by":"albani","text":"منكر بزيادة ولا على ما وضعها وهو في م دونها","hadith":"munkar","final":{"basis":"likely","verdict":"منكر بزيادة «ولا على ما وضعها»","evidence":"حكمه على السنن"},"ref":"منكر - بزيادة : \" و لا على ما وضعها \" - ، صحيح أبي داود ( 93 )"}
 {"id":"ibnmajah:395","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (435).","source":"external-db"}
 {"id":"ibnmajah:395","by":"busiri","text":"هذا إسناد صحيح رجاله ثقات. رواه الدارقطني في سننه من هذا الوجه. وله شاهد من الصحيحين وغيرهما من حديث أبي هريرة.","isnad":"sahih","ref":"مصباح الزجاجة (162).","source":"external-db"}
+{"id":"ibnmajah:395","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"scope":"matn","ref":"صحيح الجامع (718)","source":"albani-works"}
 {"id":"ibnmajah:396","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:396","by":"busiri","text":"هذا إسناد رجاله موثقون.","ref":"مصباح الزجاجة (163).","source":"external-db"}
 {"id":"ibnmajah:397","by":"albani","text":"حسن","hadith":"hasan"}
@@ -1360,8 +1362,9 @@
 {"id":"ibnmajah:735","by":"busiri","text":"هذا إسناد مرسل؛ عثمان بن عبد الله بن سراقة، روى عن عمر بن الخطاب -وهو جده لأمه-، ولم يسمع منه، قاله المزي في التهذيب، رواه ابن حبان في صحيحه من طريق عثمان بن عبد الله بن سراقة به، ورواه الحاكم في المستدرك من طريق عبد الله بن عبد الحكم، وشعيب بن الليث، كلاهما، عن ابن الهاد به، ورواه البيهقي في سننه الكبرى، عن الحاكم به. ورواه ابن أبي عمر في مسنده عن عبد العزيز، عن يزيد بن الهاد به، وهو في الصحيحين من حديث عثمان بن عفان.","flaws":["mursal"],"ref":"مصباح الزجاجة (274).","source":"external-db"}
 {"id":"ibnmajah:736","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:736","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (8564).","source":"external-db"}
-{"id":"ibnmajah:737","by":"albani","text":"ضعيف","hadith":"daif"}
+{"id":"ibnmajah:737","by":"albani","text":"ضعيف","hadith":"daif","final":{"basis":"likely","verdict":"ضعيف","evidence":"حكمه على السنن"}}
 {"id":"ibnmajah:737","by":"busiri","text":"هذا إسناد ضعيف؛ الوليد مدلس، وابن لهيعة ضعيف، وتقدم كونه في الصحيحين من حديث عثمان بن عفان، قال الترمذي: وفي الباب عن أبي بكر وعمر وعلي وعبد الله بن عمرو وأنس وابن عباس وعائشة وأم حبيبة وأبي ذر وعمرو بن عنبسة وواثلة وأبي هريرة وجابر.","isnad":"daif","ref":"مصباح الزجاجة (275).","source":"external-db"}
+{"id":"ibnmajah:737","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"scope":"matn","ref":"صحيح الجامع (6127)","source":"albani-works"}
 {"id":"ibnmajah:738","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:738","by":"nawawi","text":"رواه ابن ماجه بإسناد صحيح.","isnad":"sahih","ref":"الخلاصة (1/ 303).","source":"external-db"}
 {"id":"ibnmajah:738","by":"iraqi","text":"أخرجه ابن ماجه من حديث جابر بسند صحيح، وابن حبان من حديث أبي ذر، وهو متفق عليه من حديث عثمان، دون قوله: \"ولو مثل مفحص القطاة\".","isnad":"sahih","qualified":true,"ref":"المغني (402).","source":"external-db"}
@@ -1955,6 +1958,7 @@
 {"id":"ibnmajah:1083","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:1084","by":"albani","text":"حسن","hadith":"hasan"}
 {"id":"ibnmajah:1084","by":"busiri","text":"هذا إسناد حسن. رواه الإمام أحمد وأبو بكر بن أبي شيبة في مسنديهما هكذا. وروى أبو داود والنسائي والترمذي بعضه من حديث أبي هريرة، وقال: حسن صحيح، قال: وفي الباب عن أبي لبابة وسلمان وأبي ذر وسعيد بن عبادة وأوس بن أوس.","isnad":"hasan","ref":"مصباح الزجاجة (386).","source":"external-db"}
+{"id":"ibnmajah:1084","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"final":{"basis":"stated","verdict":"ضعيف","evidence":"الضعيفة 3726، وضعيف الترغيب 424. وقال: «فقد وجب علي بيانه»"},"scope":"matn","ref":"السلسلة الضعيفة (3726) | ضعيف الترغيب والترهيب (424)","source":"albani-works"}
 {"id":"ibnmajah:1085","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:1085","by":"busiri","text":"هكذا قال المصنف، وأخرج في الجنائز [1636] عن أبي بكر بن أبي شيبة بهذا الإسناد، عن أوس بن أوس، بدل: شداد بن أوس، وهو الصواب. وكذا أخرجه أبو داود والترمذي والنسائي وابن حبان والحاكم من حديث الحسين بن علي الجعفي.","ref":"مصباح الزجاجة (387).","source":"external-db"}
 {"id":"ibnmajah:1086","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -2083,6 +2087,7 @@
 {"id":"ibnmajah:1146","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:1146","by":"busiri","text":"هذا إسناد صحيح، رجاله رجال الصحيحين وأبو إسحاق اسمه عمرو بن عبد الله السبيعي، وإن اختلط بآخره فإن أبا الأحوص روى عنه قبل الاختلاط، ومن طريقه روى له الشيخان.","isnad":"sahih","ref":"مصباح الزجاجة (412).","source":"external-db"}
 {"id":"ibnmajah:1146","by":"suyuti","text":"رمز له بالضعف.","hadith":"daif","ref":"الجامع الصغير (6627).","source":"external-db"}
+{"id":"ibnmajah:1146","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"السلسلة الضعيفة (4181) | ضعيف الجامع (4362)","source":"albani-works"}
 {"id":"ibnmajah:1147","by":"albani","text":"ضعيف الإسناد","isnad":"daif","source":"external-db"}
 {"id":"ibnmajah:1147","by":"busiri","text":"هذا إسناد ضعيف؛ الحارث هو ابن عبد الله الأعور متفق على ضعفه. رواه أبو داود الطيالسي في مسنده، عن شريك، بلفظ: \"كان يوتر عند الأذان ويصلي الركعتين عند الإقامة\".","isnad":"daif","qualified":true,"ref":"مصباح الزجاجة (413).","source":"external-db"}
 {"id":"ibnmajah:1148","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -2718,8 +2723,9 @@
 {"id":"ibnmajah:1505","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:1506","by":"albani","text":"صحيح لغيره","hadith":"sahih","ref":"صحيح بما قبله ( 1505 )"}
 {"id":"ibnmajah:1507","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"ibnmajah:1508","by":"albani","text":"صحيح","hadith":"sahih"}
+{"id":"ibnmajah:1508","by":"albani","text":"صحيح","hadith":"sahih","final":{"basis":"likely","verdict":"صحيح","evidence":"حكمه على السنن"}}
 {"id":"ibnmajah:1508","by":"nawawi","text":"رواه الترمذي، والنسائي، وابن ماجه، والحاكم، والبيهقي وإسناده ضعيف.","isnad":"daif","ref":"المجموع (5/ 255).","source":"external-db"}
+{"id":"ibnmajah:1508","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"ضعيف الجامع (363)","source":"albani-works"}
 {"id":"ibnmajah:1509","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan"}
 {"id":"ibnmajah:1509","by":"suyuti","text":"رمز له بالضعف.","hadith":"daif","ref":"الجامع الصغير (5027).","source":"external-db"}
 {"id":"ibnmajah:1510","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -2986,6 +2992,7 @@
 {"id":"ibnmajah:1677","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الصغير (8247).","source":"external-db"}
 {"id":"ibnmajah:1678","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:1678","by":"nawawi","text":"رواه ابن ماجه بإسناد ضعيف من رواية بقية عن سعيد بن أبي سعيد الزبيدي شيخ بقية عن هشام بن عروة عن أبيه عن عائشة. قال البيهقي: \"وسعيد الزبيدي هذا من مجاهيل شيوخ بقية ينفرد بما لا يتابع عليه\". قلت: وقد اتفق الحفاظ على أن رواية بقية عن المجهولين مردودة، واختلفوا في روايته عن المعروفين فلا يحتج بحديثه هذا بلا خلاف.","isnad":"daif","ref":"المجموع (6/ 348).","source":"external-db"}
+{"id":"ibnmajah:1678","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"final":{"basis":"stated","verdict":"ضعيف","evidence":"الضعيفة 6108. وقال: «ثم تبين لي منذ سنين أنني كنت واهما في ذلك»"},"scope":"matn","ref":"السلسلة الضعيفة (6108)","source":"albani-works"}
 {"id":"ibnmajah:1679","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:1680","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:1680","by":"nawawi","text":"رواه أبو داود، والنسائي، وابن ماجه بأسانيد صحيحة، وإسناد أبي داود على شرط مسلم.","isnad":"sahih","ref":"المجموع (6/ 349، 350).","source":"external-db"}
@@ -3893,6 +3900,7 @@
 {"id":"ibnmajah:2305","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (3039).","source":"external-db"}
 {"id":"ibnmajah:2306","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:2306","by":"suyuti","text":"رمز له بالضعف.","hadith":"daif","ref":"الجامع الصغير (4923).","source":"external-db"}
+{"id":"ibnmajah:2306","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","differs":true,"scope":"matn","ref":"السلسلة الضعيفة (3752)","source":"albani-works"}
 {"id":"ibnmajah:2307","by":"albani","text":"موضوع","hadith":"mawdu"}
 {"id":"ibnmajah:2308","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:2308","by":"iraqi","text":"أخرجه أصحاب السنن من حديث أبي هريرة بلفظ: \"من جعل قاضيا\" وفي رواية: \"من ولي القضاء\"، وإسناده صحيح.","isnad":"sahih","qualified":true,"ref":"المغني (3435).","source":"external-db"}
@@ -4048,8 +4056,9 @@
 {"id":"ibnmajah:2419","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:2420","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:2421","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"ibnmajah:2422","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih"}
+{"id":"ibnmajah:2422","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","final":{"basis":"likely","verdict":"حسن صحيح","evidence":"حكمه على السنن"}}
 {"id":"ibnmajah:2422","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (3888).","source":"external-db"}
+{"id":"ibnmajah:2422","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"ضعيف الجامع (2817)","source":"albani-works"}
 {"id":"ibnmajah:2423","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:2424","by":"albani","text":"حسن","hadith":"hasan"}
 {"id":"ibnmajah:2424","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (2588).","source":"external-db"}
@@ -4280,6 +4289,7 @@
 {"id":"ibnmajah:2601","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (9951).","source":"external-db"}
 {"id":"ibnmajah:2602","by":"albani","text":"حسن لغيره","hadith":"hasan","ref":"حسن بما قبله ( 2601 )"}
 {"id":"ibnmajah:2602","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (9832).","source":"external-db"}
+{"id":"ibnmajah:2602","by":"albani","text":"منكر","hadith":"munkar","differs":true,"final":{"basis":"later-work","verdict":"منكر","evidence":"الضعيفة 6960"},"scope":"matn","ref":"السلسلة الضعيفة (6960)","source":"albani-works"}
 {"id":"ibnmajah:2603","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:2604","by":"albani","text":"ضعيف","hadith":"daif"}
 {"id":"ibnmajah:2604","by":"iraqi","text":"أخرجه الترمذي، وابن ماجه، والحاكم من حديث علي: \"من أذنب ذنبا في الدنيا فستره الله عليه، وعفا عنه، فالله أكرم من أن يرجع في شيء قد عفا عنه، ومن أذنب ذنبا في الدنيا فعوقب عليه، فالله أعدل من أن يثني العقوبة على عبده\"، لفظ الحاكم وقال: صحيح على شرط الشيخين، ولمسلم من حديث أبي هريرة: \"لا يستر الله على عبد في الدنيا إلا ستره يوم القيامة\".","ref":"المغني (1909).","source":"external-db"}
@@ -4293,7 +4303,8 @@
 {"id":"ibnmajah:2609","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:2610","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:2610","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (8370).","source":"external-db"}
-{"id":"ibnmajah:2611","by":"albani","text":"ضعيف","hadith":"daif","also":["ضعيف ، و المحفوظ في هذا الحديث : \" سبعين عاما \""],"ref":"ضعيف ، و المحفوظ في هذا الحديث : \" سبعين عاما \" ، التعليق الرغيب ( 3 / 88 ) ، الروض النضير ( 587 ) ، الصحيحة ( 2307 )"}
+{"id":"ibnmajah:2611","by":"albani","text":"ضعيف","hadith":"daif","final":{"basis":"later-work","verdict":"منكر بلفظ «خمسمائة»","evidence":"الضعيفة 6376، والمحفوظ «سبعين» في الصحيحة 2307"},"also":["ضعيف ، و المحفوظ في هذا الحديث : \" سبعين عاما \""],"ref":"ضعيف ، و المحفوظ في هذا الحديث : \" سبعين عاما \" ، التعليق الرغيب ( 3 / 88 ) ، الروض النضير ( 587 ) ، الصحيحة ( 2307 )"}
+{"id":"ibnmajah:2611","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"scope":"matn","ref":"صحيح الجامع (5988)","source":"albani-works"}
 {"id":"ibnmajah:2612","by":"albani","text":"حسن","hadith":"hasan"}
 {"id":"ibnmajah:2613","by":"albani","text":"موضوع","hadith":"mawdu"}
 {"id":"ibnmajah:2614","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -4324,6 +4335,7 @@
 {"id":"ibnmajah:2636","by":"albani","text":"ضعيف","hadith":"daif"}
 {"id":"ibnmajah:2637","by":"albani","text":"حسن","hadith":"hasan"}
 {"id":"ibnmajah:2637","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (9919).","source":"external-db"}
+{"id":"ibnmajah:2637","by":"albani","text":"منكر","hadith":"munkar","differs":true,"scope":"matn","ref":"السلسلة الضعيفة (4841)","source":"albani-works"}
 {"id":"ibnmajah:2638","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:2639","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:2640","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -5039,6 +5051,7 @@
 {"id":"ibnmajah:3171","by":"albani","text":"ضعيف الإسناد جدا","isnad":"daif"}
 {"id":"ibnmajah:3172","by":"albani","text":"ضعيف","hadith":"daif","ref":"ضعيف غاية المرام ( 39 ) ، التعليق الرغيب ( 2 / 104 )","source":"external-db"}
 {"id":"ibnmajah:3172","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (614).","source":"external-db"}
+{"id":"ibnmajah:3172","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"final":{"basis":"stated","verdict":"صحيح","evidence":"الصحيحة 3130، وصحيح الترغيب 1091. وقال: «فاطمأنت النفس تماما لصحة الحديث»"},"scope":"matn","ref":"صحيح الترغيب والترهيب (1091)","source":"albani-works"}
 {"id":"ibnmajah:3173","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:3174","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:3174","by":"nawawi","text":"حديث صحيح؛ رواه البخاري في \"صحيحه\"، ورواه أبو داود، والنسائي، وابن ماجه بأسانيد صحيحة كلها فإسناد النسائي، وابن ماجه على شرط البخاري ومسلم، وإسناد أبي داود على شرط البخاري.","hadith":"sahih","isnad":"sahih","ref":"المجموع (8/ 412).","source":"external-db"}
@@ -5140,6 +5153,7 @@
 {"id":"ibnmajah:3253","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:3254","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:3255","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan"}
+{"id":"ibnmajah:3255","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"scope":"matn","ref":"صحيح الجامع (2099)","source":"albani-works"}
 {"id":"ibnmajah:3256","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:3256","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (9139).","source":"external-db"}
 {"id":"ibnmajah:3257","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -5190,8 +5204,9 @@
 {"id":"ibnmajah:3286","by":"albani","text":"حسن","hadith":"hasan"}
 {"id":"ibnmajah:3286","by":"iraqi","text":"أخرجه أبو داود، وابن ماجه من حديث وحشي بن حرب بإسناد حسن.","isnad":"hasan","ref":"المغني (1310).","source":"external-db"}
 {"id":"ibnmajah:3286","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (169).","source":"external-db"}
-{"id":"ibnmajah:3287","by":"albani","text":"ضعيف جدا والجملة الأولى ثابتة","hadith":"daif_jiddan","ref":"ضعيف جدا ، و الجملة الأولى ثابتة ، التعليق الرغيب ( 3 / 121 ) ، الصحيحة ( 2691 )"}
+{"id":"ibnmajah:3287","by":"albani","text":"ضعيف جدا والجملة الأولى ثابتة","hadith":"daif_jiddan","final":{"basis":"later-work","verdict":"ضعيف جدا، والجملة الأولى ثابتة","evidence":"ضعيف الترغيب 1291"},"ref":"ضعيف جدا ، و الجملة الأولى ثابتة ، التعليق الرغيب ( 3 / 121 ) ، الصحيحة ( 2691 )"}
 {"id":"ibnmajah:3287","by":"suyuti","text":"رمز له بالضعف.","hadith":"daif","ref":"الجامع الصغير (6396).","source":"external-db"}
+{"id":"ibnmajah:3287","by":"albani","text":"حسن","hadith":"hasan","differs":true,"scope":"matn","ref":"صحيح الجامع (4500)","source":"albani-works"}
 {"id":"ibnmajah:3288","by":"albani","text":"ضعيف وقد صح من قوله ﷺ","hadith":"daif","ref":"ضعيف ، و قد ، الصحيحة من قوله صلى الله عليه و سلم ، و يأتي بعضه برقم ( 3429 )"}
 {"id":"ibnmajah:3288","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (6924).","source":"external-db"}
 {"id":"ibnmajah:3289","by":"albani","text":"صحيح","hadith":"sahih"}

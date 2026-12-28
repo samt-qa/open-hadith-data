@@ -1341,8 +1341,8 @@
 {"id":"ibnkhuzaymah:2451","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (882)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2456","by":"albani","text":"إسناده ضعيف زيد بن ظبيان ما روى عنه سوى ربعي بن حراش كما قال الذهبي يشير إلى أنه مجهول","isnad":"daif","flaws":["majhul"],"qualified":true}
 {"id":"ibnkhuzaymah:2457","by":"azami","text":"إسناده ضعيف الأعمش مدلس قال عنه أبو معاوية في هذا الحديث: ما أراه سمعه منه. أحمد ٥ / ٣٥٠","isnad":"daif"}
-{"id":"ibnkhuzaymah:2457","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (6823)","source":"albani-works"}
-{"id":"ibnkhuzaymah:2457","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5814)","source":"albani-works"}
+{"id":"ibnkhuzaymah:2457","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"final":{"basis":"later-work","verdict":"ضعيف","evidence":"الضعيفة 6823. وصححه في الصحيحة 1268"},"scope":"matn","ref":"السلسلة الضعيفة (6823)","source":"albani-works"}
+{"id":"ibnkhuzaymah:2457","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"scope":"matn","ref":"صحيح الجامع (5814)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2459","by":"albani","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2460","by":"albani","text":"رجاله ثقات على شرط مسلم غير محمد بن أبي صفوان وهو ثقة وقد تابعه محمد بن حاتم حدثنا بهز به أخرجه مسلم"}
 {"id":"ibnkhuzaymah:2461","by":"azami","text":"إسناده صحيح عمرو بن أبي عمرو ثقة له أوهام ولم أجد متابعا له","isnad":"sahih"}

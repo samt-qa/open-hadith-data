@@ -495,8 +495,8 @@
 {"id":"hakim:243","by":"dhahabi","text":"على شرطهما","ref":"تلخيص المستدرك (1/ 143)، رقم 242","source":"talkhis-dhahabi"}
 {"id":"hakim:243","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (1528)","source":"albani-works"}
 {"id":"hakim:244","by":"risala","text":"إسناده ضعيف لجهالة عبد الملك بن عبيد","isnad":"daif","flaws":["majhul"]}
-{"id":"hakim:244","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (382)","source":"albani-works"}
-{"id":"hakim:244","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (5705)","source":"albani-works"}
+{"id":"hakim:244","by":"albani","text":"حسن لغيره","hadith":"hasan","differs":true,"final":{"basis":"later-work","verdict":"حسن لغيره","evidence":"صحيح الترغيب 382"},"scope":"matn","ref":"صحيح الترغيب والترهيب (382)","source":"albani-works"}
+{"id":"hakim:244","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"ضعيف الجامع (5705)","source":"albani-works"}
 {"id":"hakim:245","by":"risala","text":"إسناده حسن من أجل عبد الله بن يسار الأعرج","isnad":"hasan"}
 {"id":"hakim:245","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3063)","source":"albani-works"}
 {"id":"hakim:246","by":"hakim","text":"هذا حديث صحيح الإسناد، ولم يخرجاه، والقلب إلى رواية أيوب بن سليمان أميل حيث لم يذكر في إسناده عمر","isnad":"sahih","ref":"المستدرك (1/ 389)","source":"own-text"}
@@ -3577,8 +3577,8 @@
 {"id":"hakim:1833","by":"hakim","text":"هذا حديث صحيح، فإن محمد بن الحسن هذا هو التل، وهو صدوق في الكوفيين","hadith":"sahih","ref":"المستدرك (2/ 660)","source":"own-text"}
 {"id":"hakim:1834","by":"risala","text":"حسن لغيره، وهذا إسناد ضعيف لضعف زكريا بن منظور","hadith":"hasan","isnad":"daif"}
 {"id":"hakim:1834","by":"hakim","text":"هذا حديث صحيح الإسناد، ولم يخرجاه","isnad":"sahih","ref":"المستدرك (2/ 661)","source":"own-text"}
-{"id":"hakim:1834","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"ضعيف الترغيب والترهيب (1014)","source":"albani-works"}
-{"id":"hakim:1834","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (7739)","source":"albani-works"}
+{"id":"hakim:1834","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","differs":true,"final":{"basis":"later-work","verdict":"ضعيف جدا","evidence":"ضعيف الترغيب 1014، والضعيفة 6764"},"scope":"matn","ref":"ضعيف الترغيب والترهيب (1014)","source":"albani-works"}
+{"id":"hakim:1834","by":"albani","text":"حسن","hadith":"hasan","differs":true,"scope":"matn","ref":"صحيح الجامع (7739)","source":"albani-works"}
 {"id":"hakim:1835","by":"risala","text":"حسن لغيره دون قوله: \"وإنَّ الرجل ليحرم الرزق بالذنب يصيبه\"، وهذا إسناد محتمل للتحسين من أجل عبد الله بن أبي الجعد","hadith":"hasan","isnad":"hasan","qualified":true}
 {"id":"hakim:1835","by":"hakim","text":"هذا حديث صحيح الإسناد، ولم يخرجاه","isnad":"sahih","ref":"المستدرك (2/ 663)","source":"own-text"}
 {"id":"hakim:1835","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (1638)","source":"albani-works"}
@@ -3949,8 +3949,8 @@
 {"id":"hakim:2009","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (2915)","source":"albani-works"}
 {"id":"hakim:2010","by":"risala","text":"إسناده ضعيف جدًّا من أجل عيسى بن ميمون مولى القاسم فهو متروك منكر الحديث","isnad":"daif_jiddan"}
 {"id":"hakim:2010","by":"hakim","text":"هذا حديث حسن الإسناد والمتن، غريب في الدعاء مستحب للمشايخ، إلا أن عيسى بن ميمون لم يحتج به الشيخان ﵄","isnad":"hasan","qualified":true,"ref":"المستدرك (2/ 822)","source":"own-text"}
-{"id":"hakim:2010","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (1385)","source":"albani-works"}
-{"id":"hakim:2010","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (1255)","source":"albani-works"}
+{"id":"hakim:2010","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","differs":true,"final":{"basis":"stated","verdict":"ضعيف جدا","evidence":"الضعيفة 1385، وطلب نقله إلى ضعيف الجامع. وقال: «فنقلته إلى هنا بعد أن كنت أوردته في الكتاب الآخر»"},"scope":"matn","ref":"السلسلة الضعيفة (1385)","source":"albani-works"}
+{"id":"hakim:2010","by":"albani","text":"حسن","hadith":"hasan","differs":true,"scope":"matn","ref":"صحيح الجامع (1255)","source":"albani-works"}
 {"id":"hakim:2011","by":"risala","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"hakim:2012","by":"risala","text":"خبر حسن، وهذا إسناد محتمل للتحسين من أجل محمد بن أبي أيوب","hadith":"hasan","isnad":"hasan"}
 {"id":"hakim:2013","by":"risala","text":"إسناده ضعيف بمرَّة من أجل بشر بن رافع - وهو الحارثي النجراني - فإنه ضعيف منكر الحديث","isnad":"daif_jiddan"}
@@ -5659,8 +5659,8 @@
 {"id":"hakim:2714","by":"risala","text":"إسناده ضعيف لضعف أحمد بن عيسى بن زيد","isnad":"daif"}
 {"id":"hakim:2714","by":"dhahabi","text":"صحيح","general":"sahih","ref":"تلخيص المستدرك (2/ 175)، رقم 2681","source":"talkhis-dhahabi"}
 {"id":"hakim:2714","by":"hakim","text":"هذا حديث صحيح الإسناد، ولم يخرجاه، وعبد الرحمن هذا: هو ابن زيد بن عقبة الأزرق، مدني ثقة مأمون","isnad":"sahih","ref":"المستدرك (3/ 552)","source":"own-text"}
-{"id":"hakim:2714","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (1916)","source":"albani-works"}
-{"id":"hakim:2714","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (5599)","source":"albani-works"}
+{"id":"hakim:2714","by":"albani","text":"حسن لغيره","hadith":"hasan","differs":true,"final":{"basis":"later-work","verdict":"حسن لغيره","evidence":"صحيح الترغيب 1916"},"scope":"matn","ref":"صحيح الترغيب والترهيب (1916)","source":"albani-works"}
+{"id":"hakim:2714","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"ضعيف الجامع (5599)","source":"albani-works"}
 {"id":"hakim:2715","by":"risala","text":"حديث قوي، وهذا إسناد حسن من أجل أبي الحسين محمد بن أحمد بن تَميم","hadith":"jayyid","isnad":"hasan"}
 {"id":"hakim:2715","by":"dhahabi","text":"على شرط مسلم","ref":"تلخيص المستدرك (2/ 175)، رقم 2682","source":"talkhis-dhahabi"}
 {"id":"hakim:2716","by":"risala","text":"إسناده قوي من أجل محمد بن عجلان","isnad":"jayyid"}
@@ -13893,8 +13893,8 @@
 {"id":"hakim:7417","by":"risala","text":"إسناده حسن إن شاء الله من أجل نعيم بن حماد","isnad":"hasan"}
 {"id":"hakim:7417","by":"dhahabi","text":"صحيح","general":"sahih","ref":"تلخيص المستدرك (4/ 162)، رقم 7231","source":"talkhis-dhahabi"}
 {"id":"hakim:7417","by":"hakim","text":"صحيح الإسناد، ولم يخرجاه","isnad":"sahih","ref":"المستدرك (8/ 165)","source":"own-text"}
-{"id":"hakim:7417","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (2368)","source":"albani-works"}
-{"id":"hakim:7417","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"ضعيف الجامع (142)","source":"albani-works"}
+{"id":"hakim:7417","by":"albani","text":"حسن لغيره","hadith":"hasan","differs":true,"final":{"basis":"later-work","verdict":"حسن لغيره","evidence":"صحيح الترغيب 2368"},"scope":"matn","ref":"صحيح الترغيب والترهيب (2368)","source":"albani-works"}
+{"id":"hakim:7417","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","differs":true,"scope":"matn","ref":"ضعيف الجامع (142)","source":"albani-works"}
 {"id":"hakim:7418","by":"risala","text":"حديث صحيح، وهذا إسناد حسن في المتابعات والشواهد من أجل نافع بن عاصم - وهو ابن عروة بن مسعود الثقفي - فقد روى عنه اثنان ووثقه العجلي","hadith":"sahih","isnad":"hasan"}
 {"id":"hakim:7418","by":"dhahabi","text":"صحيح","general":"sahih","ref":"تلخيص المستدرك (4/ 162)، رقم 7232","source":"talkhis-dhahabi"}
 {"id":"hakim:7418","by":"hakim","text":"هذا حديث صحيح الإسناد، ولم يخرجاه","isnad":"sahih","ref":"المستدرك (8/ 165)","source":"own-text"}
@@ -15505,8 +15505,8 @@
 {"id":"hakim:8050","by":"risala","text":"حسن لغيره، وهذا إسناد ضعيف لانقطاعه","hadith":"hasan","isnad":"daif","flaws":["munqati"]}
 {"id":"hakim:8050","by":"dhahabi","text":"فيه انقطاع","flaws":["munqati"],"ref":"تلخيص المستدرك (4/ 343)، رقم 7853","source":"talkhis-dhahabi"}
 {"id":"hakim:8050","by":"hakim","text":"هذا حديث صحيح على شرط الشيخين، ولم يخرجاه","hadith":"sahih","ref":"المستدرك (8/ 601)","source":"own-text"}
-{"id":"hakim:8050","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (5650) | ضعيف الجامع (5340)","source":"albani-works"}
-{"id":"hakim:8050","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (3247)","source":"albani-works"}
+{"id":"hakim:8050","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"السلسلة الضعيفة (5650) | ضعيف الجامع (5340)","source":"albani-works"}
+{"id":"hakim:8050","by":"albani","text":"صحيح لغيره","hadith":"sahih","differs":true,"final":{"basis":"stated","verdict":"صحيح لغيره","evidence":"ضعفه في الضعيفة 5650، ثم وجد له شاهدا في الصحيحة 3287، وصحيح الترغيب 3247. وقال: «ثم وقفت على هذا الشاهد العزيز القوي»"},"scope":"matn","ref":"صحيح الترغيب والترهيب (3247)","source":"albani-works"}
 {"id":"hakim:8051","by":"risala","text":"إسناده حسن من أجل زينب بنت كعب","isnad":"hasan"}
 {"id":"hakim:8051","by":"dhahabi","text":"على شرط البخاري ومسلم","ref":"تلخيص المستدرك (4/ 343)، رقم 7854","source":"talkhis-dhahabi"}
 {"id":"hakim:8051","by":"hakim","text":"هذا حديث صحيح على شرط الشيخين، ولم يخرجاه","hadith":"sahih","ref":"المستدرك (8/ 602)","source":"own-text"}
@@ -15640,8 +15640,8 @@
 {"id":"hakim:8095","by":"risala","text":"حسن لغيره، وهذا إسناد ضعيف لانقطاعه المطّلب بن عبد الله لم يسمع من أبي موسى الأشعري","hadith":"hasan","isnad":"daif","flaws":["munqati"]}
 {"id":"hakim:8095","by":"dhahabi","text":"صحيح","general":"sahih","ref":"تلخيص المستدرك (4/ 354)، رقم 7897","source":"talkhis-dhahabi"}
 {"id":"hakim:8095","by":"hakim","text":"هذا حديث صحيح","hadith":"sahih","ref":"المستدرك (8/ 634)","source":"own-text"}
-{"id":"hakim:8095","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (5650) | ضعيف الجامع (5340)","source":"albani-works"}
-{"id":"hakim:8095","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (3247)","source":"albani-works"}
+{"id":"hakim:8095","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"scope":"matn","ref":"السلسلة الضعيفة (5650) | ضعيف الجامع (5340)","source":"albani-works"}
+{"id":"hakim:8095","by":"albani","text":"صحيح لغيره","hadith":"sahih","differs":true,"final":{"basis":"stated","verdict":"صحيح لغيره","evidence":"ضعفه في الضعيفة 5650، ثم وجد له شاهدا في الصحيحة 3287، وصحيح الترغيب 3247. وقال: «ثم وقفت على هذا الشاهد العزيز القوي»"},"scope":"matn","ref":"صحيح الترغيب والترهيب (3247)","source":"albani-works"}
 {"id":"hakim:8096","by":"risala","text":"حديث صحيح، وهذا إسناد حسن في المتابعات والشواهد من أجل إبراهيم بن مهاجر","hadith":"sahih","isnad":"hasan"}
 {"id":"hakim:8096","by":"dhahabi","text":"صحيح","general":"sahih","ref":"تلخيص المستدرك (4/ 355)، رقم 7898","source":"talkhis-dhahabi"}
 {"id":"hakim:8096","by":"hakim","text":"هذا حديث صحيح الإسناد، ولم يخرجاه","isnad":"sahih","ref":"المستدرك (8/ 635)","source":"own-text"}
