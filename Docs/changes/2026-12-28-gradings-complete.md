@@ -152,7 +152,7 @@
 - يكتب `scripts/export_release.py` الحقول الجديدة (`ref` و`source` و`also` و`differs`) في سجل الحديث وفي جدول `gradings`. وأحكام الملحق الخمسة في سجلات `extras`.
 - `scripts/external_import.py` يتجاوز الأسطر التي فيها `source` حين يقابل القاعدة بأحكام طبعاتنا، وإلا قابلها بنفسها.
 - المخطط في `Docs/record.schema.json`، والشرح في `Docs/DATA.md`.
-- لم يُنشر إصدار بها بعد.
+- نُشرت في الإصدار 0.10.0 ([السجل](2026-12-28-release-0.10.0.md)).
 
 ## التراجع
 
