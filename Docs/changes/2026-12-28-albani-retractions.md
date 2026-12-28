@@ -185,6 +185,8 @@
 
 `abudawud:15`، `abudawud:901`، `abudawud:909`، `abudawud:1039`، `abudawud:1402`، `abudawud:1497`، `abudawud:3620`، `abudawud:3808`، `abudawud:3859`، `abudawud:3881`، `abudawud:4272`، `abudawud:4891`، `abudawud:4892`، `abudawud:4909`، `abudawud:5105`، `abudawud:5237`، `ibnmajah:181`، `ibnmajah:238`، `ibnmajah:279`، `ibnmajah:497`، `ibnmajah:1433`، `ibnmajah:1546`، `ibnmajah:1707`، `ibnmajah:1900`، `ibnmajah:2012`، `ibnmajah:2461`، `ibnmajah:2750`، `ibnmajah:3484`، `ibnmajah:3564`، `ibnmajah:3781`، `ibnmajah:3842`، `ibnmajah:4000`، `ibnmajah:4074`، `ibnmajah:4119`، `ibnmajah:4161`، `ibnmajah:4322`، `nasai:947`، `nasai:1135`، `nasai:1251`، `nasai:1252`، `nasai:3857`، `nasai:3858`، `nasai:5043`، `nasai:5443`، `nasai:5480`، `nasai:5481`، `nasai:5482`، `nasai:5497`، `tirmidhi:4`، `tirmidhi:136`، `tirmidhi:179`، `tirmidhi:477`، `tirmidhi:578`، `tirmidhi:664`، `tirmidhi:1028`، `tirmidhi:1144`، `tirmidhi:1165`، `tirmidhi:1166`، `tirmidhi:1322`، `tirmidhi:1514`، `tirmidhi:1555`، `tirmidhi:2267`، `tirmidhi:2392`، `tirmidhi:2419`، `tirmidhi:2697`، `tirmidhi:2886`، `tirmidhi:2988`، `tirmidhi:3604.4`، `tirmidhi:3604.5`، `tirmidhi:3661`
 
+**حالة لاحقة (2026-12-28):** رُوجعت كلها في [2026-12-28-albani-ref-conflicts.md](2026-12-28-albani-ref-conflicts.md).
+
 ## ما لم يُتحقق منه
 
 - الترتيب بتاريخ الطبع، وقد يسبق التأليفُ الطبعَ بسنين. وأواخر السلسلة الضعيفة طُبعت بعد وفاته (1420هـ).
