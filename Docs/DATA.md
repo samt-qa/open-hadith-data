@@ -1,7 +1,7 @@
 # open-hadith-data — دليل البيانات / Data guide
 
-الإصدار 0.10.0 · 27 كتابًا · 251,417 حديثًا
-Release 0.10.0 · 27 collections · 251,417 hadith records
+الإصدار 0.11.0 · 27 كتابًا · 256,051 حديثًا
+Release 0.11.0 · 27 collections · 256,051 hadith records
 
 يُبنى الإصدار بالأمر `make release` (أو `python -I scripts/export_release.py`) في `build/release/`.
 The release is built with `make release` into `build/release/`.
@@ -22,7 +22,7 @@ The release is built with `make release` into `build/release/`.
 | `manifest.json` | الإصدار، والتاريخ، والأعداد، والطبعات، وsha256 كل ملف وحجمه / version, date, counts, editions, sha256 + size of every file |
 | `README_DATA.md` | هذا الملف / this file |
 | `LICENSE-DATA.md` | الرخصة / license |
-| `open-hadith-data-0.10.0.zip` | الحزمة كاملة / the whole bundle |
+| `open-hadith-data-0.11.0.zip` | الحزمة كاملة / the whole bundle |
 | `external.zip` | حزمة منفصلة، ليست داخل الحزمة الكاملة: شروح وتخريج وأحكام وأقوال من قاعدة خارجية، ومعها من 0.8.0 نص الكتب التسعة بتشكيله وعناوين أبوابه كما في تلك القاعدة، وهو غير نصنا المعتمد. ومن 0.9.0 بطاقة لكل راوٍ (`narrator-cards`): ترجمته وأقوال العلماء فيه وشيوخه وتلاميذه. **لا تشملها رخصة المشروع.** دليلها `external/README.md` / separate download, not in the bundle: commentaries, takhrij, rulings and sayings from an external database and, since 0.8.0, its own vowelled text and chapter titles of the Nine Books, which is not our reference text, and, since 0.9.0, one card per narrator (`narrator-cards`) with biography, scholars' sayings, teachers and students. **Not covered by the project licence** |
 
 الترميز UTF-8 في كل الملفات. ترتيب السجلات ترتيب الطبعة.
@@ -81,7 +81,7 @@ Full schema: `Docs/record.schema.json`.
 - إن تكرر الرقم نفسه في الكتاب: الأول `muslim:5`، والتالي `muslim:5.2`، ثم `.3`.
 - أحاديث «الملحق المستدرك» في مسند أحمد: `ahmad:m<n>`، وn رقمه في الملحق (في الطبعة `24009/n`).
 - الحديث المضاف وليس في نسخة الأساس: معرّف ما قبله وبعده `m`، مثل `ahmad:381m`، ثم `m2` و`m3`. ومنه ما له رقم في الطبعة فيأخذه، مثل `bukhari:7123`.
-- **أحاديث من طبعات أخرى (بعد 0.10.0):** 4,339 حديثًا ليست في الطبعة المعتمدة، أُخذت من طبعة أخرى للكتاب. لا تختلط بغيرها: اسم الطبعة في `added.edition`، ومعرّفها في `edition.shamela_id`، والجزء والصفحة في `loc` منها. ولاستبعادها احذف كل سجل فيه `added.edition` و`added.mode` فيه `insert`.
+- **أحاديث من طبعات أخرى (من 0.11.0):** 4,339 حديثًا ليست في الطبعة المعتمدة، أُخذت من طبعة أخرى للكتاب. لا تختلط بغيرها: اسم الطبعة في `added.edition`، ومعرّفها في `edition.shamela_id`، والجزء والصفحة في `loc` منها. ولاستبعادها احذف كل سجل فيه `added.edition` و`added.mode` فيه `insert`. وفي SQLite: `json_extract(extra, '$.added.edition') IS NOT NULL AND json_extract(extra, '$.added.mode') = 'insert'`. وفي CSV يدل عليها `edition_id`، وهو أحد: 84 و5610 و1353 و1428 و602 و12862 و1339 و9944. ويُستثنى `tabaraniawsat:1116`، فهو في طبعتنا وأُتم نصه من 602.
 
   | المعرّف | الطبعة | الأحاديث |
   |---|---|---|
@@ -94,22 +94,22 @@ Full schema: `Docs/record.schema.json`.
   | `nasai:648m` و`665m` و`3965m` و`3965m2` | ط الرسالة | 4 |
   | `ibnabishaybah:25951m` | ط الحوت | 1 |
 
-  *Hadiths taken from another edition carry `added.edition`; filter on it to keep the base edition only.*
-- **الرقم المطبوع ليس مفتاحًا:** يتكرر في مسلم لأن الترقيم يُعاد في كل كتاب، وفي المعجم الكبير للطبراني لأنه يُعاد في بعض أجزائه (9,426 من 21,924). فاستعمل `id`.
+  *Since 0.11.0, 4,339 hadiths missing from the base edition are taken from another edition of the same book (table above). They carry `added.edition`, and `edition.shamela_id` and `loc` refer to that edition. To keep the base edition only, drop records that have `added.edition` and whose `added.mode` is `insert` (in SQLite both are inside `extra`; in CSV their `edition_id` is one of 84, 5610, 1353, 1428, 602, 12862, 1339, 9944; the exception is `tabaraniawsat:1116`, a base-edition hadith completed from 602).*
+- **الرقم المطبوع ليس مفتاحًا:** يتكرر في مسلم لأن الترقيم يُعاد في كل كتاب، وفي المعجم الكبير للطبراني لأنه يُعاد في بعض أجزائه (9,744 من 23,189). فاستعمل `id`.
 - ما طُبع رقمه خطأً: الصواب في `printed` والمطبوع في `printed_as`. وإن كان للحديث رقمان في مصنف ابن أبي شيبة فالثاني في `second`.
 - أرقام الآيات بين قوسين في متون ابن أبي شيبة والبيهقي من نص الطبعة.
 - الحديث بلا رقم: `<collection>:u<seq>`، وseq ترتيبه في ملف الاستخراج.
 - المعرّف ثابت ما دامت الطبعة ثابتة واستخراجها ثابتًا، ويحرسه فحص الانحدار (`make test`). لن يتغير معرّف في الإصدارات 0.x إلا بتغيير الطبعة، ويُذكر ذلك في سجل التغييرات.
 - **استثناء في 0.3.1:** فُصلت في مسند أحمد أحاديث كانت مدموجة، فتغيّر 96 معرّفًا: 91 في الملحق (`u…` صارت `m…`)، و`24009` ← `m1`، و`16663` ← `16662`، و`9478.2` ← `9478.3`، و`9478.3` ← `9478.4`، و`10266.2` ← `10266.3`. والمعرّفات `24009` و`16663` و`9478.2` و`9478.3` و`10266.2` صارت لأحاديث أخرى. الجدول في `Docs/changes/2026-12-24-split-ahmad.md`.
-- **بعد 0.10.0:** حُذفت سبعة معرّفات من ابن حبان لأنها تكرار للحديث نفسه في ملف المصدر: `1827.2` و`4311.2` و`6111.2` و`6650.2` و`6776.2` و`6846.2` و`6870.2`. والحديث باقٍ بالمعرّف بلا `.2`. وصُحّح رقم 13 حديثًا على المطبوع، وبقي معرّفها على الرقم القديم، فقد يخالف المعرّف `printed` فيها. التفصيل: `Docs/changes/2026-12-28-missing-hadiths.md`.
+- **استثناء في 0.11.0:** حُذفت سبعة معرّفات من ابن حبان لأنها تكرار للحديث نفسه في ملف المصدر: `1827.2` و`4311.2` و`6111.2` و`6650.2` و`6776.2` و`6846.2` و`6870.2`. والحديث باقٍ بالمعرّف بلا `.2`. وصُحّح رقم 13 حديثًا على المطبوع، وبقي معرّفها على الرقم القديم، فقد يخالف المعرّف `printed` فيها. التفصيل: `Docs/changes/2026-12-28-missing-hadiths.md`.
 
 - Format `<collection>:<n>` where n is the first printed number.
 - Added hadiths missing from the base copy get the preceding id plus `m` (`ahmad:381m`, then `m2`…), or their own printed number where the edition has one (`bukhari:7123`).
-- **A printed number is not a key:** it repeats in Muslim (numbering restarts in each book) and in al-Tabarani's al-Mu'jam al-Kabir (it restarts in some volumes: 9,426 of 21,924). Use `id`. `printed_as` keeps a misprinted number, and `second` a second number of the same hadith (Ibn Abi Shaybah).
+- **A printed number is not a key:** it repeats in Muslim (numbering restarts in each book) and in al-Tabarani's al-Mu'jam al-Kabir (it restarts in some volumes: 9,744 of 23,189). Use `id`. `printed_as` keeps a misprinted number, and `second` a second number of the same hadith (Ibn Abi Shaybah).
 - Repeated numbers get `.2`, `.3`… in file order; unnumbered records get `u<seq>`; the appendix of Musnad Ahmad gets `ahmad:m<n>`.
 - Ids are stable as long as the edition and the extraction are unchanged (guarded by the regression test). An id changes only if the base edition changes, and that will be announced.
 - **Exception in 0.3.1:** merged hadiths of Musnad Ahmad were split, which changed 96 ids: 91 in the appendix (`u…` became `m…`), plus `24009` → `m1`, `16663` → `16662`, `9478.2` → `9478.3`, `9478.3` → `9478.4`, `10266.2` → `10266.3`. The ids `24009`, `16663`, `9478.2`, `9478.3` and `10266.2` now name other hadiths. Table: `Docs/changes/2026-12-24-split-ahmad.md`.
-- **After 0.10.0:** seven Ibn Hibban ids were removed because the source file repeats the same hadith: `1827.2`, `4311.2`, `6111.2`, `6650.2`, `6776.2`, `6846.2`, `6870.2`. The hadith stays under the plain number. The number of 13 hadiths was corrected against the printed edition while their id kept the old number, so `id` and `printed` may differ there.
+- **Exception in 0.11.0:** seven Ibn Hibban ids were removed because the source file repeats the same hadith: `1827.2`, `4311.2`, `6111.2`, `6650.2`, `6776.2`, `6846.2`, `6870.2`. The hadith stays under the plain number. The number of 13 hadiths was corrected against the printed edition while their id kept the old number, so `id` and `printed` may differ there.
 
 ---
 
