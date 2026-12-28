@@ -11,7 +11,7 @@
 لا يُصدر المشروع حكمًا من عنده. `text` عبارة العالم كما هي، والحقول `hadith` و`isnad` و`general`
 تصنيف آلي لها يسهّل البحث. وقولهم «إسناده ضعيف» ليس حكمًا على الحديث كله، ولذلك فُصل الحقلان.
 وما أخطأ فيه التصنيف الآلي، كأن يأخذه من كلام عالم آخر منقول في العبارة، يُصحَّح بقيد في
-decisions/grading-fixes.json.
+decisions/grading-fixes.json. وفيه أيضًا (attribution) ما نسبته القاعدة الخارجية إلى غير صاحبه.
 """
 import gzip
 import json
@@ -168,6 +168,26 @@ def load_fixes():
     """قيود decisions/grading-fixes.json: {(المعرّف، العالم): القيد}."""
     data = json.loads((ROOT / "decisions" / "grading-fixes.json").read_text(encoding="utf-8"))
     return {(f["id"], f["by"]): f for f in data["fixes"]}
+
+
+def load_attribution():
+    """أحكام نسبتها القاعدة الخارجية إلى غير صاحبها: {(رقم الحديث في القاعدة، والعالم، والمرجع): القيد}."""
+    data = json.loads((ROOT / "decisions" / "grading-fixes.json").read_text(encoding="utf-8"))
+    return {(f["ext"], f["from"], f["ref"]): f for f in data["attribution"]["fixes"]}
+
+
+def read_external(path, moved, seen=None):
+    """أحكام ملف من external/ بعد تصحيح النسبة. ولا يُمس الملف نفسه، فهو على ما في القاعدة. و`seen` يجمع ما طُبّق من القيود."""
+    out = read_gz(path)
+    for r in out:
+        k = r["ext"], r["by"], r.get("ref")
+        if k in moved:
+            if r["ids"] != [moved[k]["id"]]:
+                sys.exit(f"خطأ: قيد النسبة لا يطابق الحكم: {k}")
+            r["by"] = moved[k]["to"]
+            if seen is not None:
+                seen.add(k)
+    return out
 
 
 # ————— عبارات المتقدمين الطويلة —————
@@ -330,7 +350,7 @@ def external_class(by, text, ref, book, kind):
     return had, isn, gen, flaws, q
 
 
-def merge_external(book, rows, full, tally):
+def merge_external(book, rows, full, tally, moved):
     """يضم أحكام القاعدة الخارجية إلى صفوف الكتاب. ويعدّ في `tally` مصير كل حكم مع كل معرّف، فلا يسقط شيء بصمت.
 
     `full` عبارات طبعتنا كاملة قبل الاقتطاع: {(المعرّف، العالم): العبارة}.
@@ -338,7 +358,7 @@ def merge_external(book, rows, full, tally):
     mine = {(o["id"], o["by"]): o for o in rows if "source" not in o}
     added = defaultdict(list)
     for kind in EXTERNAL:
-        for r in read_gz(ROOT / "external" / kind / f"{book}.jsonl.gz"):
+        for r in read_external(ROOT / "external" / kind / f"{book}.jsonl.gz", moved):
             by, ref = r["by"] or "unattributed", " ".join((r.get("ref") or "").split())
             text = plain(r["text"])
             k, c = key(text), external_class(by, text, ref, book, kind)
@@ -415,15 +435,17 @@ def classical(book):
 ORDER = ("id", "by", "text", "truncated", "hadith", "isnad", "general", "flaws", "qualified", "differs", "also", "ref", "source")
 
 
-def account(tally):
-    """كل حكم في external/ مضروبًا في معرّفاته يساوي مجموع مصائره."""
-    want = Counter()
+def account(tally, moved):
+    """كل حكم في external/ مضروبًا في معرّفاته يساوي مجموع مصائره. وكل قيد نسبة طُبّق."""
+    want, seen = Counter(), set()
     for kind in EXTERNAL:
         for p in (ROOT / "external" / kind).glob("*.jsonl.gz"):
-            for r in read_gz(p):
+            for r in read_external(p, moved, seen):
                 want[kind, r["by"] or "unattributed"] += len(r["ids"])
                 if not r["ids"]:
                     sys.exit(f"خطأ: حكم بلا معرّف: {r['ext']}")
+    if set(moved) - seen:
+        sys.exit(f"خطأ: قيود نسبة لم تُطبَّق: {sorted(set(moved) - seen)}")
     got = Counter()
     for (kind, by, fate), n in tally.items():
         got[kind, by] += n
@@ -437,7 +459,7 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8", line_buffering=True)
     out = ROOT / "gradings"
     out.mkdir(exist_ok=True)
-    fixes = load_fixes()
+    fixes, moved = load_fixes(), load_attribution()
     used, tally = set(), Counter()
     for book in COLLECTIONS:
         rows, c, order, full = [], Counter(), [], {}
@@ -484,7 +506,7 @@ def main():
                 c["بلا تصنيف"] += not (had or isn or gen or flaws)
                 c["مقتطع"] += "truncated" in o
         said_by = classical(book)
-        added = merge_external(book, rows, full, tally)
+        added = merge_external(book, rows, full, tally, moved)
         own = defaultdict(list)
         for o in rows:
             own[o["id"]].append(o)
@@ -503,7 +525,7 @@ def main():
             (out / f"{book}.jsonl").write_text("".join(json.dumps({k: o[k] for k in ORDER if k in o}, ensure_ascii=False, separators=(",", ":")) + "\n" for o in rows),
                                                encoding="utf-8", newline="\n")
             print(book, len(rows), {k if isinstance(k, str) else ":".join(k): n for k, n in c.items() if n})
-    account(tally)
+    account(tally, moved)
     if set(fixes) - used:
         sys.exit(f"خطأ: قيود لم تُطبَّق: {sorted(set(fixes) - used)}")
 

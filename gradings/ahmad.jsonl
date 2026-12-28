@@ -7789,7 +7789,7 @@
 {"id":"ahmad:5822","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:5823","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:5824","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
-{"id":"ahmad:5824","by":"busiri","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (776).","source":"external-db"}
+{"id":"ahmad:5824","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (776).","source":"external-db"}
 {"id":"ahmad:5825","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ahmad:5826","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ahmad:5827","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
@@ -27637,7 +27637,7 @@
 {"id":"ahmad:20820","by":"arnaout","text":"حديث حسن","hadith":"hasan","source":"external-db"}
 {"id":"ahmad:20821","by":"arnaout","text":"حديث صحيح، وهذا إسناد حسن من أجل سماك","hadith":"sahih","isnad":"hasan"}
 {"id":"ahmad:20822","by":"arnaout","text":"إسناده حسن من أجل سماك","isnad":"hasan"}
-{"id":"ahmad:20822","by":"busiri","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (١٧٤٦)٠","source":"external-db"}
+{"id":"ahmad:20822","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (١٧٤٦)٠","source":"external-db"}
 {"id":"ahmad:20823","by":"arnaout","text":"حديث صحيح، وهذا إسناد حسن من أجل سماك","hadith":"sahih","isnad":"hasan"}
 {"id":"ahmad:20824","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ahmad:20825","by":"arnaout","text":"صحيح","hadith":"sahih","also":["صحيح، إلا أنه اختلف في رفع هذا الحديث ووقفه"]}
@@ -27756,7 +27756,7 @@
 {"id":"ahmad:20914","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف","hadith":"sahih","isnad":"daif"}
 {"id":"ahmad:20915","by":"arnaout","text":"صحيح لغيره، وهذا إسناد ضعيف كسابقه","hadith":"sahih","isnad":"daif"}
 {"id":"ahmad:20916","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
-{"id":"ahmad:20916","by":"busiri","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (١٧٤٦)٠","source":"external-db"}
+{"id":"ahmad:20916","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (١٧٤٦)٠","source":"external-db"}
 {"id":"ahmad:20917","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ahmad:20917","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (6900).","source":"external-db"}
 {"id":"ahmad:20918","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
@@ -27826,7 +27826,7 @@
 {"id":"ahmad:20968","by":"arnaout","text":"إسناده حسن من أجل سماك","isnad":"hasan"}
 {"id":"ahmad:20968","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (6737).","source":"external-db"}
 {"id":"ahmad:20969","by":"arnaout","text":"إسناده حسن من أجل سماك","isnad":"hasan"}
-{"id":"ahmad:20969","by":"busiri","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (١٧٤٦)٠","source":"external-db"}
+{"id":"ahmad:20969","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (١٧٤٦)٠","source":"external-db"}
 {"id":"ahmad:20970","by":"arnaout","text":"إسناده ضعيف لضعف ناصح أبي عبد الله","isnad":"daif"}
 {"id":"ahmad:20971","by":"arnaout","text":"صحيح لغيره، وهذا إسناد حسن من أجل سماك","hadith":"sahih","isnad":"hasan"}
 {"id":"ahmad:20972","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
@@ -27920,7 +27920,7 @@
 {"id":"ahmad:21047","by":"arnaout","text":"صحيح لغيره، وهذا إسناد حسن من أجل سماك","hadith":"sahih","isnad":"hasan"}
 {"id":"ahmad:21048","by":"arnaout","text":"حديث صحيح، وهذا إسناد حسن من أجل سماك","hadith":"sahih","isnad":"hasan"}
 {"id":"ahmad:21049","by":"arnaout","text":"إسناده حسن من أجل سماك","isnad":"hasan"}
-{"id":"ahmad:21049","by":"busiri","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (١٧٤٦)٠","source":"external-db"}
+{"id":"ahmad:21049","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (١٧٤٦)٠","source":"external-db"}
 {"id":"ahmad:21050","by":"arnaout","text":"حديث صحيح، وهذا إسناد حسن من أجل سماك","hadith":"sahih","isnad":"hasan"}
 {"id":"ahmad:21051","by":"arnaout","text":"صحيح لغيره، وهذا إسناد حسن من أجل سماك","hadith":"sahih","isnad":"hasan"}
 {"id":"ahmad:21052","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}

@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from gradings import BY, G, GRADES, MARKS, OURS, classify, classify_quote, classify_tirmidhi, key, load_fixes, tirmidhi  # noqa: E402
+from gradings import BY, G, GRADES, MARKS, OURS, classify, classify_quote, classify_tirmidhi, key, load_attribution, load_fixes, read_external, tirmidhi  # noqa: E402
 from hadith_ids import COLLECTIONS, load, load_extras  # noqa: E402
 
 ISNAD = re.compile(rf"^(?:{G}) الإسناد(?!\w)")
@@ -147,10 +147,10 @@ class Files(unittest.TestCase):
             said[r["id"], r["by"]] += [key(r["text"]).replace(" ", "")] + [key(x).replace(" ", "") for x in r.get("also", [])]
             if r.get("truncated"):
                 cut.add((r["id"], r["by"]))
-        missing, n = [], 0
+        missing, n, moved = [], 0, load_attribution()
         for kind in ("rulings", "rulings-modern", "rulings-unattributed"):
             for p in (ROOT / "external" / kind).glob("*.jsonl.gz"):
-                for r in read_gz(p):
+                for r in read_external(p, moved):
                     n += 1
                     by, t = r["by"] or "unattributed", key(r["text"]).replace(" ", "")
                     if not any((i, by) in cut or any(t in x for x in said[i, by]) for i in r["ids"]):
@@ -158,6 +158,14 @@ class Files(unittest.TestCase):
                         missing.append(r["ext"])
         self.assertGreater(n, 30000)
         self.assertEqual(missing, [])
+
+    def test_each_author_is_quoted_from_his_own_book(self):
+        """«الجامع الصغير» للسيوطي و«مصباح الزجاجة» للبوصيري: خلطت بينهما القاعدة في 11 حكمًا، وصُحّحت بقيود attribution."""
+        book = {"busiri": "الجامع الص", "suyuti": "مصباح الزجاجة"}   # مرجع لا يكون لصاحبه
+        self.assertEqual([r["id"] for r in rows() if r["by"] in book and (book[r["by"]] in r.get("ref", "") or r["by"] == "busiri" and "رمز له" in r["text"])], [])
+        by = {(r["id"], r["by"], r.get("ref")) for r in rows()}
+        for f in load_attribution().values():
+            self.assertIn((f["id"], f["to"], " ".join(f["ref"].split())), by)
 
     def test_unattributed_stays_unattributed(self):
         n = sum(len(r["ids"]) for p in (ROOT / "external" / "rulings-unattributed").glob("*.jsonl.gz") for r in read_gz(p))

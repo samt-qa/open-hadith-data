@@ -486,7 +486,7 @@
 {"id":"tirmidhi:206","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (8376).","source":"external-db"}
 {"id":"tirmidhi:207","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، المشكاة ( 663 ) ، الإرواء ( 217 ) ، صحيح أبي داود ( 530 )","source":"external-db"}
 {"id":"tirmidhi:207","by":"iraqi","text":"أخرجه أبو داود، والترمذي من حديث أبي هريرة، وحكي عن ابن المديني؛ أنه لم يثبته. ورواه أحمد من حديث أبي أمامة بإسناد حسن.","qualified":true,"ref":"المغني (467).","source":"external-db"}
-{"id":"tirmidhi:207","by":"busiri","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (3076).","source":"external-db"}
+{"id":"tirmidhi:207","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (3076).","source":"external-db"}
 {"id":"tirmidhi:208","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:208","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 720 )","source":"external-db"}
 {"id":"tirmidhi:208","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (691).","source":"external-db"}
@@ -1065,7 +1065,7 @@
 {"id":"tirmidhi:452","by":"ibnhajar","text":"صححه الحاكم.","ref":"الفتح (487/2).","source":"external-db"}
 {"id":"tirmidhi:452","by":"nawawi","text":"رواه أبو داود، والترمذي، وفي رواية الترمذي: \"فيما بين صلاة العشاء إلى طلوع الفجر\". وفي إسناد هذا الحديث ضعف، وأشار البخاري، وغيره من العلماء إلى تضعيفه. قال البخاري: فيه رجلان لا يعرفان إلا بهذا الحديث، ولا يعرف سماع رواية بعضهم من بعض.","ref":"المجموع (4/ 18).","source":"external-db"}
 {"id":"tirmidhi:452","by":"iraqi","text":"أخرجه أبو داود، والترمذي، وابن ماجه من حديث خارجة بن حذافة؛ \"إن الله أمدكم بصلاة هي خير لكم من حمر النعم\". وضعفه البخاري، وغيره.","ref":"المغني (594).","source":"external-db"}
-{"id":"tirmidhi:452","by":"busiri","text":"رمز له بالضعف.","hadith":"daif","ref":"الجامع الصغير (1757)٠","source":"external-db"}
+{"id":"tirmidhi:452","by":"suyuti","text":"رمز له بالضعف.","hadith":"daif","ref":"الجامع الصغير (1757)٠","source":"external-db"}
 {"id":"tirmidhi:453","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:453","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 1169 )","source":"external-db"}
 {"id":"tirmidhi:454","by":"albani","text":"صحيح","hadith":"sahih","source":"external-db"}
@@ -2728,7 +2728,7 @@
 {"id":"tirmidhi:1139","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 1916 )","source":"external-db"}
 {"id":"tirmidhi:1140","by":"albani","text":"ضعيف","hadith":"daif","ref":"ضعيف ، ابن ماجة ( 1971 )","source":"external-db"}
 {"id":"tirmidhi:1140","by":"iraqi","text":"أخرجه أصحاب السنن، وابن حبان من حديث عائشة نحوه.","ref":"المغني (1511).","source":"external-db"}
-{"id":"tirmidhi:1140","by":"busiri","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (7127).","source":"external-db"}
+{"id":"tirmidhi:1140","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (7127).","source":"external-db"}
 {"id":"tirmidhi:1141","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 1969 )","source":"external-db"}
 {"id":"tirmidhi:1141","by":"iraqi","text":"أخرجه أصحاب السنن، وابن حبان من حديث أبي هريرة، قال أبو داود، وابن حبان: \"فمال مع إحداهما\"، وقال الترمذي: \"فلم يعدل بينهما\".","ref":"المغني (1510).","source":"external-db"}
 {"id":"tirmidhi:1141","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (826).","source":"external-db"}
@@ -5914,7 +5914,7 @@
 {"id":"tirmidhi:2369","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح انظر ما قبله ( 2369 ) | صحيح ، الصحيحة ( 1641 ) ، مختصر الشمائل ( 113 )","source":"external-db"}
 {"id":"tirmidhi:2369","by":"iraqi","text":"أما قصة أبي الهيثم فرواها الترمذي من حديث أبي هريرة وقال: حسن غريب صحيح، والقصة عند مسلم لكن ليس فيها ذكر لأبي الهيثم وإنما قال: رجل من الأنصار، وأما حديث قصده منزل أبي أيوب فرواها الطبراني في المعجم الصغير من حديث ابن عباس بسند ضعيف.","ref":"المغني (1339).","source":"external-db"}
 {"id":"tirmidhi:2369","by":"suyuti","text":"رمز له بالضعف.","hadith":"daif","ref":"الجامع الصغير (9200).","source":"external-db"}
-{"id":"tirmidhi:2369","by":"busiri","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (9764).","source":"external-db"}
+{"id":"tirmidhi:2369","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (9764).","source":"external-db"}
 {"id":"tirmidhi:2371","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:2371","by":"albani","text":"ضعيف","hadith":"daif","ref":"ضعيف مختصر الشمائل ( 112 )","source":"external-db"}
 {"id":"tirmidhi:2371","by":"iraqi","text":"أخرج ابن أبي الدنيا أيضا هكذا، وللترمذي من حديث أنس: رفعنا عن بطوننا عن حجر حجر، فرفع رسول الله حجرين، وقال: حديث غريب.","ref":"المغني (3217).","source":"external-db"}
