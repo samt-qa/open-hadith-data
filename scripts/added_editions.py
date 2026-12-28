@@ -2,6 +2,7 @@
 
 قرار المالك 2026-12-28: «نعم، أضفها». السجل: Docs/changes/2026-12-28-other-editions.md.
 يحتاج ملفات base/shamela (ليست في المستودع). الناتج في المستودع بلا تشكيل، ويدرجه hadith_ids.load.
+وما صُحّح منه بموافقة المالك فقيده في decisions/source-fixes.json (ما فيه `id`).
 ما يُضاف مفردًا مكانه في decisions/added-editions/selection.json، وما يُضاف قسمًا كاملًا حدوده هنا.
 
     python -X utf8 -I scripts/added_editions.py            يبني كل الكتب
@@ -329,6 +330,20 @@ def bazzar(sel):
     return out
 
 
+def fix(rows, fixes):
+    """يطبّق تصحيحات المالك (decisions/source-fixes.json) على نص الحديث المضاف، ويثبتها في corrections."""
+    by_id = {e["id"]: e for e in rows}
+    for f in fixes:
+        e = by_id.get(f["id"])
+        if not e or e.get("text", "").count(f["find"]) != f.get("times", 1):
+            sys.exit(f"خطأ: تصحيح لا ينطبق: {f['id']}: {f['item']}")
+        e["text"] = e["text"].replace(f["find"], f["replace"])
+        e.setdefault("corrections", []).append({
+            "item": f["item"], "from": f["find"], "to": f["replace"], "source": "decisions/source-fixes.json",
+            "witnesses": f["witnesses"], "decision": f["decision"]})
+    return rows
+
+
 def build():
     global BAB_IDDA
     from hadith_ids import assign_ids, merge_added
@@ -340,8 +355,10 @@ def build():
     idda = [r for r in records("abdurrazzaq") if r.get("id") == "abdurrazzaq:12894"][0]["kitab"]["n"]
     BAB_IDDA = 1 + max(r["bab"]["n"] or 0 for r in records("abdurrazzaq") if r["type"] == "hadith" and r["kitab"]["n"] == idda)
     taken = {r["id"] for r in records("tabaranikabir") if "id" in r}
-    return {"abdurrazzaq": abdurrazzaq(sel["abdurrazzaq"]), "tabaranikabir": tabaranikabir(taken),
-            "tabaraniawsat": tabaraniawsat(), "bazzar": bazzar(sel["bazzar"])}
+    books = {"abdurrazzaq": abdurrazzaq(sel["abdurrazzaq"]), "tabaranikabir": tabaranikabir(taken),
+             "tabaraniawsat": tabaraniawsat(), "bazzar": bazzar(sel["bazzar"])}
+    fixes = json.loads((ROOT / "decisions" / "source-fixes.json").read_text(encoding="utf-8"))["fixes"]
+    return {c: fix(rows, [f for f in fixes if "id" in f and f["collection"] == c]) for c, rows in books.items()}
 
 
 def main():

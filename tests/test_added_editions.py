@@ -1,4 +1,5 @@
 """الأقسام المضافة من طبعات أخرى (decisions/added-editions/، وبانيها scripts/added_editions.py)."""
+import json
 import re
 import sys
 import unittest
@@ -60,6 +61,24 @@ class AddedEditions(unittest.TestCase):
         t = {r["id"]: re.sub("[\u064b-\u0652]", "", r["text"]) for r in self.books["tabaraniawsat"]}
         self.assertNotIn("سقط من أصل", t["tabaraniawsat:1116"])
         self.assertIn("ثم مشى إلى بيت من بيوت الله", t["tabaraniawsat:1117"])
+
+    def test_owner_fixes_are_applied_and_recorded(self):
+        """كل تصحيح وافق عليه المالك في نص حديثه، ومثبت في corrections، ولم يبق اللفظ القديم حيث لا يقع في الجديد."""
+        fixes = [f for f in json.loads((ROOT / "decisions/source-fixes.json").read_text(encoding="utf-8"))["fixes"] if "id" in f]
+        self.assertEqual(len(fixes), 136)
+        for f in fixes:
+            r = next(r for r in self.books[f["collection"]] if r["id"] == f["id"])
+            self.assertIn(f["replace"], r["text"], f["id"])
+            if f["find"] not in f["replace"]:
+                self.assertNotIn(f["find"], r["text"], f["id"])
+            self.assertIn((f["find"], f["replace"]), [(c["from"], c["to"]) for c in r["corrections"]])
+
+    def test_fix_that_does_not_match_stops_the_build(self):
+        f = {"id": "x:1", "find": "أ ب", "replace": "أ ج", "item": "", "witnesses": [], "decision": {}}
+        self.assertEqual(added_editions.fix([{"id": "x:1", "text": "أ ب ت"}], [f])[0]["text"], "أ ج ت")
+        for text in ("أ ت", "أ ب أ ب"):
+            with self.assertRaises(SystemExit):
+                added_editions.fix([{"id": "x:1", "text": text}], [f])
 
     def test_files_are_what_the_script_builds(self):
         if not all((ROOT / "base/shamela" / b / f"{b}.json").exists() for b in added_editions.EDITIONS):

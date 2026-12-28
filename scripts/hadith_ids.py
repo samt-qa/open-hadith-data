@@ -78,8 +78,9 @@ def merge_added(records, collection, root=ROOT, editions=True):
             new["narrators"] = e["narrators"]
         if e.get("abdullah_mark"):
             new["abdullah_mark"] = e["abdullah_mark"]
-        if e.get("verse_refs"):
-            new["verse_refs"] = e["verse_refs"]
+        for k in ("verse_refs", "corrections"):
+            if e.get(k):
+                new[k] = e[k]
         if e["mode"] == "fill":
             r = records[pos[e["fill"]]]
             if r["text"].strip():

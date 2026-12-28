@@ -1,5 +1,5 @@
 {
- "note": "إصلاحات قرّرها المالك في ملفات الشاملة الخام؛ يطبّقها extract_shamela.py على المدخل قبل التقطيع، ويحفظ ما تغيّر في corrections",
+ "note": "إصلاحات قرّرها المالك في ملفات الشاملة الخام؛ يطبّقها extract_shamela.py على المدخل قبل التقطيع، ويحفظ ما تغيّر في corrections. وما فيه `id` تصحيح لحديث أُخذ من طبعة أخرى: يطبّقه scripts/added_editions.py على نصه المستخرج بلا تشكيل، ويقع فيه `times` مرات (مرة إن لم يُذكر)",
  "fixes": [
   {
    "collection": "ibnmajah",
@@ -45120,6 +45120,2321 @@
     "by": "owner",
     "date": "2026-12-28",
     "rule": "المالك: «الأمر المهم اتأكد أن كل الأحاديث موجودة»، وسجله Docs/changes/2026-12-28-missing-hadiths.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:19491",
+   "shamela": 5610,
+   "entry": 98,
+   "find": "في حكمه كلف",
+   "replace": "في حلمه كلف",
+   "item": "خطأ نسخ: «في حكمه كلف» ← «في حلمه كلف»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، ومعجم الطبراني الكبير"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:19515",
+   "shamela": 5610,
+   "entry": 131,
+   "find": "أمامة بن سهيل بن حنيف",
+   "replace": "أمامة بن سهل بن حنيف",
+   "item": "خطأ نسخ: «أمامة بن سهيل بن حنيف» ← «أمامة بن سهل بن حنيف»",
+   "witnesses": [
+    "معجم الطبراني الكبير، ومجمع الزوائد، وصحيح ابن حبان"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:19521",
+   "shamela": 5610,
+   "entry": 138,
+   "find": "وإن البذاء من",
+   "replace": "وإن المذاء من",
+   "item": "خطأ نسخ: «وإن البذاء من» ← «وإن المذاء من»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، وسنن البيهقي الكبرى"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:19521",
+   "shamela": 5610,
+   "entry": 138,
+   "find": "والبذاء: الديوث",
+   "replace": "والمذاء: الديوث",
+   "item": "خطأ نسخ: «والبذاء: الديوث» ← «والمذاء: الديوث»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، وسنن البيهقي الكبرى، وشعب الإيمان"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:19673",
+   "shamela": 5610,
+   "entry": 340,
+   "find": "فيحبوه أهل",
+   "replace": "فيحبه أهل",
+   "item": "خطأ نسخ: «فيحبوه أهل» ← «فيحبه أهل»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، ومسند أحمد، وصحيح ابن حبان"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:19693",
+   "shamela": 5610,
+   "entry": 367,
+   "find": "هي وابنتيها",
+   "replace": "هي وابنتاها",
+   "item": "خطأ نسخ: «هي وابنتيها» ← «هي وابنتاها»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، ومسند أحمد، وشعب الإيمان"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:19739",
+   "shamela": 5610,
+   "entry": 421,
+   "find": "الحارث، عن نوفل",
+   "replace": "الحارث بن نوفل",
+   "item": "خطأ نسخ: «الحارث، عن نوفل» ← «الحارث بن نوفل»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، وسنن البيهقي الكبرى، والمهذب للذهبي"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:19790",
+   "shamela": 5610,
+   "entry": 485,
+   "find": "يقول لأبي: وجدت",
+   "replace": "يقول: إني وجدت",
+   "item": "خطأ نسخ: «يقول لأبي: وجدت» ← «يقول: إني وجدت»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، وشعب الإيمان"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:19880",
+   "shamela": 5610,
+   "entry": 594,
+   "find": "الأسدي يتقلب منه",
+   "replace": "الأسدي يتفلت منه",
+   "item": "خطأ نسخ: «الأسدي يتقلب منه» ← «الأسدي يتفلت منه»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، وفضائل الصحابة لأحمد"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:19922",
+   "shamela": 5610,
+   "entry": 637,
+   "find": "إنما يجيء الله",
+   "replace": "إنما نجى الله",
+   "item": "خطأ نسخ: «إنما يجيء الله» ← «إنما نجى الله»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل. وفضائل الصحابة لأحمد: «نجا»"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:19948",
+   "shamela": 5610,
+   "entry": 666,
+   "find": "بن سروش",
+   "replace": "بن شروس",
+   "item": "خطأ نسخ: «بن سروش» ← «بن شروس»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، وشعب الإيمان"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:19952",
+   "shamela": 5610,
+   "entry": 671,
+   "find": "لا نفقو",
+   "replace": "لا نقفو",
+   "item": "خطأ نسخ: «لا نفقو» ← «لا نقفو»",
+   "witnesses": [
+    "جامع الأحاديث. المصنف لعبد الرزاق، ط دار التأصيل: «نقفوا»"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20003",
+   "shamela": 5610,
+   "entry": 729,
+   "find": "حبان بن عمير العبسي",
+   "replace": "حيان بن عمير القيسي",
+   "item": "خطأ نسخ: «حبان بن عمير العبسي» ← «حيان بن عمير القيسي»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل. اسم حيان بن عمير في 48 كتابًا، ونسبة القيسي في 4"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20071",
+   "shamela": 5610,
+   "entry": 810,
+   "find": "أملاك حفا",
+   "replace": "أملاك حنفاء",
+   "item": "خطأ نسخ: «أملاك حفا» ← «أملاك حنفاء»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، والمصنف لعبد الرزاق، ت الأعظمي، وشعب الإيمان"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20102",
+   "shamela": 5610,
+   "entry": 841,
+   "find": "هوانا على سواك",
+   "replace": "هوانا على هواكم",
+   "item": "خطأ نسخ: «هوانا على سواك» ← «هوانا على هواكم»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، وشرح أصول الاعتقاد للالكائي"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20114",
+   "shamela": 5610,
+   "entry": 854,
+   "find": "نفسي من الدنيا",
+   "replace": "نفسي عن الدنيا",
+   "item": "خطأ نسخ: «نفسي من الدنيا» ← «نفسي عن الدنيا»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، ومصنف ابن أبي شيبة، ومعرفة الصحابة لأبي نعيم"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20198",
+   "shamela": 5610,
+   "entry": 951,
+   "find": "خرب كخرب",
+   "replace": "خرب كخراب",
+   "item": "خطأ نسخ: «خرب كخرب» ← «خرب كخراب»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، والمصنف لعبد الرزاق، ت الأعظمي، وشعب الإيمان"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20274",
+   "shamela": 5610,
+   "entry": 1043,
+   "find": "إسرائيل ذا أذنب",
+   "replace": "إسرائيل إذا أذنب",
+   "item": "خطأ نسخ: «إسرائيل ذا أذنب» ← «إسرائيل إذا أذنب»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، ومعجم الطبراني الكبير، ومجمع الزوائد"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20407",
+   "shamela": 5610,
+   "entry": 1196,
+   "find": "عمر فثلم",
+   "replace": "عمر انثلم",
+   "item": "خطأ نسخ: «عمر فثلم» ← «عمر انثلم»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، ومعجم الطبراني الكبير، وشرح السنة للبغوي"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20427",
+   "shamela": 5610,
+   "entry": 1217,
+   "find": "في قولك",
+   "replace": "في بولك",
+   "item": "خطأ نسخ: «في قولك» ← «في بولك»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، ومسند أحمد، ومجمع الزوائد"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20448",
+   "shamela": 5610,
+   "entry": 1244,
+   "find": "لم يشعب",
+   "replace": "لم يشغب",
+   "item": "خطأ نسخ: «لم يشعب» ← «لم يشغب»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، والزهد لأبي داود، والبخلاء للخطيب"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20547",
+   "shamela": 5610,
+   "entry": 1361,
+   "find": "عن كهيل بن",
+   "replace": "عن كميل بن",
+   "item": "خطأ نسخ: «عن كهيل بن» ← «عن كميل بن»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، ومسند أحمد، وجامع المسانيد لابن الجوزي (وخالفها: التوحيد للمقدسي)"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20593",
+   "shamela": 5610,
+   "entry": 1415,
+   "find": "بعد الغناء",
+   "replace": "بعد الغنى",
+   "item": "خطأ نسخ: «بعد الغناء» ← «بعد الغنى»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، وشعب الإيمان"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20626",
+   "shamela": 5610,
+   "entry": 1453,
+   "find": "فيحولها",
+   "replace": "فيجوبها",
+   "item": "خطأ نسخ: «فيحولها» ← «فيجوبها»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، وجامع المسانيد لابن الجوزي، وجمع الجوامع للسيوطي"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20634",
+   "shamela": 5610,
+   "entry": 1463,
+   "find": "عن أبي عبيدة مولى",
+   "replace": "عن أبي عبيد مولى",
+   "item": "خطأ نسخ: «عن أبي عبيدة مولى» ← «عن أبي عبيد مولى»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل. الاسم معروف: في 45 كتابًا"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20642",
+   "shamela": 5610,
+   "entry": 1472,
+   "find": "من آل العراق",
+   "replace": "من أهل العراق",
+   "item": "خطأ نسخ: «من آل العراق» ← «من أهل العراق»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، ومسند أحمد"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20688",
+   "shamela": 5610,
+   "entry": 1524,
+   "find": "ثابت أبي الحجاج",
+   "replace": "ثابت بن الحجاج",
+   "item": "خطأ نسخ: «ثابت أبي الحجاج» ← «ثابت بن الحجاج»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل. الاسم معروف: في 49 كتابًا"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20702",
+   "shamela": 5610,
+   "entry": 1539,
+   "find": "إلا عممهم",
+   "replace": "إلا عمهم",
+   "item": "خطأ نسخ: «إلا عممهم» ← «إلا عمهم»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، وجمع الجوامع للسيوطي، وجامع الأحاديث"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20706",
+   "shamela": 5610,
+   "entry": 1545,
+   "find": "البشر كما هو",
+   "replace": "البشر فما هو",
+   "item": "خطأ نسخ: «البشر كما هو» ← «البشر فما هو»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، ومسند أحمد"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20711",
+   "shamela": 5610,
+   "entry": 1552,
+   "find": "قتادة: نضعه",
+   "replace": "قتادة: يضعه",
+   "item": "خطأ نسخ: «قتادة: نضعه» ← «قتادة: يضعه»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، ومسند أحمد، وجامع المسانيد لابن كثير"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20724",
+   "shamela": 5610,
+   "entry": 1572,
+   "find": "بن جذيم",
+   "replace": "بن حذيم",
+   "item": "خطأ نسخ: «بن جذيم» ← «بن حذيم»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل. الاسم معروف: في 28 كتابًا"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20740",
+   "shamela": 5610,
+   "entry": 1591,
+   "find": "وقطعوا أوتادكم",
+   "replace": "وقطعوا أوتاركم",
+   "item": "خطأ نسخ: «وقطعوا أوتادكم» ← «وقطعوا أوتاركم»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، والمستدرك"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20760",
+   "shamela": 5610,
+   "entry": 1612,
+   "find": "قال: برأس",
+   "replace": "قال: برسن",
+   "item": "خطأ نسخ: «قال: برأس» ← «قال: برسن»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، والمستدرك"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20790",
+   "shamela": 5610,
+   "entry": 1645,
+   "find": "خرج منها قرن",
+   "replace": "خرج منهم قرن",
+   "times": 3,
+   "item": "خطأ نسخ: «خرج منها قرن» ← «خرج منهم قرن»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، ومسند أحمد، ومجمع الزوائد"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20796",
+   "shamela": 5610,
+   "entry": 1652,
+   "find": "بين يديه أمورا",
+   "replace": "بين يديها أمورا",
+   "item": "خطأ نسخ: «بين يديه أمورا» ← «بين يديها أمورا»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، ومسند أحمد، وشرح السنة للبغوي"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20808",
+   "shamela": 5610,
+   "entry": 1664,
+   "find": "بين الحرثين",
+   "replace": "بين الحرتين",
+   "item": "خطأ نسخ: «بين الحرثين» ← «بين الحرتين»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، ومسند أحمد، وشرح السنة للبغوي"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20810",
+   "shamela": 5610,
+   "entry": 1666,
+   "find": "جابر الحيواني",
+   "replace": "جابر الخيواني",
+   "item": "خطأ نسخ: «جابر الحيواني» ← «جابر الخيواني»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، والمستدرك، والمطالب العالية"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20812",
+   "shamela": 5610,
+   "entry": 1670,
+   "find": "هؤلاء ردة",
+   "replace": "هؤلاء مدة",
+   "item": "خطأ نسخ: «هؤلاء ردة» ← «هؤلاء مدة»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، وشرح السنة للبغوي"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20817",
+   "shamela": 5610,
+   "entry": 1676,
+   "find": "بالله ورسوله",
+   "replace": "بالله ورسله",
+   "item": "خطأ نسخ: «بالله ورسوله» ← «بالله ورسله»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، وسنن أبي داود"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20844",
+   "shamela": 5610,
+   "entry": 1705,
+   "find": "قريش الإجارة",
+   "replace": "قريش الإمارة",
+   "item": "خطأ نسخ: «قريش الإجارة» ← «قريش الإمارة»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، والغيلانيات"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20852",
+   "shamela": 5610,
+   "entry": 1715,
+   "find": "فلقي يحيى",
+   "replace": "فلقيني يحيى",
+   "item": "خطأ نسخ: «فلقي يحيى» ← «فلقيني يحيى»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، ومسند أحمد، والحوض والكوثر لبقي بن مخلد"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20857",
+   "shamela": 5610,
+   "entry": 1721,
+   "find": "إلى كفيه",
+   "replace": "إلى كعبيه",
+   "item": "خطأ نسخ: «إلى كفيه» ← «إلى كعبيه»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، ومسند أحمد، وشرح السنة للبغوي"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20865",
+   "shamela": 5610,
+   "entry": 1729,
+   "find": "فقال: لا ندري",
+   "replace": "فقالا: لا ندري",
+   "item": "خطأ نسخ: «فقال: لا ندري» ← «فقالا: لا ندري»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل. ومعجم الطبراني الكبير: «فقالا: ما ندري»"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20891",
+   "shamela": 5610,
+   "entry": 1755,
+   "find": "فانتقلوا خير",
+   "replace": "فانتقلوا بخير",
+   "item": "خطأ نسخ: «فانتقلوا خير» ← «فانتقلوا بخير»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، وشعب الإيمان، وجامع الأصول"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20925",
+   "shamela": 5610,
+   "entry": 1794,
+   "find": "فرجعت إليهم",
+   "replace": "فرجعت إليهن",
+   "item": "خطأ نسخ: «فرجعت إليهم» ← «فرجعت إليهن»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، ومسند أحمد، وصحيح ابن حبان"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20942",
+   "shamela": 5610,
+   "entry": 1814,
+   "find": "أشهدك الله",
+   "replace": "أنشدك الله",
+   "item": "خطأ نسخ: «أشهدك الله» ← «أنشدك الله»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، وشعب الإيمان"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:20980",
+   "shamela": 5610,
+   "entry": 1856,
+   "find": "حابلق",
+   "replace": "جابلق",
+   "times": 2,
+   "item": "خطأ نسخ: «حابلق» ← «جابلق»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، ومعجم الطبراني الكبير، ومجمع الزوائد"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:21003",
+   "shamela": 5610,
+   "entry": 1886,
+   "find": "لم تسمعوا",
+   "replace": "ألم تسمعوا",
+   "item": "خطأ نسخ: «لم تسمعوا» ← «ألم تسمعوا»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، ومعجم الطبراني الكبير"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:21003",
+   "shamela": 5610,
+   "entry": 1886,
+   "find": "على سقائي",
+   "replace": "على سقياي",
+   "item": "خطأ نسخ: «على سقائي» ← «على سقياي»",
+   "witnesses": [
+    "المصنف لعبد الرزاق، ط دار التأصيل، ومعجم الطبراني الكبير، ومسند البزار (البحر الزخار)"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:21031",
+   "shamela": 5610,
+   "entry": 1920,
+   "find": "الصبر من الإنسان",
+   "replace": "الصبر من الإيمان",
+   "item": "خطأ نسخ: «الصبر من الإنسان» ← «الصبر من الإيمان»",
+   "witnesses": [
+    "شعب الإيمان، ومجموع ابن الحمامي. المصنف لعبد الرزاق، ط دار التأصيل"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:t9932",
+   "shamela": 84,
+   "entry": 2592,
+   "find": "مالأ",
+   "replace": "مالك",
+   "item": "خطأ نسخ: «مالأ» ← «مالك»",
+   "witnesses": [
+    "مسند أحمد، ومسند البزار (البحر الزخار)، وسنن الترمذي"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:t18885",
+   "shamela": 84,
+   "entry": 4526,
+   "find": "ثلثي الدية",
+   "replace": "ثلثا الدية",
+   "item": "خطأ نسخ: «ثلثي الدية» ← «ثلثا الدية»",
+   "witnesses": [
+    "سنن البيهقي الكبرى، والمهذب للذهبي"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:57.11",
+   "shamela": 1428,
+   "entry": 73,
+   "find": "من ابن آدم مضغة",
+   "replace": "في ابن آدم مضغة",
+   "item": "خطأ نسخ: «من ابن آدم مضغة» ← «في ابن آدم مضغة»",
+   "witnesses": [
+    "مسند الطيالسي. ومعجم الطبراني نفسه من طريق أخرى: «في ابن آدم مضغة»"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:126.11",
+   "shamela": 1428,
+   "entry": 142,
+   "find": "محمد بن عمر بن خالد",
+   "replace": "محمد بن عمرو بن خالد",
+   "item": "خطأ نسخ: «محمد بن عمر بن خالد» ← «محمد بن عمرو بن خالد»",
+   "witnesses": [
+    "شيخ الطبراني، واسمه كذلك في 40 كتابًا"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k72",
+   "shamela": 12862,
+   "entry": 50,
+   "find": "فرفع لي بيتين",
+   "replace": "فرفع لي بيتان",
+   "item": "خطأ نسخ: «فرفع لي بيتين» ← «فرفع لي بيتان»",
+   "witnesses": [
+    "معجم الطبراني الكبير، ومجمع الزوائد، ومختصر زوائد البزار لابن حجر"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k72",
+   "shamela": 12862,
+   "entry": 50,
+   "find": "جبل لي",
+   "replace": "جمل لي",
+   "item": "خطأ نسخ: «جبل لي» ← «جمل لي»",
+   "witnesses": [
+    "معجم الطبراني الكبير، ومجمع الزوائد، ومختصر زوائد البزار لابن حجر"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k328",
+   "shamela": 12862,
+   "entry": 160,
+   "find": "عن أبي سعيد، عن عكرمة",
+   "replace": "عن أبي سعد، عن عكرمة",
+   "item": "خطأ نسخ: «عن أبي سعيد، عن عكرمة» ← «عن أبي سعد، عن عكرمة»",
+   "witnesses": [
+    "مختصر زوائد البزار لابن حجر، ومسند أبي يعلى، والمطالب العالية"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k384",
+   "shamela": 12862,
+   "entry": 190,
+   "find": "الغلابي",
+   "replace": "الغيلاني",
+   "item": "خطأ نسخ: «الغلابي» ← «الغيلاني»",
+   "witnesses": [
+    "مختصر زوائد البزار لابن حجر، وإتحاف الخيرة"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k519",
+   "shamela": 12862,
+   "entry": 246,
+   "find": "عن مقيم",
+   "replace": "عن مقسم",
+   "item": "خطأ نسخ: «عن مقيم» ← «عن مقسم»",
+   "witnesses": [
+    "نصب الراية، ونخب الأفكار"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k635",
+   "shamela": 12862,
+   "entry": 299,
+   "find": "نعمله",
+   "replace": "نعلمه",
+   "item": "خطأ نسخ: «نعمله» ← «نعلمه»",
+   "witnesses": [
+    "مختصر زوائد البزار لابن حجر، وإتحاف الخيرة"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k635",
+   "shamela": 12862,
+   "entry": 299,
+   "find": "بجالة",
+   "replace": "مجالد",
+   "item": "خطأ نسخ: «بجالة» ← «مجالد»",
+   "witnesses": [
+    "مختصر زوائد البزار لابن حجر، وإتحاف الخيرة"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k635",
+   "shamela": 12862,
+   "entry": 299,
+   "find": "احتضنها فسكت",
+   "replace": "احتضنها فسكنت",
+   "item": "خطأ نسخ: «احتضنها فسكت» ← «احتضنها فسكنت»",
+   "witnesses": [
+    "مجمع الزوائد، وإتحاف الخيرة"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k642",
+   "shamela": 12862,
+   "entry": 303,
+   "find": "نعمله",
+   "replace": "نعلمه",
+   "item": "خطأ نسخ: «نعمله» ← «نعلمه»",
+   "witnesses": [
+    "مختصر زوائد البزار لابن حجر. والعبارة نفسها «لا نعلمه» في سائر كلام البزار"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k651",
+   "shamela": 12862,
+   "entry": 307,
+   "find": "نعمله",
+   "replace": "نعلمه",
+   "item": "خطأ نسخ: «نعمله» ← «نعلمه»",
+   "witnesses": [
+    "مختصر زوائد البزار لابن حجر. والعبارة نفسها «لا نعلمه» في سائر كلام البزار"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k717",
+   "shamela": 12862,
+   "entry": 340,
+   "find": "بشر بن عمرو",
+   "replace": "بشر بن عمر",
+   "item": "خطأ نسخ: «بشر بن عمرو» ← «بشر بن عمر»",
+   "witnesses": [
+    "مختصر زوائد البزار لابن حجر. الاسم معروف: في 162 كتابًا"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k753",
+   "shamela": 12862,
+   "entry": 355,
+   "find": "مسلم الحرمي",
+   "replace": "مسلم الجرمي",
+   "item": "خطأ نسخ: «مسلم الحرمي» ← «مسلم الجرمي»",
+   "witnesses": [
+    "مختصر زوائد البزار لابن حجر، وسنن البيهقي الكبرى، ونصب الراية"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k816",
+   "shamela": 12862,
+   "entry": 381,
+   "find": "الصرفي",
+   "replace": "الصيرفي",
+   "item": "خطأ نسخ: «الصرفي» ← «الصيرفي»",
+   "witnesses": [
+    "مختصر زوائد البزار لابن حجر، ونصب الراية"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k870",
+   "shamela": 12862,
+   "entry": 406,
+   "find": "المعافري",
+   "replace": "المعاوي",
+   "item": "خطأ نسخ: «المعافري» ← «المعاوي»",
+   "witnesses": [
+    "مختصر زوائد البزار لابن حجر، والآحاد والمثاني"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k931",
+   "shamela": 12862,
+   "entry": 436,
+   "find": "ووصيفه",
+   "replace": "أو وصيفه",
+   "item": "خطأ نسخ: «ووصيفه» ← «أو وصيفه»",
+   "witnesses": [
+    "مجمع الزوائد، ومختصر زوائد البزار لابن حجر"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k962",
+   "shamela": 12862,
+   "entry": 452,
+   "find": "جعفر العقيلي",
+   "replace": "جعفر النفيلي",
+   "item": "خطأ نسخ: «جعفر العقيلي» ← «جعفر النفيلي»",
+   "witnesses": [
+    "مختصر زوائد البزار لابن حجر. الاسم معروف: في 70 كتابًا"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k1144",
+   "shamela": 12862,
+   "entry": 528,
+   "find": "وليس بأميرين",
+   "replace": "وليسا بأميرين",
+   "item": "خطأ نسخ: «وليس بأميرين» ← «وليسا بأميرين»",
+   "witnesses": [
+    "مجمع الزوائد، ومختصر زوائد البزار لابن حجر، والأحكام الوسطى"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k1285",
+   "shamela": 12862,
+   "entry": 585,
+   "find": "ثلاثة مرات",
+   "replace": "ثلاث مرات",
+   "times": 2,
+   "item": "خطأ نسخ: «ثلاثة مرات» ← «ثلاث مرات»",
+   "witnesses": [
+    "مجمع الزوائد، ومختصر زوائد البزار لابن حجر"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k1347",
+   "shamela": 12862,
+   "entry": 614,
+   "find": "يقتضيه",
+   "replace": "يقضيه",
+   "item": "خطأ نسخ: «يقتضيه» ← «يقضيه»",
+   "witnesses": [
+    "مجمع الزوائد، والإيماء إلى زوائد الأمالي"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k1388",
+   "shamela": 12862,
+   "entry": 634,
+   "find": "فلقني",
+   "replace": "فلقنني",
+   "item": "خطأ نسخ: «فلقني» ← «فلقنني»",
+   "witnesses": [
+    "مجمع الزوائد، ومختصر زوائد البزار لابن حجر، وجمع الجوامع للسيوطي"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k1403",
+   "shamela": 12862,
+   "entry": 641,
+   "find": "العطري",
+   "replace": "الفطري",
+   "item": "خطأ نسخ: «العطري» ← «الفطري»",
+   "witnesses": [
+    "موارد الظمآن. الاسم معروف: في 32 كتابًا"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k1450",
+   "shamela": 12862,
+   "entry": 662,
+   "find": "قضيت حاجتها",
+   "replace": "قضت حاجتها",
+   "item": "خطأ نسخ: «قضيت حاجتها» ← «قضت حاجتها»",
+   "witnesses": [
+    "مجمع الزوائد، ومختصر زوائد البزار لابن حجر، وإتحاف الخيرة"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k1453",
+   "shamela": 12862,
+   "entry": 664,
+   "find": "الموءدة",
+   "replace": "الموءودة",
+   "item": "خطأ نسخ: «الموءدة» ← «الموءودة»",
+   "witnesses": [
+    "مجمع الزوائد، ومختصر زوائد البزار لابن حجر، وإتحاف الخيرة"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k1465",
+   "shamela": 12862,
+   "entry": 669,
+   "find": "بن حيان",
+   "replace": "بن حبان",
+   "item": "خطأ نسخ: «بن حيان» ← «بن حبان»",
+   "witnesses": [
+    "مختصر زوائد البزار لابن حجر، والمهذب للذهبي، وموارد الظمآن"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k1650",
+   "shamela": 12862,
+   "entry": 749,
+   "find": "أبي خيثمة",
+   "replace": "أبي حثمة",
+   "item": "خطأ نسخ: «أبي خيثمة» ← «أبي حثمة»",
+   "witnesses": [
+    "«ابن أبي حثمة عن الشفاء» في 30 كتابًا"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k1688",
+   "shamela": 12862,
+   "entry": 765,
+   "find": "محمد بن عمران",
+   "replace": "محمد بن حمران",
+   "item": "خطأ نسخ: «محمد بن عمران» ← «محمد بن حمران»",
+   "witnesses": [
+    "مختصر زوائد البزار لابن حجر، والكنى للدولابي"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k1748",
+   "shamela": 12862,
+   "entry": 796,
+   "find": "عن بشر بن عبيد",
+   "replace": "عن بسر بن عبيد",
+   "item": "خطأ نسخ: «عن بشر بن عبيد» ← «عن بسر بن عبيد»",
+   "witnesses": [
+    "صحيح ابن حبان، وموارد الظمآن"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k1753",
+   "shamela": 12862,
+   "entry": 798,
+   "find": "ثنا أبيه",
+   "replace": "عن أبيه",
+   "item": "خطأ نسخ: «ثنا أبيه» ← «عن أبيه»",
+   "witnesses": [
+    "مختصر زوائد البزار لابن حجر، وصحيح ابن حبان، وموارد الظمآن"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k1756",
+   "shamela": 12862,
+   "entry": 799,
+   "find": "ويعطينا عن ذلك",
+   "replace": "ويعطينا على ذلك",
+   "item": "خطأ نسخ: «ويعطينا عن ذلك» ← «ويعطينا على ذلك»",
+   "witnesses": [
+    "المهذب للذهبي، وجامع المسانيد لابن الجوزي"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k1756",
+   "shamela": 12862,
+   "entry": 799,
+   "find": "نعلمه على جابر",
+   "replace": "نعلمه عن جابر",
+   "item": "خطأ نسخ: «نعلمه على جابر» ← «نعلمه عن جابر»",
+   "witnesses": [
+    "صحيح ابن حبان، وموارد الظمآن، والمطالب العالية"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k1762",
+   "shamela": 12862,
+   "entry": 805,
+   "find": "وهو عن جمل",
+   "replace": "وهو على جمل",
+   "item": "خطأ نسخ: «وهو عن جمل» ← «وهو على جمل»",
+   "witnesses": [
+    "مجمع الزوائد، ومختصر زوائد البزار لابن حجر، ومصنف ابن أبي شيبة"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k1792",
+   "shamela": 12862,
+   "entry": 817,
+   "find": "عبد العزير",
+   "replace": "عبد العزيز",
+   "item": "خطأ نسخ: «عبد العزير» ← «عبد العزيز»",
+   "witnesses": [
+    "معجم الطبراني الكبير، ومختصر زوائد البزار لابن حجر، ومعرفة الصحابة لأبي نعيم"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k1798",
+   "shamela": 12862,
+   "entry": 821,
+   "find": "فنسبه",
+   "replace": "فنسيه",
+   "item": "خطأ نسخ: «فنسبه» ← «فنسيه»",
+   "witnesses": [
+    "مجمع الزوائد، ومختصر زوائد البزار لابن حجر، وجمع الفوائد"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k2021",
+   "shamela": 12862,
+   "entry": 918,
+   "find": "أبي عمرة",
+   "replace": "أبي عمرو",
+   "item": "خطأ نسخ: «أبي عمرة» ← «أبي عمرو»",
+   "witnesses": [
+    "مختصر زوائد البزار لابن حجر. الاسم معروف: في 25 كتابًا"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k2173",
+   "shamela": 12862,
+   "entry": 977,
+   "find": "بن جناب",
+   "replace": "بن خباب",
+   "item": "خطأ نسخ: «بن جناب» ← «بن خباب»",
+   "witnesses": [
+    "مختصر زوائد البزار لابن حجر، ومجمع البحرين"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k2192",
+   "shamela": 12862,
+   "entry": 985,
+   "find": "يأتوهن",
+   "replace": "يأتونهن",
+   "item": "خطأ نسخ: «يأتوهن» ← «يأتونهن»",
+   "witnesses": [
+    "مجمع الزوائد، ومختصر زوائد البزار لابن حجر، وسنن سعيد بن منصور"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k2220",
+   "shamela": 12862,
+   "entry": 997,
+   "find": "الحرثان",
+   "replace": "الخرتان",
+   "item": "خطأ نسخ: «الحرثان» ← «الخرتان»",
+   "witnesses": [
+    "مجمع الزوائد، ومختصر زوائد البزار لابن حجر"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k2363",
+   "shamela": 12862,
+   "entry": 1054,
+   "find": "وخيرهم مرضعا",
+   "replace": "وخيرهم موضعا",
+   "item": "خطأ نسخ: «وخيرهم مرضعا» ← «وخيرهم موضعا»",
+   "witnesses": [
+    "مجمع الزوائد، ومختصر زوائد البزار لابن حجر"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k2374",
+   "shamela": 12862,
+   "entry": 1061,
+   "find": "ثم دعا فقال",
+   "replace": "ثم دعاني فقال",
+   "item": "خطأ نسخ: «ثم دعا فقال» ← «ثم دعاني فقال»",
+   "witnesses": [
+    "مجمع الزوائد، وجامع المسانيد لابن كثير"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k2805",
+   "shamela": 12862,
+   "entry": 1248,
+   "find": "طالب بن جبير",
+   "replace": "طالب بن حبيب",
+   "item": "خطأ نسخ: «طالب بن جبير» ← «طالب بن حبيب»",
+   "witnesses": [
+    "الأحكام الكبرى لعبد الحق. الاسم معروف: في 25 كتابًا"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k2805",
+   "shamela": 12862,
+   "entry": 1248,
+   "find": "من خالف رسول",
+   "replace": "من أخاف رسول",
+   "item": "خطأ نسخ: «من خالف رسول» ← «من أخاف رسول»",
+   "witnesses": [
+    "إتحاف الخيرة، ومسند الطيالسي"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k2913",
+   "shamela": 12862,
+   "entry": 1293,
+   "find": "قيس بن جبير",
+   "replace": "قيس بن حبتر",
+   "item": "خطأ نسخ: «قيس بن جبير» ← «قيس بن حبتر»",
+   "witnesses": [
+    "مختصر زوائد البزار لابن حجر، والمطالب العالية، وإتحاف الخيرة"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k2927",
+   "shamela": 12862,
+   "entry": 1298,
+   "find": "الله عمد لمن",
+   "replace": "الله عهد لمن",
+   "item": "خطأ نسخ: «الله عمد لمن» ← «الله عهد لمن»",
+   "witnesses": [
+    "مجمع الزوائد، ومختصر زوائد البزار لابن حجر، وجامع الأحاديث"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k2932",
+   "shamela": 12862,
+   "entry": 1300,
+   "find": "بن حوأب",
+   "replace": "بن جواب",
+   "item": "خطأ نسخ: «بن حوأب» ← «بن جواب»",
+   "witnesses": [
+    "الاسم معروف: في 84 كتابًا"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k3015",
+   "shamela": 12862,
+   "entry": 1329,
+   "find": "أسنمة البعير",
+   "replace": "أسنمة البقر",
+   "item": "خطأ نسخ: «أسنمة البعير» ← «أسنمة البقر»",
+   "witnesses": [
+    "معجم الطبراني الكبير، ومختصر زوائد البزار لابن حجر، وجامع المسانيد لابن كثير"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k3045",
+   "shamela": 12862,
+   "entry": 1344,
+   "find": "عقبة بن سيار",
+   "replace": "عقبة بن سنان",
+   "item": "خطأ نسخ: «عقبة بن سيار» ← «عقبة بن سنان»",
+   "witnesses": [
+    "مختصر زوائد البزار لابن حجر، وسنن الترمذي"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k3069",
+   "shamela": 12862,
+   "entry": 1354,
+   "find": "القميص النصيف",
+   "replace": "القميص النظيف",
+   "item": "خطأ نسخ: «القميص النصيف» ← «القميص النظيف»",
+   "witnesses": [
+    "مختصر زوائد البزار لابن حجر، والأحكام الكبرى لعبد الحق، والأحكام الوسطى"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k3196",
+   "shamela": 12862,
+   "entry": 1407,
+   "find": "عمرو، وعن زيد",
+   "replace": "عمرو، عن زيد",
+   "item": "خطأ نسخ: «عمرو، وعن زيد» ← «عمرو، عن زيد»",
+   "witnesses": [
+    "مختصر زوائد البزار لابن حجر، وموارد الظمآن، والدعاء للطبراني"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k3238",
+   "shamela": 12862,
+   "entry": 1424,
+   "find": "روى عمر بن مالك",
+   "replace": "روى عمرو بن مالك",
+   "item": "خطأ نسخ: «روى عمر بن مالك» ← «روى عمرو بن مالك»",
+   "witnesses": [
+    "مسند أبي يعلى، والمطالب العالية"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k3282",
+   "shamela": 12862,
+   "entry": 1443,
+   "find": "ﷺ بقول",
+   "replace": "ﷺ يقول",
+   "item": "خطأ نسخ: «ﷺ بقول» ← «ﷺ يقول»",
+   "witnesses": [
+    "مجمع الزوائد، ومختصر زوائد البزار لابن حجر"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k3459",
+   "shamela": 12862,
+   "entry": 1512,
+   "find": "لصاحبكم عبد الله",
+   "replace": "لصاحبكم عند الله",
+   "item": "خطأ نسخ: «لصاحبكم عبد الله» ← «لصاحبكم عند الله»",
+   "witnesses": [
+    "مجمع الزوائد، وشعب الإيمان، والمستدرك"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k3543",
+   "shamela": 12862,
+   "entry": 1553,
+   "find": "لا يدخلون",
+   "replace": "لا يدخلوها",
+   "item": "خطأ نسخ: «لا يدخلون» ← «لا يدخلوها»",
+   "witnesses": [
+    "مسند أحمد، ومعجم الطبراني الكبير، ومعرفة الصحابة لأبي نعيم"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k3637",
+   "shamela": 12862,
+   "entry": 1592,
+   "find": "بن عبد الجبار",
+   "replace": "بن عبد المجيد",
+   "item": "خطأ نسخ: «بن عبد الجبار» ← «بن عبد المجيد»",
+   "witnesses": [
+    "مختصر زوائد البزار لابن حجر. الاسم معروف: في 104 كتب"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:t1352",
+   "shamela": 84,
+   "entry": 600,
+   "find": "إبراهيتم",
+   "replace": "إبراهيم",
+   "item": "خطأ نسخ: «إبراهيتم» ← «إبراهيم»",
+   "witnesses": [
+    "السياق: حرف زائد"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:t9923",
+   "shamela": 84,
+   "entry": 2590,
+   "find": "والمزوة",
+   "replace": "والمروة",
+   "item": "خطأ نسخ: «والمزوة» ← «والمروة»",
+   "witnesses": [
+    "السياق: نقطة زائدة"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "abdurrazzaq",
+   "id": "abdurrazzaq:t9967",
+   "shamela": 84,
+   "entry": 2596,
+   "find": "متعة لم",
+   "replace": "متعة لكم",
+   "item": "خطأ نسخ: «متعة لم» ← «متعة لكم»",
+   "witnesses": [
+    "السياق"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:14466",
+   "shamela": 1353,
+   "entry": 842,
+   "find": "عبد العزير",
+   "replace": "عبد العزيز",
+   "item": "خطأ نسخ: «عبد العزير» ← «عبد العزيز»",
+   "witnesses": [
+    "السياق: علي بن عبد العزيز شيخ الطبراني"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:14557",
+   "shamela": 1353,
+   "entry": 933,
+   "find": "عبد العزير",
+   "replace": "عبد العزيز",
+   "item": "خطأ نسخ: «عبد العزير» ← «عبد العزيز»",
+   "witnesses": [
+    "السياق: علي بن عبد العزيز شيخ الطبراني"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaraniawsat",
+   "id": "tabaraniawsat:3700m7",
+   "shamela": 602,
+   "entry": 15,
+   "find": "لم يروه هذا",
+   "replace": "لم يرو هذا",
+   "item": "خطأ نسخ: «لم يروه هذا» ← «لم يرو هذا»",
+   "witnesses": [
+    "السياق: عبارة الطبراني المطردة: «لم يرو هذا الحديث»"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k652",
+   "shamela": 12862,
+   "entry": 307,
+   "find": "نعمله",
+   "replace": "نعلمه",
+   "item": "خطأ نسخ: «نعمله» ← «نعلمه»",
+   "witnesses": [
+    "السياق: العبارة نفسها «لا نعلمه» في سائر كلام البزار"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "bazzar",
+   "id": "bazzar:k2710",
+   "shamela": 12862,
+   "entry": 1205,
+   "find": "يجنين",
+   "replace": "بحنين",
+   "item": "خطأ نسخ: «يجنين» ← «بحنين»",
+   "witnesses": [
+    "السياق"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:13823",
+   "shamela": 1353,
+   "entry": 199,
+   "find": "وعبدالرحمن",
+   "replace": "وعبد الرحمن",
+   "item": "كلمتان ملتصقتان: «وعبدالرحمن» ← «وعبد الرحمن»",
+   "witnesses": [
+    "الحروف كما هي، والزيادة مسافة وحدها"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:13959",
+   "shamela": 1353,
+   "entry": 335,
+   "find": "وعبدالسلام",
+   "replace": "وعبد السلام",
+   "item": "كلمتان ملتصقتان: «وعبدالسلام» ← «وعبد السلام»",
+   "witnesses": [
+    "الحروف كما هي، والزيادة مسافة وحدها"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:13990",
+   "shamela": 1353,
+   "entry": 366,
+   "find": "عبدالقيس",
+   "replace": "عبد القيس",
+   "item": "كلمتان ملتصقتان: «عبدالقيس» ← «عبد القيس»",
+   "witnesses": [
+    "الحروف كما هي، والزيادة مسافة وحدها"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:14030",
+   "shamela": 1353,
+   "entry": 406,
+   "find": "وعبيدالله",
+   "replace": "وعبيد الله",
+   "item": "كلمتان ملتصقتان: «وعبيدالله» ← «وعبيد الله»",
+   "witnesses": [
+    "الحروف كما هي، والزيادة مسافة وحدها"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:14042",
+   "shamela": 1353,
+   "entry": 418,
+   "find": "لاتسبوا",
+   "replace": "لا تسبوا",
+   "item": "كلمتان ملتصقتان: «لاتسبوا» ← «لا تسبوا»",
+   "witnesses": [
+    "الحروف كما هي، والزيادة مسافة وحدها"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:14161",
+   "shamela": 1353,
+   "entry": 537,
+   "find": "لايراني",
+   "replace": "لا يراني",
+   "item": "كلمتان ملتصقتان: «لايراني» ← «لا يراني»",
+   "witnesses": [
+    "الحروف كما هي، والزيادة مسافة وحدها"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:14175",
+   "shamela": 1353,
+   "entry": 551,
+   "find": "وعبدالله",
+   "replace": "وعبد الله",
+   "item": "كلمتان ملتصقتان: «وعبدالله» ← «وعبد الله»",
+   "witnesses": [
+    "الحروف كما هي، والزيادة مسافة وحدها"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:14329",
+   "shamela": 1353,
+   "entry": 705,
+   "find": "لاصام",
+   "replace": "لا صام",
+   "item": "كلمتان ملتصقتان: «لاصام» ← «لا صام»",
+   "witnesses": [
+    "الحروف كما هي، والزيادة مسافة وحدها"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:14441",
+   "shamela": 1353,
+   "entry": 817,
+   "find": "وعبدالله",
+   "replace": "وعبد الله",
+   "item": "كلمتان ملتصقتان: «وعبدالله» ← «وعبد الله»",
+   "witnesses": [
+    "الحروف كما هي، والزيادة مسافة وحدها"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:14500",
+   "shamela": 1353,
+   "entry": 876,
+   "find": "وعبدالله",
+   "replace": "وعبد الله",
+   "item": "كلمتان ملتصقتان: «وعبدالله» ← «وعبد الله»",
+   "witnesses": [
+    "الحروف كما هي، والزيادة مسافة وحدها"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:14523",
+   "shamela": 1353,
+   "entry": 899,
+   "find": "وعبدالله",
+   "replace": "وعبد الله",
+   "item": "كلمتان ملتصقتان: «وعبدالله» ← «وعبد الله»",
+   "witnesses": [
+    "الحروف كما هي، والزيادة مسافة وحدها"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:8.11",
+   "shamela": 1428,
+   "entry": 24,
+   "find": "وعبدالرحمن",
+   "replace": "وعبد الرحمن",
+   "item": "كلمتان ملتصقتان: «وعبدالرحمن» ← «وعبد الرحمن»",
+   "witnesses": [
+    "الحروف كما هي، والزيادة مسافة وحدها"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:13.11",
+   "shamela": 1428,
+   "entry": 29,
+   "find": "وعبدالله",
+   "replace": "وعبد الله",
+   "item": "كلمتان ملتصقتان: «وعبدالله» ← «وعبد الله»",
+   "witnesses": [
+    "الحروف كما هي، والزيادة مسافة وحدها"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:95.11",
+   "shamela": 1428,
+   "entry": 111,
+   "find": "وعبدالله",
+   "replace": "وعبد الله",
+   "item": "كلمتان ملتصقتان: «وعبدالله» ← «وعبد الله»",
+   "witnesses": [
+    "الحروف كما هي، والزيادة مسافة وحدها"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:123.11",
+   "shamela": 1428,
+   "entry": 139,
+   "find": "أبوالأحوص",
+   "replace": "أبو الأحوص",
+   "item": "كلمتان ملتصقتان: «أبوالأحوص» ← «أبو الأحوص»",
+   "witnesses": [
+    "الحروف كما هي، والزيادة مسافة وحدها"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:128.11",
+   "shamela": 1428,
+   "entry": 144,
+   "find": "أبوحصين",
+   "replace": "أبو حصين",
+   "item": "كلمتان ملتصقتان: «أبوحصين» ← «أبو حصين»",
+   "witnesses": [
+    "الحروف كما هي، والزيادة مسافة وحدها"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:179.11",
+   "shamela": 1428,
+   "entry": 195,
+   "find": "عبدالسلام",
+   "replace": "عبد السلام",
+   "item": "كلمتان ملتصقتان: «عبدالسلام» ← «عبد السلام»",
+   "witnesses": [
+    "الحروف كما هي، والزيادة مسافة وحدها"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:197.11",
+   "shamela": 1428,
+   "entry": 213,
+   "find": "وعبدالله",
+   "replace": "وعبد الله",
+   "item": "كلمتان ملتصقتان: «وعبدالله» ← «وعبد الله»",
+   "witnesses": [
+    "الحروف كما هي، والزيادة مسافة وحدها"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:198.11",
+   "shamela": 1428,
+   "entry": 214,
+   "find": "عبدالصمد",
+   "replace": "عبد الصمد",
+   "item": "كلمتان ملتصقتان: «عبدالصمد» ← «عبد الصمد»",
+   "witnesses": [
+    "الحروف كما هي، والزيادة مسافة وحدها"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:204.11",
+   "shamela": 1428,
+   "entry": 220,
+   "find": "عبدالمؤمن",
+   "replace": "عبد المؤمن",
+   "item": "كلمتان ملتصقتان: «عبدالمؤمن» ← «عبد المؤمن»",
+   "witnesses": [
+    "الحروف كما هي، والزيادة مسافة وحدها"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
+   }
+  },
+  {
+   "collection": "tabaranikabir",
+   "id": "tabaranikabir:208.11",
+   "shamela": 1428,
+   "entry": 224,
+   "find": "عبدالصمد",
+   "replace": "عبد الصمد",
+   "item": "كلمتان ملتصقتان: «عبدالصمد» ← «عبد الصمد»",
+   "witnesses": [
+    "الحروف كما هي، والزيادة مسافة وحدها"
+   ],
+   "decision": {
+    "by": "owner",
+    "date": "2026-12-28",
+    "rule": "المالك: «طبّق الموصى به»، جوابًا عن سؤال تطبيق التصحيحات في Docs/changes/2026-12-28-added-editions-errors.md"
    }
   }
  ]

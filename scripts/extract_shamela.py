@@ -2017,7 +2017,7 @@ def main(collection: str, book_id: str, witness: bool = False) -> int:
     fixes_path = ROOT / "decisions" / "source-fixes.json"
     if fixes_path.exists():
         for f in json.loads(fixes_path.read_text(encoding="utf-8"))["fixes"]:
-            if f["shamela"] == ex.book_id:
+            if f["shamela"] == ex.book_id and "id" not in f:   # ما فيه id لحديث مضاف (added_editions.py)
                 ex.fixes.setdefault(f["entry"], []).append(f)
     for t in toc:
         if t.get("level") == 2:

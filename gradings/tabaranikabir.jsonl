@@ -4361,6 +4361,7 @@
 {"id":"tabaranikabir:14032","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5854)","source":"albani-works"}
 {"id":"tabaranikabir:14033","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (955)","source":"albani-works"}
 {"id":"tabaranikabir:14035","by":"haythami","text":"رواه الطبراني في الكبير وفيه أبو بحر البكراوي قال أحمد: طرح الناس حديثه، وقال بعضهم: يكتب حديثه وضعفه ابن معين وغيره.","ref":"مجمع الزوائد (3054)","source":"majma-zawaid"}
+{"id":"tabaranikabir:14042","by":"haythami","text":"رواه الطبراني في الأوسط والكبير، وإسناده حسن، فيه ضعفاء وثقوا.","qualified":true,"ref":"مجمع الزوائد (16623)","source":"majma-zawaid"}
 {"id":"tabaranikabir:14044","by":"haythami","text":"رواه أبو يعلى، والطبراني، وفيه عكرمة بن خالد بن سلمة، وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (7233)","source":"majma-zawaid"}
 {"id":"tabaranikabir:14046","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (3506) | صحيح الجامع (5716)","source":"albani-works"}
 {"id":"tabaranikabir:14060","by":"haythami","text":"رواه الطبراني في الكبير وإسناده حسن \".","isnad":"hasan","ref":"مجمع الزوائد (2141)","source":"majma-zawaid"}
