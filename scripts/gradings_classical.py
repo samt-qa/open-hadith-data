@@ -245,18 +245,24 @@ def overlap(m, t):
     return n / len(m), n / (hi - lo), lo, hi
 
 
+# مواضع تساوى فيها أكثر من حديث في اللفظ، وعُيّن الصواب بالقراءة: الصحابي والراوي الذي ذكره الهيثمي
+READ = {(623, "ahmad"): "ahmad:16916", (3459, "bazzar"): "bazzar:1220"}
+
+
 def match(job):
     """معرّف الحديث الوحيد الذي عليه عبارة الهيثمي، أو سبب الترك."""
     book, m, co, names = job["book"], job["m"], job["co"], job["names"]
+    if (job["n"], book) in READ:
+        return READ[job["n"], book], "read", 1.0, 1.0
     rows, index = RECORDS[book]
     score = collections.Counter()
-    for g in set(zip(m, m[1:])):
+    for g in sorted(set(zip(m, m[1:]))):
         s = index.get(g, ())
         if len(s) <= 3000:
             for i in s:
                 score[i] += 1 / (1 + len(s)) ** .3
     found = []
-    for i, _ in score.most_common(25):
+    for i, _ in sorted(score.items(), key=lambda x: (-round(x[1], 9), x[0]))[:100]:
         rid, t, head, before = rows[i]
         at = [k for k, x in enumerate(t) if x not in STOP]
         a, d, lo, hi = overlap(m, [t[k] for k in at])
@@ -421,7 +427,7 @@ def dhahabi():
             continue
         c = content(tokens(had[n]))
         score = collections.Counter()
-        for g in set(zip(c, c[1:], c[2:])):
+        for g in sorted(set(zip(c, c[1:], c[2:]))):
             for i in index.get(g, ()):
                 score[i] += 1
         best = []

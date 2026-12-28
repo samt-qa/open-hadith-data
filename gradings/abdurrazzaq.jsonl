@@ -15,6 +15,7 @@
 {"id":"abdurrazzaq:8605","by":"albani","text":"ضعيف موقوف","hadith":"daif","flaws":["mawquf"],"scope":"matn","ref":"ضعيف الترغيب والترهيب (681) | ضعيف الترغيب والترهيب (1371)","source":"albani-works"}
 {"id":"abdurrazzaq:8609","by":"albani","text":"ضعيف موقوف","hadith":"daif","flaws":["mawquf"],"scope":"matn","ref":"ضعيف الترغيب والترهيب (1370)","source":"albani-works"}
 {"id":"abdurrazzaq:8833","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","part":true,"ref":"السلسلة الضعيفة (4035)","source":"albani-works"}
+{"id":"abdurrazzaq:t9905","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (5352)","source":"albani-works"}
 {"id":"abdurrazzaq:9675","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (3882) | ضعيف الجامع (3735)","source":"albani-works"}
 {"id":"abdurrazzaq:9683","by":"albani","text":"منكر بهذا التمام","hadith":"munkar","qualified":true,"scope":"matn","ref":"السلسلة الضعيفة (6910)","source":"albani-works"}
 {"id":"abdurrazzaq:9700","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (7007) | ضعيف الجامع (777)","source":"albani-works"}
@@ -30,3 +31,10 @@
 {"id":"abdurrazzaq:15860","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (6287)","source":"albani-works"}
 {"id":"abdurrazzaq:18454","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (6938)","source":"albani-works"}
 {"id":"abdurrazzaq:18642","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1559)","source":"albani-works"}
+{"id":"abdurrazzaq:19580","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4524) | ضعيف الجامع (5306)","source":"albani-works"}
+{"id":"abdurrazzaq:19825","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (4332)","source":"albani-works"}
+{"id":"abdurrazzaq:20151","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (1606)","source":"albani-works"}
+{"id":"abdurrazzaq:20212","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","part":true,"ref":"ضعيف الجامع (2815)","source":"albani-works"}
+{"id":"abdurrazzaq:20742","by":"albani","text":"صحيح لغيره موقوف","hadith":"sahih","flaws":["mawquf"],"scope":"matn","ref":"صحيح الترغيب والترهيب (111)","source":"albani-works"}
+{"id":"abdurrazzaq:20818","by":"albani","text":"وهذا إسناد صحيح","isnad":"sahih","part":true,"ref":"السلسلة الصحيحة (3256)","source":"albani-works"}
+{"id":"abdurrazzaq:20825","by":"albani","text":"ضعيف جدا بلفظ: أمتي","hadith":"daif_jiddan","qualified":true,"scope":"matn","ref":"السلسلة الضعيفة (6088)","source":"albani-works"}

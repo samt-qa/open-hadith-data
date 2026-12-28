@@ -12054,6 +12054,7 @@
 {"id":"ahmad:8269","by":"arnaout","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
 {"id":"ahmad:8269","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (695).","source":"external-db"}
 {"id":"ahmad:8270","by":"arnaout","text":"حديث حسن","hadith":"hasan","also":["حديث حسن، وفي هذا الإسناد ضعف"]}
+{"id":"ahmad:8270","by":"haythami","text":"رواه أحمد، وفيه يحيى بن أبي سليمان، وثقه ابن حبان وضعفه آخرون، وبقية رجاله رجال الصحيح.","ref":"مجمع الزوائد (12276)","source":"majma-zawaid"}
 {"id":"ahmad:8270","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6270)","source":"albani-works"}
 {"id":"ahmad:8271","by":"arnaout","text":"حديث صحيح","hadith":"sahih","also":["حديث صحيح، وفي هذا الإسناد ضعف."]}
 {"id":"ahmad:8272","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}

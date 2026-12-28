@@ -417,6 +417,9 @@
 {"id":"tabaraniawsat:1110","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (135)","source":"albani-works"}
 {"id":"tabaraniawsat:1114","by":"haythami","text":"رواه البزار، والطبراني في الكبير والأوسط، وفيه شميسة بنت نبهان ولم أعرفها، وبقية رجاله ثقات.","qualified":true,"ref":"مجمع الزوائد (8739)","source":"majma-zawaid"}
 {"id":"tabaraniawsat:1114","by":"haythami","text":"رواه الطبراني في الأوسط، والبزار، وفيه شميسة بنت نبهان ولم أعرفها، وبقية رجاله ثقات.","qualified":true,"ref":"مجمع الزوائد (8884)","source":"majma-zawaid"}
+{"id":"tabaraniawsat:1116m11","by":"haythami","text":"رواه الطبراني في الأوسط، وفيه محمد بن قيس النخعي، ذكره ابن أبي حاتم ولم يجرحه ولم يوثقه، وبقية رجاله رجال الصحيح.","ref":"مجمع الزوائد (8319)","source":"majma-zawaid"}
+{"id":"tabaraniawsat:1116m12","by":"haythami","text":"رواه الطبراني في الأوسط، ورجاله رجال الصحيح. قلت: ويأتي حديث عثمان في باب ما جاء في الوضوء.","ref":"مجمع الزوائد (1123)","source":"majma-zawaid"}
+{"id":"tabaraniawsat:1116m15","by":"haythami","text":"رواه الطبراني في الأوسط، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (755)","source":"majma-zawaid"}
 {"id":"tabaraniawsat:1122","by":"haythami","text":"رواه أحمد، والبزار، والطبراني في الكبير والأوسط، وفي طرقهم عاصم بن بهدلة، وهو حسن الحديث، وبقية رجال أحمد رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (16405)","source":"majma-zawaid"}
 {"id":"tabaraniawsat:1126","by":"haythami","text":"رواه أحمد والطبراني في الكبير والأوسط، واللفظ للطبراني، ورجال أحمد موثقون.","qualified":true,"ref":"مجمع الزوائد (118)","source":"majma-zawaid"}
 {"id":"tabaraniawsat:1145","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (102)","source":"albani-works"}
@@ -1167,6 +1170,7 @@
 {"id":"tabaraniawsat:3690","by":"haythami","text":"رواه الطبراني في الصغير والأوسط، وفيه يونس بن خباب، وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (4551)","source":"majma-zawaid"}
 {"id":"tabaraniawsat:3692","by":"haythami","text":"رواه الطبراني في الأوسط، والبزار باختصار، ورجالهما رجال الصحيح، خلا شيخ الطبراني عمر بن حفص السدوسي، وهو ثقة.","qualified":true,"ref":"مجمع الزوائد (8053)","source":"majma-zawaid"}
 {"id":"tabaraniawsat:3700","by":"haythami","text":"رواه الطبراني في الأوسط، وفيه عبد الأعلى بن عبد الله بن أبي فروة، وهو متروك.","ref":"مجمع الزوائد (10120)","source":"majma-zawaid"}
+{"id":"tabaraniawsat:3700m","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (52)","source":"albani-works"}
 {"id":"tabaraniawsat:3710","by":"haythami","text":"رواه الطبراني في الأوسط، وفيه عثمان بن عبد الله الشامي الأموي، وهو ضعيف جدا.","ref":"مجمع الزوائد (17822)","source":"majma-zawaid"}
 {"id":"tabaraniawsat:3716","by":"haythami","text":"رواه الطبراني في الصغير، والأوسط، وفيه المسيب بن واضح، وفيه كلام، وقد وثق، وبقية رجاله رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (6091)","source":"majma-zawaid"}
 {"id":"tabaraniawsat:3716","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4788)","source":"albani-works"}
@@ -1628,6 +1632,13 @@
 {"id":"tabaraniawsat:4895","by":"haythami","text":"رواه الطبراني في الأوسط والكبير باختصار، وقال في الأوسط: تفرد به مسور بن مورع، ولم أجد من ترجمه، وفيه أحمد بن سهيل الوراق، ذكره ابن حبان في الثقات، وفي إسناد الكبير أبو سعيد البقال، والأكثر على تضعيفه، ووثقه بعضهم.","qualified":true,"ref":"مجمع الزوائد (1229)","source":"majma-zawaid"}
 {"id":"tabaraniawsat:4898","by":"haythami","text":"رواه الطبراني في الصغير والأوسط، وفيه محمد بن عقبة السدوسي، وثقه ابن حبان وضعفه أبو حاتم.","qualified":true,"ref":"مجمع الزوائد (13788)","source":"majma-zawaid"}
 {"id":"tabaraniawsat:4903","by":"haythami","text":"رواه أبو يعلى والطبراني في الكبير والأوسط، ورجاله ثقات من أهل الصحيح.","qualified":true,"ref":"مجمع الزوائد (993)","source":"majma-zawaid"}
+{"id":"tabaraniawsat:4905m","by":"haythami","text":"رواه الطبراني في الأوسط، وهو في الصحيح باختصار، ورجاله موثقون.","ref":"مجمع الزوائد (1145)","source":"majma-zawaid"}
+{"id":"tabaraniawsat:4905m3","by":"haythami","text":"رواه الطبراني في الأوسط، وفيه موسى بن يعقوب الزمعي، وثقه ابن معين وغيره وضعفه ابن المديني، وبقية رجاله ثقات.","ref":"مجمع الزوائد (13758)","source":"majma-zawaid"}
+{"id":"tabaraniawsat:4905m4","by":"haythami","text":"رواه الطبراني في الأوسط، وفيه موسى بن يعقوب الزمعي وثقه ابن معين وابن حبان، وضعفه ابن المديني، وتفرد عن قريبة شيخته.","ref":"مجمع الزوائد (6782)","source":"majma-zawaid"}
+{"id":"tabaraniawsat:4905m4","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (5950)","source":"albani-works"}
+{"id":"tabaraniawsat:4905m6","by":"haythami","text":"رواه أحمد، والبزار، والطبراني في الأوسط، ورجال البزار رجال الصحيح غير الجهم بن أبي الجهم، وهو ثقة.","qualified":true,"ref":"مجمع الزوائد (14421)","source":"majma-zawaid"}
+{"id":"tabaraniawsat:4905m10","by":"haythami","text":"رواه الطبراني في الأوسط، وفيه عمر بن هارون، وهو ضعيف.","ref":"مجمع الزوائد (4335)","source":"majma-zawaid"}
+{"id":"tabaraniawsat:4905m11","by":"haythami","text":"رواه الطبراني في الأوسط، وفيه عبد المنعم بن بشير، وهو ضعيف.","ref":"مجمع الزوائد (14434)","source":"majma-zawaid"}
 {"id":"tabaraniawsat:4909","by":"haythami","text":"رواه الطبراني في الكبير والأوسط، وفيه من لم أعرفهم. قلت: وقد تقدمت قصة العباس في غزوة بدر. وقصة ذي الجوشن في غزوة الفتح.","qualified":true,"ref":"مجمع الزوائد (14066)","source":"majma-zawaid"}
 {"id":"tabaraniawsat:4910","by":"haythami","text":"رواه الطبراني في الأوسط وإسناده حسن.","isnad":"hasan","ref":"مجمع الزوائد (2663)","source":"majma-zawaid"}
 {"id":"tabaraniawsat:4916","by":"haythami","text":"رواه الطبراني في الأوسط، وفيه أبو عياش المصري، وهو مستور، وبقية رجاله ثقات وفي بعضهم كلام.","ref":"مجمع الزوائد (9049)","source":"majma-zawaid"}

@@ -740,7 +740,6 @@
 {"id":"bazzar:4318","by":"haythami","text":"رواه البزار والطبراني في الكبير، والأوسط وأحد إسنادي الطبراني رجاله رجال الصحيح خلا صدقة بن عبد الله السمين وثقه أبو حاتم وجماعة، وضعفه البخاري وجماعة.","qualified":true,"ref":"مجمع الزوائد (7651)","source":"majma-zawaid"}
 {"id":"bazzar:4338","by":"haythami","text":"رواه البزار، وفيه حسام بن مصك، وهو ضعيف.","ref":"مجمع الزوائد (15636)","source":"majma-zawaid"}
 {"id":"bazzar:4342","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الترغيب والترهيب (2009)","source":"albani-works"}
-{"id":"bazzar:4352","by":"haythami","text":"رواه البزار في أثناء حديث، ورجاله ثقات.","ref":"مجمع الزوائد (14632)","source":"majma-zawaid"}
 {"id":"bazzar:4354","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (14638)","source":"majma-zawaid"}
 {"id":"bazzar:4374","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (5393)","source":"albani-works"}
 {"id":"bazzar:4379","by":"haythami","text":"رواه البزار، وفيه الحسن بن أبي جعفر، وهو متروك وقد قيل فيه: صدوق منكر الحديث.","ref":"مجمع الزوائد (8413)","source":"majma-zawaid"}
@@ -1547,3 +1546,457 @@
 {"id":"bazzar:300.2","by":"haythami","text":"رواه البزار، ورجاله ثقات.","ref":"مجمع الزوائد (5704)","source":"majma-zawaid"}
 {"id":"bazzar:308.2","by":"haythami","text":"رواه البزار، عن شيخه: إبراهيم بن يحيى النيسابوري ولم أعرفه، وبقية رجاله وثقوا.","ref":"مجمع الزوائد (18164)","source":"majma-zawaid"}
 {"id":"bazzar:313.2","by":"haythami","text":"رواه البزار، ورجاله ثقات.","ref":"مجمع الزوائد (6082)","source":"majma-zawaid"}
+{"id":"bazzar:k4","by":"haythami","text":"رواه البزار، ورجاله موثقون إن كان تابعيه عبد الرحمن بن عبد الله بن مسعود.","qualified":true,"ref":"مجمع الزوائد (55)","source":"majma-zawaid"}
+{"id":"bazzar:k7","by":"haythami","text":"رواه البزار، ورجاله ثقات، إلا أن من روى عنهما البزار لم أقف لهما على ترجمة.","qualified":true,"ref":"مجمع الزوائد (16)","source":"majma-zawaid"}
+{"id":"bazzar:k7","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6433)","source":"albani-works"}
+{"id":"bazzar:k25","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح خلا شيخي البزار، وأرجو إسناده أنه إسناد حسن أو صحيح.","qualified":true,"ref":"مجمع الزوائد (135)","source":"majma-zawaid"}
+{"id":"bazzar:k25","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (749)","source":"albani-works"}
+{"id":"bazzar:k26","by":"haythami","text":"رواه البزار، وهو من رواية عطاء بن يسار عن معاذ، ولم يسمع منه. قلت: وتأتي في الباب بعد هذا أحاديث من هذا الباب أيضا.","ref":"مجمع الزوائد (136)","source":"majma-zawaid"}
+{"id":"bazzar:k34","by":"haythami","text":"رواه البزار، وفيه أبو أيوب عن محمد بن المنكدر، ولا أعرفه.","ref":"مجمع الزوائد (194)","source":"majma-zawaid"}
+{"id":"bazzar:k40","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (277)","source":"majma-zawaid"}
+{"id":"bazzar:k40","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6737)","source":"albani-works"}
+{"id":"bazzar:k49","by":"haythami","text":"رواه البزار، ورجاله ثقات أئمة.","ref":"مجمع الزوائد (92)","source":"majma-zawaid"}
+{"id":"bazzar:k60","by":"haythami","text":"رواه البزار، وفيه هلال الصيرفي عن أبي كثير الأنصاري. لم أر من ذكرهما.","ref":"مجمع الزوائد (245)","source":"majma-zawaid"}
+{"id":"bazzar:k74","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الجامع (2022)","source":"albani-works"}
+{"id":"bazzar:k77","by":"haythami","text":"رواه البزار، وفيه عبد العزيز بن أبان، كذاب وضاع.","ref":"مجمع الزوائد (206)","source":"majma-zawaid"}
+{"id":"bazzar:k87","by":"haythami","text":"رواه البزار والطبراني في الأوسط، وفيه يوسف بن الخطاب، وهو مجهول.","qualified":true,"ref":"مجمع الزوائد (413)","source":"majma-zawaid"}
+{"id":"bazzar:k106","by":"haythami","text":"رواه البزار والطبراني، ورجاله موثقون.","qualified":true,"ref":"مجمع الزوائد (391)","source":"majma-zawaid"}
+{"id":"bazzar:k108","by":"haythami","text":"رواه البزار، وفيه عباد بن راشد، وثقه ابن معين وغيره، وضعفه أبو داود وغيره. قلت: ويأتي لهذا الحديث طرق في التوبة - إن شاء الله -.","ref":"مجمع الزوائد (401)","source":"majma-zawaid"}
+{"id":"bazzar:k121","by":"albani","text":"ضعيف موقوف","hadith":"daif","flaws":["mawquf"],"scope":"matn","ref":"ضعيف الترغيب والترهيب (32)","source":"albani-works"}
+{"id":"bazzar:k124","by":"haythami","text":"رواه البزار، وعند أحمد بعضه، وفيه جابر الجعفي، وهو ضعيف اتهم بالكذب.","qualified":true,"ref":"مجمع الزوائد (809)","source":"majma-zawaid"}
+{"id":"bazzar:k125","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح، إلا جابرا الجعفي، وهو ضعيف اتهم بالكذب.","qualified":true,"ref":"مجمع الزوائد (807)","source":"majma-zawaid"}
+{"id":"bazzar:k127","by":"haythami","text":"رواه البزار وأبو يعلى، وفيه عمرو بن مالك، ذكره ابن حبان في الثقات، قال: يغرب ويخطئ.","qualified":true,"ref":"مجمع الزوائد (814)","source":"majma-zawaid"}
+{"id":"bazzar:k141","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (4)","source":"albani-works"}
+{"id":"bazzar:k145","by":"haythami","text":"رواه البزار، ورجاله موثقون.","ref":"مجمع الزوائد (595)","source":"majma-zawaid"}
+{"id":"bazzar:k146","by":"haythami","text":"رواه البزار والطبراني في الكبير، وعبد الرحمن بن أبي ليلى لم يسمع من ثابت بن قيس.","qualified":true,"ref":"مجمع الزوائد (581)","source":"majma-zawaid"}
+{"id":"bazzar:k191","by":"haythami","text":"رواه البزار، وفيه هارون بن هارون، وهو منكر الحديث.","ref":"مجمع الزوائد (603)","source":"majma-zawaid"}
+{"id":"bazzar:k192","by":"haythami","text":"رواه البزار عن شيخه جعفر بن محمد بن أبي وكيع، عن أبيه، ولم أعرفهما، وبقية رجاله ثقات.","ref":"مجمع الزوائد (919)","source":"majma-zawaid"}
+{"id":"bazzar:k199","by":"haythami","text":"رواه البزار، ورجاله ثقات.","ref":"مجمع الزوائد (720)","source":"majma-zawaid"}
+{"id":"bazzar:k202","by":"haythami","text":"رواه البزار والطبراني في الأوسط بمعناه، وفيه مجالد بن سعيد، وقد اختلط.","qualified":true,"ref":"مجمع الزوائد (839)","source":"majma-zawaid"}
+{"id":"bazzar:k221","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (6415)","source":"albani-works"}
+{"id":"bazzar:k225","by":"haythami","text":"رواه البزار والطبراني في الكبير، ورجاله موثقون.","qualified":true,"ref":"مجمع الزوائد (955)","source":"majma-zawaid"}
+{"id":"bazzar:k247","by":"haythami","text":"رواه البزار، وفيه محمد بن عبد العزيز بن عمر الزهري، ضعفه البخاري والنسائي وغيرهما، وهو الذي أشار بجلد مالك.","ref":"مجمع الزوائد (1053)","source":"majma-zawaid"}
+{"id":"bazzar:k249","by":"haythami","text":"رواه البزار وأبو يعلى والطبراني في الأوسط، ورجاله ثقات.","qualified":true,"ref":"مجمع الزوائد (1066)","source":"majma-zawaid"}
+{"id":"bazzar:k254","by":"haythami","text":"رواه البزار، وإسناده حسن.","isnad":"hasan","ref":"مجمع الزوائد (1142)","source":"majma-zawaid"}
+{"id":"bazzar:k256","by":"haythami","text":"رواه البزار، وفيه محمد بن أبي حفص العطار، قال الأزدي: يتكلمون فيه.","ref":"مجمع الزوائد (1104)","source":"majma-zawaid"}
+{"id":"bazzar:k273","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (1082)","source":"majma-zawaid"}
+{"id":"bazzar:k287","by":"haythami","text":"رواه البزار، وفيه أيوب بن سنان (*)، وهو ضعيف.","ref":"مجمع الزوائد (1311)","source":"majma-zawaid"}
+{"id":"bazzar:k288","by":"haythami","text":"رواه البزار والطبراني في الكبير، وفيه ميمون بن زيد، قال الذهبي: لينه أبو حاتم. وفي إسناد الطبراني العباس بن عتبة، قال الذهبي: يروي عن عطاء، وساق له هذا الحديث، وقال: لا يصح حديثه. قلت: قد رواه سليمان الأحول عن عطاء، وهو من رجال الصحيح، كذلك هو عند البزار، وأرجو أنه حسن الإسناد. وقد تقدم حديث عمرو بن عبسة فيمن يبيت طاهرا في الباب الذي قبل هذا، ولفظ الطبراني: أن رسول الله - صلى الله عليه وسلم - قال: \" «طهروا هذه الأجساد طهركم الله ; فإنه ليس عبد يبيت طاهرا إلا بات معه ملك في شعاره، لا ينقلب ساعة من الليل إلا قال: اللهم اغفر لعبدك ; فإنه بات طاهرا» \".","qualified":true,"ref":"مجمع الزوائد (1146)","source":"majma-zawaid"}
+{"id":"bazzar:k311","by":"haythami","text":"رواه البزار والطبراني وزاد: \" «وكان كل نبي يبعث إلى قريته» \"، وفيه إبراهيم بن إسماعيل بن يحيى بن كهيل، وهو ضعيف، وذكره ابن حبان في الثقات وقال: في روايته عن أبيه بعض المناكير.","qualified":true,"ref":"مجمع الزوائد (1409)","source":"majma-zawaid"}
+{"id":"bazzar:k326","by":"haythami","text":"رواه البزار، ورجاله ثقات، إلا أبا إسرائيل الملائي ; فإنه ضعيف لسوء حفظه، وقد وثقه بعضهم.","qualified":true,"ref":"مجمع الزوائد (1436)","source":"majma-zawaid"}
+{"id":"bazzar:k332","by":"haythami","text":"رواه البزار والطبراني في الكبير والأوسط، ورجاله موثقون.","qualified":true,"ref":"مجمع الزوائد (1540)","source":"majma-zawaid"}
+{"id":"bazzar:k343","by":"haythami","text":"رواه البزار والطبراني في الكبير، وفيه سهل بن محمود، ذكره ابن أبي حاتم وقال: روى عنه أحمد بن إبراهيم الدورقي وسعدان بن يزيد. قلت: وروى عنه محمد بن عبد الله المخرمي ولم يتكلم فيه أحد، وبقية رجاله رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (1632)","source":"majma-zawaid"}
+{"id":"bazzar:k343","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الترغيب والترهيب (303)","source":"albani-works"}
+{"id":"bazzar:k344","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (355)","source":"albani-works"}
+{"id":"bazzar:k365","by":"haythami","text":"رواه البزار والطبراني في الأوسط، وفيه عبد الكريم بن أبي المخارق وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (1915)","source":"majma-zawaid"}
+{"id":"bazzar:k371","by":"haythami","text":"رواه البزار وأبو يعلى، ورجاله موثقون.","qualified":true,"ref":"مجمع الزوائد (1702)","source":"majma-zawaid"}
+{"id":"bazzar:k372","by":"haythami","text":"رواه البزار وأحمد باختصار والطبراني في الكبير، وفيه صالح بن محمد أبو واقد وثقه أحمد، وضعفه يحيى بن معين والدارقطني وجماعة.","qualified":true,"ref":"مجمع الزوائد (1707)","source":"majma-zawaid"}
+{"id":"bazzar:k378","by":"haythami","text":"رواه البزار، وفيه محمد بن عبد الله بن عبيد بن عمير وهو ضعيف.","ref":"مجمع الزوائد (1760)","source":"majma-zawaid"}
+{"id":"bazzar:k378","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (6217)","source":"albani-works"}
+{"id":"bazzar:k384","by":"haythami","text":"رواه البزار، ورجاله ثقات.","ref":"مجمع الزوائد (1770)","source":"majma-zawaid"}
+{"id":"bazzar:k390","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (1723)","source":"majma-zawaid"}
+{"id":"bazzar:k404","by":"haythami","text":"رواه البزار والطبراني في الأوسط باختصار، وفيه كثير بن عبد الرحمن ضعفه العقيلي، وذكره ابن حبان في الثقات.","qualified":true,"ref":"مجمع الزوائد (1941)","source":"majma-zawaid"}
+{"id":"bazzar:k419","by":"haythami","text":"رواه البزار والطبراني في الكبير إلا أنه قال: «فقلت لصاحبي: تعال حتى نركع ركعتين قبل أن ينزل رسول الله - صلى الله عليه وسلم - فنكون أول من صلى فتوارينا فصليناهما، ثم نزل» فذكر نحوه. قلت: ويأتي حديث عبد الله بن عمرو في التفسير في سورة البقرة إن شاء الله، وحديث أبي سعيد فيه عبد الله بن صالح - كاتب الليث، ضعفه الجمهور، وقال عبد الملك بن شعيب بن الليث: ثقة مأمون.","qualified":true,"ref":"مجمع الزوائد (1968)","source":"majma-zawaid"}
+{"id":"bazzar:k449","by":"haythami","text":"رواه البزار وله رواية بنحو هذا إلا أنه قال بدل: \" فذلكم الرباط \" \" فتلك رباط الجنة \" وإسناد الأول فيه شرحبيل بن سعد وهو ضعيف عند الجمهور وذكره ابن حبان في الثقات، وأخرج له في صحيحه هذا الحديث، وإسناد الثاني فيه يوسف بن ميمون الصباغ ضعفه جماعة ووثقه ابن حبان وأبو أحمد بن عدي وقال البزار: صالح الحديث.","qualified":true,"ref":"مجمع الزوائد (2129)","source":"majma-zawaid"}
+{"id":"bazzar:k461","by":"haythami","text":"رواه البزار والطبراني في الكبير ورجال الطبراني موثقون.","qualified":true,"ref":"مجمع الزوائد (2142)","source":"majma-zawaid"}
+{"id":"bazzar:k461","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (412)","source":"albani-works"}
+{"id":"bazzar:k469","by":"haythami","text":"رواه البزار والطبراني في الأوسط وفيه عفير بن معدان وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (2329)","source":"majma-zawaid"}
+{"id":"bazzar:k477","by":"haythami","text":"رواه البزار وفيه مؤمل بن إسماعيل وهو ثقة وقيل فيه: إنه كثير الخطأ.","ref":"مجمع الزوائد (2713)","source":"majma-zawaid"}
+{"id":"bazzar:k479","by":"haythami","text":"رواه البزار والطبراني في الكبير والأوسط ورجاله ثقات خلا قيس بن الربيع فإنه ضعفه يحيى القطان وغيره، ووثقه شعبة والثوري.","qualified":true,"ref":"مجمع الزوائد (2356)","source":"majma-zawaid"}
+{"id":"bazzar:k483","by":"haythami","text":"رواه البزار ورجاله موثقون.","ref":"مجمع الزوائد (2374)","source":"majma-zawaid"}
+{"id":"bazzar:k489","by":"haythami","text":"رواه البزار والطبراني في الكبير وفيه مسلمة بن علي وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (2643)","source":"majma-zawaid"}
+{"id":"bazzar:k500","by":"haythami","text":"رواه البزار، ومليح وأبوه وجده لم أجد من ترجمهم.","ref":"مجمع الزوائد (2566)","source":"majma-zawaid"}
+{"id":"bazzar:k507","by":"haythami","text":"رواه البزار، وفيه عبد الله بن محمد بن عقيل وفيه كلام وقد وثقه جماعة.","ref":"مجمع الزوائد (2511)","source":"majma-zawaid"}
+{"id":"bazzar:k507","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (1839)","source":"albani-works"}
+{"id":"bazzar:k516","by":"haythami","text":"رواه البزار والطبراني في الكبير والأوسط وفيه النضر أبو عمر، أجمعوا على ضعفه.","qualified":true,"ref":"مجمع الزوائد (2541)","source":"majma-zawaid"}
+{"id":"bazzar:k522","by":"haythami","text":"رواه البزار والطبراني في الكبير وفيه: عباس بن يونس ولم أجد من ترجمه، وقال البزار: ولم يرو شداد بن شرحبيل عن النبي - صلى الله عليه وسلم - إلا هذا الحديث.","qualified":true,"ref":"مجمع الزوائد (2608)","source":"majma-zawaid"}
+{"id":"bazzar:k525","by":"haythami","text":"رواه البزار وفيه أبو سعد البقال وهو ثقة مدلس وقد عنعنه وبقية رجاله رجال الصحيح.","ref":"مجمع الزوائد (2626)","source":"majma-zawaid"}
+{"id":"bazzar:k528","by":"haythami","text":"رواه البزار ورجاله رجال الصحيح خلا معاذ بن عبد الله بن حبيب وهو ثقة لا كلام فيه.","qualified":true,"ref":"مجمع الزوائد (2802)","source":"majma-zawaid"}
+{"id":"bazzar:k534","by":"haythami","text":"رواه البزار ورجاله ثقات.","ref":"مجمع الزوائد (2793)","source":"majma-zawaid"}
+{"id":"bazzar:k552","by":"haythami","text":"رواه البزار وفيه الفضل بن عيسى الرقاشي وقد أجمعوا على ضعفه.","ref":"مجمع الزوائد (2426)","source":"majma-zawaid"}
+{"id":"bazzar:k552","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (2694) | ضعيف الجامع (621)","source":"albani-works"}
+{"id":"bazzar:k554","by":"haythami","text":"رواه البزار وفيه: عبد الله بن صالح كاتب الليث وثقه عبد الملك بن شعيب بن الليث فقال: ثقة مأمون، وضعفه الأئمة أحمد وغيره.","ref":"مجمع الزوائد (2435)","source":"majma-zawaid"}
+{"id":"bazzar:k572","by":"haythami","text":"رواه البزار وفيه أبو بكر المدني وهو مجهول.","flaws":["majhul"],"ref":"مجمع الزوائد (2445)","source":"majma-zawaid"}
+{"id":"bazzar:k578","by":"haythami","text":"رواه البزار والطبراني في الكبير وفيه إسماعيل بن أبان الغنوي العامري وهو متروك.","qualified":true,"ref":"مجمع الزوائد (2916)","source":"majma-zawaid"}
+{"id":"bazzar:k579","by":"haythami","text":"رواه البزار والطبراني في الكبير وفيه جابر الجعفي وثقه شعبة والثوري وضعفه الناس.","qualified":true,"ref":"مجمع الزوائد (2917)","source":"majma-zawaid"}
+{"id":"bazzar:k588","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (2746) | ضعيف الجامع (786)","source":"albani-works"}
+{"id":"bazzar:k594","by":"haythami","text":"رواه الطبراني في الكبير وفي إحدى طرقه عبد الرحمن بن أبي الزناد وهو ضعيف، ورواه البزار من هذا الوجه لكنه قال: عبد الله بن عبد الله بن أبي أمية وهو المعروف وفي الأخرى: محمد بن إسحاق وهو ثقة مدلس وقد عنعنه وعبد الله بن أبي أمية قتل يوم الطائف مع النبي - صلى الله عليه وسلم - وفي السند أن عروة بن الزبير سمعه من عبد الله بن أبي أمية وقد غلط ابن عبد البر مسلم بن الحجاج في كونه ذكر أن عروة روى عنه قال: إنما الذي روى عنه عروة ابنه عبد الله بن أبي أمية قال: ولا يصح له عندي صحبة لصغره.","qualified":true,"ref":"مجمع الزوائد (2200)","source":"majma-zawaid"}
+{"id":"bazzar:k607","by":"haythami","text":"رواه البزار وفيه الحجاج بن أرطاة وفيه اختلاف.","ref":"مجمع الزوائد (2268)","source":"majma-zawaid"}
+{"id":"bazzar:k629","by":"haythami","text":"رواه البزار وفيه قيس بن الربيع وثقه شعبة والثوري وضعفه جماعة.","ref":"مجمع الزوائد (3068)","source":"majma-zawaid"}
+{"id":"bazzar:k682","by":"haythami","text":"رواه البزار وفيه المغيرة بن زياد واختلف في الاحتجاج به.","ref":"مجمع الزوائد (2952)","source":"majma-zawaid"}
+{"id":"bazzar:k684","by":"haythami","text":"رواه البزار وفيه عبد الأعلى بن عامر وهو ضعيف.","ref":"مجمع الزوائد (2981)","source":"majma-zawaid"}
+{"id":"bazzar:k697","by":"haythami","text":"رواه البزار ورجاله موثقون، وفي بعضهم كلام لا يضر.","ref":"مجمع الزوائد (3403)","source":"majma-zawaid"}
+{"id":"bazzar:k703","by":"haythami","text":"رواه البزار والطبراني في الكبير، وفيه عبد الرحمن بن زياد بن أنعم، واختلف في الاحتجاج به.","qualified":true,"ref":"مجمع الزوائد (3308)","source":"majma-zawaid"}
+{"id":"bazzar:k717","by":"haythami","text":"رواه البزار، وفيه علي بن زيد وفيه كلام وقد وثق.","ref":"مجمع الزوائد (3517)","source":"majma-zawaid"}
+{"id":"bazzar:k721","by":"haythami","text":"رواه البزار، ورجاله ثقات.","ref":"مجمع الزوائد (3556)","source":"majma-zawaid"}
+{"id":"bazzar:k728","by":"haythami","text":"رواه البزار، وفيه أبو بكر المديني وثقه ابن حبان وضعفه ابن معين وجماعة.","ref":"مجمع الزوائد (3651)","source":"majma-zawaid"}
+{"id":"bazzar:k734","by":"haythami","text":"رواه البزار والطبراني في الكبير، وفيه النضر أبو عمر، وهو ضعيف جدا.","qualified":true,"ref":"مجمع الزوائد (3441)","source":"majma-zawaid"}
+{"id":"bazzar:k744","by":"haythami","text":"رواه البزار عن صالح بن معاذ البغدادي شيخه ولم أعرفه، وبقية رجاله ثقات.","ref":"مجمع الزوائد (3488)","source":"majma-zawaid"}
+{"id":"bazzar:k753","by":"haythami","text":"رواه البزار، ورجاله ثقات.","ref":"مجمع الزوائد (3697)","source":"majma-zawaid"}
+{"id":"bazzar:k755","by":"haythami","text":"رواه البزار، ورجاله ثقات.","ref":"مجمع الزوائد (3716)","source":"majma-zawaid"}
+{"id":"bazzar:k765","by":"haythami","text":"رواه البزار وإسناده حسن.","isnad":"hasan","ref":"مجمع الزوائد (3825)","source":"majma-zawaid"}
+{"id":"bazzar:k765","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (3447) | صحيح الجامع (3187)","source":"albani-works"}
+{"id":"bazzar:k790","by":"haythami","text":"رواه الطبراني في الأوسط والكبير، والبزار إلا أنه قال: \" موت البنات \"، وفيه عثمان بن عطاء الخراساني، وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (4006)","source":"majma-zawaid"}
+{"id":"bazzar:k792","by":"haythami","text":"رواه البزار، وفيه الواقدي، وفيه كلام كثير، وقد وثق.","ref":"مجمع الزوائد (3955)","source":"majma-zawaid"}
+{"id":"bazzar:k792","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3857)","source":"albani-works"}
+{"id":"bazzar:k793","by":"haythami","text":"رواه البزار، والطبراني في الكبير، وفيه الصباح أبو عبد الله، ولم أجد من ذكره.","qualified":true,"ref":"مجمع الزوائد (4016)","source":"majma-zawaid"}
+{"id":"bazzar:k793","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","part":true,"ref":"السلسلة الضعيفة (5007)","source":"albani-works"}
+{"id":"bazzar:k797","by":"haythami","text":"رواه البزار، والطبراني في الكبير من طريق مصعب بن عبيد الله بن جنادة، عن أبيه، عن جده ; ولم أجد من ترجم مصعبا ولا أباه.","qualified":true,"ref":"مجمع الزوائد (4009)","source":"majma-zawaid"}
+{"id":"bazzar:k801","by":"haythami","text":"رواه البزار، ورجاله ثقات. ورواه أبو يعلى أيضا.","qualified":true,"ref":"مجمع الزوائد (4035)","source":"majma-zawaid"}
+{"id":"bazzar:k818","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح خلا شيخ البزار.","qualified":true,"ref":"مجمع الزوائد (4164)","source":"majma-zawaid"}
+{"id":"bazzar:k824","by":"haythami","text":"رواه البزار، وأحمد، وأبو يعلى، وإسناده حسن.","qualified":true,"ref":"مجمع الزوائد (4135)","source":"majma-zawaid"}
+{"id":"bazzar:k837","by":"haythami","text":"رواه البزار، وإسناده حسن.","isnad":"hasan","ref":"مجمع الزوائد (4119)","source":"majma-zawaid"}
+{"id":"bazzar:k841","by":"haythami","text":"رواه البزار، وإسناده حسن.","isnad":"hasan","ref":"مجمع الزوائد (4238)","source":"majma-zawaid"}
+{"id":"bazzar:k849","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (14263)","source":"majma-zawaid"}
+{"id":"bazzar:k851","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (14270)","source":"majma-zawaid"}
+{"id":"bazzar:k853","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (14278)","source":"majma-zawaid"}
+{"id":"bazzar:k854","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح غير بشر بن آدم، وهو ثقة.","ref":"مجمع الزوائد (14282)","source":"majma-zawaid"}
+{"id":"bazzar:k858","by":"haythami","text":"رواه البزار، ورجاله ثقات.","ref":"مجمع الزوائد (3987)","source":"majma-zawaid"}
+{"id":"bazzar:k868","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (3554)","source":"albani-works"}
+{"id":"bazzar:k870","by":"haythami","text":"رواه البزار، والطبراني في الكبير، وفيه عمر بن محمد بن صهبان، وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (4274)","source":"majma-zawaid"}
+{"id":"bazzar:k872","by":"haythami","text":"رواه أحمد، والبزار، وزاد: ﴿في الحياة الدنيا وفي الآخرة ويضل الله الظالمين ويفعل الله ما يشاء﴾ [إبراهيم: 27]. ورجاله رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (4263)","source":"majma-zawaid"}
+{"id":"bazzar:k872","by":"albani","text":"وهذا إسناد صحيح","isnad":"sahih","part":true,"ref":"السلسلة الصحيحة (3394)","source":"albani-works"}
+{"id":"bazzar:k878","by":"haythami","text":"رواه البزار، والطبراني في الكبير، وفيه منير بن عبد الله، وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (4408)","source":"majma-zawaid"}
+{"id":"bazzar:k880","by":"haythami","text":"رواه البزار، وهو مرسل، وفيه من لا يعرف.","flaws":["mursal"],"ref":"مجمع الزوائد (4339)","source":"majma-zawaid"}
+{"id":"bazzar:k880","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (6449)","source":"albani-works"}
+{"id":"bazzar:k881","by":"haythami","text":"رواه البزار، وفيه عثمان بن عبد الرحمن الجمحي قال أبو حاتم: يكتب حديثه ولا يحتج به.","ref":"مجمع الزوائد (4341)","source":"majma-zawaid"}
+{"id":"bazzar:k881","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (5069) | ضعيف الترغيب والترهيب (469)","source":"albani-works"}
+{"id":"bazzar:k883","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","part":true,"ref":"السلسلة الضعيفة (5070) | ضعيف الترغيب والترهيب (470)","source":"albani-works"}
+{"id":"bazzar:k912","by":"haythami","text":"رواه البزار، ورجاله ثقات.","ref":"مجمع الزوائد (4511)","source":"majma-zawaid"}
+{"id":"bazzar:k919","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (488)","source":"albani-works"}
+{"id":"bazzar:k920","by":"haythami","text":"رواه البزار، ورجاله ثقات.","ref":"مجمع الزوائد (4545) | مجمع الزوائد (17809)","source":"majma-zawaid"}
+{"id":"bazzar:k950","by":"haythami","text":"رواه البزار، ورجاله ثقات.","ref":"مجمع الزوائد (4656)","source":"majma-zawaid"}
+{"id":"bazzar:k959","by":"haythami","text":"رواه البزار، وفيه محمد بن سليمان بن مسمول، وهو ضعيف.","ref":"مجمع الزوائد (4633)","source":"majma-zawaid"}
+{"id":"bazzar:k960","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الجامع (3321)","source":"albani-works"}
+{"id":"bazzar:k962","by":"haythami","text":"رواه البزار، وفيه أبان بن أبي عياش، وهو ضعيف.","ref":"مجمع الزوائد (4793)","source":"majma-zawaid"}
+{"id":"bazzar:k962","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (1002)","source":"albani-works"}
+{"id":"bazzar:k968","by":"haythami","text":"رواه البزار، وفيه أبو بكر الهذلي، وهو ضعيف. قلت: وتأتي أحاديث فيمن يتصدق وهو صائم، أو يعود مريضا، أو يشهد جنازة إن شاء الله.","ref":"مجمع الزوائد (4838)","source":"majma-zawaid"}
+{"id":"bazzar:k968","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (3015)","source":"albani-works"}
+{"id":"bazzar:k979","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (4851)","source":"majma-zawaid"}
+{"id":"bazzar:k981","by":"haythami","text":"رواه البزار، والطبراني في الأوسط والكبير بنحوه إلا أنه قال: علقمة بن سفيان، عن عبد الكريم، عن علقمة ; ولم أجد من اسمه عبد الكريم، وقد سمع من صحابي، وبقية رجاله ثقات.","qualified":true,"ref":"مجمع الزوائد (4853)","source":"majma-zawaid"}
+{"id":"bazzar:k1001","by":"haythami","text":"رواه البزار والطبراني في الكبير، وفيه عطاء بن السائب، وقد اختلط.","qualified":true,"ref":"مجمع الزوائد (4983)","source":"majma-zawaid"}
+{"id":"bazzar:k1007","by":"haythami","text":"رواه البزار، وفيه مالك بن سليمان، وضعفوه بهذا الحديث.","ref":"مجمع الزوائد (4990)","source":"majma-zawaid"}
+{"id":"bazzar:k1010","by":"haythami","text":"رواه البزار، ورجاله ثقات.","ref":"مجمع الزوائد (4993)","source":"majma-zawaid"}
+{"id":"bazzar:k1047","by":"haythami","text":"رواه البزار والطبراني في الكبير والأوسط إلا أنه قال: إن النبي صلى الله عليه وسلم أمر، ورجال البزار ثقات.","qualified":true,"ref":"مجمع الزوائد (5116)","source":"majma-zawaid"}
+{"id":"bazzar:k1053","by":"haythami","text":"رواه البزار، وفيه عمر بن صهبان، وهو متروك، والطبراني في الأوسط باختصار يوم عاشوراء، وإسناد الطبراني حسن.","qualified":true,"ref":"مجمع الزوائد (5142)","source":"majma-zawaid"}
+{"id":"bazzar:k1057","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (5188)","source":"majma-zawaid"}
+{"id":"bazzar:k1057","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (1032)","source":"albani-works"}
+{"id":"bazzar:k1057","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3804)","source":"albani-works"}
+{"id":"bazzar:k1058","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (5189)","source":"majma-zawaid"}
+{"id":"bazzar:k1068","by":"haythami","text":"رواه عبد الله بن أحمد والبزار وقال: لا يعلم أسند يونس إلا هذا الحديث. وفيه سعيد بن بشير، وهو ثقة ; ولكنه اختلط.","qualified":true,"ref":"مجمع الزوائد (5236)","source":"majma-zawaid"}
+{"id":"bazzar:k1069","by":"haythami","text":"رواه البزار، وإسناده حسن.","isnad":"hasan","ref":"مجمع الزوائد (5211)","source":"majma-zawaid"}
+{"id":"bazzar:k1069","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (637)","source":"albani-works"}
+{"id":"bazzar:k1071","by":"haythami","text":"رواه أبو يعلى والبزار، وفيه الحسن بن أبي جعفر، وهو ضعيف، وقال ابن عدي: له أحاديث صالحة.","qualified":true,"ref":"مجمع الزوائد (5214)","source":"majma-zawaid"}
+{"id":"bazzar:k1083","by":"haythami","text":"رواه البزار، وفيه إسماعيل بن رافع، وهو ضعيف.","ref":"مجمع الزوائد (5650)","source":"majma-zawaid"}
+{"id":"bazzar:k1085","by":"haythami","text":"رواه البزار والطبراني في الأوسط باختصار، وإسناد البزار حسن.","isnad":"hasan","qualified":true,"ref":"مجمع الزوائد (5324)","source":"majma-zawaid"}
+{"id":"bazzar:k1111","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح، قال البزار: هكذا حدثناه أبو موسى - يعني: الزمن - سنة ثمان وأربعين في دار بني عمير ثم إنه حدث به مرة أخرى فقال حدثنا عبد الوهاب، عن أيوب، عن ابن الزبير، ولم يقل: عن جابر، وهو الصواب، من حديث أيوب، وإنما كان سبقه لسانه عندما، وإنما يعرف عن أبي الزبير عن عبد الله بن باباه عن جبير بن مطعم.","ref":"مجمع الزوائد (5506)","source":"majma-zawaid"}
+{"id":"bazzar:k1118","by":"haythami","text":"رواه البزار، وفيه سعيد بن بشير، وفيه كلام.","ref":"مجمع الزوائد (5521)","source":"majma-zawaid"}
+{"id":"bazzar:k1125","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (5452)","source":"majma-zawaid"}
+{"id":"bazzar:k1134","by":"haythami","text":"رواه البزار والطبراني في الأوسط، وفيه محمد بن سليمان بن مسمول، وهو ضعيف بهذا الحديث وغيره.","qualified":true,"ref":"مجمع الزوائد (5595)","source":"majma-zawaid"}
+{"id":"bazzar:k1134","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","part":true,"ref":"السلسلة الضعيفة (5713)","source":"albani-works"}
+{"id":"bazzar:k1140","by":"haythami","text":"رواه البزار، وفيه صالح مولى التوأمة، وهو ضعيف.","ref":"مجمع الزوائد (5588)","source":"majma-zawaid"}
+{"id":"bazzar:k1140","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (1157)","source":"albani-works"}
+{"id":"bazzar:k1140","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الجامع (526)","source":"albani-works"}
+{"id":"bazzar:k1142","by":"haythami","text":"رواه البزار، وفيه أشعث بن سوار، وهو ضعيف، وقد وثق.","ref":"مجمع الزوائد (5624)","source":"majma-zawaid"}
+{"id":"bazzar:k1147","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح خلا بشر بن المنذر ففي حديثه وهم، قاله العقيلي، ووثقه ابن حبان.","qualified":true,"ref":"مجمع الزوائد (5655)","source":"majma-zawaid"}
+{"id":"bazzar:k1149","by":"haythami","text":"رواه البزار والطبراني في الأوسط، ورجاله رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (5663)","source":"majma-zawaid"}
+{"id":"bazzar:k1153","by":"haythami","text":"رواه البزار، ورجاله ثقات.","ref":"مجمع الزوائد (5288)","source":"majma-zawaid"}
+{"id":"bazzar:k1153","by":"albani","text":"الحديث بمجموع الطريقين حسن","hadith":"hasan","scope":"matn","part":true,"ref":"السلسلة الصحيحة (1820) | صحيح الترغيب والترهيب (1107) | صحيح الجامع (3173)","source":"albani-works"}
+{"id":"bazzar:k1160","by":"haythami","text":"رواه البزار، والطبراني في الكبير، وفيه محمد بن الأسود، وفيه جهالة.","qualified":true,"ref":"مجمع الزوائد (5771)","source":"majma-zawaid"}
+{"id":"bazzar:k1163","by":"haythami","text":"رواه البزار، وفيه حديث عمر بن الخطاب أنه صلى ركعتين، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (5753)","source":"majma-zawaid"}
+{"id":"bazzar:k1166","by":"haythami","text":"رواه البزار، وفيه ليث بن أبي سليم، وهو ثقة، ولكنه مدلس.","qualified":true,"ref":"مجمع الزوائد (5765)","source":"majma-zawaid"}
+{"id":"bazzar:k1167","by":"haythami","text":"رواه البزار، وفيه النضر أبو عمر، وهو متروك.","ref":"مجمع الزوائد (5721)","source":"majma-zawaid"}
+{"id":"bazzar:k1177","by":"haythami","text":"رواه البزار، ورجاله ثقات.","ref":"مجمع الزوائد (5769)","source":"majma-zawaid"}
+{"id":"bazzar:k1180","by":"haythami","text":"رواه البزار، وفيه محمد بن الحسن بن زبالة، وهو ضعيف.","ref":"مجمع الزوائد (5776)","source":"majma-zawaid"}
+{"id":"bazzar:k1180","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (6458)","source":"albani-works"}
+{"id":"bazzar:k1190","by":"haythami","text":"رواه البزار، وفيه الفضل بن مبشر، وثقه ابن حبان، وضعفه جماعة.","ref":"مجمع الزوائد (5800)","source":"majma-zawaid"}
+{"id":"bazzar:k1193","by":"haythami","text":"رواه البزار، وفيه موسى بن عبيدة، وهو ضعيف.","ref":"مجمع الزوائد (5855)","source":"majma-zawaid"}
+{"id":"bazzar:k1197","by":"haythami","text":"رواه البزار، وفيه عمرو بن مالك الراسبي؛ وثقه ابن حبان وقال: كان يغرب ويخطئ، وتركه أبو زرعة، وغيره.","ref":"مجمع الزوائد (5885)","source":"majma-zawaid"}
+{"id":"bazzar:k1199","by":"haythami","text":"رواه البزار، والطبراني في الكبير، والأوسط، وفيه عبد المجيد بن أبي عبس لينه أبو حاتم، وفيه من لم أعرفه.","qualified":true,"ref":"مجمع الزوائد (5912)","source":"majma-zawaid"}
+{"id":"bazzar:k1202","by":"haythami","text":"رواه البزار، وفيه عطية بن قيس، وفيه كلام كثير، وقد وثق.","ref":"مجمع الزوائد (5934)","source":"majma-zawaid"}
+{"id":"bazzar:k1202","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"ضعيف الترغيب والترهيب (674)","source":"albani-works"}
+{"id":"bazzar:k1220","by":"haythami","text":"رواه البزار، وفيه مسور بن الصلت، وهو متروك.","ref":"مجمع الزوائد (6028)","source":"majma-zawaid"}
+{"id":"bazzar:k1247","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الترغيب والترهيب (1045)","source":"albani-works"}
+{"id":"bazzar:k1259","by":"haythami","text":"رواه البزار، والطبراني في الكبير، وفي الأوسط منه: \" «الولد من كسب الوالد» \" فقط. وفيه ميمون بن يزيد لينه أبو حاتم، ووهب بن يحيى بن زمام لم أجد من ترجمه، وبقية رجاله ثقات.","qualified":true,"ref":"مجمع الزوائد (6763)","source":"majma-zawaid"}
+{"id":"bazzar:k1269","by":"haythami","text":"رواه البزار، وفيه حسين بن عبد الله بن ضميرة، وهو متروك كذاب.","ref":"مجمع الزوائد (6519)","source":"majma-zawaid"}
+{"id":"bazzar:k1283","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (6474)","source":"majma-zawaid"}
+{"id":"bazzar:k1285","by":"haythami","text":"رواه البزار، وفيه عمر بن إسماعيل بن مجالد، وهو كذاب متروك.","ref":"مجمع الزوائد (6448)","source":"majma-zawaid"}
+{"id":"bazzar:k1291","by":"haythami","text":"رواه البزار، والطبراني في الأوسط إلا أنه قال: \" «لا تبيعوا التمر حتى يبدو صلاحه» \". وفي إسناد البزار عطية، وهو ضعيف، وقد وثق. وفي إسناد الطبراني جابر الجعفي، وهو ضعيف، وقد وثق.","qualified":true,"ref":"مجمع الزوائد (6487)","source":"majma-zawaid"}
+{"id":"bazzar:k1322","by":"haythami","text":"رواه البزار وقال: لا نعلم روى غيلان إلا هذا الحديث. قلت: وفيه عروة بن غيلان، ولم أعرفه، وبقية رجاله ثقات.","ref":"مجمع الزوائد (7180)","source":"majma-zawaid"}
+{"id":"bazzar:k1339","by":"haythami","text":"رواه البزار، وفيه عبد الرحمن بن مغراء؛ وثقه أبو خالد الأحمر، وابن حبان، وضعفه آخرون.","ref":"مجمع الزوائد (6636)","source":"majma-zawaid"}
+{"id":"bazzar:k1348","by":"haythami","text":"رواه البزار، وفيه يحيى بن أبي يحيى، وهو غير الذي في الميزان، فإن هذا روى عنه الفضل بن سهل الأعرج، وروى هو عن زيد بن الحباب، وبقية رجاله رجال الصحيح.","ref":"مجمع الزوائد (6955)","source":"majma-zawaid"}
+{"id":"bazzar:k1357","by":"haythami","text":"رواه البزار، وفيه عبد الغفار بن القاسم، وهو متروك.","ref":"مجمع الزوائد (6874)","source":"majma-zawaid"}
+{"id":"bazzar:k1358","by":"haythami","text":"رواه البزار، وفيه محمد بن سليمان بن مسمول، وهو ضعيف.","ref":"مجمع الزوائد (7069)","source":"majma-zawaid"}
+{"id":"bazzar:k1368","by":"haythami","text":"رواه البزار، وأبو يعلى بنحوه، وقد رواه أبو داود بغير سياقه باختصار أيضا، وفيه أبو بكر بن أبي سبرة، وهو وضاع.","qualified":true,"ref":"مجمع الزوائد (6849)","source":"majma-zawaid"}
+{"id":"bazzar:k1387","by":"haythami","text":"رواه أبو يعلى والبزار، ورجال أبي يعلى رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (7160)","source":"majma-zawaid"}
+{"id":"bazzar:k1388","by":"haythami","text":"رواه البزار ورجاله ثقات، والراوي عن الشعبي عباد بن موسى وليس هو الختلي الذي احتج به الشيخان، وإنما هو العكلي، وذكر الذهبي في الميزان: أنه تفرد عنه ابنه محمد بن عباد بن موسى بن راشد الملقب سندولا. وقد رواه البيهقي في سننه من رواية ابنه محمد بن عباد عنه فأدخل بينه وبين الشعبي أبا بكر الهذلي واسمه سلمى بن عبد الله ضعفه أحمد وابن معين وأبو زرعة وغيرهم، وكذبه غندر لكنه لم يتفرد عن عباد ابنه محمد، فإنه عند البزار والبيهقي من رواية عيسى بن يونس عنه. وفي رواية للبيهقي: حدثنا موسى بن عباد، حدثنا الشعبي. وعلى هذا فالحديث مضطرب الإسناد.","qualified":true,"ref":"مجمع الزوائد (7167)","source":"majma-zawaid"}
+{"id":"bazzar:k1394","by":"haythami","text":"رواه البزار والطبراني، وفيه عبد الله بن سندر، ولم أعرفه، وبقية رجاله ثقات.","qualified":true,"ref":"مجمع الزوائد (7236)","source":"majma-zawaid"}
+{"id":"bazzar:k1403","by":"haythami","text":"رواه أحمد، وأبو يعلى، والبزار، ورجاله ثقات.","qualified":true,"ref":"مجمع الزوائد (7326)","source":"majma-zawaid"}
+{"id":"bazzar:k1408","by":"haythami","text":"رواه البزار، وفيه عبد الله بن ميمون القداح، وهو ضعيف.","ref":"مجمع الزوائد (15215)","source":"majma-zawaid"}
+{"id":"bazzar:k1408","by":"albani","text":"ضعيف جدا موقوف","hadith":"daif_jiddan","flaws":["mawquf"],"scope":"matn","ref":"ضعيف الترغيب والترهيب (1272)","source":"albani-works"}
+{"id":"bazzar:k1421","by":"haythami","text":"رواه البزار، ورجاله ثقات.","ref":"مجمع الزوائد (7462)","source":"majma-zawaid"}
+{"id":"bazzar:k1431","by":"haythami","text":"رواه البزار وقال: لا يعلم روى علي السلمي إلا هذا الحديث، وفيه جماعة لم أعرفهم.","ref":"مجمع الزوائد (7532)","source":"majma-zawaid"}
+{"id":"bazzar:k1450","by":"haythami","text":"رواه البزار عن روح بن حاتم، وهو ضعيف، وبقية رجاله ثقات.","ref":"مجمع الزوائد (7563)","source":"majma-zawaid"}
+{"id":"bazzar:k1450","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (2023)","source":"albani-works"}
+{"id":"bazzar:k1453","by":"haythami","text":"رواه البزار، وفيه موسى بن وردان، وهو ثقة، وقد ضعف، وبقية رجاله ثقات.","ref":"مجمع الزوائد (7582)","source":"majma-zawaid"}
+{"id":"bazzar:k1461","by":"haythami","text":"رواه بتمامه البزار، وأحمد باختصار، ورجاله رجال الصحيح وكذلك طريق من طرق أحمد، وروى الطبراني بعضه أيضا.","qualified":true,"ref":"مجمع الزوائد (7649)","source":"majma-zawaid"}
+{"id":"bazzar:k1462","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الترغيب والترهيب (1212)","source":"albani-works"}
+{"id":"bazzar:k1464","by":"haythami","text":"رواه البزار، وفيه حسين بن قيس المعروف بحنش، وهو ضعيف، وقد وثقه حصين بن نمير، وبقية رجاله ثقات.","ref":"مجمع الزوائد (7638)","source":"majma-zawaid"}
+{"id":"bazzar:k1465","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح خلا نهار العبدي، وهو ثقة.","qualified":true,"ref":"مجمع الزوائد (7639)","source":"majma-zawaid"}
+{"id":"bazzar:k1465","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (1934)","source":"albani-works"}
+{"id":"bazzar:k1467","by":"haythami","text":"رواه البزار، وفيه الحكم بن طهمان أبو عزة الدباغ، وهو ضعيف.","ref":"مجمع الزوائد (7652)","source":"majma-zawaid"}
+{"id":"bazzar:k1482","by":"haythami","text":"رواه البزار، وفيه محمد بن عمرو بن علقمة، وقد وثق، وفيه ضعف، وبقية رجاله ثقات.","ref":"مجمع الزوائد (7619)","source":"majma-zawaid"}
+{"id":"bazzar:k1489","by":"haythami","text":"رواه البزار، والطبراني، وفيه أبو رزين الباهلي، ولم أعرفه، وبقية رجاله ثقات.","qualified":true,"ref":"مجمع الزوائد (7723)","source":"majma-zawaid"}
+{"id":"bazzar:k1490","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (1808) | ضعيف الجامع (3945)","source":"albani-works"}
+{"id":"bazzar:k1512","by":"haythami","text":"رواه البزار، وفيه سنان بن الحارث، ولم أعرفه، وبقية رجاله ثقات.","ref":"مجمع الزوائد (7849)","source":"majma-zawaid"}
+{"id":"bazzar:k1513","by":"haythami","text":"رواه البزار، وفيه أبو حمزة الثمالي، وهو ضعيف.","ref":"مجمع الزوائد (7828)","source":"majma-zawaid"}
+{"id":"bazzar:k1518","by":"haythami","text":"رواه البزار وفيه حميد بن الربيع، وثقه أحمد وغيره، وضعفه جماعة.","ref":"مجمع الزوائد (7813)","source":"majma-zawaid"}
+{"id":"bazzar:k1521","by":"haythami","text":"رواه البزار، وفيه عبد الكريم أبو أمية وهو ضعيف.","ref":"مجمع الزوائد (10528)","source":"majma-zawaid"}
+{"id":"bazzar:k1528","by":"haythami","text":"رواه البزار، وفيه جماعة لم أعرفهم.","ref":"مجمع الزوائد (10801)","source":"majma-zawaid"}
+{"id":"bazzar:k1547","by":"haythami","text":"رواه الطبراني والبزار، وفيه قصة، وإسناد البزار ضعيف، وشيخ الطبراني علي بن المبارك الصنعاني، عن يزيد بن المبارك لم أعرفهما، وبقية رجاله ثقات.","isnad":"daif","qualified":true,"ref":"مجمع الزوائد (10749)","source":"majma-zawaid"}
+{"id":"bazzar:k1561","by":"haythami","text":"رواه البزار، وقال: كان هذا قبل تحريم الخمر، والله أعلم، وفيه أبو حومل، قال الذهبي: لا يعرف.","ref":"مجمع الزوائد (10650)","source":"majma-zawaid"}
+{"id":"bazzar:k1649","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (1268)","source":"albani-works"}
+{"id":"bazzar:k1650","by":"haythami","text":"رواه البزار وفيه الوليد بن عبد الله بن أبي ثور ضعفه الجمهور وزكاه هو وشريك.","ref":"مجمع الزوائد (9439)","source":"majma-zawaid"}
+{"id":"bazzar:k1651","by":"haythami","text":"رواه البزار ورجاله ثقات، وعنبسة بن هبيرة وثقه ابن حبان وجهله الذهبي.","ref":"مجمع الزوائد (9440)","source":"majma-zawaid"}
+{"id":"bazzar:k1651","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الترغيب والترهيب (832)","source":"albani-works"}
+{"id":"bazzar:k1679","by":"haythami","text":"رواه البزار ورجاله رجال الصحيح.","ref":"مجمع الزوائد (9609)","source":"majma-zawaid"}
+{"id":"bazzar:k1686","by":"haythami","text":"رواه أحمد والبزار، وفيه عطية وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (9322)","source":"majma-zawaid"}
+{"id":"bazzar:k1688","by":"haythami","text":"رواه البزار ورجاله ثقات.","ref":"مجمع الزوائد (9327)","source":"majma-zawaid"}
+{"id":"bazzar:k1714","by":"haythami","text":"رواه الطبراني والبزار، وفيه العباس بن الفضل الأنصاري، وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (9416)","source":"majma-zawaid"}
+{"id":"bazzar:k1729","by":"haythami","text":"رواه البزار وفيه من لم يسم. وتأتي قصة العباس في غزوة بدر.","ref":"مجمع الزوائد (9713)","source":"majma-zawaid"}
+{"id":"bazzar:k1742","by":"haythami","text":"رواه البزار، وفيه من لم أعرفه.","ref":"مجمع الزوائد (9907)","source":"majma-zawaid"}
+{"id":"bazzar:k1743","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (9911)","source":"majma-zawaid"}
+{"id":"bazzar:k1762","by":"haythami","text":"رواه البزار، ورجاله ثقات.","ref":"مجمع الزوائد (9954)","source":"majma-zawaid"}
+{"id":"bazzar:k1781","by":"haythami","text":"رواه البزار، وفيه يحيى بن سلمة بن كهيل، وهو ضعيف ووثقه ابن حبان..","ref":"مجمع الزوائد (10016)","source":"majma-zawaid"}
+{"id":"bazzar:k1794","by":"haythami","text":"رواه البزار، وفيه عبد الله بن محمد بن عقيل، وهو حسن الحديث على ضعفه.","ref":"مجمع الزوائد (10101)","source":"majma-zawaid"}
+{"id":"bazzar:k1796","by":"haythami","text":"رواه البزار، والطبراني، وقد روى مسلم في مقدمة كتابه، وابن ماجه قصة الصلاة عليهم فقط، وفي إسناد البزار والطبراني يزيد بن أبي زياد وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (10100)","source":"majma-zawaid"}
+{"id":"bazzar:k1798","by":"haythami","text":"رواه البزار وفيه معلى بن عبد الرحمن الواسطي، وهو ضعيف جدا، وقال ابن عدي: أرجو أنه لا بأس به.","ref":"مجمع الزوائد (10116)","source":"majma-zawaid"}
+{"id":"bazzar:k1805","by":"haythami","text":"رواه البزار، وفيه جماعة لم أعرفهم.","ref":"مجمع الزوائد (10148)","source":"majma-zawaid"}
+{"id":"bazzar:k1833","by":"haythami","text":"رواه البزار، والطبراني، ورجالهما ثقات.","qualified":true,"ref":"مجمع الزوائد (10272)","source":"majma-zawaid"}
+{"id":"bazzar:k1838","by":"haythami","text":"رواه البزار، والطبراني في الأوسط، وزاد: فخشي النبي - صلى الله عليه وسلم - أن يكون شيطانا. وفيه حسين بن الحسن الأشقر وهو منكر الحديث، ورمي بالكذب، ووثقه ابن حبان. وأحاديث كثيرة في مناقب الأنصار في غنائم حنين.","qualified":true,"ref":"مجمع الزوائد (10299)","source":"majma-zawaid"}
+{"id":"bazzar:k1839","by":"haythami","text":"رواه البزار، وفيه حفص بن عمر العدني، وهو ضعيف، قال ابن الطهراني: كان ثقة.","ref":"مجمع الزوائد (10297)","source":"majma-zawaid"}
+{"id":"bazzar:k1842","by":"haythami","text":"رواه البزار بإسنادين، وفيه ابن أخي أبي رهم ولم أعرفه، وبقية رجال أحد الإسنادين ثقات.","qualified":true,"ref":"مجمع الزوائد (10313)","source":"majma-zawaid"}
+{"id":"bazzar:k1844","by":"haythami","text":"رواه البزار، والطبراني في الأوسط، ويأتي لفظه في سورة هود، وأحمد بنحوه، ورجال أحمد رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (10326)","source":"majma-zawaid"}
+{"id":"bazzar:k1850","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (10407)","source":"majma-zawaid"}
+{"id":"bazzar:k1865","by":"haythami","text":"رواه البزار، وفيه عصمة بن محمد وهو متروك.","ref":"مجمع الزوائد (13389)","source":"majma-zawaid"}
+{"id":"bazzar:k1865","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3506)","source":"albani-works"}
+{"id":"bazzar:k1877","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (2838)","source":"albani-works"}
+{"id":"bazzar:k1878","by":"haythami","text":"رواه البزار، وفيه من لم أعرفهم.","ref":"مجمع الزوائد (13469)","source":"majma-zawaid"}
+{"id":"bazzar:k1880","by":"haythami","text":"رواه البزار، وفيه سعيد بن بشير وثقه شعبة وجماعة، وضعفه ابن معين وغيره، وبقية رجاله ثقات.","ref":"مجمع الزوائد (13467)","source":"majma-zawaid"}
+{"id":"bazzar:k1880","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (1489)","source":"albani-works"}
+{"id":"bazzar:k1881","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (13470)","source":"majma-zawaid"}
+{"id":"bazzar:k1891","by":"haythami","text":"رواه البزار، ورجاله ثقات.","ref":"مجمع الزوائد (13480)","source":"majma-zawaid"}
+{"id":"bazzar:k1892","by":"haythami","text":"رواه أبو يعلى والبزار، وفيه عطية العوفي وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (13478)","source":"majma-zawaid"}
+{"id":"bazzar:k1896","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (2674)","source":"albani-works"}
+{"id":"bazzar:k1897","by":"haythami","text":"رواه البزار، وفيه الفضل بن مبشر، وثقه ابن حبان وضعفه غيره، وبقية رجاله ثقات.","ref":"مجمع الزوائد (13540)","source":"majma-zawaid"}
+{"id":"bazzar:k1910","by":"haythami","text":"رواه البزار، وفيه من لا يعرف.","ref":"مجمع الزوائد (13517)","source":"majma-zawaid"}
+{"id":"bazzar:k1919","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح غير موسى بن عبد الرحمن المسروقي، وهو ثقة، إلا أن البزار قال: لم يروه من حديث جابر إلا حسين بن علي الجعفي، وأحسبه أخطأ فيه.","qualified":true,"ref":"مجمع الزوائد (13601)","source":"majma-zawaid"}
+{"id":"bazzar:k1926","by":"haythami","text":"رواه البزار، وفي بعض رجاله ضعف وقد وثقوا.","qualified":true,"ref":"مجمع الزوائد (13620)","source":"majma-zawaid"}
+{"id":"bazzar:k1926","by":"haythami","text":"رواه البزار في حديث طويل، وإسناده حسن. قلت: وقد تقدمت لهذا الحديث طرق في كتاب البر والصلة في حق الضيف.","isnad":"hasan","ref":"مجمع الزوائد (18163)","source":"majma-zawaid"}
+{"id":"bazzar:k1933","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح خلا شيخ البزار إبراهيم بن عبد الله بن الجنيد، وهو ثقة. ورواه من طريق عن عبد الرحمن بن كعب: أن عامر بن مالك. والطريق الأولى عن عبد الرحمن بن كعب، عن عامر بن مالك. قال: وصله ابن المبارك وأرسله عبد الرزاق.","qualified":true,"ref":"مجمع الزوائد (6749)","source":"majma-zawaid"}
+{"id":"bazzar:k1946","by":"haythami","text":"رواه البزار، ورجاله ثقات، وفي بعضهم كلام لا يضر.","ref":"مجمع الزوائد (4426)","source":"majma-zawaid"}
+{"id":"bazzar:k1954","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","part":true,"ref":"ضعيف الجامع (6238)","source":"albani-works"}
+{"id":"bazzar:k1957","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","part":true,"ref":"ضعيف الجامع (2955)","source":"albani-works"}
+{"id":"bazzar:k1958","by":"haythami","text":"رواه الطبراني في الأوسط، وفيه محمد بن أبي ليلى وهو سيئ الحفظ، ورواه البزار.","qualified":true,"ref":"مجمع الزوائد (12617)","source":"majma-zawaid"}
+{"id":"bazzar:k1965","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (12651)","source":"majma-zawaid"}
+{"id":"bazzar:k2000","by":"haythami","text":"رواه أحمد والبزار، وفيه عبد الله بن محمد بن عقيل، وحديثه حسن، وفيه ضعف، وبقية رجاله رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (12740)","source":"majma-zawaid"}
+{"id":"bazzar:k2000","by":"haythami","text":"رواه أحمد، والبزار، وفيه عبد الله بن محمد بن عقيل، وفيه كلام وقد وثق.","qualified":true,"ref":"مجمع الزوائد (4704)","source":"majma-zawaid"}
+{"id":"bazzar:k2000","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (2716)","source":"albani-works"}
+{"id":"bazzar:k2015","by":"haythami","text":"رواه البزار، وفيه جابر بن يزيد الجعفي وهو متروك.","ref":"مجمع الزوائد (12929)","source":"majma-zawaid"}
+{"id":"bazzar:k2026","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (13155)","source":"majma-zawaid"}
+{"id":"bazzar:k2039","by":"haythami","text":"رواه البزار، عن شيخه عبد الله بن شبيب وهو ضعيف.","ref":"مجمع الزوائد (13039)","source":"majma-zawaid"}
+{"id":"bazzar:k2041","by":"haythami","text":"رواه البزار، وفيه عباد بن منصور، وثقه يحيى القطان وغيره، وضعفه ابن معين، وغيره، وبقية رجاله رجال الصحيح.","ref":"مجمع الزوائد (13041)","source":"majma-zawaid"}
+{"id":"bazzar:k2041","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (2799)","source":"albani-works"}
+{"id":"bazzar:k2059","by":"haythami","text":"رواه الطبراني والبزار، وفيه عبد الرحمن بن زياد بن أنعم وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (13055)","source":"majma-zawaid"}
+{"id":"bazzar:k2059","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (2817)","source":"albani-works"}
+{"id":"bazzar:k2069","by":"haythami","text":"رواه الطبراني في الكبير والأوسط والبزار ورجال البزار رجال الصحيح غير أبي غسان روح بن حاتم وثقه أبو حاتم الرازي وابن حبان.","qualified":true,"ref":"مجمع الزوائد (13169)","source":"majma-zawaid"}
+{"id":"bazzar:k2070","by":"haythami","text":"رواه البزار من رواية ابن العلاء ابن الحضرمي، عن أبيه ولم يسمه، والظاهر أن العلاء له صحبة، وبقية رجاله رجال الصحيح.","ref":"مجمع الزوائد (13173)","source":"majma-zawaid"}
+{"id":"bazzar:k2075","by":"haythami","text":"رواه أحمد والبزار والطبراني، وفيه ثوير بن أبي فاختة وهو متروك.","qualified":true,"ref":"مجمع الزوائد (13198)","source":"majma-zawaid"}
+{"id":"bazzar:k2076","by":"haythami","text":"رواه الطبراني في الأوسط، والبزار، وفيه عطية العوفي وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (13200)","source":"majma-zawaid"}
+{"id":"bazzar:k2079","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (13270)","source":"majma-zawaid"}
+{"id":"bazzar:k2079","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (312)","source":"albani-works"}
+{"id":"bazzar:k2098","by":"haythami","text":"رواه البزار وإسناده حسن.","isnad":"hasan","ref":"مجمع الزوائد (13332)","source":"majma-zawaid"}
+{"id":"bazzar:k2104","by":"haythami","text":"رواه البزار، وفيه يعلى بن الأشدق وهو ضعيف.","ref":"مجمع الزوائد (13338)","source":"majma-zawaid"}
+{"id":"bazzar:k2116","by":"haythami","text":"رواه البزار، وفيه ابن إسحاق وهو مدلس. وقد تقدم حديث التيهان في هذا الباب.","ref":"مجمع الزوائد (13352)","source":"majma-zawaid"}
+{"id":"bazzar:k2132","by":"haythami","text":"رواه البزار والطبراني بغير سياقه. وقد تقدمت طريقه في وقعة أحد، وفي إسناد هذا عبد الرحمن بن أبي الزناد وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (11751)","source":"majma-zawaid"}
+{"id":"bazzar:k2134","by":"haythami","text":"رواه البزار وأحمد، ورجالهما ثقات.","qualified":true,"ref":"مجمع الزوائد (11752)","source":"majma-zawaid"}
+{"id":"bazzar:k2140","by":"haythami","text":"رواه البزار، والطبراني، وفيه بقية بن الوليد وهو ضعيف ويحسن حديثه بكثرة الشواهد، وإسناد الطبراني حسن.","qualified":true,"ref":"مجمع الزوائد (11784)","source":"majma-zawaid"}
+{"id":"bazzar:k2142","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح غير نمر بن هلال، وثقه أبو حاتم.","ref":"مجمع الزوائد (11782)","source":"majma-zawaid"}
+{"id":"bazzar:k2150","by":"haythami","text":"رواه البزار، والطبراني في الصغير، ورجال البزار رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (11809)","source":"majma-zawaid"}
+{"id":"bazzar:k2151","by":"haythami","text":"رواه البزار، ورجاله ثقات.","ref":"مجمع الزوائد (11810)","source":"majma-zawaid"}
+{"id":"bazzar:k2161","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"صحيح الجامع (3959)","source":"albani-works"}
+{"id":"bazzar:k2173","by":"haythami","text":"رواه البزار، والطبراني في الكبير والأوسط، وفيه هلال بن خباب وهو ثقة وفيه خلاف، وبقية رجاله رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (11945)","source":"majma-zawaid"}
+{"id":"bazzar:k2194","by":"haythami","text":"رواه البزار، وفيه من لم أعرفه.","ref":"مجمع الزوائد (10892)","source":"majma-zawaid"}
+{"id":"bazzar:k2197","by":"albani","text":"وهذا إسناد صحيح رجاله كلهم ثقات","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (2788)","source":"albani-works"}
+{"id":"bazzar:k2204","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح غير محمد بن شريك، وهو ثقة.","ref":"مجمع الزوائد (10948)","source":"majma-zawaid"}
+{"id":"bazzar:k2218","by":"haythami","text":"رواه البزار، وفيه محمد بن السائب الكلبي، وهو ضعيف جدا.","ref":"مجمع الزوائد (11069)","source":"majma-zawaid"}
+{"id":"bazzar:k2219","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (11081)","source":"majma-zawaid"}
+{"id":"bazzar:k2220","by":"haythami","text":"رواه البزار، وفيه الحكم بن ظهير وهو متروك.","ref":"مجمع الزوائد (11084)","source":"majma-zawaid"}
+{"id":"bazzar:k2223","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (6570)","source":"albani-works"}
+{"id":"bazzar:k2234","by":"haythami","text":"رواه البزار، وفيه شرحبيل بن سعد مولى الأنصار وثقه ابن حبان وضعفه الجمهور، وبقية رجاله ثقات.","ref":"مجمع الزوائد (11177)","source":"majma-zawaid"}
+{"id":"bazzar:k2235","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح غير هلال بن خباب وهو ثقة.","ref":"مجمع الزوائد (11181) | مجمع الزوائد (18623)","source":"majma-zawaid"}
+{"id":"bazzar:k2242","by":"haythami","text":"رواه البزار والطبراني، ورجالهما رجال الصحيح غير شبيب بن بشر وهو ثقة.","qualified":true,"ref":"مجمع الزوائد (11247)","source":"majma-zawaid"}
+{"id":"bazzar:k2242","by":"haythami","text":"رواه البزار، ورجاله ثقات.","ref":"مجمع الزوائد (13819)","source":"majma-zawaid"}
+{"id":"bazzar:k2246","by":"haythami","text":"رواه البزار والطبراني إلا أنه قال: \" فلما وردت الغنم الحوض وقف - صلى الله عليه وسلم - بإزاء الحوض فلم يصدر منها شيء إلا ضرب جنبها، فحملت فنتجت كلها قوالب لون واحد ليس فيها فشوش ولا ضبوب ولا ثعول ولا كمشة تفوت الكف، فإن افتتحتم الشام وجدتم بقايا منها فاتخذوها وهي السامرية \". قال يحيى بن بكير: قال: الفشوش: التي ينفش لبنها عند الحلب، والضبوب: التي يضب ضرعها عند الحلب، والكمشة: التي تعتاص عند الحلب. وفي إسنادهما ابن لهيعة وفيه ضعف وقد يحسن حديثه، وبقية رجالهما رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (11251)","source":"majma-zawaid"}
+{"id":"bazzar:k2246","by":"haythami","text":"رواه البزار، وفيه ابن لهيعة، وحديثه حسن، وفيه كلام، وبقية رجاله رجال الصحيح خلا عمر بن الخطاب السجستاني، وهو ثقة، ولم يضعفه أحد.","qualified":true,"ref":"مجمع الزوائد (6740)","source":"majma-zawaid"}
+{"id":"bazzar:k2248","by":"haythami","text":"رواه البزار موقوفا ومرفوعا ولفظه \" «ما أهلك الله قوما قط بعذاب من السماء ولا من الأرض إلا بعد ما أنزلت التوراة» \" يعني ما مسخت قرية. ورجالهما رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (11253)","source":"majma-zawaid"}
+{"id":"bazzar:k2253","by":"haythami","text":"رواه البزار، وفيه الفضل بن عيسى الرقاشي وهو ضعيف.","ref":"مجمع الزوائد (11300)","source":"majma-zawaid"}
+{"id":"bazzar:k2260","by":"haythami","text":"رواه البزار، وفيه قيس بن الربيع وثقه شعبة والثوري وفيه ضعف.","ref":"مجمع الزوائد (11370)","source":"majma-zawaid"}
+{"id":"bazzar:k2272","by":"haythami","text":"رواه البزار، وفيه قيس بن الربيع، وثقه شعبة والثوري، وضعفه غيرهما، وبقية رجاله ثقات.","ref":"مجمع الزوائد (11412)","source":"majma-zawaid"}
+{"id":"bazzar:k2272","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (6391)","source":"albani-works"}
+{"id":"bazzar:k2276","by":"haythami","text":"رواه البزار والطبراني في الأوسط، وزاد: قالوا: يفرق بين الحبيب وحبيبه، وفيه معلى بن عبد الرحمن الواسطي وهو كذاب. قلت: ويأتي حديث ابن عباس في سورة المدثر.","qualified":true,"ref":"مجمع الزوائد (11443)","source":"majma-zawaid"}
+{"id":"bazzar:k2279","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (11465)","source":"majma-zawaid"}
+{"id":"bazzar:k2283","by":"haythami","text":"رواه البزار، ورجاله ثقات.","ref":"مجمع الزوائد (11482)","source":"majma-zawaid"}
+{"id":"bazzar:k2285","by":"haythami","text":"رواه البزار، وفيه عطاء بن السائب وقد اختلط، وبقية رجاله رجال الصحيح.","ref":"مجمع الزوائد (11489)","source":"majma-zawaid"}
+{"id":"bazzar:k2287","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (11493)","source":"majma-zawaid"}
+{"id":"bazzar:k2291","by":"haythami","text":"رواه البزار، وفيه حفص بن جميع وهو ضعيف.","ref":"مجمع الزوائد (11515)","source":"majma-zawaid"}
+{"id":"bazzar:k2300","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (11559)","source":"majma-zawaid"}
+{"id":"bazzar:k2328","by":"haythami","text":"رواه أحمد، والبزار، والطبراني من طريق عبد الله بن مغيث، عن أبيه، عن جده، وعبد الله ذكره ابن أبي حاتم، ومغيث: ذكره البخاري في التاريخ ولم يخرجهما أحد، وبقية رجاله ثقات.","qualified":true,"ref":"مجمع الزوائد (11681)","source":"majma-zawaid"}
+{"id":"bazzar:k2348","by":"haythami","text":"رواه البزار، وفيه ليث بن أبي سليم وهو مدلس.","ref":"مجمع الزوائد (13765)","source":"majma-zawaid"}
+{"id":"bazzar:k2348","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (2584)","source":"albani-works"}
+{"id":"bazzar:k2351","by":"haythami","text":"رواه البزار، وفيه مجالد بن سعيد وهو مختلف فيه، وبقية رجاله رجال الصحيح.","ref":"مجمع الزوائد (13786)","source":"majma-zawaid"}
+{"id":"bazzar:k2352","by":"haythami","text":"رواه البزار، والطبراني في الأوسط، وفيه صلة بن سليمان وهو متروك.","qualified":true,"ref":"مجمع الزوائد (13784)","source":"majma-zawaid"}
+{"id":"bazzar:k2353","by":"haythami","text":"رواه البزار، وفيه الفضل بن عيسى الرقاشي وهو ضعيف.","ref":"مجمع الزوائد (13782)","source":"majma-zawaid"}
+{"id":"bazzar:k2358","by":"haythami","text":"رواه البزار والطبراني، وفيه علي بن زيد بن جدعان وضعفه الجمهور، وبقية رجاله ثقات.","qualified":true,"ref":"مجمع الزوائد (13801)","source":"majma-zawaid"}
+{"id":"bazzar:k2363","by":"haythami","text":"رواه البزار، وفيه إسماعيل بن يحيى بن سلمة بن كهيل وهو متروك.","ref":"مجمع الزوائد (13827)","source":"majma-zawaid"}
+{"id":"bazzar:k2374","by":"haythami","text":"رواه البزار، وفيه إبراهيم بن إسماعيل بن يحيى وهو ضعيف.","ref":"مجمع الزوائد (13895)","source":"majma-zawaid"}
+{"id":"bazzar:k2407","by":"haythami","text":"رواه أحمد والطبراني والبزار وإسناده حسن.","qualified":true,"ref":"مجمع الزوائد (13957)","source":"majma-zawaid"}
+{"id":"bazzar:k2424","by":"haythami","text":"رواه البزار، ورجاله ثقات.","ref":"مجمع الزوائد (14091)","source":"majma-zawaid"}
+{"id":"bazzar:k2440","by":"haythami","text":"رواه أحمد، والطبراني، والبزار، ورجاله رجال الصحيح غير قابوس بن أبي ظبيان وقد وثق على ضعفه.","qualified":true,"ref":"مجمع الزوائد (13856)","source":"majma-zawaid"}
+{"id":"bazzar:k2447","by":"haythami","text":"رواه البزار، ورجاله ثقات، وفي بعضهم خلاف.","ref":"مجمع الزوائد (14236)","source":"majma-zawaid"}
+{"id":"bazzar:k2461","by":"haythami","text":"رواه البزار، وإسناده حسن.","isnad":"hasan","ref":"مجمع الزوائد (14187)","source":"majma-zawaid"}
+{"id":"bazzar:k2477","by":"haythami","text":"رواه البزار، وإسناده حسن.","isnad":"hasan","ref":"مجمع الزوائد (14202)","source":"majma-zawaid"}
+{"id":"bazzar:k2480","by":"haythami","text":"رواه البزار، وفيه الحكم بن ظهير وهو متروك.","ref":"مجمع الزوائد (11249)","source":"majma-zawaid"}
+{"id":"bazzar:k2490","by":"haythami","text":"رواه البزار والطبراني في الأوسط والكبير، وفيه عاصم بن عمر بن حفص، وثقه ابن حبان وقال: يخطئ ويخالف، وضعفه الجمهور، وبقية رجاله ثقات.","qualified":true,"ref":"مجمع الزوائد (14347)","source":"majma-zawaid"}
+{"id":"bazzar:k2495","by":"haythami","text":"رواه البزار والطبراني باختصار، وفيه النضر أبو عمر، وهو متروك.","qualified":true,"ref":"مجمع الزوائد (14416)","source":"majma-zawaid"}
+{"id":"bazzar:k2496","by":"albani","text":"فالحديث حسن","hadith":"hasan","scope":"matn","part":true,"ref":"السلسلة الصحيحة (2982)","source":"albani-works"}
+{"id":"bazzar:k2496","by":"albani","text":"وهذا إسناد صحيح رجاله ثقات","isnad":"sahih","scope":"matn","part":true,"ref":"السلسلة الصحيحة (2982)","source":"albani-works"}
+{"id":"bazzar:k2502","by":"albani","text":"باطل","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (3916)","source":"albani-works"}
+{"id":"bazzar:k2503","by":"haythami","text":"رواه البزار، وفيه جابر بن زيد الجعفي، وهو ضعيف.","ref":"مجمع الزوائد (14456)","source":"majma-zawaid"}
+{"id":"bazzar:k2525","by":"haythami","text":"رواه البزار والطبراني إلا أنه قال: \" «أنت مني بمنزلة هارون» \". ورجال البزار رجال الصحيح غير أبي بلج الكبير، وهو ثقة.","qualified":true,"ref":"مجمع الزوائد (14645)","source":"majma-zawaid"}
+{"id":"bazzar:k2554","by":"haythami","text":"رواه البزار، وفيه إسماعيل بن يحيى بن سلمة، وهو متروك.","ref":"مجمع الزوائد (14666)","source":"majma-zawaid"}
+{"id":"bazzar:k2620","by":"haythami","text":"رواه البزار، وفيه من لم أعرفه.","ref":"مجمع الزوائد (15003)","source":"majma-zawaid"}
+{"id":"bazzar:k2632","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح غير هاشم بن البريد، وهو ثقة. قلت: وتأتي له طريق في فضل الحسين أيضا.","ref":"مجمع الزوائد (15044)","source":"majma-zawaid"}
+{"id":"bazzar:k2636","by":"haythami","text":"رواه البزار، وفيه جابر الجعفي، وهو ضعيف.","ref":"مجمع الزوائد (15052)","source":"majma-zawaid"}
+{"id":"bazzar:k2638","by":"haythami","text":"رواه البزار، وفي رجاله خلاف.","ref":"مجمع الزوائد (15033)","source":"majma-zawaid"}
+{"id":"bazzar:k2640","by":"haythami","text":"رواه البزار، ورجاله ثقات، وفي بعضهم خلاف.","ref":"مجمع الزوائد (15129)","source":"majma-zawaid"}
+{"id":"bazzar:k2643","by":"haythami","text":"رواه البزار، والطبراني في الأوسط، ورجال البزار ثقات.","qualified":true,"ref":"مجمع الزوائد (15130)","source":"majma-zawaid"}
+{"id":"bazzar:k2658","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح غير أحمد بن منصور الرمادي، وهو ثقة.","ref":"مجمع الزوائد (15327)","source":"majma-zawaid"}
+{"id":"bazzar:k2661","by":"haythami","text":"رواه أبو يعلى والبزار باختصار، وفيه مجالد، وهو حسن الحديث، وبقية رجاله رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (15311)","source":"majma-zawaid"}
+{"id":"bazzar:k2675","by":"haythami","text":"رواه البزار، عن شيخه عمر بن إسماعيل بن مجالد، وهو كذاب.","ref":"مجمع الزوائد (15511)","source":"majma-zawaid"}
+{"id":"bazzar:k2685","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (15604)","source":"majma-zawaid"}
+{"id":"bazzar:k2705","by":"haythami","text":"رواه البزار ورجاله رجال الصحيح غير حميد بن الربيع وثقه عثمان بن أبي شيبة وابن حبان وغيرهما وضعفه جماعة.","ref":"مجمع الزوائد (15743)","source":"majma-zawaid"}
+{"id":"bazzar:k2707","by":"haythami","text":"رواه البزار، ورجاله ثقات.","ref":"مجمع الزوائد (15756)","source":"majma-zawaid"}
+{"id":"bazzar:k2734","by":"haythami","text":"رواه البزار، والطبراني، ورجاله موثقون.","qualified":true,"ref":"مجمع الزوائد (15980)","source":"majma-zawaid"}
+{"id":"bazzar:k2737","by":"haythami","text":"رواه البزار، وأوله يشبه أن يكون مرسلا في أثناء الحديث قال: قال أبو مصعب، فالظاهر أنه سمعه منه، والله أعلم. ورجاله رجال الصحيح غير طالوت بن عباد وهو ثقة.","flaws":["mursal"],"ref":"مجمع الزوائد (16099)","source":"majma-zawaid"}
+{"id":"bazzar:k2746","by":"haythami","text":"رواه البزار، وفيه أم أبان بنت الزارع روى لها أبو داود. وسكت على حديثها، فهو حسن، وبقية رجاله ثقات.","ref":"مجمع الزوائد (16061)","source":"majma-zawaid"}
+{"id":"bazzar:k2750","by":"haythami","text":"رواه البزار متصلا ومرسلا، وزاد في المرسل: كان بين أخي ورقة وبين رجل كلام، فوقع الرجل في ورقة ليغضبه.» والباقي بنحوه، ورجال المسند والمرسل رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (16175)","source":"majma-zawaid"}
+{"id":"bazzar:k2752","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح غير مجالد وقد وثق، وهذا من جيد حديثه، وضعفه الجمهور.","ref":"مجمع الزوائد (16178)","source":"majma-zawaid"}
+{"id":"bazzar:k2763","by":"haythami","text":"رواه البزار، ورجاله ثقات، وفي بعضهم خلاف.","ref":"مجمع الزوائد (16383)","source":"majma-zawaid"}
+{"id":"bazzar:k2763","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (6123)","source":"albani-works"}
+{"id":"bazzar:k2769","by":"haythami","text":"رواه البزار والطبراني، وإسناده حسن. قلت: وله طريق عند أحمد تأتي فيمن آمن به ولم يره.","qualified":true,"ref":"مجمع الزوائد (16398)","source":"majma-zawaid"}
+{"id":"bazzar:k2799","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (16505)","source":"majma-zawaid"}
+{"id":"bazzar:k2817","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (2771)","source":"albani-works"}
+{"id":"bazzar:k2826","by":"haythami","text":"رواه البزار، عن شيخه: أحمد بن عبد الله بن أبي السفر، وهو ثقة، وبقية رجاله رجال الصحيح.","ref":"مجمع الزوائد (16567)","source":"majma-zawaid"}
+{"id":"bazzar:k2837","by":"haythami","text":"رواه البزار، وفيه الحسين بن عيسى بن مسلم الحنفي، وثقه ابن حبان، وضعفه الجمهور، وبقية رجاله رجال الصحيح.","ref":"مجمع الزوائد (16622)","source":"majma-zawaid"}
+{"id":"bazzar:k2870","by":"haythami","text":"رواه البزار من رواية محمد بن عبيد بن أبي مليكة، ولم أعرف محمدا هذا، وبقية رجاله ثقات.","ref":"مجمع الزوائد (7919)","source":"majma-zawaid"}
+{"id":"bazzar:k2877","by":"haythami","text":"رواه البزار، والطبراني، وفيه عبد الله بن عبد الرحمن الشامي ولم أعرفه، وصوابه عبد الملك بن عبد الرحمن الشامي وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (7977)","source":"majma-zawaid"}
+{"id":"bazzar:k2882","by":"haythami","text":"رواه البزار والطبراني بنحوه وفيه جماعة لم يعرفهم العلائي ولم أعرفهم.","qualified":true,"ref":"مجمع الزوائد (8008)","source":"majma-zawaid"}
+{"id":"bazzar:k2886","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (2168)","source":"albani-works"}
+{"id":"bazzar:k2892","by":"haythami","text":"رواه البزار عن شيخه الهيثم بن صفوان بن هبيرة، ولم أجد من ترجمه، وبقية رجاله ثقات.","ref":"مجمع الزوائد (7968)","source":"majma-zawaid"}
+{"id":"bazzar:k2927","by":"haythami","text":"رواه البزار، وفيه يعقوب بن محمد الزهري، وهو ضعيف.","ref":"مجمع الزوائد (8188)","source":"majma-zawaid"}
+{"id":"bazzar:k2930","by":"albani","text":"وهذا إسناد صحيح","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (1804)","source":"albani-works"}
+{"id":"bazzar:k2930","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (2374)","source":"albani-works"}
+{"id":"bazzar:k2932","by":"haythami","text":"رواه أحمد، والبزار، وفيه عطية بن سعد، وهو ضعيف وقد وثق.","qualified":true,"ref":"مجمع الزوائد (8207)","source":"majma-zawaid"}
+{"id":"bazzar:k2942","by":"haythami","text":"رواه البزار، وفيه يعقوب بن محمد الزهري، وهو ضعيف، وشيخه مجهول.","flaws":["majhul"],"ref":"مجمع الزوائد (8554)","source":"majma-zawaid"}
+{"id":"bazzar:k2945","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","part":true,"ref":"السلسلة الضعيفة (2819)","source":"albani-works"}
+{"id":"bazzar:k2955","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (8537)","source":"majma-zawaid"}
+{"id":"bazzar:k2962","by":"haythami","text":"رواه البزار بأسانيد ورجال أحدهما رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (8592)","source":"majma-zawaid"}
+{"id":"bazzar:k2965","by":"haythami","text":"رواه البزار، وفيه سليمان بن عبيد الله أبو أيوب الرقي، وهو ضعيف.","ref":"مجمع الزوائد (8584)","source":"majma-zawaid"}
+{"id":"bazzar:k2968","by":"haythami","text":"رواه البزار، والطبراني في الكبير والأوسط من طريق عبيد الله بن سلمة بن وهرام عن أبيه وكلاهما ضعيف وأبوه وثق.","qualified":true,"ref":"مجمع الزوائد (8860)","source":"majma-zawaid"}
+{"id":"bazzar:k2969","by":"haythami","text":"رواه البزار، وفيه عبد الرحمن بن مسهر، وهو كذاب.","ref":"مجمع الزوائد (8848)","source":"majma-zawaid"}
+{"id":"bazzar:k2969","by":"haythami","text":"رواه البزار، وفيه عبد الرحمن بن مسهر قاضي جبل، وهو كذاب.","ref":"مجمع الزوائد (8859)","source":"majma-zawaid"}
+{"id":"bazzar:k2974","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (1220)","source":"albani-works"}
+{"id":"bazzar:k2988","by":"haythami","text":"رواه البزار، والطبراني، وفيه حريث بن مطر، وهو متروك.","qualified":true,"ref":"مجمع الزوائد (8755)","source":"majma-zawaid"}
+{"id":"bazzar:k2991","by":"haythami","text":"رواه البزار، وفيه عبيد بن القاسم، وهو متروك.","ref":"مجمع الزوائد (8730)","source":"majma-zawaid"}
+{"id":"bazzar:k2993","by":"haythami","text":"رواه البزار، والطبراني في الكبير والأوسط، وفيه شميسة بنت نبهان ولم أعرفها، وبقية رجاله ثقات.","qualified":true,"ref":"مجمع الزوائد (8739)","source":"majma-zawaid"}
+{"id":"bazzar:k2993","by":"haythami","text":"رواه الطبراني في الأوسط، والبزار، وفيه شميسة بنت نبهان ولم أعرفها، وبقية رجاله ثقات.","qualified":true,"ref":"مجمع الزوائد (8884)","source":"majma-zawaid"}
+{"id":"bazzar:k3013","by":"haythami","text":"رواه البزار، وفيه ليث بن أبي سليم وهو مدلس، وبقية رجاله ثقات.","ref":"مجمع الزوائد (8882)","source":"majma-zawaid"}
+{"id":"bazzar:k3025","by":"haythami","text":"رواه البزار، وفيه المسعودي وهو ثقة، وقد حصل له اختلاط، وبقية رجاله ثقات.","ref":"مجمع الزوائد (8308)","source":"majma-zawaid"}
+{"id":"bazzar:k3030","by":"haythami","text":"رواه أبو يعلى، والبزار، والطبراني في الأوسط، وفيه أبو الربيع السمان، وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (8380) | مجمع الزوائد (8389)","source":"majma-zawaid"}
+{"id":"bazzar:k3030","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (4687)","source":"albani-works"}
+{"id":"bazzar:k3038","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (1409)","source":"albani-works"}
+{"id":"bazzar:k3043","by":"haythami","text":"رواه البزار، والطبراني في الأوسط، وفيه زمعة بن صالح، وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (8479)","source":"majma-zawaid"}
+{"id":"bazzar:k3045","by":"haythami","text":"رواه البزار ورجاله رجال الصحيح، خلا عقبة بن سنان، وهو ثقة.","qualified":true,"ref":"مجمع الزوائد (8482)","source":"majma-zawaid"}
+{"id":"bazzar:k3045","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (3044)","source":"albani-works"}
+{"id":"bazzar:k3052","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح، خلا الطالب بن حبيب بن عمرو، وهو ثقة.","qualified":true,"ref":"مجمع الزوائد (8423)","source":"majma-zawaid"}
+{"id":"bazzar:k3056","by":"haythami","text":"رواه البزار ورجاله ثقات.","ref":"مجمع الزوائد (8442)","source":"majma-zawaid"}
+{"id":"bazzar:k3064","by":"haythami","text":"رواه أبو يعلى، والبزار، والطبراني في الأوسط، وفيه عمر بن عبد الله مولى عفرة، وقد وثقه غير واحد، وضعفه جماعة، وبقية رجالهم رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (16768)","source":"majma-zawaid"}
+{"id":"bazzar:k3069","by":"haythami","text":"رواه البزار، وفيه محمد بن إسحاق، وهو مدلس، وهو ثقة، وبقية رجاله رجال الصحيح. قلت: وقد تقدم هذا من حديث عبد الله بن عمرو في الوصايا في وصية نوح - على نبينا وعليه السلام -.","ref":"مجمع الزوائد (16816)","source":"majma-zawaid"}
+{"id":"bazzar:k3069","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (1530)","source":"albani-works"}
+{"id":"bazzar:k3073","by":"haythami","text":"رواه البزار، وفيه جابر الجعفي، وهو ضعيف.","ref":"مجمع الزوائد (16842)","source":"majma-zawaid"}
+{"id":"bazzar:k3073","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (5132) | ضعيف الترغيب والترهيب (952)","source":"albani-works"}
+{"id":"bazzar:k3098","by":"haythami","text":"رواه البزار، وإسناده حسن.","isnad":"hasan","ref":"مجمع الزوائد (16929)","source":"majma-zawaid"}
+{"id":"bazzar:k3104","by":"haythami","text":"رواه البزار، وفيه أبان بن أبي عياش، وهو متروك.","ref":"مجمع الزوائد (17006)","source":"majma-zawaid"}
+{"id":"bazzar:k3104","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"ضعيف الترغيب والترهيب (399)","source":"albani-works"}
+{"id":"bazzar:k3111","by":"haythami","text":"رواه البزار عن عمر بن إسماعيل بن مجالد، وهو كذاب.","ref":"مجمع الزوائد (17046)","source":"majma-zawaid"}
+{"id":"bazzar:k3113","by":"haythami","text":"رواه البزار، وفيه جابر الجعفي، وهو ضعيف.","ref":"مجمع الزوائد (17034)","source":"majma-zawaid"}
+{"id":"bazzar:k3156","by":"haythami","text":"رواه البزار، وفيه موسى بن عبيدة، وهو ضعيف.","ref":"مجمع الزوائد (17256)","source":"majma-zawaid"}
+{"id":"bazzar:k3156","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (5783)","source":"albani-works"}
+{"id":"bazzar:k3186","by":"haythami","text":"رواه الطبراني، والبزار، واللفظ له، وإسناد الطبراني جيد.","qualified":true,"ref":"مجمع الزوائد (17398)","source":"majma-zawaid"}
+{"id":"bazzar:k3187","by":"haythami","text":"رواه الطبراني والبزار، وقال: \" أسألك العصمة \" بدل: \" الصحة \"، وفيه عبد الرحمن بن زياد بن أنعم، وهو ضعيف الحديث، وقد وثق، وبقية رجال أحد الإسنادين رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (17367)","source":"majma-zawaid"}
+{"id":"bazzar:k3190","by":"haythami","text":"رواه البزار، وفيه إبراهيم بن يزيد الخوزي، وهو متروك.","ref":"مجمع الزوائد (17409)","source":"majma-zawaid"}
+{"id":"bazzar:k3190","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (7052)","source":"albani-works"}
+{"id":"bazzar:k3194","by":"haythami","text":"رواه البزار، وفيه ليث بن أبي سليم، وهو مدلس، وبقية رجاله رجال الصحيح.","ref":"مجمع الزوائد (17394)","source":"majma-zawaid"}
+{"id":"bazzar:k3196","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (1274)","source":"albani-works"}
+{"id":"bazzar:k3214","by":"haythami","text":"رواه البزار، وفيه من لم أعرفهم.","ref":"مجمع الزوائد (17689)","source":"majma-zawaid"}
+{"id":"bazzar:k3214","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (6766)","source":"albani-works"}
+{"id":"bazzar:k3236","by":"haythami","text":"رواه الطبراني في الصغير والأوسط، والبزار، وقال الطبراني: ومعنى واه: يعني مذنب، وراقع: يعني تائب مستغفر. وفيه سعيد بن خالد الخزاعي، وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (17535)","source":"majma-zawaid"}
+{"id":"bazzar:k3236","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الجامع (5906)","source":"albani-works"}
+{"id":"bazzar:k3240","by":"haythami","text":"رواه أحمد والبزار، وإسناده حسن.","qualified":true,"ref":"مجمع الزوائد (17543)","source":"majma-zawaid"}
+{"id":"bazzar:k3255","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (4438)","source":"albani-works"}
+{"id":"bazzar:k3255","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (5061)","source":"albani-works"}
+{"id":"bazzar:k3256","by":"haythami","text":"رواه البزار، وإسناده حسن.","isnad":"hasan","ref":"مجمع الزوائد (17613)","source":"majma-zawaid"}
+{"id":"bazzar:k3256","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5260)","source":"albani-works"}
+{"id":"bazzar:k3264","by":"haythami","text":"رواه البزار، وفيه ماعز التميمي، ذكره ابن أبي حاتم ولم يجرحه أحد، وبقية رجاله ثقات.","ref":"مجمع الزوائد (11989)","source":"majma-zawaid"}
+{"id":"bazzar:k3282","by":"haythami","text":"رواه البزار، وفيه سعد بن شعيب، ولم أعرفه، وبقية رجاله رجال الصحيح.","ref":"مجمع الزوائد (12031)","source":"majma-zawaid"}
+{"id":"bazzar:k3285","by":"haythami","text":"رواه البزار، ورجاله ثقات.","ref":"مجمع الزوائد (12105)","source":"majma-zawaid"}
+{"id":"bazzar:k3294","by":"haythami","text":"رواه الطبراني والبزار، وفيه علي بن أبي هاشم، قال أبو حاتم: هو صدوق، إلا أنه ترك حديثه من أجل أنه يتوقف في القرآن، وفيه من لم أعرفه.","qualified":true,"ref":"مجمع الزوائد (12113)","source":"majma-zawaid"}
+{"id":"bazzar:k3326","by":"haythami","text":"رواه البزار، ورجاله ثقات وفي بعضهم بعض ضعف.","qualified":true,"ref":"مجمع الزوائد (12406)","source":"majma-zawaid"}
+{"id":"bazzar:k3327","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (12407)","source":"majma-zawaid"}
+{"id":"bazzar:k3348","by":"haythami","text":"رواه البزار، وفيه داود بن عبد الحميد وغيره من الضعفاء.","ref":"مجمع الزوائد (12300)","source":"majma-zawaid"}
+{"id":"bazzar:k3380","by":"haythami","text":"رواه البزار، وفيه مجالد بن سعيد وقد ضعفه الجمهور وفيه توثيق.","ref":"مجمع الزوائد (12536)","source":"majma-zawaid"}
+{"id":"bazzar:k3381","by":"haythami","text":"رواه البزار، وفيه عبد الله بن صالح كاتب الليث وقد وثق وضعفه جماعة، وبقية رجاله رجال الصحيح.","ref":"مجمع الزوائد (12537)","source":"majma-zawaid"}
+{"id":"bazzar:k3417","by":"haythami","text":"رواه أحمد والبزار وقال: \" تقبض فيها روح كل مؤمن \". ورجاله رجال الصحيح إلا أن نافعا لم يسمع من عياش.","qualified":true,"ref":"مجمع الزوائد (12598)","source":"majma-zawaid"}
+{"id":"bazzar:k3423","by":"haythami","text":"رواه البزار، وفيه الفضل بن عيسى الرقاشي، وهو ضعيف جدا.","ref":"مجمع الزوائد (18345)","source":"majma-zawaid"}
+{"id":"bazzar:k3424","by":"haythami","text":"رواه البزار، وفيه خارجة بن مصعب الخراساني، وهو ضعيف جدا. وقال يحيى بن يحيى: مستقيم الحديث، وبقية رجاله ثقات.","ref":"مجمع الزوائد (18309)","source":"majma-zawaid"}
+{"id":"bazzar:k3426","by":"haythami","text":"رواه البزار، وفيه أبو سعد البقال، والغالب عليه الضعف.","ref":"مجمع الزوائد (18355)","source":"majma-zawaid"}
+{"id":"bazzar:k3429","by":"haythami","text":"رواه البزار، وفيه القاسم بن عبد الله العمري، وهو متروك.","ref":"مجمع الزوائد (18327)","source":"majma-zawaid"}
+{"id":"bazzar:k3429","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","part":true,"ref":"السلسلة الضعيفة (5010) | ضعيف الترغيب والترهيب (2090)","source":"albani-works"}
+{"id":"bazzar:k3458","by":"haythami","text":"رواه البزار، وأبو يعلى، وأحمد، وإسناده حسن لكثرة طرقه.","qualified":true,"ref":"مجمع الزوائد (18498)","source":"majma-zawaid"}
+{"id":"bazzar:k3470","by":"haythami","text":"رواه البزار، والطبراني في الكبير والأوسط، وفيه من لم أعرفهم.","qualified":true,"ref":"مجمع الزوائد (16612)","source":"majma-zawaid"}
+{"id":"bazzar:k3470","by":"haythami","text":"رواه البزار والطبراني، وفيه جماعة لم أعرفهم.","qualified":true,"ref":"مجمع الزوائد (18539)","source":"majma-zawaid"}
+{"id":"bazzar:k3472","by":"haythami","text":"رواه البزار، وفيه من لم أعرفه.","ref":"مجمع الزوائد (18629)","source":"majma-zawaid"}
+{"id":"bazzar:k3475","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (3550)","source":"albani-works"}
+{"id":"bazzar:k3482","by":"haythami","text":"رواه البزار، وفيه عبيدة بن الأسود، قد ضعفه غير واحد، وقال ابن حبان في الثقات: يعتبر حديثه إذا بين السماع من ثقة، ودونه ثقة، وبقية رجاله وثقوا على ضعف في بعضهم.","ref":"مجمع الزوائد (18472)","source":"majma-zawaid"}
+{"id":"bazzar:k3492","by":"haythami","text":"رواه البزار، وفيه عطية، وقد وثق على ضعفه.","ref":"مجمع الزوائد (18579)","source":"majma-zawaid"}
+{"id":"bazzar:k3498","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (3442)","source":"albani-works"}
+{"id":"bazzar:k3502","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (18628)","source":"majma-zawaid"}
+{"id":"bazzar:k3515","by":"haythami","text":"رواه الطبراني في الأوسط، والبزار، ورجال البزار رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (18718)","source":"majma-zawaid"}
+{"id":"bazzar:k3515","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (3766) | صحيح الجامع (4246)","source":"albani-works"}
+{"id":"bazzar:k3541","by":"haythami","text":"رواه البزار عن شيخه: عمر بن إسماعيل بن مجالد، وهو مجمع على ضعفه.","ref":"مجمع الزوائد (18693)","source":"majma-zawaid"}
+{"id":"bazzar:k3542","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح غير مجالد بن سعيد، وقد وثق.","ref":"مجمع الزوائد (18695)","source":"majma-zawaid"}
+{"id":"bazzar:k3550","by":"haythami","text":"رواه البزار، وفيه عطية، وهو ضعيف، وقد وثق، ومحمود بن بكر لم أعرفه.","ref":"مجمع الزوائد (18697)","source":"majma-zawaid"}
+{"id":"bazzar:k3566","by":"haythami","text":"رواه البزار، وفيه عبد الأعلى بن أعين، وهو ضعيف.","ref":"مجمع الزوائد (17668)","source":"majma-zawaid"}
+{"id":"bazzar:k3567","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (7)","source":"albani-works"}
+{"id":"bazzar:k3568","by":"haythami","text":"رواه البزار من طريق قطبة بن العلاء، عن أبيه، وكلاهما ضعيف. قلت: وقد تقدمت أحاديث من نحو هذا.","ref":"مجمع الزوائد (17675)","source":"majma-zawaid"}
+{"id":"bazzar:k3568","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"ضعيف الترغيب والترهيب (1365)","source":"albani-works"}
+{"id":"bazzar:k3578","by":"haythami","text":"رواه الطبراني في الكبير والأوسط، والبزار بنحوه، وفيه محمد بن أبي ليلى، وهو سيئ الحفظ، وحديثه حسن بالشواهد التي تقدمت في هذا الباب ولكن عبد الرحمن لم يسمع من ثابت. قلت: وله طريق في سورة النساء، ولهذا الحديث طرق في الكبار في الإيمان وطرق في الزهد.","qualified":true,"ref":"مجمع الزوائد (8596)","source":"majma-zawaid"}
+{"id":"bazzar:k3606","by":"haythami","text":"رواه البزار، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (17852)","source":"majma-zawaid"}
+{"id":"bazzar:k3614","by":"haythami","text":"رواه البزار بإسنادين: أحدهما متصل وهذا متنه. والآخر عن سعيد بن جمهان أن مولاه أبا القين، مر على رسول الله - صلى الله عليه وسلم -. ورواه الطبراني، إلا أنه قال: «فأهوى إليه النبي - صلى الله عليه وسلم - ليأخذ منه قبضة ينثرها بين يدي أصحابه». ورجال المرسل والمسند رجال الصحيح غير سعيد بن جمهان وقد وثقه غير واحد، وفيه خلاف. قلت: وقد تقدمت أحاديث في السخاء والبخل في كتاب صدقة التطوع.","qualified":true,"ref":"مجمع الزوائد (17783)","source":"majma-zawaid"}
+{"id":"bazzar:k3637","by":"haythami","text":"رواه البزار، وفيه عطية العوفي، وهو ضعيف.","ref":"مجمع الزوائد (17792)","source":"majma-zawaid"}
+{"id":"bazzar:k3643","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الترغيب والترهيب (1877)","source":"albani-works"}
+{"id":"bazzar:k3659","by":"haythami","text":"رواه البزار، وفي إسناده عطية، وقد ضعفه غير واحد.","ref":"مجمع الزوائد (17755)","source":"majma-zawaid"}
+{"id":"bazzar:k3659","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (931)","source":"albani-works"}
+{"id":"bazzar:k3682","by":"haythami","text":"رواه البزار، وإسناده حسن.","isnad":"hasan","ref":"مجمع الزوائد (18297)","source":"majma-zawaid"}
+{"id":"bazzar:k3688","by":"haythami","text":"رواه البزار، ورجاله وثقوا إلا أن ابن سابط لم يدرك معاذا إلا أنه قال: عن ابن سابط قال: قام فينا معاذ بن جبل.","qualified":true,"ref":"مجمع الزوائد (17695)","source":"majma-zawaid"}

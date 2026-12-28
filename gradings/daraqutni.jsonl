@@ -294,7 +294,7 @@
 {"id":"daraqutni:1846","by":"albani","text":"وهذا إسناد صحيح رجاله كلهم ثقات","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (3031)","source":"albani-works"}
 {"id":"daraqutni:1877","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","part":true,"ref":"ضعيف الجامع (1406)","source":"albani-works"}
 {"id":"daraqutni:1881","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (1822)","source":"albani-works"}
-{"id":"daraqutni:1882","by":"daraqutni","text":"إسناد غير ثابت، وعبد الله بن موسى ضعيف","ref":"سنن الدارقطني (2/ 464)","source":"own-text"}
+{"id":"daraqutni:1882.2","by":"daraqutni","text":"إسناد غير ثابت، وعبد الله بن موسى ضعيف","ref":"سنن الدارقطني (2/ 464)","source":"own-text"}
 {"id":"daraqutni:1887","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (787)","source":"albani-works"}
 {"id":"daraqutni:1903","by":"daraqutni","text":"المنهال بن الجراح متروك الحديث، وهو أبو العطوف واسمه الجراح بن المنهال، وكان ابن إسحاق يقلب اسمه إذا روى عنه، وعبادة بن نسي لم يسمع من معاذ","ref":"سنن الدارقطني (2/ 475)","source":"own-text"}
 {"id":"daraqutni:1912","by":"daraqutni","text":"مروان السنجاري ضعيف","ref":"سنن الدارقطني (2/ 479)","source":"own-text"}

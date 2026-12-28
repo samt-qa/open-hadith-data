@@ -1047,3 +1047,6 @@ id	kind	name	cat	bytes	sha256	url	fetched_at
 654	json	سنن أبي داود - ط دهلي مع عون المعبود	6	7413587	5191124966b8541e6c34584247e138382c1c477215d67a4962697e59d8309aad	https://files.turath.io/books-v3/654.json	2026-12-28T11:46:11+03:00
 8623	json	مائة حديث ساقطة من سنن النسائي الكبرى المطبوع	6	102035	4e6034e620ab342570ce25d663276150f2b91e225b575617c5bf5618e44b553d	https://files.turath.io/books-v3/8623.json	2026-12-28T11:46:07+03:00
 98126	json	موارد الظمآن إلى زوائد ابن حبان - ت حسين أسد	6	9693386	b551ac2f73d90fd4e3186eae3e967f671534dff801d20d3d8c39fbe59a0e5b4d	https://files.turath.io/books-v3/98126.json	2026-12-28T11:46:10+03:00
+1428	json	المعجم الكبير للطبراني من جـ ٢١	6	477133	4a83a4f08beced5015206c7e32398a0aa7a8489785b544a503d78d0f091176ed	https://files.turath.io/books-v3/1428.json	2026-12-28T13:43:14+03:00
+5610	json	الجامع - معمر بن راشد	6	1451252	05ffc81f08104edc197b02570bdfc082b0bd525c5d9acbaaad98e922ce854198	https://files.turath.io/books-v3/5610.json	2026-12-28T13:43:16+03:00
+799	json	مختصر زوائد مسند البزار على الكتب الستة ومسند أحمد	6	3558725	e51515303854d2c4364483fd484fb2f789c7c4e6c0939e635f4a7b29afd74f5c	https://files.turath.io/books-v3/799.json	2026-12-28T13:43:18+03:00

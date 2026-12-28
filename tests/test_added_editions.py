@@ -1,0 +1,73 @@
+"""الأقسام المضافة من طبعات أخرى (decisions/added-editions/، وبانيها scripts/added_editions.py)."""
+import re
+import sys
+import unittest
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import added_editions  # noqa: E402
+from hadith_ids import edition_entries, load  # noqa: E402
+
+BOOKS = {"abdurrazzaq": 2270, "tabaranikabir": 1147, "tabaraniawsat": 40, "bazzar": 877}
+
+
+class AddedEditions(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.entries = {c: edition_entries(c) for c in BOOKS}
+        cls.books = {c: [r for r in load(c) if r["type"] == "hadith"] for c in BOOKS}
+
+    def test_counts_and_unique_ids(self):
+        for c, n in BOOKS.items():
+            ids = Counter(r["id"] for r in self.books[c])
+            self.assertEqual([i for i, k in ids.items() if k > 1], [])
+            new = [e for e in self.entries[c] if e["mode"] == "insert"]
+            self.assertEqual(len(new), n, c)
+            self.assertLessEqual({e["id"] for e in new}, set(ids))
+
+    def test_every_one_names_its_edition(self):
+        """لا يختلط المضاف بالطبعة المعتمدة: في السجل اسم الطبعة ومعرّفها ورقم الحديث فيها."""
+        for c in BOOKS:
+            by_id = {r["id"]: r for r in self.books[c]}
+            for e in self.entries[c]:
+                r = by_id[e["id"]]
+                self.assertIn(r["added"]["edition"], added_editions.EDITIONS.values())
+                self.assertTrue(r["added"]["reason"])
+                if e["mode"] == "insert":
+                    self.assertEqual(added_editions.EDITIONS[str(r["source"]["shamela"])], r["added"]["edition"])
+                    self.assertTrue(r["numbers"]["printed"] or r["numbers"].get("in_edition"), r["id"])
+                    self.assertTrue(r["loc"], r["id"])
+
+    def test_texts_are_clean(self):
+        """بلا تشكيل محقق، ولا أرقام حواش، ولا وسوم، ولا عنوان ملتصق."""
+        for c in BOOKS:
+            for e in self.entries[c]:
+                for t in (e.get("text") or e["before"], (e.get("bab") or {}).get("title") or ""):
+                    self.assertIsNone(re.search("[\u064b-\u0652\u0670<>*□٠-٩]|&[a-z]+;", t), e["id"])
+                self.assertGreater(len((e.get("text") or e["before"]).split()), 4, e["id"])
+
+    def test_not_already_in_the_book(self):
+        """لا يُضاف حديث هو في الكتاب بلفظه كله، إلا إحالات «مثله» والمكرر في الجامع."""
+        for c in ("tabaranikabir", "tabaraniawsat", "bazzar"):
+            old = {" ".join(re.findall("[ء-ي]+", re.sub("[\u064b-\u0652]", "", r["text"]))) for r in self.books[c]
+                   if not (r.get("added") or {}).get("edition")}
+            same = [e["id"] for e in self.entries[c] if e["mode"] == "insert" and " ".join(re.findall("[ء-ي]+", e["text"])) in old]
+            self.assertEqual(same, [])
+
+    def test_completed_texts(self):
+        t = {r["id"]: re.sub("[\u064b-\u0652]", "", r["text"]) for r in self.books["tabaraniawsat"]}
+        self.assertNotIn("سقط من أصل", t["tabaraniawsat:1116"])
+        self.assertIn("ثم مشى إلى بيت من بيوت الله", t["tabaraniawsat:1117"])
+
+    def test_files_are_what_the_script_builds(self):
+        if not all((ROOT / "base/shamela" / b / f"{b}.json").exists() for b in added_editions.EDITIONS):
+            self.skipTest("ملفات الشاملة ليست هنا")
+        built = added_editions.build()
+        for c in BOOKS:
+            self.assertEqual(built[c], self.entries[c], c)
+
+
+if __name__ == "__main__":
+    unittest.main()

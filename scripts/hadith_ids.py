@@ -10,8 +10,11 @@
   numbers.printed، ورقم ملف المصدر في numbers.printed_as.
 - المضاف من نسخة أخرى (decisions/added-hadiths.json): معرّفه مكتوب في قيده، مثل "ahmad:381m"، ويُدرج
   بعد تعيين المعرّفات، فلا يغيّر معرّف سجل قبله ولا بعده.
+- المضاف من طبعة أخرى (decisions/added-editions/<كتاب>.jsonl.gz، يبنيه scripts/added_editions.py): مثله. و«t» قبل الرقم
+  رقمه في ط دار التأصيل لمصنف عبد الرزاق، و«k» رقمه في كشف الأستار.
 الترتيب ترتيب الملف (seq)، فالمعرّف ثابت ما دام الاستخراج ثابتًا (يحرسه tests/regression.sh).
 """
+import gzip
 import json
 import re
 import sys
@@ -45,45 +48,67 @@ def assign_ids(records, collection):
     return records
 
 
+def edition_entries(collection, root=ROOT):
+    """ما أُخذ من طبعات أخرى لأنه ليس في الطبعة المعتمدة."""
+    path = Path(root) / "decisions" / "added-editions" / f"{collection}.jsonl.gz"
+    if not path.exists():
+        return []
+    return [json.loads(line) for line in gzip.decompress(path.read_bytes()).decode("utf-8").splitlines()]
+
+
 def added_entries(collection, root=ROOT):
     data = json.loads((Path(root) / "decisions" / "added-hadiths.json").read_text(encoding="utf-8"))
     return [e for e in data["added"] if e["collection"] == collection]
 
 
-def merge_added(records, collection, root=ROOT):
-    """يدرج الأحاديث المضافة بقيد (decisions/added-hadiths.json): سجلًّا جديدًا بعد `after`، أو نصًّا لسجل فارغ (`fill`)."""
-    entries = added_entries(collection, root)
+def merge_added(records, collection, root=ROOT, editions=True):
+    """يدرج الأحاديث المضافة بقيد: سجلًّا جديدًا بعد `after`، أو نصًّا لسجل فارغ (`fill`)، أو تمام نص ناقص (`complete`)."""
+    entries = added_entries(collection, root) + (edition_entries(collection, root) if editions else [])
     if not entries:
         return records
     pos = {r["id"]: i for i, r in enumerate(records) if "id" in r}
     babs = {(r["kitab"]["n"], r["bab"]["n"]): i for i, r in enumerate(records) if r["type"] == "bab"}
     after = {}
     for e in entries:
-        new = {"text": e["text"], "source": e["source"],
-               "added": {k: e[k] for k in ("mode", "reason", "place", "witnesses", "disputed") if k in e}}
+        new = {**{k: e[k] for k in ("text", "source") if k in e},
+               "added": {k: e[k] for k in ("mode", "edition", "reason", "place", "witnesses", "disputed") if k in e}}
         if e.get("loc"):
             new["loc"] = e["loc"]
         if e.get("narrators"):
             new["narrators"] = e["narrators"]
         if e.get("abdullah_mark"):
             new["abdullah_mark"] = e["abdullah_mark"]
+        if e.get("verse_refs"):
+            new["verse_refs"] = e["verse_refs"]
         if e["mode"] == "fill":
             r = records[pos[e["fill"]]]
             if r["text"].strip():
                 sys.exit(f"خطأ: {e['id']} له نص، فلا يُملأ")
             r.update(new)
             continue
+        if e["mode"] == "complete":
+            r = records[pos[e["id"]]]
+            if not re.sub("[\u064b-\u0652\u0670]", "", r["text"]).startswith(e["was"]):
+                sys.exit(f"خطأ: {e['id']} نصه غير الذي قُرر إتمامه")
+            if "before" in e:  # سقط أول الحديث وحده
+                new["text"] = f"{e['before']} {r['text']}"
+            r.update(new)
+            continue
         if e["id"] in pos:
             sys.exit(f"خطأ: المعرّف المضاف {e['id']} موجود")
         # القيد المتأخر قد يلي قيدًا مضافًا قبله (381m ثم 381m2)
         anchor = pos[e["after"]] if e["after"] in pos else after[e["after"]]
+        kitab = e.get("kitab") or records[anchor]["kitab"]
         bab = e.get("bab") or records[anchor]["bab"]
         # عنوان بابه في النسخة بعد سابقه ← يُدرج بعد العنوان
-        anchor = max(anchor, babs.get((records[anchor]["kitab"]["n"], bab["n"]), -1) if e.get("bab") else -1)
+        row = babs.get((kitab["n"], bab["n"]), -1) if e.get("bab") else -1
+        if "title" not in bab:  # باب من أبواب الطبعة يُذكر برقمه وحده
+            bab = records[row]["bab"]
+        anchor = max(anchor, row)
         base = records[anchor]
         after[e["id"]] = anchor
         rec = {"seq": None, "type": "hadith", "collection": collection, "numbers": e["numbers"],
-               "kitab": dict(base["kitab"]), "bab": dict(bab), "id": e["id"], **new}
+               "kitab": dict(kitab), "bab": dict(bab), "id": e["id"], **new}
         rec.setdefault("loc", list(base.get("loc") or []))
         base.setdefault("_after", []).append(rec)
     out = []

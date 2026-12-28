@@ -8,8 +8,8 @@
                "isnad", "matn", "matn_confidence", "matn_method", "refs", "verse_refs", "corrected", "corrections"],
   "additionalProperties": false,
   "properties": {
-    "id": {"type": "string", "pattern": "^[a-z]+:([mu][0-9]+|[0-9]+(\\.[0-9]+)?(m[0-9]*)?)$",
-           "description": "Stable id: <collection>:<first printed number>, '.2', '.3' for repeats, 'm<n>' for the appendix of Musnad Ahmad (24009/n in the edition), 'u<seq>' if unnumbered; trailing 'm', 'm2'… for a hadith added after that number."},
+    "id": {"type": "string", "pattern": "^[a-z]+:([mukt][0-9]+|[0-9]+(\\.[0-9]+)?(m[0-9]*)?)$",
+           "description": "Stable id: <collection>:<first printed number>, '.2', '.3' for repeats, 'm<n>' for the appendix of Musnad Ahmad (24009/n in the edition), 'u<seq>' if unnumbered; trailing 'm', 'm2'… for a hadith added after that number; 't<n>' (Abdurrazzaq, Dar al-Ta'sil edition) and 'k<n>' (Bazzar, Kashf al-Astar) for a hadith taken from another edition, n being its number there."},
     "collection": {"type": "string", "enum": ["bukhari", "muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah", "malik",
       "darimi", "ahmad", "tabaranikabir", "tabaraniawsat", "tabaranisaghir", "tayalisi", "humaydi", "ibnjarud",
       "adabmufrad", "tahawi", "nasaikubra", "ibnabishaybah", "hakim", "daraqutni", "ibnkhuzaymah", "ibnhibban",
@@ -26,6 +26,7 @@
         "mulhaq": {"type": "integer"},
         "second": {"type": "integer", "description": "Second number printed for the same hadith (Ibn Abi Shaybah)."},
         "printed_as": {"type": ["integer", "array"], "items": {"type": "integer"}},
+        "in_edition": {"type": ["integer", "string"], "description": "Added hadith only: its number in the other edition it was taken from (added.edition)."},
         "unnumbered": {"type": "boolean"},
         "misprint": {"type": "boolean"},
         "repeated_in_source": {"type": "integer"}
@@ -85,7 +86,7 @@
     "spelling": {"type": "array", "description": "Words whose spelling was unified, with the printed form. For «بن/ابن» the neighbouring words are included.",
       "items": {"type": "object", "required": ["from", "to"], "additionalProperties": false,
         "properties": {"from": {"type": "string"}, "to": {"type": "string"}, "in": {"type": "string", "enum": ["kitab", "bab"]}}}},
-    "added": {"type": "object", "description": "The hadith was missing from the base copy and was added: its source, witnesses and place."},
+    "added": {"type": "object", "description": "The hadith was missing from the base copy and was added: its source, witnesses and place. mode: insert (new record), fill (empty record), complete (truncated text completed). edition: the other edition it was taken from, when it is not in the base edition at all."},
     "verse_refs": {"type": "array", "items": {"type": "string"}},
     "taqasim": {"type": "array", "items": {"type": "string"}, "description": "Ibn Hibban only: position in al-Taqasim wa-l-Anwa'."},
     "abdullah_mark": {"type": "string", "description": "Ahmad only: narration added by his son Abdullah."},

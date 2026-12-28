@@ -106,7 +106,8 @@ def link(entry, by_number, sets, index):
     def like(i):
         return len(g & sets[i]) / max(1, min(len(g), len(sets[i])))
 
-    near = Counter(i for x in g for i in index.get(x, ())).most_common(8)
+    near = Counter(i for x in g for i in index.get(x, ()))
+    near = sorted(near.items(), key=lambda x: (-x[1], x[0]))[:8]   # التساوي يُحسم بالمعرّف، فلا يختلف البناء من مرة إلى مرة
     got = sorted(((like(i), i in by_number.get(other or n, ()), i) for i in {i for i, _ in near} | set(by_number.get(other or n, ()))), reverse=True)
     if not got or got[0][0] < .6:
         return None, got[0][0] if got else 0

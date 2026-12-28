@@ -37,7 +37,7 @@ All files are UTF-8. Records follow the order of the printed edition.
 | `id` | string | المعرّف الثابت (القسم 3) | stable id (section 3) |
 | `collection` | string | مفتاح الكتاب، مثل `bukhari` | collection key |
 | `number` | int \| null | أول رقم مطبوع للحديث في الطبعة | first printed number, or null |
-| `numbers` | object | كل ترقيمات الطبعة: `printed` (قائمة)، و`abd_al_baqi` (ترقيم عبد الباقي)، و`series` (التسلسل العام)، و`sub` (رقم فرعي)، و`mulhaq` (الملحق)، و`printed_as` (الرقم كما طُبع إن خالف)، و`unnumbered`، و`misprint`، و`repeated_in_source` | all numberings in the edition: printed list, Abd al-Baqi numbering, running series, sub-number, appendix, number as misprinted, flags |
+| `numbers` | object | كل ترقيمات الطبعة: `printed` (قائمة)، و`abd_al_baqi` (ترقيم عبد الباقي)، و`series` (التسلسل العام)، و`sub` (رقم فرعي)، و`mulhaq` (الملحق)، و`printed_as` (الرقم كما طُبع إن خالف)، و`unnumbered`، و`misprint`، و`repeated_in_source`، و`in_edition` (للمضاف من طبعة أخرى: رقمه فيها) | all numberings in the edition: printed list, Abd al-Baqi numbering, running series, sub-number, appendix, number as misprinted, flags |
 | `kitab` | {n, title} | الكتاب الذي فيه الحديث (n ترتيبه) | the book (chapter group) |
 | `bab` | {n, title} | الباب (n=0 وtitle=null إن لم يكن باب) | the chapter; n=0 / null if none |
 | `loc` | [{juz, page}] | الجزء والصفحة في الطبعة (أكثر من عنصر إن امتد الحديث على صفحات) | volume and page(s) in the edition |
@@ -56,7 +56,7 @@ All files are UTF-8. Records follow the order of the printed edition.
 | `gradings` | [object] | أحكام العلماء منسوبة إليهم، ومن 0.10.0 كثر أن يكون للحديث الواحد أكثر من حكم لأكثر من عالم، فاقرأ القائمة كلها: `by` و`text`، وتصنيفها في `hadith` (على الحديث) و`isnad` (على الإسناد وحده) و`general`. و`ref` موضع الحكم في كتاب صاحبه، و`source` مصدره إن لم يكن من الطبعة نفسها، و`also` عبارات أخرى له، و`differs` إن خالف حكمًا آخر للعالم نفسه، فاعرض الحكمين معًا. و`scope: matn` حكم على المتن لا على إسناد هذا الكتاب، و`part` حكم على قطعة منه. و`by: unattributed` حكم لم يُذكر قائله، فلا تنسبه إلى أحد. الشرح: `gradings/README.md` | rulings attributed to the named scholar; since 0.10.0 many hadiths have several, by different scholars, so read the whole list: verbatim `text`, plus an automatic class for the hadith, for this isnad only, or unspecified. `ref` = where he says it; `source` = where we took it from, when not the base edition; `also` = his other wordings; `differs` = conflicts with another ruling by the same scholar, show both; `scope: matn` = ruling on the text, not on this book's chain; `part` = on part of the hadith only. `by: unattributed` = the source names no scholar |
 | `disputes` | [object] | الكتب التسعة وحدها: مواضع فيها قول آخر غير ما اعتمدناه، في اللفظ أو الضبط أو الراوي، لتُعرض حاشيةً. لا تغيّر النص. الحقول ومعنى `verdict` في `disputes/README.md`. **وفي نوع `vowel` كلمات مشكولة من ضبط المشروع** | Nine Books only: places where another reading, vocalisation or narrator identification exists, for use as footnotes; never alters the text. See `disputes/README.md`. The `vowel` kind contains vocalised words, vocalised by this project |
 | `spelling` | [{from, to, in}] | كلمات وُحّد رسمها في الكتب كلها (المئات و«الزنا» و«بن/ابن») وأصلها في الطبعة. ومع «بن» و«ابن» الكلمة التي قبلها والتي بعدها، ليُعرف الموضع. و`in` إن كانت في عنوان الكتاب أو الباب | words whose spelling was unified in all books, with the printed form (for «بن/ابن» together with the neighbouring words); `in` marks a title |
-| `added` | object | الحديث ليس في نسخة الأساس فأُضيف: مصدره وشواهده وموضعه. و`disputed` إن حذفه المحقق عمدًا | the hadith was missing from the base copy and was added: source, witnesses, place; `disputed` when the editor left it out on purpose |
+| `added` | object | الحديث ليس في نسخة الأساس فأُضيف: مصدره وشواهده وموضعه. و`disputed` إن حذفه المحقق عمدًا. و`edition` إن أُخذ من طبعة غير الطبعة المعتمدة (القسم 3). و`mode`: `insert` حديث جديد، و`fill` و`complete` نص كان ناقصًا | the hadith was missing from the base copy and was added: source, witnesses, place; `disputed` when the editor left it out on purpose; `edition` when it was taken from an edition other than the base one (section 3) |
 | `verse_refs` | [string] | الآيات المحال إليها، مثل `"التوبة: ١٠٨"` | Quran verses referenced |
 | `taqasim` | [string] | ابن حبان وحده: موضعه في «التقاسيم والأنواع» | Ibn Hibban only: position in al-Taqasim |
 | `abdullah_mark` | string | أحمد وحده: من زيادات ابنه عبد الله | Ahmad only: addition by his son Abdullah |
@@ -81,6 +81,20 @@ Full schema: `Docs/record.schema.json`.
 - إن تكرر الرقم نفسه في الكتاب: الأول `muslim:5`، والتالي `muslim:5.2`، ثم `.3`.
 - أحاديث «الملحق المستدرك» في مسند أحمد: `ahmad:m<n>`، وn رقمه في الملحق (في الطبعة `24009/n`).
 - الحديث المضاف وليس في نسخة الأساس: معرّف ما قبله وبعده `m`، مثل `ahmad:381m`، ثم `m2` و`m3`. ومنه ما له رقم في الطبعة فيأخذه، مثل `bukhari:7123`.
+- **أحاديث من طبعات أخرى (بعد 0.10.0):** 4,339 حديثًا ليست في الطبعة المعتمدة، أُخذت من طبعة أخرى للكتاب. لا تختلط بغيرها: اسم الطبعة في `added.edition`، ومعرّفها في `edition.shamela_id`، والجزء والصفحة في `loc` منها. ولاستبعادها احذف كل سجل فيه `added.edition` و`added.mode` فيه `insert`.
+
+  | المعرّف | الطبعة | الأحاديث |
+  |---|---|---|
+  | `abdurrazzaq:t<رقم>` | المصنف، ط دار التأصيل | 655 |
+  | `abdurrazzaq:19419` إلى `21033` | الجامع لمعمر، ج10 و11 من المصنف | 1,615 |
+  | `tabaranikabir:13655` إلى `14584` | ج13 و14 | 931 |
+  | `tabaranikabir:1.11` إلى `216.11` | قطعة من ج21 (الترقيم يُعاد فيها) | 216 |
+  | `tabaraniawsat:<سابقه>m` | ما سقط من مطبوع الأوسط | 40 |
+  | `bazzar:k<رقم>` | كشف الأستار للهيثمي | 877 |
+  | `nasai:648m` و`665m` و`3965m` و`3965m2` | ط الرسالة | 4 |
+  | `ibnabishaybah:25951m` | ط الحوت | 1 |
+
+  *Hadiths taken from another edition carry `added.edition`; filter on it to keep the base edition only.*
 - **الرقم المطبوع ليس مفتاحًا:** يتكرر في مسلم لأن الترقيم يُعاد في كل كتاب، وفي المعجم الكبير للطبراني لأنه يُعاد في بعض أجزائه (9,426 من 21,924). فاستعمل `id`.
 - ما طُبع رقمه خطأً: الصواب في `printed` والمطبوع في `printed_as`. وإن كان للحديث رقمان في مصنف ابن أبي شيبة فالثاني في `second`.
 - أرقام الآيات بين قوسين في متون ابن أبي شيبة والبيهقي من نص الطبعة.
