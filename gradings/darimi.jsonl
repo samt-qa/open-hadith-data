@@ -13,6 +13,7 @@
 {"id":"darimi:12","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:13","by":"husayn_asad","text":"إسناده ضعيف بقية بن الوليد يدلس تدليس التسوية وقد عنعن في هذا الاسناد","isnad":"daif"}
 {"id":"darimi:14","by":"husayn_asad","text":"إسناده منقطع عروة بن الزبير لم يدرك أبا ذر الغفاري ورجاله ثقات","flaws":["munqati"]}
+{"id":"darimi:14","by":"albani","text":"وهذا إسناد جيد رجاله كلهم ثقات","isnad":"jayyid","scope":"matn","ref":"السلسلة الصحيحة (2529)","source":"albani-works"}
 {"id":"darimi:15","by":"husayn_asad","text":"إسناده صحيح ولكنه مرسل","isnad":"sahih","flaws":["mursal"]}
 {"id":"darimi:16","by":"husayn_asad","text":"حديث صحيح","hadith":"sahih"}
 {"id":"darimi:17","by":"husayn_asad","text":"إسناده ضعيف لضعف إسماعيل بن عبد الملك. ولكن الحديث صحيح بشواهده","hadith":"sahih","isnad":"daif","qualified":true,"also":["إسناده ضعيف ولكن الحديث صحيح بشواهده"]}
@@ -22,6 +23,7 @@
 {"id":"darimi:21","by":"husayn_asad","text":"إسناده فيه علتان: ضعف الوليد بن أبي ثور وجهالة عباد أبي يزيد وهو عباد بن أبي يزيد","flaws":["majhul"]}
 {"id":"darimi:22","by":"husayn_asad","text":"رجاله ثقات ولكن قيل: أخطأ محمد بن يوسف في مئة وخمسين حديثا من حديث سفيان","qualified":true}
 {"id":"darimi:23","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:23","by":"albani","text":"وإسناده صحيح","isnad":"sahih","scope":"matn","ref":"هداية الرواة (5867)","source":"albani-works"}
 {"id":"darimi:24","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:25","by":"husayn_asad","text":"رجاله ثقات غير أن شعيب بن صفوان لم يذكر فيمن سمعوا عطاء قبل الاختلاط","qualified":true}
 {"id":"darimi:26","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -49,7 +51,9 @@
 {"id":"darimi:48","by":"husayn_asad","text":"إسناده ضعيف لضعف زمعه","isnad":"daif"}
 {"id":"darimi:49","by":"husayn_asad","text":"إسناده ضعيف لضعف ليث بن أبي سليم","isnad":"daif"}
 {"id":"darimi:50","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
+{"id":"darimi:50","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (1319)","source":"albani-works"}
 {"id":"darimi:51","by":"husayn_asad","text":"إسناده ضعيف لضعف علي بن زيد بن جدعان","isnad":"daif"}
+{"id":"darimi:51","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (1459)","source":"albani-works"}
 {"id":"darimi:52","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:53","by":"husayn_asad","text":"إسناده ضعيف لضعف عبد الله بن صالح فهو صدوق ولكنه كثير الخطأ وكانت فيه غفلة","isnad":"daif"}
 {"id":"darimi:54","by":"husayn_asad","text":"في إسناده ثلاث علل: عبد الله بن صالح ومعاوية بن يحيى ضعيفان وهو مرسل أيضا عبد الرحمن بن غنم تابعي وليس صحابيا","flaws":["mursal"]}
@@ -60,6 +64,7 @@
 {"id":"darimi:57","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:58","by":"husayn_asad","text":"إسناده ضعيف أشعث بن سوار ضعيف وهو متأخر السماع من أبي إسحاق","isnad":"daif"}
 {"id":"darimi:59","by":"husayn_asad","text":"عبد العزيز بن أبي ثابت هو ابن عمران وهو متروك.","source":"external-db"}
+{"id":"darimi:59","by":"albani","text":"وإسناده ضعيف جدا","isnad":"daif_jiddan","ref":"هداية الرواة (5734)","source":"albani-works"}
 {"id":"darimi:60","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"darimi:60","by":"iraqi","text":"أخرجه الدارمي من حديث ابن عمر بسند صحيح: ما رأيت أنجد ولا أجود ولا أشجع و لا أرمى من رسول الله، وللشيخين من حديث أنس: كان أشجع الناس، وأحسن الناس، الحديث.","isnad":"sahih","ref":"المغني (2513).","source":"external-db"}
 {"id":"darimi:61","by":"husayn_asad","text":"إسناده ضعيف لضعف عبد الله بن موسى الطلحي التيمي","isnad":"daif"}
@@ -81,8 +86,10 @@
 {"id":"darimi:76","by":"husayn_asad","text":"إسناده ضعيف لانقطاعه عكرمة لم يدرك العباس","isnad":"daif","flaws":["munqati"]}
 {"id":"darimi:77","by":"husayn_asad","text":"إسناده معضل","flaws":["mudal"]}
 {"id":"darimi:78","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:78","by":"albani","text":"وإسناده صحيح","isnad":"sahih","scope":"matn","ref":"هداية الرواة (5914)","source":"albani-works"}
 {"id":"darimi:79","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"darimi:80","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:80","by":"albani","text":"وإسناد حسن","isnad":"hasan","scope":"matn","ref":"هداية الرواة (5915)","source":"albani-works"}
 {"id":"darimi:81","by":"husayn_asad","text":"رجاله ثقات غير أن ابن إسحاق مدلس وقد عنعن ولكنه صرح بالتحديث في رواية البيهقي فانتفت شبه التدليس","qualified":true}
 {"id":"darimi:81","by":"nawawi","text":"رواه أحمد بن حنبل، والدارمي، وابن ماجه، والدارقطني، والبيهقي، وغيرهم بإسناد ضعيف فيه: محمد بن إسحاق صاحب المغازي عن يعقوب بن عتبة، ومحمد بن إسحاق مدلس وإذا قال المدلس (عن) لا يحتج به.","isnad":"daif","ref":"المجموع (5/ 133).","source":"external-db"}
 {"id":"darimi:82","by":"husayn_asad","text":"رجاله ثقات غير أن محمد بن إسحاق مدلس وقد عنعن","qualified":true}
@@ -99,6 +106,7 @@
 {"id":"darimi:92","by":"husayn_asad","text":"إسناده فيه مجهولان. وهو موقوف على ابن الأهتم","flaws":["mawquf"]}
 {"id":"darimi:93","by":"husayn_asad","text":"رجاله ثقات وهو موقوف على عائشة","flaws":["mawquf"]}
 {"id":"darimi:94","by":"husayn_asad","text":"رجاله ثقات ولكن سعيد بن عبد العزيز أصغر من أن يدرك هذه الحادثة أو يسمع من سعيد بن المسيب","qualified":true}
+{"id":"darimi:94","by":"albani","text":"إسناده ضعيف","isnad":"daif","scope":"matn","ref":"هداية الرواة (5895)","source":"albani-works"}
 {"id":"darimi:95","by":"husayn_asad","text":"في إسناده علتان: الأولى ضعف عبد الله بن صالح فهو سيئ الحفظ جدا وكانت فيه غفلة والانقطاع أيضا فإن نبيه بن وهب لم يدرك كعبا","flaws":["munqati"]}
 {"id":"darimi:95","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif","source":"external-db"}
 {"id":"darimi:96","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -165,6 +173,7 @@
 {"id":"darimi:157","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:158","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:159","by":"husayn_asad","text":"إسناده معضل عبيد الله بن أبي جعفر ما عرفنا له رواية عن الصحابة فيما نعلم","flaws":["mudal"]}
+{"id":"darimi:159","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1814)","source":"albani-works"}
 {"id":"darimi:160","by":"husayn_asad","text":"إسناده صحيح إذا كان عبدة سمعه من ابن عباس","isnad":"sahih"}
 {"id":"darimi:161","by":"husayn_asad","text":"إسناده حسن إذا كان بكر بن عمرو سمعه من أبي عثمان","isnad":"hasan"}
 {"id":"darimi:162","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -250,6 +259,7 @@
 {"id":"darimi:241","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:242","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:243","by":"husayn_asad","text":"إسناده صحيح محمد بن إسحاق صرح بالتحديث عند أحمد وغيره فانتفت شبهة التدليس","isnad":"sahih"}
+{"id":"darimi:243","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"صحيح الجامع (2684)","source":"albani-works"}
 {"id":"darimi:244","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih","also":["إسناده صحيح بشواهده"]}
 {"id":"darimi:245","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
 {"id":"darimi:246","by":"husayn_asad","text":"إسناده ضعيف لضعف حجاج بن أرطاة ولكنه حديث حسن بشواهده","hadith":"hasan","isnad":"daif"}
@@ -265,6 +275,7 @@
 {"id":"darimi:256","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:257","by":"husayn_asad","text":"في إسناده علتان: الأولى جهالة صفوان بن رستم والثانية الانقطاع. وعبد الرحمن بن ميسرة لم يدرك تميما الداري","flaws":["majhul","munqati"]}
 {"id":"darimi:258","by":"husayn_asad","text":"إسناده ضعيف صدقة بن عبد الله ضعيف والحديث مرسل","isnad":"daif","flaws":["mursal"]}
+{"id":"darimi:258","by":"albani","text":"وإسناده ضعيف","isnad":"daif","scope":"matn","ref":"هداية الرواة (5267)","source":"albani-works"}
 {"id":"darimi:259","by":"husayn_asad","text":"إسناده صحيح إلى أبي الزاهرية حدير بن كريب وهو مرسل","isnad":"sahih","flaws":["mursal"]}
 {"id":"darimi:260","by":"husayn_asad","text":"إسناده صحيح إلى الحسن","isnad":"sahih"}
 {"id":"darimi:261","by":"husayn_asad","text":"في إسناده محمد بن عون وهو متروك. وباقي رجاله ثقات"}
@@ -553,6 +564,7 @@
 {"id":"darimi:528","by":"husayn_asad","text":"إسناده ضعيف لضعف شرحبيل بن سعد","isnad":"daif"}
 {"id":"darimi:529","by":"husayn_asad","text":"إسناده حسن من أجل عاصم ولكن الحديث صحيح","hadith":"sahih","isnad":"hasan","qualified":true}
 {"id":"darimi:530","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:530","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6234)","source":"albani-works"}
 {"id":"darimi:531","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:532","by":"husayn_asad","text":"مرسل وإسناده صحيح","flaws":["mursal"]}
 {"id":"darimi:533","by":"husayn_asad","text":"إسناده ضعيف لضعف ليث بن أبي سليم","isnad":"daif"}
@@ -725,6 +737,7 @@
 {"id":"darimi:689","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan","source":"external-db"}
 {"id":"darimi:689","by":"nawawi","text":"رواه الدارمي، وأبو داود، وابن ماجه، وهو حديث حسن.","hadith":"hasan","ref":"المجموع (2 /95).","source":"external-db"}
 {"id":"darimi:689","by":"nawawi","text":"حديث حسن، رواه أحمد، والدارمي، وأبو داود، وابن ماجه بأسانيد حسنة.","hadith":"hasan","isnad":"hasan","ref":"المجموع (2/ 77).","source":"external-db"}
+{"id":"darimi:689","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1028)","source":"albani-works"}
 {"id":"darimi:690","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:691","by":"husayn_asad","text":"إسناده ضعيف ولكن الحديث صحيح بشواهده","hadith":"sahih","isnad":"daif","qualified":true}
 {"id":"darimi:692","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -732,6 +745,7 @@
 {"id":"darimi:694","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:695","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:696","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:696","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (51) | صحيح الجامع (4712)","source":"albani-works"}
 {"id":"darimi:697","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"darimi:698","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"darimi:699","by":"husayn_asad","text":"إسناده ضعيف والحديث صحيح","hadith":"sahih","isnad":"daif"}
@@ -743,9 +757,11 @@
 {"id":"darimi:705","by":"husayn_asad","text":"إسناده ضعيف لجهالة مولى أبي هريرة","isnad":"daif","flaws":["majhul"]}
 {"id":"darimi:706","by":"husayn_asad","text":"رجاله ثقات غير أنه منقطع إبراهيم بن جرير لم يسمع من أبيه","flaws":["munqati"]}
 {"id":"darimi:707","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:707","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (52)","source":"albani-works"}
 {"id":"darimi:708","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:709","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:710","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:710","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (70)","source":"albani-works"}
 {"id":"darimi:711","by":"husayn_asad","text":"إسناده ضعيف لضعف إبراهيم بن إسماعيل ولكن الحديث صحيح","hadith":"sahih","isnad":"daif","qualified":true}
 {"id":"darimi:712","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:713","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -764,6 +780,7 @@
 {"id":"darimi:725","by":"husayn_asad","text":"إسناده حسن والحديث صحيح","hadith":"sahih","isnad":"hasan"}
 {"id":"darimi:726","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:727","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:727","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (1380)","source":"albani-works"}
 {"id":"darimi:728","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:729","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:730","by":"husayn_asad","text":"إسناده ضعيف محمد بن إسحاق قد عنعن وهو مدلس. ولكن الحديث صحيح","hadith":"sahih","isnad":"daif","qualified":true,"also":["إسناده ضعيف ولكن الحديث صحيح"]}
@@ -786,6 +803,7 @@
 {"id":"darimi:746","by":"husayn_asad","text":"إسناده ضعيف ولكن يتقوى بشواهده","isnad":"daif","qualified":true}
 {"id":"darimi:747","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:748","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:748","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (750)","source":"albani-works"}
 {"id":"darimi:749","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"darimi:750","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:751","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -817,6 +835,7 @@
 {"id":"darimi:775","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:776","by":"husayn_asad","text":"الحديث صحيح","hadith":"sahih","also":["محمد بن كثير ضعيف وباقي رجاله ثقات غير أن الحديث صحيح"]}
 {"id":"darimi:777","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:778","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (930) | إرواء الغليل (133)","source":"albani-works"}
 {"id":"darimi:779","by":"husayn_asad","text":"إسناده منقطع ولكن الحديث صحيح","hadith":"sahih","flaws":["munqati"],"qualified":true}
 {"id":"darimi:780","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:781","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -1224,6 +1243,7 @@
 {"id":"darimi:1174","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1175","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1176","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:1176","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2006)","source":"albani-works"}
 {"id":"darimi:1177","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:1178","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1179","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -1274,6 +1294,7 @@
 {"id":"darimi:1219","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"darimi:1220","by":"husayn_asad","text":"اسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1221","by":"husayn_asad","text":"إسناده ضعيف لضعف عبد الله بن صالح ولكن الحديث صحيح","hadith":"sahih","isnad":"daif","qualified":true,"also":["إسناده ضعيف ولكن الحديث صحيح"]}
+{"id":"darimi:1221","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (15)","source":"albani-works"}
 {"id":"darimi:1222","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1223","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1224","by":"husayn_asad","text":"اسناد ضعيف ولكن الحديث صحيح","hadith":"sahih","isnad":"daif","qualified":true}
@@ -1298,6 +1319,7 @@
 {"id":"darimi:1239","by":"husayn_asad","text":"إسناده حسن من أجل محمد بن عمرو فإن حديثه لا يرقى إلى درجة الصحة","isnad":"hasan"}
 {"id":"darimi:1240","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1241","by":"husayn_asad","text":"إسناده صحيح وأبو الشعثاء هو: سليم بن الأسود","isnad":"sahih"}
+{"id":"darimi:1241","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (245)","source":"albani-works"}
 {"id":"darimi:1242","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1243","by":"husayn_asad","text":"إسناده ضعيف من أجل عبد الله بن صالح ولكن الحديث متفق عليه","hadith":"sahih","isnad":"daif","qualified":true,"also":["إسناده ضعيف ولكن الحديث متفق عليه"]}
 {"id":"darimi:1244","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -1315,6 +1337,7 @@
 {"id":"darimi:1256","by":"husayn_asad","text":"إسناده ضعيف غير أن الحديث متفق عليه","hadith":"sahih","isnad":"daif","qualified":true}
 {"id":"darimi:1257","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
 {"id":"darimi:1258","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:1258","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (253)","source":"albani-works"}
 {"id":"darimi:1259","by":"husayn_asad","text":"إسناده ضعيف قال أحمد «أحاديث دراج عن أبي الهيثم عن أبي سعيد فيها ضعف»","isnad":"daif"}
 {"id":"darimi:1260","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1261","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -1357,7 +1380,9 @@
 {"id":"darimi:1296","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1297","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1298","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
+{"id":"darimi:1298","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3647)","source":"albani-works"}
 {"id":"darimi:1299","by":"husayn_asad","text":"إسناده صحيح إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:1299","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (3648)","source":"albani-works"}
 {"id":"darimi:1300","by":"husayn_asad","text":"إسناده ضعيف لإنقطاعه","isnad":"daif"}
 {"id":"darimi:1300","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih","differs":true,"source":"external-db"}
 {"id":"darimi:1301","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
@@ -1407,6 +1432,7 @@
 {"id":"darimi:1343","by":"husayn_asad","text":"إسناده ضعيف همام متأخر السماع من عطاء. ولكن الحديث صحيح كما تبين من مصادر التخريج","hadith":"sahih","isnad":"daif","qualified":true,"also":["إسناده ضعيف ولكن الحديث صحيح"]}
 {"id":"darimi:1344","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1345","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:1345","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (333)","source":"albani-works"}
 {"id":"darimi:1346","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:1347","by":"husayn_asad","text":"إسناده قوي والحديث متفق عليه","hadith":"sahih","isnad":"jayyid"}
 {"id":"darimi:1348","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -1420,9 +1446,11 @@
 {"id":"darimi:1356","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1357","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1358","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:1358","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (310)","source":"albani-works"}
 {"id":"darimi:1359","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:1360","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1361","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:1361","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (372)","source":"albani-works"}
 {"id":"darimi:1362","by":"husayn_asad","text":"إسناده حسن من أجل تميم بن محمود","isnad":"hasan"}
 {"id":"darimi:1363","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"darimi:1364","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -1505,6 +1533,7 @@
 {"id":"darimi:1439","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"darimi:1440","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"darimi:1441","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:1441","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (573)","source":"albani-works"}
 {"id":"darimi:1442","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1443","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1444","by":"husayn_asad","text":"إسناده حسن من أجل أبي ثمامة الحناط","isnad":"hasan"}
@@ -1524,6 +1553,7 @@
 {"id":"darimi:1458","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1459","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1460","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:1460","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (971)","source":"albani-works"}
 {"id":"darimi:1461","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1462","by":"husayn_asad","text":"إسناده جيد والحديث يصح بشواهده","isnad":"jayyid"}
 {"id":"darimi:1463","by":"husayn_asad","text":"إسناده ضعيف لضعف عبد الله بن صالح","isnad":"daif"}
@@ -1532,10 +1562,12 @@
 {"id":"darimi:1466","by":"husayn_asad","text":"إسناده جيد إن كان جد إبراهيم سالما البراد","isnad":"jayyid"}
 {"id":"darimi:1467","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1468","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:1468","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (374)","source":"albani-works"}
 {"id":"darimi:1469","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1470","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"darimi:1471","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:1472","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:1472","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (480)","source":"albani-works"}
 {"id":"darimi:1473","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1474","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1475","by":"husayn_asad","text":"إسناده صحيح وهو متفق عليه","isnad":"sahih"}
@@ -1551,9 +1583,11 @@
 {"id":"darimi:1485","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1486","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1487","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:1488","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (497)","source":"albani-works"}
 {"id":"darimi:1489","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1490","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1491","by":"husayn_asad","text":"إسناده صحيح وقد اختلف على عمرو بن دينار في رفعه ووقفه ولكن من رفعه ثقة والرفع زيادة وزيادة الثقة مقبولة","isnad":"sahih","qualified":true}
+{"id":"darimi:1491","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (497)","source":"albani-works"}
 {"id":"darimi:1492","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:1493","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1494","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -1654,6 +1688,7 @@
 {"id":"darimi:1577","by":"husayn_asad","text":"إسناده قوي والحديث متفق عليه","hadith":"sahih","isnad":"jayyid"}
 {"id":"darimi:1578","by":"husayn_asad","text":"إسناده قوي","isnad":"jayyid"}
 {"id":"darimi:1578","by":"husayn_asad","text":"إسناده قوي والحديث متفق عليه","hadith":"sahih","isnad":"jayyid","source":"external-db"}
+{"id":"darimi:1578","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (143)","source":"albani-works"}
 {"id":"darimi:1579","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih","also":["إسناده صحيح وهو متفق عليه"]}
 {"id":"darimi:1580","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1581","by":"husayn_asad","text":"رجاله ثقات غير أن سماع الحسن من سمرة ليس بثابت","qualified":true}
@@ -1667,7 +1702,9 @@
 {"id":"darimi:1588","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1589","by":"husayn_asad","text":"إسناده قوي","isnad":"jayyid"}
 {"id":"darimi:1589","by":"husayn_asad","text":"إسناده قوي والحديث متفق عليه","hadith":"sahih","isnad":"jayyid","source":"external-db"}
+{"id":"darimi:1589","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (619)","source":"albani-works"}
 {"id":"darimi:1590","by":"husayn_asad","text":"إسناده قوي","isnad":"jayyid","also":["إسناده قوي وهو متفق عليه"]}
+{"id":"darimi:1590","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (619)","source":"albani-works"}
 {"id":"darimi:1591","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih","also":["إسناده صحيح وهو متفق عليه"]}
 {"id":"darimi:1592","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1593","by":"husayn_asad","text":"إسناده حسن من أجل محمد بن عجلان","isnad":"hasan"}
@@ -1696,8 +1733,10 @@
 {"id":"darimi:1613","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1614","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1614","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
+{"id":"darimi:1614","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (624)","source":"albani-works"}
 {"id":"darimi:1615","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1615","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
+{"id":"darimi:1615","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (624)","source":"albani-works"}
 {"id":"darimi:1616","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1617","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:1618","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
@@ -1724,6 +1763,7 @@
 {"id":"darimi:1633","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1634","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1635","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:1635","by":"albani","text":"بإسناد صحيح","isnad":"sahih","scope":"matn","ref":"هداية الرواة (1238)","source":"albani-works"}
 {"id":"darimi:1636","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1636","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
 {"id":"darimi:1637","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -1772,13 +1812,16 @@
 {"id":"darimi:1672","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
 {"id":"darimi:1673","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1673","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
+{"id":"darimi:1673","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (800)","source":"albani-works"}
 {"id":"darimi:1674","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1674","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
+{"id":"darimi:1674","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (800)","source":"albani-works"}
 {"id":"darimi:1675","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"darimi:1676","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"darimi:1677","by":"husayn_asad","text":"إسناده ضعيف لضعف أبي حمزة ميمون الأعور وباقي رجاله ثقات","isnad":"daif"}
 {"id":"darimi:1678","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1679","by":"husayn_asad","text":"إسناده صحيح ريحان بن يزيد قال أبو حاتم في «الجرح والتعديل» ٥١٧/ ٣ «شيخ مجهول»","isnad":"sahih","flaws":["majhul"]}
+{"id":"darimi:1679","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (877)","source":"albani-works"}
 {"id":"darimi:1680","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:1680","by":"iraqi","text":"أخرجه أصحاب السنن، وحسنه الترمذي، وضعفه النسائي، والخطابي.","ref":"المغني (689).","source":"external-db"}
 {"id":"darimi:1681","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -1828,8 +1871,10 @@
 {"id":"darimi:1717","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1717","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
 {"id":"darimi:1718","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:1718","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2200)","source":"albani-works"}
 {"id":"darimi:1719","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"darimi:1720","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:1720","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (868)","source":"albani-works"}
 {"id":"darimi:1721","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif","source":"external-db"}
 {"id":"darimi:1722","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"darimi:1723","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
@@ -1842,11 +1887,13 @@
 {"id":"darimi:1729","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"darimi:1729","by":"iraqi","text":"أخرجه الدارمي من حديث ابن عمر إلا أنه أطلق التكبير ولم يقل: \"ثلاثا\"، ورواه الترمذي وحسنه من حديث طلحة بن عبيد الله دون ذكر التكبير، وللبيهقي في الدعوات من حديث قتادة مرسلا : كان النبي إذا رأى الهلال كبر ثلاثا.","qualified":true,"ref":"المغني (1120).","source":"external-db"}
 {"id":"darimi:1730","by":"husayn_asad","text":"إسناده ضعيف لضعف سليمان بن سفيان","isnad":"daif"}
+{"id":"darimi:1730","by":"albani","text":"الحديث حسن لغيره","hadith":"hasan","scope":"matn","ref":"السلسلة الصحيحة (1816)","source":"albani-works"}
 {"id":"darimi:1731","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1731","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
 {"id":"darimi:1732","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1732","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
 {"id":"darimi:1733","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:1733","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (908)","source":"albani-works"}
 {"id":"darimi:1734","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"darimi:1735","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
 {"id":"darimi:1736","by":"husayn_asad","text":"إسناده حسن ولكن الحديث متفق عليه","hadith":"sahih","isnad":"hasan","qualified":true,"source":"external-db"}
@@ -1888,6 +1935,7 @@
 {"id":"darimi:1760","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:1761","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1761","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
+{"id":"darimi:1761","by":"albani","text":"وهذا إسناد صحيح على شرط مسلم","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (395)","source":"albani-works"}
 {"id":"darimi:1762","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:1762","by":"husayn_asad","text":"إسناده حسن والحديث متفق عليه","hadith":"sahih","isnad":"hasan","source":"external-db"}
 {"id":"darimi:1763","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -1899,12 +1947,14 @@
 {"id":"darimi:1766","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
 {"id":"darimi:1767","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1767","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
+{"id":"darimi:1767","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (938)","source":"albani-works"}
 {"id":"darimi:1768","by":"husayn_asad","text":"إسناده جيد إذا ثبتت الصحية لعم الحارث وهو: عياض بن عبد الله بن سعد بن أبي ذئاب فقد ذكره ابن مندة وأبو نعيم في الصحابة وإلا فهو مجهول والحديث متفق عليه","hadith":"sahih","isnad":"jayyid","flaws":["majhul"],"also":["إسناده جيد والحديث متفق عليه"]}
 {"id":"darimi:1769","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1770","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1771","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1772","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1773","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"darimi:1773","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (6438)","source":"albani-works"}
 {"id":"darimi:1774","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif","source":"external-db"}
 {"id":"darimi:1775","by":"husayn_asad","text":"إسناده ضعيف ولكن الحديث متفق عليه","hadith":"sahih","isnad":"daif","qualified":true}
 {"id":"darimi:1776","by":"husayn_asad","text":"إسناده ضعيف هارون مجهول","isnad":"daif","flaws":["majhul"]}
@@ -1928,16 +1978,19 @@
 {"id":"darimi:1789","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1789","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
 {"id":"darimi:1790","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:1790","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (960)","source":"albani-works"}
 {"id":"darimi:1791","by":"husayn_asad","text":"إسناده ضعيف فيه مجهولان","isnad":"daif"}
 {"id":"darimi:1792","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:1793","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1793","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
+{"id":"darimi:1793","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (945)","source":"albani-works"}
 {"id":"darimi:1794","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1794","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
 {"id":"darimi:1795","by":"husayn_asad","text":"إسناده حسن ولكن الحديث صحيح","hadith":"sahih","isnad":"hasan","qualified":true}
 {"id":"darimi:1796","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1797","by":"husayn_asad","text":"إسناده ضعيف لضعف عبد الرحمن بن إسحاق","isnad":"daif"}
 {"id":"darimi:1798","by":"husayn_asad","text":"زيد بن عوف متروك واتهمه أبو زرعة. ولكن الحديث صحيح","hadith":"sahih","qualified":true}
+{"id":"darimi:1798","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (951)","source":"albani-works"}
 {"id":"darimi:1799","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1800","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1800","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
@@ -1966,6 +2019,7 @@
 {"id":"darimi:1816","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
 {"id":"darimi:1817","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1817","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
+{"id":"darimi:1817","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (906)","source":"albani-works"}
 {"id":"darimi:1818","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1819","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1820","by":"husayn_asad","text":"إسناده حسن من أجل أبي بكر بن عياش وأبو حصين هو: أبو عثمان بن عاصم","isnad":"hasan"}
@@ -1998,6 +2052,7 @@
 {"id":"darimi:1839","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1839","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
 {"id":"darimi:1840","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:1840","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1013)","source":"albani-works"}
 {"id":"darimi:1841","by":"husayn_asad","text":"إسناده جيد والحديث متفق عليه","hadith":"sahih","isnad":"jayyid"}
 {"id":"darimi:1842","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:1842","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
@@ -2236,6 +2291,7 @@
 {"id":"darimi:2006","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2007","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2007","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
+{"id":"darimi:2007","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1180)","source":"albani-works"}
 {"id":"darimi:2008","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"darimi:2009","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"darimi:2010","by":"husayn_asad","text":"إسناده صحيح إن كانت حفصة سمعته من سلمان. والحديث صحيح","hadith":"sahih","isnad":"sahih"}
@@ -2260,7 +2316,9 @@
 {"id":"darimi:2023","by":"husayn_asad","text":"إسناده قوي","isnad":"jayyid"}
 {"id":"darimi:2023","by":"husayn_asad","text":"إسناده قوي والحديث متفق عليه","hadith":"sahih","isnad":"jayyid","source":"external-db"}
 {"id":"darimi:2024","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"darimi:2024","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2485)","source":"albani-works"}
 {"id":"darimi:2025","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:2025","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2488)","source":"albani-works"}
 {"id":"darimi:2026","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2027","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2028","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -2278,6 +2336,7 @@
 {"id":"darimi:2035","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
 {"id":"darimi:2036","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2036","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
+{"id":"darimi:2036","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2484)","source":"albani-works"}
 {"id":"darimi:2037","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2037","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
 {"id":"darimi:2038","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
@@ -2301,6 +2360,7 @@
 {"id":"darimi:2050","by":"husayn_asad","text":"إسناده قوي","isnad":"jayyid"}
 {"id":"darimi:2050","by":"husayn_asad","text":"إسناده قوي والحديث متفق عليه","hadith":"sahih","isnad":"jayyid","source":"external-db"}
 {"id":"darimi:2051","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:2051","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"غاية المرام (148)","source":"albani-works"}
 {"id":"darimi:2052","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2052","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
 {"id":"darimi:2053","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -2316,6 +2376,7 @@
 {"id":"darimi:2059","by":"husayn_asad","text":"إسناده صحيح غير أن الحديث متفق عليه","hadith":"sahih","isnad":"sahih","qualified":true,"source":"external-db"}
 {"id":"darimi:2060","by":"husayn_asad","text":"إسناده ضعيف غير أن الحديث متفق عليه","hadith":"sahih","isnad":"daif","qualified":true}
 {"id":"darimi:2061","by":"husayn_asad","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
+{"id":"darimi:2061","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"غاية المرام (41)","source":"albani-works"}
 {"id":"darimi:2062","by":"husayn_asad","text":"إسناده قوي","isnad":"jayyid"}
 {"id":"darimi:2063","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2064","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -2332,6 +2393,7 @@
 {"id":"darimi:2074","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2075","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:2076","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:2076","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1969)","source":"albani-works"}
 {"id":"darimi:2077","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"darimi:2078","by":"husayn_asad","text":"إسناده ضعيف والحديث متفق عليه","hadith":"sahih","isnad":"daif","source":"external-db"}
 {"id":"darimi:2079","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -2404,6 +2466,7 @@
 {"id":"darimi:2123","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
 {"id":"darimi:2124","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2125","by":"husayn_asad","text":"في هذا الإسناد علتان موسى بن محمد منكر الحديث ومحمد بن إبراهيم لم يسمع أبا هريرة"}
+{"id":"darimi:2125","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"ضعيف الجامع (719)","source":"albani-works"}
 {"id":"darimi:2126","by":"husayn_asad","text":"إسناده ضعيف ولكن الحديث صحيح","hadith":"sahih","isnad":"daif","qualified":true}
 {"id":"darimi:2127","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2127","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
@@ -2431,9 +2494,13 @@
 {"id":"darimi:2143","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2143","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
 {"id":"darimi:2144","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"darimi:2144","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (2518)","source":"albani-works"}
 {"id":"darimi:2145","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"darimi:2145","by":"albani","text":"فالحديث صحيح","hadith":"sahih","scope":"matn","ref":"السلسلة الصحيحة (89)","source":"albani-works"}
+{"id":"darimi:2145","by":"albani","text":"وهذا سند حسن","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (89) | هداية الرواة (5305)","source":"albani-works"}
 {"id":"darimi:2146","by":"husayn_asad","text":"إسناده منقطع","flaws":["munqati"]}
 {"id":"darimi:2147","by":"husayn_asad","text":"حديث جيد","hadith":"jayyid"}
+{"id":"darimi:2147","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4566)","source":"albani-works"}
 {"id":"darimi:2148","by":"husayn_asad","text":"رجاله ثقات غير أن ابن إسحاق قد عنعن ولكن الحديث صحيح","hadith":"sahih","qualified":true}
 {"id":"darimi:2150","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2150","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
@@ -2492,7 +2559,9 @@
 {"id":"darimi:2190","by":"husayn_asad","text":"حديث صحيح","hadith":"sahih","source":"external-db"}
 {"id":"darimi:2191","by":"husayn_asad","text":"إسناده ضعيف لضعف عبد الأعلى بن عامر","isnad":"daif"}
 {"id":"darimi:2192","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"darimi:2192","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1732)","source":"albani-works"}
 {"id":"darimi:2193","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:2193","by":"albani","text":"وإسناده صحيح على شرط الشيخين","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (119)","source":"albani-works"}
 {"id":"darimi:2194","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2195","by":"husayn_asad","text":"هذا من أحاديث الصفات التي علينا أن نؤمن بها ونجريها على ظاهرها من غير تمثيل أو تشبيه أو تأويل. إسناده صحيح إذا ثبتت صحبة عبد الرحمن بن عائش","isnad":"sahih"}
 {"id":"darimi:2196","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -2515,6 +2584,7 @@
 {"id":"darimi:2209","by":"husayn_asad","text":"إسناده رجاله ثقات غير أن ابن إسحاق قد عنعن ومع ذلك فقد قال الحافظ في الفتح إسناده حسن","isnad":"hasan","qualified":true,"source":"external-db"}
 {"id":"darimi:2210","by":"husayn_asad","text":"رجاله ثقات وقد صرح ابن إسحاق بالتحديث ولكن الحديث مرسل","flaws":["mursal"],"qualified":true}
 {"id":"darimi:2211","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
+{"id":"darimi:2211","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1781)","source":"albani-works"}
 {"id":"darimi:2212","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2212","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
 {"id":"darimi:2213","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
@@ -2533,14 +2603,18 @@
 {"id":"darimi:2224","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
 {"id":"darimi:2225","by":"husayn_asad","text":"إسناده صحيح وهو عند مالك في النكاح","isnad":"sahih"}
 {"id":"darimi:2226","by":"husayn_asad","text":"إسناده قوي وهو عند مالك في النكاح","isnad":"jayyid"}
+{"id":"darimi:2226","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1895)","source":"albani-works"}
 {"id":"darimi:2227","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:2228","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:2228","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1839)","source":"albani-works"}
 {"id":"darimi:2229","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"darimi:2230","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"darimi:2230","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1840)","source":"albani-works"}
 {"id":"darimi:2231","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2232","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2233","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2234","by":"husayn_asad","text":"إسناده قوي وهو عند مالك في النكاح","isnad":"jayyid"}
+{"id":"darimi:2234","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (2809)","source":"albani-works"}
 {"id":"darimi:2235","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2236","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:2236","by":"husayn_asad","text":"إسناده حسن والحديث صحيح","hadith":"sahih","isnad":"hasan","source":"external-db"}
@@ -2562,6 +2636,7 @@
 {"id":"darimi:2251","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
 {"id":"darimi:2252","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2252","by":"iraqi","text":"أخرجه أصحاب السنن، وابن حبان من حديث أبي هريرة، قال أبو داود، وابن حبان: \"فمال مع إحداهما\"، وقال الترمذي: \"فلم يعدل بينهما\".","ref":"المغني (1510).","source":"external-db"}
+{"id":"darimi:2252","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2017)","source":"albani-works"}
 {"id":"darimi:2253","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2253","by":"iraqi","text":"أخرجه أصحاب السنن، وابن حبان من حديث عائشة نحوه.","ref":"المغني (1511).","source":"external-db"}
 {"id":"darimi:2254","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
@@ -2592,10 +2667,12 @@
 {"id":"darimi:2279","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:2280","by":"husayn_asad","text":"هذا اسناد فيه علتان: ضعف مندل بن علي من طريق أحمد بن محمد بن الزحاف بن أبي الزحاف عن أبيه عن جده الزحاف عن ابن جريج به. وأحمد بن محمد وجده الزحاف ما وقعت لهما…","truncated":true}
 {"id":"darimi:2280","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif","source":"external-db"}
+{"id":"darimi:2280","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (2734)","source":"albani-works"}
 {"id":"darimi:2281","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2282","by":"husayn_asad","text":"إسناده صحيح وهو عند مالك مطولا في الأقضية","isnad":"sahih"}
 {"id":"darimi:2283","by":"husayn_asad","text":"إسناده صحيح وهو مطول سابقه","isnad":"sahih"}
 {"id":"darimi:2284","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
+{"id":"darimi:2284","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (1427) | إرواء الغليل (2367)","source":"albani-works"}
 {"id":"darimi:2285","by":"husayn_asad","text":"إسناده حسن وهو على شرط مسلم","isnad":"hasan"}
 {"id":"darimi:2286","by":"husayn_asad","text":"إسناده ضعيف وأخرجه عبد الله بن أحمد في زوائده","isnad":"daif"}
 {"id":"darimi:2287","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -2618,6 +2695,7 @@
 {"id":"darimi:2304","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2305","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
 {"id":"darimi:2306","by":"husayn_asad","text":"الحديث صحيح","hadith":"sahih"}
+{"id":"darimi:2306","by":"albani","text":"وهذا سند صحيح على شرط البخاري","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (1174)","source":"albani-works"}
 {"id":"darimi:2307","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
 {"id":"darimi:2308","by":"husayn_asad","text":"إسناده قوي وهو عند مالك في الطلاق","isnad":"jayyid"}
 {"id":"darimi:2309","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -2660,20 +2738,26 @@
 {"id":"darimi:2344","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
 {"id":"darimi:2345","by":"husayn_asad","text":"إسناده ضعيف لضعف أشعث وهو: ابن سوار","isnad":"daif"}
 {"id":"darimi:2346","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
+{"id":"darimi:2346","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2402)","source":"albani-works"}
 {"id":"darimi:2347","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
 {"id":"darimi:2348","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
 {"id":"darimi:2349","by":"husayn_asad","text":"أبو منذر ما رأيت من وثقه، وباقي رجاله ثقات","source":"external-db"}
 {"id":"darimi:2350","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:2350","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2414)","source":"albani-works"}
 {"id":"darimi:2351","by":"husayn_asad","text":"إسناده ضعيف فيه جهالة وأبو أسامة هو: حماد بن أسامة وأخرجه النسائي","isnad":"daif","flaws":["majhul"]}
+{"id":"darimi:2351","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2414)","source":"albani-works"}
 {"id":"darimi:2352","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:2352","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2414)","source":"albani-works"}
 {"id":"darimi:2353","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2354","by":"husayn_asad","text":"إسناده صحيح وهو مكرر سابقه","isnad":"sahih"}
+{"id":"darimi:2354","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2414)","source":"albani-works"}
 {"id":"darimi:2355","by":"husayn_asad","text":"إسناده فيه مجهول","flaws":["majhul"]}
 {"id":"darimi:2356","by":"husayn_asad","text":"حديث صحيح","hadith":"sahih"}
 {"id":"darimi:2357","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
 {"id":"darimi:2358","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2359","by":"husayn_asad","text":"إسناده ضعيف عبد الله بن عتبة بن عروة بن مسعود الثقفي ما وجدت له ترجمة وباقي رجاله ثقات","isnad":"daif"}
 {"id":"darimi:2360","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
+{"id":"darimi:2360","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2180)","source":"albani-works"}
 {"id":"darimi:2361","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2362","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2363","by":"husayn_asad","text":"الحديث متفق عليه","hadith":"sahih"}
@@ -2702,6 +2786,7 @@
 {"id":"darimi:2384","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2385","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
 {"id":"darimi:2386","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
+{"id":"darimi:2386","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2560)","source":"albani-works"}
 {"id":"darimi:2387","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2388","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2389","by":"husayn_asad","text":"إسناده ضعيف ولكن الحديث متفق عليه","hadith":"sahih","isnad":"daif","qualified":true}
@@ -2723,6 +2808,7 @@
 {"id":"darimi:2405","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2406","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2407","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:2407","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"غاية المرام (453)","source":"albani-works"}
 {"id":"darimi:2408","by":"husayn_asad","text":"اختلف في وصله وإرساله والقول الأظهر الصحيح الوصل كما صححه الخطيب","source":"external-db"}
 {"id":"darimi:2409","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"darimi:2410","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -2732,8 +2818,10 @@
 {"id":"darimi:2414","by":"husayn_asad","text":"إسناده جيد مسروق بن أوس","isnad":"jayyid"}
 {"id":"darimi:2415","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2416","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"darimi:2416","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2273)","source":"albani-works"}
 {"id":"darimi:2417","by":"husayn_asad","text":"إسناده حسن من أجل مطر بن طهمان الوراق","isnad":"hasan"}
 {"id":"darimi:2418","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"darimi:2418","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2273)","source":"albani-works"}
 {"id":"darimi:2419","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:2420","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"darimi:2421","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
@@ -2756,6 +2844,7 @@
 {"id":"darimi:2438","by":"husayn_asad","text":"إسناده ضعيف ولكن الحديث متفق عليه","hadith":"sahih","isnad":"daif","qualified":true}
 {"id":"darimi:2439","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:2440","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:2440","by":"albani","text":"وهذا سند صحيح رجاله كلهم ثقات","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (255)","source":"albani-works"}
 {"id":"darimi:2441","by":"husayn_asad","text":"في إسناده علتان: ضعف عبد الله بن صالح والانقطاع فإن الحسن لم يثبت سماعه من عمران","flaws":["munqati"]}
 {"id":"darimi:2441","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif","source":"external-db"}
 {"id":"darimi:2442","by":"husayn_asad","text":"عبد الله بن سليمان ما عرفته ولكن الحديث صحيح","hadith":"sahih","qualified":true,"source":"external-db"}
@@ -2774,6 +2863,7 @@
 {"id":"darimi:2453","by":"husayn_asad","text":"إسناده صحيح وأبو علي الحنفي هو: عبيد الله بن عبد المجيد. والحديث متفق عليه","hadith":"sahih","isnad":"sahih","also":["إسناده صحيح والحديث متفق عليه"]}
 {"id":"darimi:2454","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2455","by":"husayn_asad","text":"إسناده ضعيف لضعف معاوية بن يحيى ولكن الحديث متفق عليه","hadith":"sahih","isnad":"daif","qualified":true,"also":["إسناده ضعيف ولكن الحديث صحيح"]}
+{"id":"darimi:2455","by":"albani","text":"وإسناده صحيح","isnad":"sahih","scope":"matn","ref":"هداية الرواة (3782)","source":"albani-works"}
 {"id":"darimi:2456","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2457","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"darimi:2458","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -2781,6 +2871,7 @@
 {"id":"darimi:2460","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"darimi:2461","by":"husayn_asad","text":"إسناده ضعيف لعنعنة بقية بن الوليد ولكنه صرح بالتحديث عند أحمد وأبي داود وغيرهما","isnad":"daif"}
 {"id":"darimi:2462","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
+{"id":"darimi:2462","by":"albani","text":"وهذا إسناد حسن إن شاء الله تعالى","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (2561)","source":"albani-works"}
 {"id":"darimi:2463","by":"husayn_asad","text":"إسناده صحيح وعبد الملك هو: ابن أبي سليمان وعطاء هو: ابن أبي رباح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
 {"id":"darimi:2464","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
 {"id":"darimi:2465","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih","source":"external-db"}
@@ -2839,6 +2930,7 @@
 {"id":"darimi:2517","by":"husayn_asad","text":"إسناده ضعيف لضعف علي بن زيد وهو: ابن جدعان","isnad":"daif"}
 {"id":"darimi:2518","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2519","by":"husayn_asad","text":"إسناده صحيح نعم مكحول رأى أبا أمامة ولم يسمع منه ولكنه متابع عليه كما ترى","isnad":"sahih"}
+{"id":"darimi:2519","by":"albani","text":"بسند حسن","isnad":"hasan","scope":"matn","ref":"هداية الرواة (3945)","source":"albani-works"}
 {"id":"darimi:2520","by":"husayn_asad","text":"إسناده ضعيف ولكن الحديث متفق عليه","hadith":"sahih","isnad":"daif","qualified":true,"also":["إسناده ضعيف ولكن الحديث صحيح"]}
 {"id":"darimi:2521","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2522","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
@@ -2861,6 +2953,7 @@
 {"id":"darimi:2536","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:2537","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2538","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:2538","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (2293)","source":"albani-works"}
 {"id":"darimi:2539","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2540","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2541","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
@@ -2869,6 +2962,7 @@
 {"id":"darimi:2544","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
 {"id":"darimi:2545","by":"husayn_asad","text":"إسناده حسن ولكن الحديث صحيح","hadith":"sahih","isnad":"hasan","qualified":true}
 {"id":"darimi:2546","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:2546","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6456)","source":"albani-works"}
 {"id":"darimi:2547","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2548","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"darimi:2549","by":"husayn_asad","text":"إسناده صحيح على شرط البخاري والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
@@ -2916,6 +3010,7 @@
 {"id":"darimi:2588","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2589","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
 {"id":"darimi:2589","by":"husayn_asad","text":"إسناده ضعيف ولكن الحديث متفق عليه","hadith":"sahih","isnad":"daif","qualified":true,"source":"external-db"}
+{"id":"darimi:2589","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1281)","source":"albani-works"}
 {"id":"darimi:2590","by":"husayn_asad","text":"إسناده ضعيف سعيد بن عامر لم يذكر بين من سمعوا سعيد بن أبي عروبة قديما ولكن الحديث متفق عليه","hadith":"sahih","isnad":"daif","qualified":true}
 {"id":"darimi:2591","by":"husayn_asad","text":"إسناده ضعيف ولكن الحديث صحيح","hadith":"sahih","isnad":"daif","qualified":true}
 {"id":"darimi:2592","by":"husayn_asad","text":"إسناده صحيح فقد صرح ابن إسحاق بالتحديث عند الموصلي","isnad":"sahih"}
@@ -2923,6 +3018,7 @@
 {"id":"darimi:2594","by":"husayn_asad","text":"إسناده ضعيف وهو مكرر سابقه","isnad":"daif"}
 {"id":"darimi:2595","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
 {"id":"darimi:2596","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:2596","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1294)","source":"albani-works"}
 {"id":"darimi:2597","by":"husayn_asad","text":"إسناده قوي","isnad":"jayyid"}
 {"id":"darimi:2598","by":"husayn_asad","text":"إسناده صحيح فقد صرح ابن جريج بالتحديث عند مسلم","isnad":"sahih"}
 {"id":"darimi:2599","by":"husayn_asad","text":"إسناده حسن ولكن الحديث متفق عليه","hadith":"sahih","isnad":"hasan","qualified":true}
@@ -2930,9 +3026,11 @@
 {"id":"darimi:2601","by":"husayn_asad","text":"إسناده قوي وهو عند مالك في البيوع","isnad":"jayyid"}
 {"id":"darimi:2602","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:2603","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:2603","by":"albani","text":"وإسناده صحيح","isnad":"sahih","scope":"matn","ref":"هداية الرواة (3339)","source":"albani-works"}
 {"id":"darimi:2604","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
 {"id":"darimi:2605","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2606","by":"husayn_asad","text":"إسناده ضعيف سعيد وجعفر لم يذكرا فيمن سمع ابن أبي عروبة قديما ولكنهما توبعا من قبل من سمع منه قديما","isnad":"daif"}
+{"id":"darimi:2606","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (6930)","source":"albani-works"}
 {"id":"darimi:2607","by":"husayn_asad","text":"إسناده صحيح وهو عند مالك في البيوع","isnad":"sahih"}
 {"id":"darimi:2608","by":"husayn_asad","text":"إسناده قوي والحديث متفق عليه","hadith":"sahih","isnad":"jayyid"}
 {"id":"darimi:2609","by":"husayn_asad","text":"إسناده قوي وهو عند مالك في البيوع","isnad":"jayyid"}
@@ -2956,10 +3054,13 @@
 {"id":"darimi:2627","by":"husayn_asad","text":"إسناده قوي","isnad":"jayyid"}
 {"id":"darimi:2627","by":"iraqi","text":"أخرجه أصحاب السنن، والحاكم من حديث سويد بن قيس، قال الترمذي: حسن صحيح، وقال الحاكم: صحيح على شرط مسلم.","ref":"المغني (1614).","source":"external-db"}
 {"id":"darimi:2628","by":"husayn_asad","text":"إسناده قوي وهو عند مالك في البيوع","isnad":"jayyid"}
+{"id":"darimi:2628","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1418) | صحيح الجامع (5875)","source":"albani-works"}
 {"id":"darimi:2629","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2630","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2631","by":"husayn_asad","text":"إسناده صحيح وأبو جعفر هو: عمير بن يزيد بن عمير","isnad":"sahih"}
+{"id":"darimi:2631","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6576)","source":"albani-works"}
 {"id":"darimi:2632","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
+{"id":"darimi:2632","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1442)","source":"albani-works"}
 {"id":"darimi:2633","by":"husayn_asad","text":"إسناده حسن من أجل عمر بن أبي سلمة ولكن الحديث صحيح","hadith":"sahih","isnad":"hasan","qualified":true,"also":["إسناده حسن ولكن الحديث صحيح"]}
 {"id":"darimi:2634","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2635","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -3006,6 +3107,7 @@
 {"id":"darimi:2674","by":"nawawi","text":"رواه الدارمي، والترمذي، وابن ماجه، وغيرهم بالأسانيد الجيدة.","ref":"الأذكار (ص 207).","source":"external-db"}
 {"id":"darimi:2675","by":"husayn_asad","text":"إسناده حسن الحارث هو: ابن عبد الله الأعور","isnad":"hasan"}
 {"id":"darimi:2676","by":"husayn_asad","text":"إسناده صحيح وأبو هانئ هو: حميد بن هانئ وأبو علي هو: عمرو بن مالك","isnad":"sahih"}
+{"id":"darimi:2676","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (8088)","source":"albani-works"}
 {"id":"darimi:2677","by":"husayn_asad","text":"إسناده قوي وهو عند مالك في كتاب السلام","isnad":"jayyid"}
 {"id":"darimi:2678","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2679","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -3049,6 +3151,7 @@
 {"id":"darimi:2716","by":"husayn_asad","text":"إسناده صحيح وأبو زبيد هو: عبثر بن القاسم","isnad":"sahih"}
 {"id":"darimi:2717","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2718","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:2718","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (7344)","source":"albani-works"}
 {"id":"darimi:2719","by":"husayn_asad","text":"إسناده صحيح وأيوب هو: ابن كيسان وأبو قلابة هو: عبد الله بن زيد وأبو المهلب هم: عمرو بن معاوية","isnad":"sahih"}
 {"id":"darimi:2720","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2721","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -3067,6 +3170,8 @@
 {"id":"darimi:2734","by":"husayn_asad","text":"إسناده ضعيف لضعف أزهر بن سنان","isnad":"daif"}
 {"id":"darimi:2735","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
 {"id":"darimi:2736","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"darimi:2736","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (5460)","source":"albani-works"}
+{"id":"darimi:2737","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1176)","source":"albani-works"}
 {"id":"darimi:2738","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2739","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2740","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -3087,8 +3192,10 @@
 {"id":"darimi:2755","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"darimi:2756","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:2757","by":"husayn_asad","text":"إسناده صحيح وجرير هو: ابن عبد الحميد وإدريس هو ابن يزيد الأودي","isnad":"sahih"}
+{"id":"darimi:2757","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (6323)","source":"albani-works"}
 {"id":"darimi:2758","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
 {"id":"darimi:2759","by":"husayn_asad","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
+{"id":"darimi:2759","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (2744)","source":"albani-works"}
 {"id":"darimi:2760","by":"husayn_asad","text":"إسناده صحيح عبد الله بن مولة بينا أنه ثقة","isnad":"sahih"}
 {"id":"darimi:2761","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2762","by":"husayn_asad","text":"إسناده حسن ولكن الحديث صحيح","hadith":"sahih","isnad":"hasan","qualified":true}
@@ -3144,6 +3251,7 @@
 {"id":"darimi:2810","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2811","by":"husayn_asad","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
 {"id":"darimi:2812","by":"husayn_asad","text":"إسناده صحيح إذا كان القاسم سمعه من عبد الله بن عمرو","isnad":"sahih"}
+{"id":"darimi:2812","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (5761)","source":"albani-works"}
 {"id":"darimi:2813","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2814","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2815","by":"husayn_asad","text":"إسناده ضعيف ولكن الحديث جيد","hadith":"jayyid","isnad":"daif","qualified":true}
@@ -3159,6 +3267,7 @@
 {"id":"darimi:2825","by":"husayn_asad","text":"إسناده حسن والحديث صحيح","hadith":"sahih","isnad":"hasan"}
 {"id":"darimi:2826","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2827","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:2827","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3095)","source":"albani-works"}
 {"id":"darimi:2828","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2829","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2830","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -3175,6 +3284,7 @@
 {"id":"darimi:2840","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2841","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2842","by":"husayn_asad","text":"إسناده ضعيف جدا عثمان بن عمير قال أحمد والبخاري: منكر الحديث","isnad":"daif_jiddan"}
+{"id":"darimi:2842","by":"albani","text":"وإسناده ضعيف","isnad":"daif","scope":"matn","ref":"هداية الرواة (5527)","source":"albani-works"}
 {"id":"darimi:2843","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2844","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2845","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
@@ -3183,10 +3293,12 @@
 {"id":"darimi:2848","by":"husayn_asad","text":"إسناده صحيح وهو مكرر سابقه","isnad":"sahih"}
 {"id":"darimi:2849","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2850","by":"husayn_asad","text":"إسناده صحيح ووهيب هو: ابن خالد وخالد هو: الحذاء","isnad":"sahih"}
+{"id":"darimi:2850","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (5364)","source":"albani-works"}
 {"id":"darimi:2851","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2852","by":"husayn_asad","text":"إسناده حسن والسدي هو إسماعيل بن عبد الرحمن ومرة هو: ابن شراحيل","isnad":"hasan"}
 {"id":"darimi:2853","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:2854","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
+{"id":"darimi:2854","by":"albani","text":"وإسناده صحيح","isnad":"sahih","scope":"matn","ref":"هداية الرواة (5615)","source":"albani-works"}
 {"id":"darimi:2855","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"darimi:2856","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2857","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -3195,11 +3307,13 @@
 {"id":"darimi:2860","by":"husayn_asad","text":"إسناده حسن من أجل شريك","isnad":"hasan"}
 {"id":"darimi:2861","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2862","by":"husayn_asad","text":"إسناده حسن، ولكن الحديث صحيح","hadith":"sahih","isnad":"hasan","qualified":true,"source":"external-db"}
+{"id":"darimi:2862","by":"albani","text":"وإسناده حسن","isnad":"hasan","scope":"matn","part":true,"ref":"السلسلة الصحيحة (1978)","source":"albani-works"}
 {"id":"darimi:2863","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"darimi:2864","by":"husayn_asad","text":"إسناده ضعيف لضعف أبي قدامة الحارث بن عبيد","isnad":"daif"}
 {"id":"darimi:2865","by":"husayn_asad","text":"إسناده حسن والحديث متفق عليه","hadith":"sahih","isnad":"hasan"}
 {"id":"darimi:2866","by":"husayn_asad","text":"إسناده ضعيف حمزة بن حبيب الزيات متأخر السماع من أبي إسحاق السبيعي","isnad":"daif"}
 {"id":"darimi:2867","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:2867","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (1627)","source":"albani-works"}
 {"id":"darimi:2868","by":"husayn_asad","text":"إسناده حسن محمد بن يزيد أبو هاشم الرفاعي","isnad":"hasan"}
 {"id":"darimi:2869","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2870","by":"husayn_asad","text":"إسناده حسن والحديث متفق عليه","hadith":"sahih","isnad":"hasan"}
@@ -3213,6 +3327,7 @@
 {"id":"darimi:2878","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:2879","by":"husayn_asad","text":"إسناده ضعيف أبو عوانة متأخر السماع من عطاء","isnad":"daif"}
 {"id":"darimi:2879","by":"iraqi","text":"أخرجه الترمذي مع اختلاف لفظ وقال: حسن صحيح. ورواه الدارمي في مسنده وهو أقرب إلى لفظ المصنف.","ref":"المغني (4527).","source":"external-db"}
+{"id":"darimi:2879","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (4615)","source":"albani-works"}
 {"id":"darimi:2880","by":"husayn_asad","text":"إسناده حسن ولكن الحديث متفق عليه","hadith":"sahih","isnad":"hasan","qualified":true}
 {"id":"darimi:2881","by":"husayn_asad","text":"إسناده صحيح وهو مكرر سابقه","isnad":"sahih"}
 {"id":"darimi:2882","by":"husayn_asad","text":"إسناده ضعيف لضعف عباد بن منصور ولكن الحديث صحيح","hadith":"sahih","isnad":"daif","qualified":true,"also":["إسناده ضعيف ولكن الحديث صحيح"]}
@@ -3372,6 +3487,7 @@
 {"id":"darimi:3029","by":"husayn_asad","text":"رجاله ثقات غير أنه منقطع","flaws":["munqati"]}
 {"id":"darimi:3029","by":"husayn_asad","text":"رجاله ثقات غير أنه منقطع، إبراهيم لم يسمع من عبد الله","flaws":["munqati"],"source":"external-db"}
 {"id":"darimi:3030","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:3030","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1690)","source":"albani-works"}
 {"id":"darimi:3031","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"darimi:3032","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:3033","by":"husayn_asad","text":"إسناده رجاله ثقات غير أنه منقطع","flaws":["munqati"]}
@@ -3384,9 +3500,12 @@
 {"id":"darimi:3039","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:3040","by":"husayn_asad","text":"رجاله ثقات غير أنه منقطع أنس بن سيرين لم يدرك ابن الخطاب","flaws":["munqati"]}
 {"id":"darimi:3041","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:3041","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1675)","source":"albani-works"}
 {"id":"darimi:3042","by":"husayn_asad","text":"إسناده ضعيف جعفر بن عون لم يذكر فيمن سمع سعيد بن أبي عروبة قبل الاختلاط","isnad":"daif"}
 {"id":"darimi:3043","by":"husayn_asad","text":"إسناده صحيح والحديث متفق عليه","hadith":"sahih","isnad":"sahih"}
+{"id":"darimi:3043","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1675)","source":"albani-works"}
 {"id":"darimi:3044","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:3044","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1675)","source":"albani-works"}
 {"id":"darimi:3045","by":"husayn_asad","text":"إسناده صحيح إلى إبراهيم","isnad":"sahih"}
 {"id":"darimi:3046","by":"husayn_asad","text":"إسناده صحيح إلى عطاء","isnad":"sahih"}
 {"id":"darimi:3047","by":"husayn_asad","text":"إسناده صحيح إلى إبراهيم","isnad":"sahih"}
@@ -3548,7 +3667,9 @@
 {"id":"darimi:3198","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:3199","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:3200","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:3200","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6939)","source":"albani-works"}
 {"id":"darimi:3201","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:3201","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6939)","source":"albani-works"}
 {"id":"darimi:3202","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:3203","by":"husayn_asad","text":"رجاله ثقات ولكن جعفر بن عون ما عرفنا له سماعا قديما من سعيد بن أبي عروبة","qualified":true}
 {"id":"darimi:3204","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -3706,6 +3827,7 @@
 {"id":"darimi:3352","by":"husayn_asad","text":"إسناده صحيح وهو موقوف على أبي هريرة","isnad":"sahih","flaws":["mawquf"]}
 {"id":"darimi:3353","by":"husayn_asad","text":"إسناده ضعيف لضعف ابن لهيعة","isnad":"daif"}
 {"id":"darimi:3353","by":"iraqi","text":"أخرجه الطبراني، وابن حبان في الضعفاء من حديث سهل بن سعد، ولأحمد، والدارمي، والطبراني، والبيهقي في الشعب من حديث عصمة بن مالك بإسناد ضعيف.","isnad":"daif","ref":"المغني (859).","source":"external-db"}
+{"id":"darimi:3353","by":"albani","text":"وهذا إسناد حسن","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (3562)","source":"albani-works"}
 {"id":"darimi:3354","by":"husayn_asad","text":"إسناده حسن من أجل عاصم وهو: ابن أبي النجود","isnad":"hasan"}
 {"id":"darimi:3355","by":"husayn_asad","text":"إسناده حسن من أجل عاصم","isnad":"hasan"}
 {"id":"darimi:3356","by":"husayn_asad","text":"إسناده جيد وهو موقوف على أبي صالح","isnad":"jayyid","flaws":["mawquf"]}
@@ -3779,6 +3901,7 @@
 {"id":"darimi:3418","by":"husayn_asad","text":"إسناده ضعيف فطر متأخر السماع من أبي إسحاق السبيعي","isnad":"daif"}
 {"id":"darimi:3419","by":"husayn_asad","text":"عبدة بنت خالد ما وجدت لها ترجمة","source":"external-db"}
 {"id":"darimi:3420","by":"husayn_asad","text":"إسناده حسن من أجل عاصم بن أبي النجود","isnad":"hasan"}
+{"id":"darimi:3420","by":"albani","text":"وإسناده حسن","isnad":"hasan","scope":"matn","ref":"هداية الرواة (2120)","source":"albani-works"}
 {"id":"darimi:3421","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:3422","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih","source":"external-db"}
 {"id":"darimi:3423","by":"husayn_asad","text":"إسناده ضعيف لإرساله أو ربما لإعضاله وأيفع قال الأزدي: لا يصح حديثه","isnad":"daif"}
@@ -3820,6 +3943,7 @@
 {"id":"darimi:3458","by":"husayn_asad","text":"إسناده ضعيف لانقطاعه وهو موقوف على الحسن","isnad":"daif","flaws":["mawquf","munqati"]}
 {"id":"darimi:3458","by":"husayn_asad","text":"إسناداه ضعيف","source":"external-db"}
 {"id":"darimi:3459","by":"husayn_asad","text":"هارون أبو محمد مجهول","flaws":["majhul"],"source":"external-db"}
+{"id":"darimi:3459","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (169)","source":"albani-works"}
 {"id":"darimi:3460","by":"husayn_asad","text":"إسناده ضعيف لانقطاعه","isnad":"daif","flaws":["munqati"]}
 {"id":"darimi:3461","by":"husayn_asad","text":"إسناده ضعيف مرسل","isnad":"daif","flaws":["mursal"]}
 {"id":"darimi:3462","by":"husayn_asad","text":"إسناده حسن وهو موقوف على ابن عباس","isnad":"hasan","flaws":["mawquf"]}
@@ -3855,6 +3979,7 @@
 {"id":"darimi:3491","by":"husayn_asad","text":"إسناده ضعيف جدا ويشبه أن يكون موضوعا محمد بن القاسم كذبوه وموسى ضعيف","isnad":"daif_jiddan"}
 {"id":"darimi:3492","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:3493","by":"husayn_asad","text":"إسناده حسن إن كان سليمان سمعه من كثير","isnad":"hasan"}
+{"id":"darimi:3493","by":"albani","text":"وهذا إسناد حسن","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (644)","source":"albani-works"}
 {"id":"darimi:3494","by":"husayn_asad","text":"إسناده ضعيف لانقطاعه أبو صالح ما عرفنا له رواية عن كعب فيما نعلم والله أعلم","isnad":"daif","flaws":["munqati"]}
 {"id":"darimi:3495","by":"husayn_asad","text":"إسناده ضعيف لانقطاعه. ولكن الحديث حسن","hadith":"hasan","isnad":"daif","flaws":["munqati"],"qualified":true,"also":["إسناده ضعيف ولكن الحديث حسن"]}
 {"id":"darimi:3496","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -3912,5 +4037,6 @@
 {"id":"darimi:3542","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"darimi:3543","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"darimi:3544","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"darimi:3544","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3145)","source":"albani-works"}
 {"id":"darimi:3545","by":"husayn_asad","text":"إسناده صحيح إلى الأعمش وهو موقوف عليه","isnad":"sahih","flaws":["mawquf"]}
 {"id":"darimi:3546","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}

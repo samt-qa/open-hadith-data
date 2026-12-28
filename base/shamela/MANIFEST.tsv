@@ -1023,3 +1023,27 @@ id	kind	name	cat	bytes	sha256	url	fetched_at
 12991	json	الأدب المفرد - ت عبد الباقي	6	1436233	d5dc4d97ecebf3e3149b12cd1b0f4227d359b82f11be2f438d81dc5e1c3a9f28	https://files.turath.io/books-v3/12991.json	2026-11-20T15:46:47+03:00
 8361	epub	السنن الكبرى - النسائي - ط الرسالة	6	11927092	9df241934743b6e70c106b43d61cca0b46a0a019875e4c89a703a1f505892303	https://files.turath.io/epub/8361.epub	2026-11-20T15:46:50+03:00
 8361	json	السنن الكبرى - النسائي - ط الرسالة	6	12861960	1c1b4e9c8812c9235ce93109a7ccf2df15a48e1d460cbe7bd9ade7f64c92a989	https://files.turath.io/books-v3/8361.json	2026-11-20T15:46:53+03:00
+10480	json	الأحاديث المختارة	6	9580957	ab7fa55352ea300d4ec1b836c8fb7de555feab50f0013b953d930a8e1bfed1e8	https://files.turath.io/books-v3/10480.json	2026-12-28T12:10:46+03:00
+10490	json	معرفة الصحابة لأبي نعيم	26	13073203	ef2c2056e7710e519c10348fabeba536c943288a6d56f1e24fd35ec61fd4e3aa	https://files.turath.io/books-v3/10490.json	2026-12-28T12:10:49+03:00
+11428	json	نصب الراية	8	11062050	27ff73a79f5bd2993db08bff969c7fd28b722358d76dba0310b185f4c9563fe7	https://files.turath.io/books-v3/11428.json	2026-12-28T12:10:45+03:00
+1194	json	سنن ابن ماجه - ت هادي	6	5381458	61d1e9f51d343468de1af2efc53aeee59dc839904e32017e4cc152f2f49a8f47	https://files.turath.io/books-v3/1194.json	2026-12-28T11:45:59+03:00
+1200	json	المستدرك على الصحيحين - ط المنهاج القويم	6	18430356	075373cc7eb9f9224cf2cbba36f4046571c6ef9f1c06c8c5635d23c13bf3c1c9	https://files.turath.io/books-v3/1200.json	2026-12-28T11:46:06+03:00
+1284	json	صحيح البخاري - ط التأصيل	6	14109770	3c278de19533cef62f4a44d3507bdc772a0738a44fdd00965fae7ae480f6766a	https://files.turath.io/books-v3/1284.json	2026-12-28T11:46:00+03:00
+12862	json	كشف الأستار عن زوائد البزار	6	4466184	5910c5cfb98a4704682743f7e696ea5b6e0518dd31eed647eb0e3288f42f99bd	https://files.turath.io/books-v3/12862.json	2026-12-28T11:46:02+03:00
+13162	json	مسند الشاميين للطبراني	6	4250666	6b59901f51576f3e2cdeb714420e8dc2e4186e518f27b2537d27958410d8a672	https://files.turath.io/books-v3/13162.json	2026-12-28T12:10:43+03:00
+1352	json	مجمع البحرين في زوائد المعجمين الأوسط والصغير للطبراني	6	8504846	32a693013e376e310558898721ccc495141be78edee8e43f3d9d523157c52574	https://files.turath.io/books-v3/1352.json	2026-12-28T11:46:02+03:00
+1353	json	المعجم الكبير للطبراني جـ ١٣، ١٤	6	3106314	e51b3b039d53fc2c9860df00055d0afeaf30cb44834254435863d131bfa2c38b	https://files.turath.io/books-v3/1353.json	2026-12-28T11:46:01+03:00
+1363	json	سنن الترمذي - ط الرسالة	6	7834805	406dd164f0a5eaeb9cb2ca20909bc4360116fc7d19f7a0fca4bdead155d6f9b1	https://files.turath.io/books-v3/1363.json	2026-12-28T11:46:00+03:00
+13667	json	نخب الأفكار في تنقيح مباني الأخبار في شرح معاني الآثار	7	20938436	44767ca6d5fc090a5a9795cfd5c5911ea00cec49cad672bf71f98ecc0a35aacb	https://files.turath.io/books-v3/13667.json	2026-12-28T11:46:10+03:00
+1376	json	صحيح البخاري - ن عطاءات العلم	6	14172365	14e0c5dbf32036442436909fdc0cafe9b9760bab7d021fc66f62e14756911659	https://files.turath.io/books-v3/1376.json	2026-12-28T11:46:10+03:00
+1681	json	صحيح البخاري - ط السلطانية	6	11443215	4c996e02ce331188a332b4716ba9196ffb9646eb582d0873da4a8c57ab95665e	https://files.turath.io/books-v3/1681.json	2026-11-20T10:59:24+03:00
+21765	json	إتحاف الخيرة المهرة بزوائد المسانيد العشرة	8	12467529	6a98b1da85123203f78ea25dd8fa0c01e09765ca9c70807c35f22c6706daddd9	https://files.turath.io/books-v3/21765.json	2026-12-28T12:10:51+03:00
+21809	json	جامع المسانيد والسنن	6	15315337	11b938f66228e050463ab6ff1f971eb7e1c7be0eb1d61e04637af40745b1eb2a	https://files.turath.io/books-v3/21809.json	2026-12-28T11:46:04+03:00
+232	json	القسم الثالث من المعجم الأوسط للطبراني	6	5926049	c0d4caa2111c414828d3f1e0bb64a75bf070ddf146ec6eb2d793a81c2549f91e	https://files.turath.io/books-v3/232.json	2026-12-28T11:46:06+03:00
+26324	json	إتحاف المهرة بالفوائد المبتكرة من أطراف العشرة	8	25218940	ebe957b3f3f259f365436fbe9fd94676213e4e1a575089710ce75280ae1a62c6	https://files.turath.io/books-v3/26324.json	2026-12-28T12:10:49+03:00
+541	json	القسم الثاني من المعجم الأوسط للطبراني	6	6289030	b98d6ba6fb7111a09bcd02566de7cc0f0e2d9152bf02bc25a111068d75e8acb4	https://files.turath.io/books-v3/541.json	2026-12-28T11:46:04+03:00
+5922	json	البدر المنير في تخريج الأحاديث والأثار الواقعة في الشرح الكبير	8	12364149	a905d9180654ca497415a9f607724d06b0050b1fe0ef1dd2aa77bbda65deb195	https://files.turath.io/books-v3/5922.json	2026-12-28T12:10:49+03:00
+602	json	الأحاديث التي سقطت من مطبوع المعجم الأوسط للطبراني	6	104963	6b02a8aee4c175a8b365ed865a528bd47c8a3efcc114ca832ea904bbaf7ae2e7	https://files.turath.io/books-v3/602.json	2026-12-28T12:10:47+03:00
+654	json	سنن أبي داود - ط دهلي مع عون المعبود	6	7413587	5191124966b8541e6c34584247e138382c1c477215d67a4962697e59d8309aad	https://files.turath.io/books-v3/654.json	2026-12-28T11:46:11+03:00
+8623	json	مائة حديث ساقطة من سنن النسائي الكبرى المطبوع	6	102035	4e6034e620ab342570ce25d663276150f2b91e225b575617c5bf5618e44b553d	https://files.turath.io/books-v3/8623.json	2026-12-28T11:46:07+03:00
+98126	json	موارد الظمآن إلى زوائد ابن حبان - ت حسين أسد	6	9693386	b551ac2f73d90fd4e3186eae3e967f671534dff801d20d3d8c39fbe59a0e5b4d	https://files.turath.io/books-v3/98126.json	2026-12-28T11:46:10+03:00

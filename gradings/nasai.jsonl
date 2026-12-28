@@ -555,6 +555,7 @@
 {"id":"nasai:432","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، الإرواء ( 1 / 315 - 316 )","source":"external-db"}
 {"id":"nasai:432","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (1174).","source":"external-db"}
 {"id":"nasai:433","by":"unattributed","text":"صحيح الإسناد","isnad":"sahih","source":"external-db"}
+{"id":"nasai:433","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح سنن النسائي (420)","source":"albani-works"}
 {"id":"nasai:434","by":"unattributed","text":"صحيح الإسناد","isnad":"sahih","source":"external-db"}
 {"id":"nasai:435","by":"albani","text":"صحيح الإسناد","isnad":"sahih","source":"external-db"}
 {"id":"nasai:435","by":"nawawi","text":"حديث صحيح، رواه أبو داود، والنسائي، والبيهقي.","hadith":"sahih","ref":"المجموع (2/ 143 ، 553).","source":"external-db"}
@@ -660,6 +661,7 @@
 {"id":"nasai:512","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (7750).","source":"external-db"}
 {"id":"nasai:512.2","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (7750).","source":"external-db"}
 {"id":"nasai:512.2","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
+{"id":"nasai:512.2","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح سنن النسائي (498) | صحيح سنن النسائي (499)","source":"albani-works"}
 {"id":"nasai:513","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، صحيح أبي داود ( 418 )","source":"external-db"}
 {"id":"nasai:514","by":"albani","text":"صحيح ، بلفظ \" ركعة \" و هو المحفوظ للطرق التالية","hadith":"sahih","qualified":true,"ref":"صحيح ، ق بلفظ \" ركعة \" و هو المحفوظ للطرق التالية ، ابن ماجة ( 699 )","source":"external-db"}
 {"id":"nasai:515","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، انظر ما قبله ( 514 )","source":"external-db"}
@@ -3225,6 +3227,7 @@
 {"id":"nasai:2460","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (945).","source":"external-db"}
 {"id":"nasai:2461","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح الترمذي ( 650 )","source":"external-db"}
 {"id":"nasai:2462","by":"albani","text":"ضعيف","hadith":"daif","ref":"ضعيف ، انظر ما قبله ( 2462 ) | ضعيف ، الإرواء ( 796 ) ، ضعيف أبي داود ( 276 )","source":"external-db"}
+{"id":"nasai:2463","by":"albani","text":"ضعيف","hadith":"daif","ref":"ضعيف سنن النسائي (2463)","source":"albani-works"}
 {"id":"nasai:2464","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، انظر ما قبله ( 2464 ) | صحيح ، الإرواء ( 858 ) ، صحيح أبي داود ( 1435 )","source":"external-db"}
 {"id":"nasai:2465","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، انظر ما قبله ( 2464 ) | صحيح ، الإرواء ( 858 ) ، صحيح أبي داود ( 1435 )","source":"external-db"}
 {"id":"nasai:2466","by":"albani","text":"ضعيف","hadith":"daif","ref":"ضعيف ، الضعيفة ( 5715 )","source":"external-db"}
@@ -3571,6 +3574,7 @@
 {"id":"nasai:2718","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، صحيح أبي داود ( 1564 )","source":"external-db"}
 {"id":"nasai:2719","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، انظر ما قبله ( 2719 ) | صحيح ، ابن ماجة ( 2970 )","source":"external-db"}
 {"id":"nasai:2719","by":"nawawi","text":"رواه أبو داود، والنسائي بإسناد صحيح. قال الدارقطني في كتاب العلل: هو حديث صحيح.","isnad":"sahih","ref":"المجموع (7/ 156، 157).","source":"external-db"}
+{"id":"nasai:2720","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح سنن النسائي (2549)","source":"albani-works"}
 {"id":"nasai:2721","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، انظر ما قبله ( 2720 )","source":"external-db"}
 {"id":"nasai:2722","by":"albani","text":"صحيح","hadith":"sahih","source":"external-db"}
 {"id":"nasai:2723","by":"albani","text":"صحيح","hadith":"sahih","source":"external-db"}
@@ -7181,6 +7185,7 @@
 {"id":"nasai:5563","by":"albani","text":"صحيح الإسناد","isnad":"sahih","source":"external-db"}
 {"id":"nasai:5564","by":"albani","text":"صحيح الإسناد","isnad":"sahih","ref":"( حديث أبي إدريس عن أنس ) صحيح بما قبله ( 5563 ) ، ( حديث قتادة عن أنس ) صحيح الإسناد","source":"external-db"}
 {"id":"nasai:5564.2","by":"unattributed","text":"صحيح الإسناد","isnad":"sahih","source":"external-db"}
+{"id":"nasai:5564.2","by":"albani","text":"صحيح الإسناد","isnad":"sahih","ref":"صحيح سنن النسائي (5138)","source":"albani-works"}
 {"id":"nasai:5565","by":"albani","text":"صحيح الإسناد","isnad":"sahih","source":"external-db"}
 {"id":"nasai:5566","by":"albani","text":"صحيح","hadith":"sahih","source":"external-db"}
 {"id":"nasai:5567","by":"albani","text":"صحيح الإسناد","isnad":"sahih","source":"external-db"}

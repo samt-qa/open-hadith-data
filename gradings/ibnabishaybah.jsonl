@@ -3,12 +3,15 @@
 {"id":"ibnabishaybah:3","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:4","by":"shathri","text":"ضعيف جدًا","general":"daif_jiddan"}
 {"id":"ibnabishaybah:5","by":"shathri","text":"ضعيف لحال أبي معشر","general":"daif"}
+{"id":"ibnabishaybah:5","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (4714)","source":"albani-works"}
 {"id":"ibnabishaybah:7","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:8","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:9","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:10","by":"shathri","text":"مجهول لحال أبي علي","flaws":["majhul"]}
 {"id":"ibnabishaybah:11","by":"shathri","text":"ضعيف جدًا","general":"daif_jiddan"}
 {"id":"ibnabishaybah:12","by":"shathri","text":"مرسل ضعيف","flaws":["mursal"]}
+{"id":"ibnabishaybah:12","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (5659)","source":"albani-works"}
+{"id":"ibnabishaybah:12","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (471)","source":"albani-works"}
 {"id":"ibnabishaybah:13","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:14","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:15","by":"shathri","text":"ضعيف فيه جهالة","general":"daif","flaws":["majhul"]}
@@ -28,6 +31,7 @@
 {"id":"ibnabishaybah:32","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:33","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:34","by":"shathri","text":"مرسل","flaws":["mursal"]}
+{"id":"ibnabishaybah:34","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الجامع (2070)","source":"albani-works"}
 {"id":"ibnabishaybah:35","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:36","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:37","by":"shathri","text":"صحيح","general":"sahih"}
@@ -89,6 +93,7 @@
 {"id":"ibnabishaybah:112","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:113","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:114","by":"shathri","text":"ضعيف جدًا","general":"daif_jiddan"}
+{"id":"ibnabishaybah:114","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (1755)","source":"albani-works"}
 {"id":"ibnabishaybah:115","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:123","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:133","by":"shathri","text":"منقطع حكمًا","flaws":["munqati"]}
@@ -530,6 +535,7 @@
 {"id":"ibnabishaybah:1067","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:1070","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:1074","by":"shathri","text":"شاذ","general":"shadh"}
+{"id":"ibnabishaybah:1074","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (930)","source":"albani-works"}
 {"id":"ibnabishaybah:1075","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:1076","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:1077","by":"shathri","text":"ضعيف","general":"daif"}
@@ -670,6 +676,7 @@
 {"id":"ibnabishaybah:1404","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:1405","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:1406","by":"shathri","text":"مجهول","flaws":["majhul"]}
+{"id":"ibnabishaybah:1408","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4384)","source":"albani-works"}
 {"id":"ibnabishaybah:1409","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:1410","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:1411","by":"shathri","text":"مضطرب مرسل","flaws":["mudtarib","mursal"]}
@@ -681,6 +688,7 @@
 {"id":"ibnabishaybah:1424","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:1425","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:1426","by":"shathri","text":"مضطرب","flaws":["mudtarib"]}
+{"id":"ibnabishaybah:1426","by":"albani","text":"وهذا إسناد صحيح رجاله ثقات","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (2925)","source":"albani-works"}
 {"id":"ibnabishaybah:1427","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:1428","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:1435","by":"shathri","text":"منقطع","flaws":["munqati"]}
@@ -860,6 +868,7 @@
 {"id":"ibnabishaybah:1810","by":"shathri","text":"فيه ضعف","general":"daif"}
 {"id":"ibnabishaybah:1811","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:1813","by":"shathri","text":"فيه جهالة","general":"daif","flaws":["majhul"]}
+{"id":"ibnabishaybah:1813","by":"albani","text":"وهذا إسناد صحيح","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (3067)","source":"albani-works"}
 {"id":"ibnabishaybah:1814","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:1815","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:1817","by":"shathri","text":"حسن","general":"hasan"}
@@ -867,6 +876,7 @@
 {"id":"ibnabishaybah:1820","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:1821","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:1822","by":"shathri","text":"منقطع","flaws":["munqati"]}
+{"id":"ibnabishaybah:1822","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (939) | ضعيف الجامع (800)","source":"albani-works"}
 {"id":"ibnabishaybah:1823","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:1825","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:1826","by":"shathri","text":"فيه ضعف","general":"daif"}
@@ -1127,6 +1137,7 @@
 {"id":"ibnabishaybah:2356","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:2358","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:2359","by":"shathri","text":"مرسل","flaws":["mursal"]}
+{"id":"ibnabishaybah:2359","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (1491) | ضعيف الجامع (30)","source":"albani-works"}
 {"id":"ibnabishaybah:2361","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:2363","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:2364","by":"shathri","text":"مجهول","flaws":["majhul"]}
@@ -1245,6 +1256,7 @@
 {"id":"ibnabishaybah:2555","by":"shathri","text":"ضعيف منقطع","general":"daif","flaws":["munqati"]}
 {"id":"ibnabishaybah:2559","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:2560","by":"shathri","text":"منقطع حكمًا","flaws":["munqati"]}
+{"id":"ibnabishaybah:2560","by":"albani","text":"منكر موقوف","hadith":"munkar","flaws":["mawquf"],"scope":"matn","ref":"السلسلة الضعيفة (4138)","source":"albani-works"}
 {"id":"ibnabishaybah:2561","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:2562","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:2563","by":"shathri","text":"منقطع","flaws":["munqati"]}
@@ -1261,6 +1273,7 @@
 {"id":"ibnabishaybah:2576","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:2577","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:2578","by":"shathri","text":"ضعيف","general":"daif"}
+{"id":"ibnabishaybah:2578","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (333)","source":"albani-works"}
 {"id":"ibnabishaybah:2579","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:2580","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:2581","by":"shathri","text":"مجهول","flaws":["majhul"]}
@@ -1319,6 +1332,7 @@
 {"id":"ibnabishaybah:2677","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:2678","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:2679","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:2679","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (372)","source":"albani-works"}
 {"id":"ibnabishaybah:2680","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:2681","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:2682","by":"shathri","text":"مجهول","flaws":["majhul"]}
@@ -1413,6 +1427,7 @@
 {"id":"ibnabishaybah:2890","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:2893","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:2894","by":"shathri","text":"منقطع حكمًا","flaws":["munqati"]}
+{"id":"ibnabishaybah:2894","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (5814)","source":"albani-works"}
 {"id":"ibnabishaybah:2902","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:2903","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:2904","by":"shathri","text":"منقطع","flaws":["munqati"]}
@@ -1490,10 +1505,14 @@
 {"id":"ibnabishaybah:3010","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:3011","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:3012","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:3012","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (321)","source":"albani-works"}
 {"id":"ibnabishaybah:3013","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:3014","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:3014","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (321)","source":"albani-works"}
 {"id":"ibnabishaybah:3015","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:3015","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (321)","source":"albani-works"}
 {"id":"ibnabishaybah:3016","by":"shathri","text":"ضعيف منقطع","general":"daif","flaws":["munqati"]}
+{"id":"ibnabishaybah:3016","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (321)","source":"albani-works"}
 {"id":"ibnabishaybah:3017","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:3019","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:3020","by":"shathri","text":"صحيح","general":"sahih"}
@@ -1593,6 +1612,7 @@
 {"id":"ibnabishaybah:3182","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:3183","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:3184","by":"shathri","text":"ضعيف","general":"daif"}
+{"id":"ibnabishaybah:3184","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1674) | ضعيف الجامع (52)","source":"albani-works"}
 {"id":"ibnabishaybah:3185","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:3188","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:3189","by":"shathri","text":"ضعيف جدا","general":"daif_jiddan"}
@@ -1737,6 +1757,7 @@
 {"id":"ibnabishaybah:3382","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:3383","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:3384","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:3384","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (486)","source":"albani-works"}
 {"id":"ibnabishaybah:3385","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:3386","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:3387","by":"shathri","text":"صحيح","general":"sahih"}
@@ -1771,6 +1792,7 @@
 {"id":"ibnabishaybah:3455","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:3456","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:3457","by":"shathri","text":"منقطع حكما","flaws":["munqati"]}
+{"id":"ibnabishaybah:3457","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1540)","source":"albani-works"}
 {"id":"ibnabishaybah:3458","by":"shathri","text":"ضعيف جدًا","general":"daif_jiddan"}
 {"id":"ibnabishaybah:3459","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:3462","by":"shathri","text":"صحيح","general":"sahih"}
@@ -1902,6 +1924,7 @@
 {"id":"ibnabishaybah:3652","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:3654","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:3656","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:3656","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (302)","source":"albani-works"}
 {"id":"ibnabishaybah:3657","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:3658","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:3659","by":"shathri","text":"صحيح","general":"sahih"}
@@ -2001,6 +2024,7 @@
 {"id":"ibnabishaybah:3825","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:3826","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:3827","by":"shathri","text":"حسن","general":"hasan"}
+{"id":"ibnabishaybah:3828","by":"albani","text":"موقوف","flaws":["mawquf"],"scope":"matn","ref":"إرواء الغليل (503)","source":"albani-works"}
 {"id":"ibnabishaybah:3830","by":"shathri","text":"ضعيف جدا","general":"daif_jiddan"}
 {"id":"ibnabishaybah:3838","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:3841","by":"shathri","text":"ضعيف","general":"daif"}
@@ -2166,6 +2190,7 @@
 {"id":"ibnabishaybah:4159","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:4160","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:4161","by":"shathri","text":"مرسل","flaws":["mursal"]}
+{"id":"ibnabishaybah:4161","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1491) | ضعيف الجامع (30)","source":"albani-works"}
 {"id":"ibnabishaybah:4167","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:4173","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:4174","by":"shathri","text":"صحيح","general":"sahih"}
@@ -2444,6 +2469,7 @@
 {"id":"ibnabishaybah:4762","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:4765","by":"shathri","text":"ضعيف منقطع","general":"daif","flaws":["munqati"]}
 {"id":"ibnabishaybah:4772","by":"shathri","text":"معضل","flaws":["mudal"]}
+{"id":"ibnabishaybah:4772","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (448)","source":"albani-works"}
 {"id":"ibnabishaybah:4773","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:4774","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:4780","by":"shathri","text":"مجهول","flaws":["majhul"]}
@@ -2563,6 +2589,7 @@
 {"id":"ibnabishaybah:5087","by":"shathri","text":"منكر","general":"munkar"}
 {"id":"ibnabishaybah:5088","by":"shathri","text":"منقطع حكمًا","flaws":["munqati"]}
 {"id":"ibnabishaybah:5089","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:5090","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (3028)","source":"albani-works"}
 {"id":"ibnabishaybah:5091","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:5092","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:5093","by":"shathri","text":"منقطع","flaws":["munqati"]}
@@ -2627,6 +2654,7 @@
 {"id":"ibnabishaybah:5229","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:5232","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:5236","by":"shathri","text":"مجهول","flaws":["majhul"]}
+{"id":"ibnabishaybah:5236","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"إرواء الغليل (595)","source":"albani-works"}
 {"id":"ibnabishaybah:5238","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:5239","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:5240","by":"shathri","text":"حسن","general":"hasan"}
@@ -2832,6 +2860,7 @@
 {"id":"ibnabishaybah:5736","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:5737","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:5738","by":"shathri","text":"مرسل","flaws":["mursal"]}
+{"id":"ibnabishaybah:5738","by":"albani","text":"فالحديث صحيح عندي","hadith":"sahih","scope":"matn","ref":"السلسلة الصحيحة (171)","source":"albani-works"}
 {"id":"ibnabishaybah:5742","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:5743","by":"shathri","text":"مرسل منقطع حكمًا","flaws":["munqati","mursal"]}
 {"id":"ibnabishaybah:5747","by":"shathri","text":"ضعيف","general":"daif"}
@@ -3001,6 +3030,7 @@
 {"id":"ibnabishaybah:6069","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:6071","by":"shathri","text":"ضعيف منقطع","general":"daif","flaws":["munqati"]}
 {"id":"ibnabishaybah:6072","by":"shathri","text":"مرسل","flaws":["mursal"]}
+{"id":"ibnabishaybah:6072","by":"albani","text":"فالحديث عندي حسن بمجموع الطريقين","hadith":"hasan","scope":"matn","ref":"السلسلة الصحيحة (1431) | صحيح الجامع (882)","source":"albani-works"}
 {"id":"ibnabishaybah:6073","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:6074","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:6075","by":"shathri","text":"صحيح","general":"sahih"}
@@ -3038,6 +3068,7 @@
 {"id":"ibnabishaybah:6115","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:6116","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:6117","by":"shathri","text":"ضعيف منكر","general":"daif"}
+{"id":"ibnabishaybah:6117","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (5672)","source":"albani-works"}
 {"id":"ibnabishaybah:6118","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:6119","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:6125","by":"shathri","text":"مجهول","flaws":["majhul"]}
@@ -3138,6 +3169,7 @@
 {"id":"ibnabishaybah:6361","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:6366","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:6367","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:6367","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (196)","source":"albani-works"}
 {"id":"ibnabishaybah:6370","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:6378","by":"shathri","text":"مرسل ضعيف","flaws":["mursal"]}
 {"id":"ibnabishaybah:6379","by":"shathri","text":"صحيح","general":"sahih"}
@@ -3176,6 +3208,7 @@
 {"id":"ibnabishaybah:6433","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:6434","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:6435","by":"shathri","text":"مرسل","flaws":["mursal"]}
+{"id":"ibnabishaybah:6435","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (3856)","source":"albani-works"}
 {"id":"ibnabishaybah:6436","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:6437","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:6438","by":"shathri","text":"صحيح","general":"sahih"}
@@ -3261,6 +3294,8 @@
 {"id":"ibnabishaybah:6610","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:6611","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:6612","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:6612","by":"albani","text":"وهذا إسناد صحيح","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (3149)","source":"albani-works"}
+{"id":"ibnabishaybah:6612","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (2953)","source":"albani-works"}
 {"id":"ibnabishaybah:6615","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:6616","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:6617","by":"shathri","text":"منقطع","flaws":["munqati"]}
@@ -3298,6 +3333,7 @@
 {"id":"ibnabishaybah:6760","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:6763","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:6769","by":"shathri","text":"مرسل","flaws":["mursal"]}
+{"id":"ibnabishaybah:6769","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (3782)","source":"albani-works"}
 {"id":"ibnabishaybah:6770","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:6773","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:6774","by":"shathri","text":"مجهول","flaws":["majhul"]}
@@ -3351,6 +3387,7 @@
 {"id":"ibnabishaybah:6860","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:6861","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:6867","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:6867","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (448)","source":"albani-works"}
 {"id":"ibnabishaybah:6868","by":"shathri","text":"منقطع حكمًا","flaws":["munqati"]}
 {"id":"ibnabishaybah:6869","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:6870","by":"shathri","text":"ضعيف","general":"daif"}
@@ -3358,6 +3395,7 @@
 {"id":"ibnabishaybah:6873","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:6874","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:6875","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:6875","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3834)","source":"albani-works"}
 {"id":"ibnabishaybah:6876","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:6877","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:6880","by":"shathri","text":"مرسل","flaws":["mursal"]}
@@ -3392,6 +3430,7 @@
 {"id":"ibnabishaybah:6931","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:6933","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:6934","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:6934","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (422)","source":"albani-works"}
 {"id":"ibnabishaybah:6941","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:6942","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:6943","by":"shathri","text":"ضعيف جدًا","general":"daif_jiddan"}
@@ -3435,6 +3474,7 @@
 {"id":"ibnabishaybah:7030","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:7034","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:7035","by":"shathri","text":"مجهول","flaws":["majhul"]}
+{"id":"ibnabishaybah:7035","by":"albani","text":"صحيح. دون قوله: \" هى خير لكم من حمر النعم \"","hadith":"sahih","qualified":true,"scope":"matn","part":true,"ref":"إرواء الغليل (423)","source":"albani-works"}
 {"id":"ibnabishaybah:7036","by":"shathri","text":"منقطع حكمًا","flaws":["munqati"]}
 {"id":"ibnabishaybah:7037","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:7039","by":"shathri","text":"ضعيف منقطع","general":"daif","flaws":["munqati"]}
@@ -3605,11 +3645,13 @@
 {"id":"ibnabishaybah:7324","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:7325","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:7326","by":"shathri","text":"حسن","general":"hasan"}
+{"id":"ibnabishaybah:7326","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (2359)","source":"albani-works"}
 {"id":"ibnabishaybah:7327","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:7328","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:7329","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:7330","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:7331","by":"shathri","text":"حسن","general":"hasan"}
+{"id":"ibnabishaybah:7331","by":"albani","text":"وهذا إسناد صحيح","isnad":"sahih","scope":"matn","part":true,"ref":"السلسلة الصحيحة (1363)","source":"albani-works"}
 {"id":"ibnabishaybah:7332","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:7333","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:7334","by":"shathri","text":"ضعيف منقطع","general":"daif","flaws":["munqati"]}
@@ -3794,6 +3836,7 @@
 {"id":"ibnabishaybah:7673","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:7674","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:7677","by":"shathri","text":"حسن","general":"hasan"}
+{"id":"ibnabishaybah:7677","by":"albani","text":"وهذا إسناد حسن","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (1265)","source":"albani-works"}
 {"id":"ibnabishaybah:7678","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:7679","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:7680","by":"shathri","text":"ضعيف","general":"daif"}
@@ -4215,6 +4258,7 @@
 {"id":"ibnabishaybah:8386","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:8387","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:8388","by":"shathri","text":"مرسل","flaws":["mursal"]}
+{"id":"ibnabishaybah:8388","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (3560)","source":"albani-works"}
 {"id":"ibnabishaybah:8389","by":"shathri","text":"منقطع حكمًا","flaws":["munqati"]}
 {"id":"ibnabishaybah:8391","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:8392","by":"shathri","text":"ضعيف","general":"daif"}
@@ -4650,6 +4694,7 @@
 {"id":"ibnabishaybah:9130","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:9131","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:9135","by":"shathri","text":"ضعيف","general":"daif"}
+{"id":"ibnabishaybah:9135","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4451)","source":"albani-works"}
 {"id":"ibnabishaybah:9136","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:9137","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:9138","by":"shathri","text":"صحيح","general":"sahih"}
@@ -4885,6 +4930,7 @@
 {"id":"ibnabishaybah:9560","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:9562","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:9563","by":"shathri","text":"منقطع حكما","flaws":["munqati"]}
+{"id":"ibnabishaybah:9563","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (932)","source":"albani-works"}
 {"id":"ibnabishaybah:9564","by":"shathri","text":"شاذ","general":"shadh"}
 {"id":"ibnabishaybah:9565","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:9566","by":"shathri","text":"مرسل","flaws":["mursal"]}
@@ -4909,6 +4955,7 @@
 {"id":"ibnabishaybah:9603","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:9604","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:9605","by":"shathri","text":"ضعيف","general":"daif"}
+{"id":"ibnabishaybah:9605","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (3507)","source":"albani-works"}
 {"id":"ibnabishaybah:9606","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:9607","by":"shathri","text":"صحيحع"}
 {"id":"ibnabishaybah:9608","by":"shathri","text":"صحيح","general":"sahih"}
@@ -4937,6 +4984,7 @@
 {"id":"ibnabishaybah:9641","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:9642","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:9643","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:9643","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (934)","source":"albani-works"}
 {"id":"ibnabishaybah:9644","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:9646","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:9647","by":"shathri","text":"صحيح","general":"sahih"}
@@ -5293,6 +5341,7 @@
 {"id":"ibnabishaybah:10268","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:10269","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:10272","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:10272","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (800)","source":"albani-works"}
 {"id":"ibnabishaybah:10273","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:10274","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:10276","by":"shathri","text":"ضعيف","general":"daif"}
@@ -5405,6 +5454,7 @@
 {"id":"ibnabishaybah:10543","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:10545","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:10550","by":"shathri","text":"ضعيف","general":"daif"}
+{"id":"ibnabishaybah:10550","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"إرواء الغليل (784)","source":"albani-works"}
 {"id":"ibnabishaybah:10556","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:10560","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:10561","by":"shathri","text":"ضعيف","general":"daif"}
@@ -5560,6 +5610,7 @@
 {"id":"ibnabishaybah:10963","by":"shathri","text":"مرسل ضعيف","flaws":["mursal"]}
 {"id":"ibnabishaybah:10965","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:10971","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:10971","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (877)","source":"albani-works"}
 {"id":"ibnabishaybah:10972","by":"shathri","text":"منقطع حكمًا","flaws":["munqati"]}
 {"id":"ibnabishaybah:10973","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:10974","by":"shathri","text":"صحيح","general":"sahih"}
@@ -5666,6 +5717,7 @@
 {"id":"ibnabishaybah:11121","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:11122","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:11123","by":"shathri","text":"مرسل","flaws":["mursal"]}
+{"id":"ibnabishaybah:11123","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (800)","source":"albani-works"}
 {"id":"ibnabishaybah:11124","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:11125","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:11126","by":"shathri","text":"منقطع","flaws":["munqati"]}
@@ -5681,6 +5733,7 @@
 {"id":"ibnabishaybah:11143","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:11144","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:11145","by":"shathri","text":"منقطع","flaws":["munqati"]}
+{"id":"ibnabishaybah:11145","by":"albani","text":"وهذا إسناد صحيح رجاله ثقات","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (2504)","source":"albani-works"}
 {"id":"ibnabishaybah:11146","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:11147","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:11149","by":"shathri","text":"مجهول","flaws":["majhul"]}
@@ -5848,6 +5901,7 @@
 {"id":"ibnabishaybah:11552","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:11553","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:11554","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:11554","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (739)","source":"albani-works"}
 {"id":"ibnabishaybah:11555","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:11556","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:11557","by":"shathri","text":"حسن","general":"hasan"}
@@ -5901,6 +5955,7 @@
 {"id":"ibnabishaybah:11666","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:11677","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:11678","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:11678","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (770)","source":"albani-works"}
 {"id":"ibnabishaybah:11679","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:11680","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:11681","by":"shathri","text":"صحيح","general":"sahih"}
@@ -6131,6 +6186,7 @@
 {"id":"ibnabishaybah:12115","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:12116","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:12122","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:12122","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (757)","source":"albani-works"}
 {"id":"ibnabishaybah:12123","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:12129","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:12130","by":"shathri","text":"صحيح","general":"sahih"}
@@ -7299,6 +7355,7 @@
 {"id":"ibnabishaybah:14705","by":"shathri","text":"مجهول منقطع","flaws":["majhul","munqati"]}
 {"id":"ibnabishaybah:14706","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:14707","by":"shathri","text":"ضعيف","general":"daif"}
+{"id":"ibnabishaybah:14707","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5502)","source":"albani-works"}
 {"id":"ibnabishaybah:14718","by":"shathri","text":"حسن مرسل","general":"hasan","flaws":["mursal"]}
 {"id":"ibnabishaybah:14719","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:14720","by":"shathri","text":"صحيح","general":"sahih"}
@@ -8099,6 +8156,7 @@
 {"id":"ibnabishaybah:16656","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:16658","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:16659","by":"shathri","text":"مرسل","flaws":["mursal"]}
+{"id":"ibnabishaybah:16659","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (3400)","source":"albani-works"}
 {"id":"ibnabishaybah:16660","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:16661","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:16662","by":"shathri","text":"صحيح","general":"sahih"}
@@ -8114,8 +8172,10 @@
 {"id":"ibnabishaybah:16680","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:16681","by":"shathri","text":"منقطع حكمًا","flaws":["munqati"]}
 {"id":"ibnabishaybah:16685","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:16685","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1839)","source":"albani-works"}
 {"id":"ibnabishaybah:16686","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:16687","by":"shathri","text":"مرسل","flaws":["mursal"]}
+{"id":"ibnabishaybah:16687","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1839)","source":"albani-works"}
 {"id":"ibnabishaybah:16688","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:16690","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:16696","by":"shathri","text":"منقطع","flaws":["munqati"]}
@@ -8208,6 +8268,7 @@
 {"id":"ibnabishaybah:17011","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:17012","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:17013","by":"shathri","text":"مرسل","flaws":["mursal"]}
+{"id":"ibnabishaybah:17013","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (6110)","source":"albani-works"}
 {"id":"ibnabishaybah:17023","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:17024","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:17025","by":"shathri","text":"منقطع حكمًا","flaws":["munqati"]}
@@ -8270,6 +8331,7 @@
 {"id":"ibnabishaybah:17173","by":"shathri","text":"ضعيف جدًا","general":"daif_jiddan"}
 {"id":"ibnabishaybah:17175","by":"shathri","text":"مرسل فيه جهالة","flaws":["majhul","mursal"]}
 {"id":"ibnabishaybah:17178","by":"shathri","text":"مجهول","flaws":["majhul"]}
+{"id":"ibnabishaybah:17178","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1117) | إرواء الغليل (1928)","source":"albani-works"}
 {"id":"ibnabishaybah:17179","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:17180","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:17181","by":"shathri","text":"منقطع","flaws":["munqati"]}
@@ -8333,6 +8395,7 @@
 {"id":"ibnabishaybah:17338","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:17343","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:17350","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:17350","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1909)","source":"albani-works"}
 {"id":"ibnabishaybah:17353","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:17354","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:17355","by":"shathri","text":"منقطع","flaws":["munqati"]}
@@ -8398,6 +8461,7 @@
 {"id":"ibnabishaybah:17526","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:17527","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:17528","by":"shathri","text":"منقطع","flaws":["munqati"]}
+{"id":"ibnabishaybah:17528","by":"albani","text":"صحيح عن عمر وعلى","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1937)","source":"albani-works"}
 {"id":"ibnabishaybah:17529","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:17530","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:17531","by":"shathri","text":"ضعيف منقطع","general":"daif","flaws":["munqati"]}
@@ -8593,6 +8657,7 @@
 {"id":"ibnabishaybah:17961","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:17969","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:17970","by":"shathri","text":"ضعيف الإسناد","isnad":"daif"}
+{"id":"ibnabishaybah:17970","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1897)","source":"albani-works"}
 {"id":"ibnabishaybah:17971","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:17973","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:17974","by":"shathri","text":"منقطع","flaws":["munqati"]}
@@ -8625,6 +8690,7 @@
 {"id":"ibnabishaybah:18005","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:18006","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:18007","by":"shathri","text":"مجهول","flaws":["majhul"]}
+{"id":"ibnabishaybah:18007","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (1426)","source":"albani-works"}
 {"id":"ibnabishaybah:18008","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:18009","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:18010","by":"shathri","text":"مرسل","flaws":["mursal"]}
@@ -8777,6 +8843,7 @@
 {"id":"ibnabishaybah:18417","by":"shathri","text":"صحيح أخرجه مسلم (١٤١٦)","general":"sahih"}
 {"id":"ibnabishaybah:18418","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:18419","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:18419","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1895)","source":"albani-works"}
 {"id":"ibnabishaybah:18420","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:18421","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:18423","by":"shathri","text":"منقطع","flaws":["munqati"]}
@@ -8813,6 +8880,7 @@
 {"id":"ibnabishaybah:18517","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:18518","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:18519","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:18519","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (1062)","source":"albani-works"}
 {"id":"ibnabishaybah:18520","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:18521","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:18522","by":"shathri","text":"حسن","general":"hasan"}
@@ -8899,6 +8967,7 @@
 {"id":"ibnabishaybah:18650","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:18652","by":"shathri","text":"ضعيف مرسل","general":"daif","flaws":["mursal"]}
 {"id":"ibnabishaybah:18664","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:18664","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2051)","source":"albani-works"}
 {"id":"ibnabishaybah:18665","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:18666","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:18667","by":"shathri","text":"صحيح","general":"sahih"}
@@ -8964,6 +9033,7 @@
 {"id":"ibnabishaybah:18852","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:18854","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:18867","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:18867","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2045)","source":"albani-works"}
 {"id":"ibnabishaybah:18871","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:18872","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:18873","by":"shathri","text":"منقطع","flaws":["munqati"]}
@@ -8988,6 +9058,7 @@
 {"id":"ibnabishaybah:19010","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:19016","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:19018","by":"shathri","text":"ضعيف","general":"daif"}
+{"id":"ibnabishaybah:19018","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"إرواء الغليل (2047)","source":"albani-works"}
 {"id":"ibnabishaybah:19043","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:19059","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:19060","by":"shathri","text":"صحيح","general":"sahih"}
@@ -9448,6 +9519,7 @@
 {"id":"ibnabishaybah:20462","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:20463","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:20464","by":"shathri","text":"ضعيف","general":"daif"}
+{"id":"ibnabishaybah:20464","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (3453)","source":"albani-works"}
 {"id":"ibnabishaybah:20465","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:20466","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:20467","by":"shathri","text":"حسن","general":"hasan"}
@@ -9472,6 +9544,7 @@
 {"id":"ibnabishaybah:20487","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:20490","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:20492","by":"shathri","text":"مرسل","flaws":["mursal"]}
+{"id":"ibnabishaybah:20492","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (4372)","source":"albani-works"}
 {"id":"ibnabishaybah:20493","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:20496","by":"shathri","text":"مرسل مجهول","flaws":["majhul","mursal"]}
 {"id":"ibnabishaybah:20498","by":"shathri","text":"مجهول","flaws":["majhul"]}
@@ -9514,6 +9587,7 @@
 {"id":"ibnabishaybah:20552","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:20553","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:20554","by":"shathri","text":"مرسل","flaws":["mursal"]}
+{"id":"ibnabishaybah:20554","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (2003)","source":"albani-works"}
 {"id":"ibnabishaybah:20556","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:20557","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:20558","by":"shathri","text":"صحيح","general":"sahih"}
@@ -9563,6 +9637,7 @@
 {"id":"ibnabishaybah:20607","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:20608","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:20609","by":"shathri","text":"مرسل ضعيف","flaws":["mursal"]}
+{"id":"ibnabishaybah:20609","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"إرواء الغليل (1201)","source":"albani-works"}
 {"id":"ibnabishaybah:20610","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:20613","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:20614","by":"shathri","text":"ضعيف","general":"daif"}
@@ -9585,6 +9660,7 @@
 {"id":"ibnabishaybah:20637","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:20638","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:20639","by":"shathri","text":"مرسل","flaws":["mursal"]}
+{"id":"ibnabishaybah:20639","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1694)","source":"albani-works"}
 {"id":"ibnabishaybah:20640","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:20641","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:20642","by":"shathri","text":"حسن","general":"hasan"}
@@ -9622,6 +9698,7 @@
 {"id":"ibnabishaybah:20684","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:20685","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:20689","by":"shathri","text":"مرسل مجهول","flaws":["majhul","mursal"]}
+{"id":"ibnabishaybah:20689","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4500)","source":"albani-works"}
 {"id":"ibnabishaybah:20697","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:20698","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:20699","by":"shathri","text":"صحيح","general":"sahih"}
@@ -9978,6 +10055,7 @@
 {"id":"ibnabishaybah:21673","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:21674","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:21681","by":"shathri","text":"حسن","general":"hasan"}
+{"id":"ibnabishaybah:21681","by":"albani","text":"وهذا سند حسن","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (2326)","source":"albani-works"}
 {"id":"ibnabishaybah:21682","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:21685","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:21686","by":"shathri","text":"ضعيف","general":"daif"}
@@ -9996,6 +10074,7 @@
 {"id":"ibnabishaybah:21732","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:21733","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:21735","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:21735","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1294)","source":"albani-works"}
 {"id":"ibnabishaybah:21736","by":"shathri","text":"ضعيف منقطع حكمًا","general":"daif","flaws":["munqati"]}
 {"id":"ibnabishaybah:21737","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:21738","by":"shathri","text":"مرسل ضعيف","flaws":["mursal"]}
@@ -10052,6 +10131,7 @@
 {"id":"ibnabishaybah:21900","by":"shathri","text":"منقطع حكمًا","flaws":["munqati"]}
 {"id":"ibnabishaybah:21904","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:21913","by":"shathri","text":"حسن","general":"hasan"}
+{"id":"ibnabishaybah:21913","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1288)","source":"albani-works"}
 {"id":"ibnabishaybah:21914","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:21915","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:21916","by":"shathri","text":"حسن","general":"hasan"}
@@ -10389,6 +10469,7 @@
 {"id":"ibnabishaybah:22981","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:22982","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:22983","by":"shathri","text":"مجهول","flaws":["majhul"]}
+{"id":"ibnabishaybah:22983","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4566)","source":"albani-works"}
 {"id":"ibnabishaybah:22984","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:22985","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:22986","by":"shathri","text":"منقطع","flaws":["munqati"]}
@@ -10552,6 +10633,7 @@
 {"id":"ibnabishaybah:23368","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:23369","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:23371","by":"shathri","text":"مجهول","flaws":["majhul"]}
+{"id":"ibnabishaybah:23371","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (5014)","source":"albani-works"}
 {"id":"ibnabishaybah:23372","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:23373","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:23374","by":"shathri","text":"حسن","general":"hasan"}
@@ -11287,6 +11369,7 @@
 {"id":"ibnabishaybah:25270","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:25271","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:25274","by":"shathri","text":"ضعيف","general":"daif"}
+{"id":"ibnabishaybah:25274","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5502)","source":"albani-works"}
 {"id":"ibnabishaybah:25275","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:25277","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:25289","by":"shathri","text":"صحيح","general":"sahih"}
@@ -11679,6 +11762,7 @@
 {"id":"ibnabishaybah:25927","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:25929","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:25930","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:25930","by":"albani","text":"وهذا إسناد صحيح","isnad":"sahih","scope":"matn","part":true,"ref":"السلسلة الصحيحة (2970)","source":"albani-works"}
 {"id":"ibnabishaybah:25931","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:25932","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:25933","by":"shathri","text":"صحيح","general":"sahih"}
@@ -11821,6 +11905,7 @@
 {"id":"ibnabishaybah:26137","by":"shathri","text":"صحيح لغيره","hadith":"sahih"}
 {"id":"ibnabishaybah:26138","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:26139","by":"shathri","text":"ضعيف","general":"daif"}
+{"id":"ibnabishaybah:26139","by":"albani","text":"وهذا إسناد حسن إن شاء الله تعالى","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (1064)","source":"albani-works"}
 {"id":"ibnabishaybah:26141","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:26142","by":"shathri","text":"صحيح صرح أبو الزبير بالسماع عند أحمد","general":"sahih"}
 {"id":"ibnabishaybah:26143","by":"shathri","text":"حسن","general":"hasan"}
@@ -12003,6 +12088,7 @@
 {"id":"ibnabishaybah:26446","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:26447","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:26448","by":"shathri","text":"حسن","general":"hasan"}
+{"id":"ibnabishaybah:26448","by":"albani","text":"فالحديث حسن بمجموع طرقه","hadith":"hasan","scope":"matn","ref":"السلسلة الصحيحة (4004)","source":"albani-works"}
 {"id":"ibnabishaybah:26449","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:26450","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:26451","by":"shathri","text":"صحيح","general":"sahih"}
@@ -12166,6 +12252,7 @@
 {"id":"ibnabishaybah:26717","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:26718","by":"shathri","text":"مرسل ضعيف","flaws":["mursal"]}
 {"id":"ibnabishaybah:26719","by":"shathri","text":"مجهول","flaws":["majhul"]}
+{"id":"ibnabishaybah:26719","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (4649)","source":"albani-works"}
 {"id":"ibnabishaybah:26720","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:26722","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:26726","by":"shathri","text":"حسن","general":"hasan"}
@@ -12330,6 +12417,7 @@
 {"id":"ibnabishaybah:26970","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:26971","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:26972","by":"shathri","text":"مجهول","flaws":["majhul"]}
+{"id":"ibnabishaybah:26972","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1911) | ضعيف الجامع (2923)","source":"albani-works"}
 {"id":"ibnabishaybah:26973","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:26974","by":"shathri","text":"ضعيف جدًا","general":"daif_jiddan"}
 {"id":"ibnabishaybah:26975","by":"shathri","text":"منقطع","flaws":["munqati"]}
@@ -12395,6 +12483,7 @@
 {"id":"ibnabishaybah:27043","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:27044","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:27047","by":"shathri","text":"مرسل","flaws":["mursal"]}
+{"id":"ibnabishaybah:27047","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (7151) | ضعيف الجامع (2326)","source":"albani-works"}
 {"id":"ibnabishaybah:27048","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:27049","by":"shathri","text":"ضعيف منكر","general":"daif"}
 {"id":"ibnabishaybah:27052","by":"shathri","text":"مضطرب","flaws":["mudtarib"]}
@@ -12865,6 +12954,7 @@
 {"id":"ibnabishaybah:27814","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:27815","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:27820","by":"shathri","text":"مرسل","flaws":["mursal"]}
+{"id":"ibnabishaybah:27820","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (10)","source":"albani-works"}
 {"id":"ibnabishaybah:27821","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:27822","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:27823","by":"shathri","text":"صحيح","general":"sahih"}
@@ -13031,6 +13121,7 @@
 {"id":"ibnabishaybah:28051","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:28055","by":"shathri","text":"منقطع ضعيف","flaws":["munqati"]}
 {"id":"ibnabishaybah:28056","by":"shathri","text":"مجهول","flaws":["majhul"]}
+{"id":"ibnabishaybah:28056","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (1739)","source":"albani-works"}
 {"id":"ibnabishaybah:28057","by":"shathri","text":"مرسل مجهول","flaws":["majhul","mursal"]}
 {"id":"ibnabishaybah:28058","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:28059","by":"shathri","text":"صحيح","general":"sahih"}
@@ -13162,6 +13253,7 @@
 {"id":"ibnabishaybah:28238","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:28239","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:28240","by":"shathri","text":"مجهول","flaws":["majhul"]}
+{"id":"ibnabishaybah:28240","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (5020)","source":"albani-works"}
 {"id":"ibnabishaybah:28241","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:28242","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:28245","by":"shathri","text":"صحيح","general":"sahih"}
@@ -13277,6 +13369,7 @@
 {"id":"ibnabishaybah:28415","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:28417","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:28418","by":"shathri","text":"حسن","general":"hasan"}
+{"id":"ibnabishaybah:28418","by":"albani","text":"وهذا إسناد حسن","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (1511)","source":"albani-works"}
 {"id":"ibnabishaybah:28419","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:28420","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:28422","by":"shathri","text":"مجهول","flaws":["majhul"]}
@@ -13833,6 +13926,7 @@
 {"id":"ibnabishaybah:29960","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:29961","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:29962","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:29962","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2410)","source":"albani-works"}
 {"id":"ibnabishaybah:29963","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:29964","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:29965","by":"shathri","text":"منقطع حكمًا","flaws":["munqati"]}
@@ -14005,6 +14099,7 @@
 {"id":"ibnabishaybah:30486","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:30487","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:30488","by":"shathri","text":"منقطع","flaws":["munqati"]}
+{"id":"ibnabishaybah:30488","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2414)","source":"albani-works"}
 {"id":"ibnabishaybah:30489","by":"shathri","text":"منقطع حكمًا","flaws":["munqati"]}
 {"id":"ibnabishaybah:30490","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:30491","by":"shathri","text":"منقطع","flaws":["munqati"]}
@@ -14314,6 +14409,7 @@
 {"id":"ibnabishaybah:31078","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:31079","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:31080","by":"shathri","text":"حسن","general":"hasan"}
+{"id":"ibnabishaybah:31080","by":"albani","text":"وهذا إسناد حسن","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (1511)","source":"albani-works"}
 {"id":"ibnabishaybah:31081","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:31082","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:31083","by":"shathri","text":"صحيح","general":"sahih"}
@@ -14367,6 +14463,7 @@
 {"id":"ibnabishaybah:31135","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:31136","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:31138","by":"shathri","text":"حسن","general":"hasan"}
+{"id":"ibnabishaybah:31142","by":"albani","text":"صحيح موقوف","hadith":"sahih","flaws":["mawquf"],"scope":"matn","ref":"صحيح الترغيب والترهيب (2239)","source":"albani-works"}
 {"id":"ibnabishaybah:31143","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:31144","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:31145","by":"shathri","text":"ضعيف","general":"daif"}
@@ -14458,6 +14555,7 @@
 {"id":"ibnabishaybah:31249","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:31250","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:31251","by":"shathri","text":"مجهول","flaws":["majhul"]}
+{"id":"ibnabishaybah:31251","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (5020)","source":"albani-works"}
 {"id":"ibnabishaybah:31252","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:31253","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:31256","by":"shathri","text":"صحيح","general":"sahih"}
@@ -14527,6 +14625,7 @@
 {"id":"ibnabishaybah:31331","by":"shathri","text":"مرسل ضعيف","flaws":["mursal"]}
 {"id":"ibnabishaybah:31332","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:31333","by":"shathri","text":"حسن","general":"hasan"}
+{"id":"ibnabishaybah:31333","by":"albani","text":"وهذا إسناد جيد","isnad":"jayyid","scope":"matn","part":true,"ref":"السلسلة الصحيحة (3411)","source":"albani-works"}
 {"id":"ibnabishaybah:31334","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:31335","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:31337","by":"shathri","text":"حسن","general":"hasan"}
@@ -14710,6 +14809,7 @@
 {"id":"ibnabishaybah:31552","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:31553","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:31555","by":"shathri","text":"ضعيف","general":"daif"}
+{"id":"ibnabishaybah:31555","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4593)","source":"albani-works"}
 {"id":"ibnabishaybah:31556","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:31557","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:31558","by":"shathri","text":"مرسل","flaws":["mursal"]}
@@ -14722,6 +14822,7 @@
 {"id":"ibnabishaybah:31566","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:31567","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:31569","by":"shathri","text":"ضعيف","general":"daif"}
+{"id":"ibnabishaybah:31569","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (3637)","source":"albani-works"}
 {"id":"ibnabishaybah:31570","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:31571","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:31573","by":"shathri","text":"صحيح","general":"sahih"}
@@ -14828,15 +14929,18 @@
 {"id":"ibnabishaybah:31722","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:31724","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:31725","by":"shathri","text":"منقطع","flaws":["munqati"]}
+{"id":"ibnabishaybah:31725","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1140)","source":"albani-works"}
 {"id":"ibnabishaybah:31726","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:31727.2","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:31728","by":"shathri","text":"مجهول","flaws":["majhul"]}
+{"id":"ibnabishaybah:31728","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (3510)","source":"albani-works"}
 {"id":"ibnabishaybah:31729","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:31730","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:31731","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:31732","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:31733","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:31737","by":"shathri","text":"مجهول","flaws":["majhul"]}
+{"id":"ibnabishaybah:31737","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (4649)","source":"albani-works"}
 {"id":"ibnabishaybah:31738","by":"shathri","text":"مرسل ضعيف","flaws":["mursal"]}
 {"id":"ibnabishaybah:31739","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:31743","by":"shathri","text":"مرسل","flaws":["mursal"]}
@@ -14940,15 +15044,19 @@
 {"id":"ibnabishaybah:31891","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:31892","by":"shathri","text":"ضعيف جدًا منقطع","general":"daif_jiddan","flaws":["munqati"]}
 {"id":"ibnabishaybah:31893","by":"shathri","text":"ضعيف","general":"daif"}
+{"id":"ibnabishaybah:31893","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (4714)","source":"albani-works"}
 {"id":"ibnabishaybah:31895","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:31896","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:31897","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:31898","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:31899","by":"shathri","text":"مرسل ضعيف","flaws":["mursal"]}
+{"id":"ibnabishaybah:31899","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (5659)","source":"albani-works"}
+{"id":"ibnabishaybah:31899","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (471)","source":"albani-works"}
 {"id":"ibnabishaybah:31900","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:31901","by":"shathri","text":"ضعيف جدًا","general":"daif_jiddan"}
 {"id":"ibnabishaybah:31902","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:31903","by":"shathri","text":"ضعيف جدًا","general":"daif_jiddan"}
+{"id":"ibnabishaybah:31903","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"ضعيف الجامع (936)","source":"albani-works"}
 {"id":"ibnabishaybah:31904","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:31905","by":"shathri","text":"مجهول منقطع","flaws":["majhul","munqati"]}
 {"id":"ibnabishaybah:31906","by":"shathri","text":"رجاله ثقات"}
@@ -15380,6 +15488,7 @@
 {"id":"ibnabishaybah:32527","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:32528","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:32529","by":"shathri","text":"رجاله ثقات إلا هوذة فصدوق","qualified":true}
+{"id":"ibnabishaybah:32529","by":"albani","text":"وهذا إسناد صحيح رجاله ثقات","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (1341)","source":"albani-works"}
 {"id":"ibnabishaybah:32530","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:32531","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:32532","by":"shathri","text":"حسن","general":"hasan"}
@@ -16184,6 +16293,7 @@
 {"id":"ibnabishaybah:34083","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:34087","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:34088","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:34088","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (1062)","source":"albani-works"}
 {"id":"ibnabishaybah:34089","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:34090","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:34091","by":"shathri","text":"صحيح","general":"sahih"}
@@ -16768,6 +16878,7 @@
 {"id":"ibnabishaybah:34721","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:34722","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:34723","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:34723","by":"albani","text":"وهذا إسناد صحيح على شرط الشيخين","isnad":"sahih","scope":"matn","part":true,"ref":"السلسلة الصحيحة (3092)","source":"albani-works"}
 {"id":"ibnabishaybah:34724","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:34725","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:34726","by":"shathri","text":"مرسل","flaws":["mursal"]}
@@ -16853,6 +16964,7 @@
 {"id":"ibnabishaybah:34835","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:34836","by":"shathri","text":"مرسل ضعيف","flaws":["mursal"]}
 {"id":"ibnabishaybah:34837","by":"shathri","text":"منقطع","flaws":["munqati"]}
+{"id":"ibnabishaybah:34837","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"إرواء الغليل (1248)","source":"albani-works"}
 {"id":"ibnabishaybah:34838","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:34839","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:34840","by":"shathri","text":"مجهول","flaws":["majhul"]}
@@ -17051,6 +17163,7 @@
 {"id":"ibnabishaybah:35168","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:35169","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:35174","by":"shathri","text":"مجهول","flaws":["majhul"]}
+{"id":"ibnabishaybah:35174","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"إرواء الغليل (1289)","source":"albani-works"}
 {"id":"ibnabishaybah:35175","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:35176","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:35177","by":"shathri","text":"حسن","general":"hasan"}
@@ -17086,6 +17199,7 @@
 {"id":"ibnabishaybah:35224","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:35225","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:35226","by":"shathri","text":"ضعيف","general":"daif"}
+{"id":"ibnabishaybah:35226","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1269)","source":"albani-works"}
 {"id":"ibnabishaybah:35227","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:35230","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:35231","by":"shathri","text":"صحيح","general":"sahih"}
@@ -17199,6 +17313,7 @@
 {"id":"ibnabishaybah:35373","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:35375","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:35376","by":"shathri","text":"مرسل","flaws":["mursal"]}
+{"id":"ibnabishaybah:35376","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (6091)","source":"albani-works"}
 {"id":"ibnabishaybah:35377","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:35378","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:35381","by":"shathri","text":"صحيح","general":"sahih"}
@@ -17863,6 +17978,7 @@
 {"id":"ibnabishaybah:36740","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:36742","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:36743","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:36743","by":"albani","text":"شاذ","hadith":"shadh","scope":"matn","ref":"السلسلة الضعيفة (6344)","source":"albani-works"}
 {"id":"ibnabishaybah:36744","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:36745","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:36747","by":"shathri","text":"ضعيف جدًا","general":"daif_jiddan"}
@@ -17940,6 +18056,7 @@
 {"id":"ibnabishaybah:36889","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:36893","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:36894","by":"shathri","text":"مجهول","flaws":["majhul"]}
+{"id":"ibnabishaybah:36894","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الجامع (1810)","source":"albani-works"}
 {"id":"ibnabishaybah:36896","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:36900","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:36901","by":"shathri","text":"ضعيف","general":"daif"}
@@ -18009,6 +18126,7 @@
 {"id":"ibnabishaybah:37046","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:37047","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:37048","by":"shathri","text":"مرسل","flaws":["mursal"]}
+{"id":"ibnabishaybah:37048","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (4184)","source":"albani-works"}
 {"id":"ibnabishaybah:37049","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:37050","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:37051","by":"shathri","text":"مجهول","flaws":["majhul"]}
@@ -18038,12 +18156,14 @@
 {"id":"ibnabishaybah:37075","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:37076","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:37077","by":"shathri","text":"حسن","general":"hasan"}
+{"id":"ibnabishaybah:37077","by":"albani","text":"وهذا إسناد حسن","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (1511)","source":"albani-works"}
 {"id":"ibnabishaybah:37078","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:37079","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:37080","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:37081","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:37082","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:37083","by":"shathri","text":"مجهول","flaws":["majhul"]}
+{"id":"ibnabishaybah:37083","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1911) | ضعيف الجامع (2923)","source":"albani-works"}
 {"id":"ibnabishaybah:37084","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:37085","by":"shathri","text":"منقطع حكمًا","flaws":["munqati"]}
 {"id":"ibnabishaybah:37086","by":"shathri","text":"ضعيف","general":"daif"}
@@ -18109,6 +18229,7 @@
 {"id":"ibnabishaybah:37146","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:37147","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:37148","by":"shathri","text":"مرسل","flaws":["mursal"]}
+{"id":"ibnabishaybah:37148","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (6034)","source":"albani-works"}
 {"id":"ibnabishaybah:37149","by":"shathri","text":"مرسل فيه ضعف","flaws":["mursal"]}
 {"id":"ibnabishaybah:37150","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:37151","by":"shathri","text":"ضعيف جدًا منقطع","general":"daif_jiddan","flaws":["munqati"]}
@@ -18643,6 +18764,7 @@
 {"id":"ibnabishaybah:38345","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:38346","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:38347","by":"shathri","text":"حسن","general":"hasan"}
+{"id":"ibnabishaybah:38347","by":"albani","text":"وهذا إسناد جيد","isnad":"jayyid","scope":"matn","part":true,"ref":"السلسلة الصحيحة (3411)","source":"albani-works"}
 {"id":"ibnabishaybah:38348","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:38349","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:38353","by":"shathri","text":"ضعيف","general":"daif"}
@@ -18795,6 +18917,7 @@
 {"id":"ibnabishaybah:38626","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:38627","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:38628","by":"shathri","text":"مرسل","flaws":["mursal"]}
+{"id":"ibnabishaybah:38628","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الجامع (3745)","source":"albani-works"}
 {"id":"ibnabishaybah:38629","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:38630","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:38631","by":"shathri","text":"صحيح","general":"sahih"}
@@ -18933,6 +19056,7 @@
 {"id":"ibnabishaybah:38819","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:38820","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:38821","by":"shathri","text":"حسن","general":"hasan"}
+{"id":"ibnabishaybah:38821","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1288)","source":"albani-works"}
 {"id":"ibnabishaybah:38822","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:38823","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:38824","by":"shathri","text":"ضعيف","general":"daif"}
@@ -18980,7 +19104,9 @@
 {"id":"ibnabishaybah:38868","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:38870","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:38871","by":"shathri","text":"مرسل","flaws":["mursal"]}
+{"id":"ibnabishaybah:38871","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1839)","source":"albani-works"}
 {"id":"ibnabishaybah:38872","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:38872","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1839)","source":"albani-works"}
 {"id":"ibnabishaybah:38873","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:38874","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:38875","by":"shathri","text":"ضعيف","general":"daif"}
@@ -18999,6 +19125,7 @@
 {"id":"ibnabishaybah:38888","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:38889","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:38890","by":"shathri","text":"حسن","general":"hasan"}
+{"id":"ibnabishaybah:38890","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (2359)","source":"albani-works"}
 {"id":"ibnabishaybah:38891","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:38892","by":"shathri","text":"ضعيف جدًا","general":"daif_jiddan"}
 {"id":"ibnabishaybah:38893","by":"shathri","text":"ضعيف","general":"daif"}
@@ -19048,9 +19175,11 @@
 {"id":"ibnabishaybah:38941","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:38942","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:38943","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:38943","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1897)","source":"albani-works"}
 {"id":"ibnabishaybah:38944","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:38945","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:38946","by":"shathri","text":"ضعيف","general":"daif"}
+{"id":"ibnabishaybah:38946","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1897)","source":"albani-works"}
 {"id":"ibnabishaybah:38948","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:38949","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:38950","by":"shathri","text":"صحيح","general":"sahih"}
@@ -19291,6 +19420,7 @@
 {"id":"ibnabishaybah:39248","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:39249","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:39250","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:39250","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2196)","source":"albani-works"}
 {"id":"ibnabishaybah:39254","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:39255","by":"shathri","text":"ضعيف مرسل","general":"daif","flaws":["mursal"]}
 {"id":"ibnabishaybah:39256","by":"shathri","text":"صحيح","general":"sahih"}
@@ -19303,6 +19433,7 @@
 {"id":"ibnabishaybah:39264","by":"shathri","text":"ضعيف","general":"daif"}
 {"id":"ibnabishaybah:39265","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:39266","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:39266","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (877)","source":"albani-works"}
 {"id":"ibnabishaybah:39267","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:39268","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:39269","by":"shathri","text":"صحيح","general":"sahih"}
@@ -19760,6 +19891,7 @@
 {"id":"ibnabishaybah:39742","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:39743","by":"shathri","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnabishaybah:39744","by":"shathri","text":"مرسل","flaws":["mursal"]}
+{"id":"ibnabishaybah:39744","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (4372)","source":"albani-works"}
 {"id":"ibnabishaybah:39745","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:39746","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:39747","by":"shathri","text":"مرسل","flaws":["mursal"]}
@@ -20023,6 +20155,7 @@
 {"id":"ibnabishaybah:40024","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:40026","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:40027","by":"shathri","text":"صحيح","general":"sahih"}
+{"id":"ibnabishaybah:40027","by":"albani","text":"وهذا إسناد صحيح","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (2743)","source":"albani-works"}
 {"id":"ibnabishaybah:40028","by":"shathri","text":"منقطع","flaws":["munqati"]}
 {"id":"ibnabishaybah:40029","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:40030","by":"shathri","text":"مجهول","flaws":["majhul"]}
@@ -20266,6 +20399,7 @@
 {"id":"ibnabishaybah:40300","by":"shathri","text":"مجهول","flaws":["majhul"]}
 {"id":"ibnabishaybah:40301","by":"shathri","text":"حسن","general":"hasan"}
 {"id":"ibnabishaybah:40302","by":"shathri","text":"مرسل ضعيف","flaws":["mursal"]}
+{"id":"ibnabishaybah:40302","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (6089)","source":"albani-works"}
 {"id":"ibnabishaybah:40303","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:40304","by":"shathri","text":"صحيح","general":"sahih"}
 {"id":"ibnabishaybah:40305","by":"shathri","text":"مجهول","flaws":["majhul"]}

@@ -1,251 +1,995 @@
 {"id":"bayhaqi:14","by":"bayhaqi","text":"وهذا لا يصح","ref":"السنن الكبرى للبيهقي (1/ 20)","source":"own-text"}
+{"id":"bayhaqi:14","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","part":true,"ref":"إرواء الغليل (18)","source":"albani-works"}
 {"id":"bayhaqi:49","by":"bayhaqi","text":"وهذا إسناد صحيح، وسألت أحمد بن علي الأصبهاني عن أخي سالم هذا، فقال: اسمه عبد الله بن أبي الجعد","isnad":"sahih","ref":"السنن الكبرى للبيهقي (1/ 48)","source":"own-text"}
+{"id":"bayhaqi:60","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (3459)","source":"albani-works"}
 {"id":"bayhaqi:67","by":"bayhaqi","text":"رواته كلهم ثقات","ref":"السنن الكبرى للبيهقي (1/ 58)","source":"own-text"}
+{"id":"bayhaqi:76","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"غاية المرام (41)","source":"albani-works"}
+{"id":"bayhaqi:77","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"غاية المرام (41)","source":"albani-works"}
+{"id":"bayhaqi:82","by":"albani","text":"ضعيف بهذا التمام","hadith":"daif","qualified":true,"scope":"matn","ref":"السلسلة الضعيفة (4848)","source":"albani-works"}
+{"id":"bayhaqi:92","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2488)","source":"albani-works"}
+{"id":"bayhaqi:105","by":"albani","text":"وهذا إسناد صحيح على شرط الشيخين","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (3568)","source":"albani-works"}
+{"id":"bayhaqi:137","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (66) | صحيح الجامع (3695)","source":"albani-works"}
+{"id":"bayhaqi:139","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (66) | صحيح الجامع (3695)","source":"albani-works"}
+{"id":"bayhaqi:140","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (66) | صحيح الجامع (3695)","source":"albani-works"}
+{"id":"bayhaqi:141","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (66) | صحيح الجامع (3695)","source":"albani-works"}
+{"id":"bayhaqi:147","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (70)","source":"albani-works"}
+{"id":"bayhaqi:148","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (5317)","source":"albani-works"}
+{"id":"bayhaqi:150","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5319)","source":"albani-works"}
+{"id":"bayhaqi:157","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (70)","source":"albani-works"}
+{"id":"bayhaqi:158","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (70) | صحيح الجامع (5317)","source":"albani-works"}
 {"id":"bayhaqi:163","by":"bayhaqi","text":"الواقدي لا يحتج به","ref":"السنن الكبرى للبيهقي (1/ 116)","source":"own-text"}
 {"id":"bayhaqi:164","by":"bayhaqi","text":"وهذا إسناد غير قوي","ref":"السنن الكبرى للبيهقي (1/ 116)","source":"own-text"}
+{"id":"bayhaqi:186","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"إرواء الغليل (81)","source":"albani-works"}
+{"id":"bayhaqi:197","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"إرواء الغليل (81)","source":"albani-works"}
 {"id":"bayhaqi:200","by":"bayhaqi","text":"وهذا ضعيف لا أعلمه رواه عن الأعمش غير يحيى بن هاشم","general":"daif","ref":"السنن الكبرى للبيهقي (1/ 136)","source":"own-text"}
 {"id":"bayhaqi:201","by":"bayhaqi","text":"وهذا أيضا ضعيف؛ أبو بكر الداهري غير ثقة عند أهل العلم بالحديث","general":"daif","ref":"السنن الكبرى للبيهقي (1/ 137)","source":"own-text"}
+{"id":"bayhaqi:249","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (92)","source":"albani-works"}
+{"id":"bayhaqi:258","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (4698)","source":"albani-works"}
 {"id":"bayhaqi:380","by":"bayhaqi","text":"وهذا الحديث من هذا الوجه تفرد به المسيب بن واضح وليس بالقوي","ref":"السنن الكبرى للبيهقي (1/ 241)","source":"own-text"}
+{"id":"bayhaqi:385","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (952)","source":"albani-works"}
 {"id":"bayhaqi:423","by":"bayhaqi","text":"وهذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (1/ 270)","source":"own-text"}
+{"id":"bayhaqi:457","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (51) | صحيح الجامع (4712)","source":"albani-works"}
+{"id":"bayhaqi:459","by":"albani","text":"وهذا إسناد صحيح على شرط الشيخين","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (1070)","source":"albani-works"}
+{"id":"bayhaqi:460","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4192)","source":"albani-works"}
+{"id":"bayhaqi:474","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"إرواء الغليل (62) | صحيح الجامع (112)","source":"albani-works"}
+{"id":"bayhaqi:488","by":"albani","text":"ضعيف الإسناد","isnad":"daif","scope":"matn","ref":"السلسلة الضعيفة (5035)","source":"albani-works"}
+{"id":"bayhaqi:516","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (45)","source":"albani-works"}
+{"id":"bayhaqi:587","by":"albani","text":"شاذ لا يصح","hadith":"shadh","scope":"matn","ref":"السلسلة الضعيفة (954)","source":"albani-works"}
+{"id":"bayhaqi:691","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2563)","source":"albani-works"}
+{"id":"bayhaqi:692","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2563)","source":"albani-works"}
 {"id":"bayhaqi:844","by":"bayhaqi","text":"وهذا مرسل؛ أبو أيوب الأزدي غير أبي أيوب الأنصاري","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (2/ 42)","source":"own-text"}
+{"id":"bayhaqi:879","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (937)","source":"albani-works"}
+{"id":"bayhaqi:893","by":"albani","text":"فالحديث حسن عندي بمجموع طرقه","hadith":"hasan","scope":"matn","part":true,"ref":"السلسلة الصحيحة (2099)","source":"albani-works"}
+{"id":"bayhaqi:975","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"إرواء الغليل (1810)","source":"albani-works"}
+{"id":"bayhaqi:982","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (4660)","source":"albani-works"}
+{"id":"bayhaqi:989","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5019)","source":"albani-works"}
 {"id":"bayhaqi:1054","by":"bayhaqi","text":"عبد الله بن سلمة الأفطس ضعيف، والله أعلم","ref":"السنن الكبرى للبيهقي (2/ 166)","source":"own-text"}
 {"id":"bayhaqi:1069","by":"bayhaqi","text":"وهذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (2/ 177)","source":"own-text"}
+{"id":"bayhaqi:1079","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الجامع (647)","source":"albani-works"}
 {"id":"bayhaqi:1087","by":"bayhaqi","text":"هذا حديث موصول","ref":"السنن الكبرى للبيهقي (2/ 190)","source":"own-text"}
+{"id":"bayhaqi:1090","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (930)","source":"albani-works"}
+{"id":"bayhaqi:1143","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (7595)","source":"albani-works"}
 {"id":"bayhaqi:1163","by":"bayhaqi","text":"هذا حديث غريب، إن كان حفظه معاذ فهو حسن؛ لأن التراب في هذا الحديث لم يروه ثقة غير ابن سيرين عن أبي هريرة، وإنما رواه غير هشام عن قتادة عن ابن سيرين كما سبق ذكره","flaws":["gharib"],"qualified":true,"ref":"السنن الكبرى للبيهقي (2/ 229)","source":"own-text"}
+{"id":"bayhaqi:1229","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (14)","source":"albani-works"}
+{"id":"bayhaqi:1230","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (1925)","source":"albani-works"}
+{"id":"bayhaqi:1235","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (1609)","source":"albani-works"}
+{"id":"bayhaqi:1317","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (102)","source":"albani-works"}
+{"id":"bayhaqi:1352","by":"albani","text":"فالحديث به صحيح","hadith":"sahih","scope":"matn","ref":"السلسلة الصحيحة (3455)","source":"albani-works"}
+{"id":"bayhaqi:1352","by":"albani","text":"وإسناده حسن","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (3455)","source":"albani-works"}
+{"id":"bayhaqi:1353","by":"albani","text":"فالحديث به صحيح","hadith":"sahih","scope":"matn","ref":"السلسلة الصحيحة (3455)","source":"albani-works"}
+{"id":"bayhaqi:1353","by":"albani","text":"وإسناده حسن","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (3455)","source":"albani-works"}
 {"id":"bayhaqi:1421","by":"bayhaqi","text":"وهذا الحديث بهذا اللفظ غريب من هذا الوجه، وإنما يعرف من حديث الحسن وغيره","flaws":["gharib"],"ref":"السنن الكبرى للبيهقي (2/ 369)","source":"own-text"}
+{"id":"bayhaqi:1447","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (144)","source":"albani-works"}
+{"id":"bayhaqi:1458","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (144)","source":"albani-works"}
+{"id":"bayhaqi:1459","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (144)","source":"albani-works"}
+{"id":"bayhaqi:1461","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (144)","source":"albani-works"}
 {"id":"bayhaqi:1477","by":"bayhaqi","text":"هذا ضعيف، والحمل فيه على أبى شيبة كما أظن، وروى بعضه من وجه آخر عن ابن عباس مرفوعا","general":"daif","ref":"السنن الكبرى للبيهقي (2/ 398)","source":"own-text"}
+{"id":"bayhaqi:1490","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (200)","source":"albani-works"}
 {"id":"bayhaqi:1544","by":"bayhaqi","text":"عطاء هو ابن عجلان ضعيف متروك","ref":"السنن الكبرى للبيهقي (2/ 430)","source":"own-text"}
 {"id":"bayhaqi:1574","by":"bayhaqi","text":"عبد الملك هذا مجهول، والعلاء هو ابن كثير ضعيف الحديث، ومكحول لم يسمع من أبى أمامة شيئا والله أعلم","flaws":["majhul"],"ref":"السنن الكبرى للبيهقي (2/ 446)","source":"own-text"}
+{"id":"bayhaqi:1617","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (199)","source":"albani-works"}
+{"id":"bayhaqi:1618","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (199)","source":"albani-works"}
+{"id":"bayhaqi:1629","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"إرواء الغليل (201)","source":"albani-works"}
+{"id":"bayhaqi:1638","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1633)","source":"albani-works"}
 {"id":"bayhaqi:1662","by":"bayhaqi","text":"وهذا وهم من عبد الصمد، والقول قول أبى الوليد","ref":"السنن الكبرى للبيهقي (2/ 497)","source":"own-text"}
+{"id":"bayhaqi:1766","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (3759)","source":"albani-works"}
+{"id":"bayhaqi:1782","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (2178)","source":"albani-works"}
+{"id":"bayhaqi:1833","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (253)","source":"albani-works"}
+{"id":"bayhaqi:1926","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (214)","source":"albani-works"}
 {"id":"bayhaqi:1940","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (3/ 147)","source":"own-text"}
+{"id":"bayhaqi:1942","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (879)","source":"albani-works"}
+{"id":"bayhaqi:1947","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (240) | صحيح الجامع (714)","source":"albani-works"}
+{"id":"bayhaqi:1958","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (244)","source":"albani-works"}
 {"id":"bayhaqi:2025","by":"bayhaqi","text":"وهذا أيضا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (3/ 194)","source":"own-text"}
+{"id":"bayhaqi:2042","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1492)","source":"albani-works"}
+{"id":"bayhaqi:2046","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (2787)","source":"albani-works"}
+{"id":"bayhaqi:2047","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (2787)","source":"albani-works"}
+{"id":"bayhaqi:2055","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"صحيح الجامع (6646)","source":"albani-works"}
+{"id":"bayhaqi:2094","by":"albani","text":"ضعيف بهذا السياق","hadith":"daif","qualified":true,"scope":"matn","ref":"السلسلة الضعيفة (949)","source":"albani-works"}
+{"id":"bayhaqi:2145","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (2303)","source":"albani-works"}
+{"id":"bayhaqi:2150","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (1043)","source":"albani-works"}
+{"id":"bayhaqi:2156","by":"albani","text":"وبالجملة، فالحديث حسن عندي","hadith":"hasan","scope":"matn","part":true,"ref":"السلسلة الصحيحة (2435)","source":"albani-works"}
+{"id":"bayhaqi:2157","by":"albani","text":"وبالجملة، فالحديث حسن عندي","hadith":"hasan","scope":"matn","part":true,"ref":"السلسلة الصحيحة (2435)","source":"albani-works"}
+{"id":"bayhaqi:2179","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (952)","source":"albani-works"}
+{"id":"bayhaqi:2181","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (4279)","source":"albani-works"}
+{"id":"bayhaqi:2194","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3835)","source":"albani-works"}
 {"id":"bayhaqi:2314","by":"bayhaqi","text":"في إسناده نظر","ref":"السنن الكبرى للبيهقي (3/ 346)","source":"own-text"}
 {"id":"bayhaqi:2353","by":"bayhaqi","text":"إلا أنه ضعيف فضربت عليه","qualified":true,"ref":"السنن الكبرى للبيهقي (3/ 368)","source":"own-text"}
 {"id":"bayhaqi:2367","by":"bayhaqi","text":"هذا إسناد حسن","isnad":"hasan","ref":"السنن الكبرى للبيهقي (3/ 374)","source":"own-text"}
+{"id":"bayhaqi:2398","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (302)","source":"albani-works"}
+{"id":"bayhaqi:2399","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (302)","source":"albani-works"}
+{"id":"bayhaqi:2412","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (4864)","source":"albani-works"}
+{"id":"bayhaqi:2420","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (343)","source":"albani-works"}
+{"id":"bayhaqi:2425","by":"albani","text":"وهذا إسناد صحيح","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (1183)","source":"albani-works"}
+{"id":"bayhaqi:2425","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (729)","source":"albani-works"}
 {"id":"bayhaqi:2429","by":"bayhaqi","text":"وهو إسناد صحيح، وله شواهد منها:","isnad":"sahih","ref":"السنن الكبرى للبيهقي (3/ 415)","source":"own-text"}
+{"id":"bayhaqi:2530","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (331)","source":"albani-works"}
 {"id":"bayhaqi:2593","by":"bayhaqi","text":"هذا مرسل؛ عون بن عبد الله لم يدرك عبد الله بن مسعود","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (3/ 510)","source":"own-text"}
 {"id":"bayhaqi:2594","by":"bayhaqi","text":"وهذا أيضا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (3/ 510)","source":"own-text"}
+{"id":"bayhaqi:2594","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الجامع (3232)","source":"albani-works"}
 {"id":"bayhaqi:2607","by":"bayhaqi","text":"هذا إسناد صحيح، وكذلك رواه عامة أصحاب الأعمش عن الأعمش","isnad":"sahih","ref":"السنن الكبرى للبيهقي (3/ 517)","source":"own-text"}
+{"id":"bayhaqi:2610","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (468)","source":"albani-works"}
+{"id":"bayhaqi:2613","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4656) | ضعيف الجامع (5840)","source":"albani-works"}
+{"id":"bayhaqi:2636","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (510)","source":"albani-works"}
+{"id":"bayhaqi:2640","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (331)","source":"albani-works"}
+{"id":"bayhaqi:2643","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (346)","source":"albani-works"}
+{"id":"bayhaqi:2679","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (313)","source":"albani-works"}
+{"id":"bayhaqi:2711","by":"albani","text":"منكر بهذا التمام","hadith":"munkar","qualified":true,"scope":"matn","ref":"السلسلة الضعيفة (4813)","source":"albani-works"}
 {"id":"bayhaqi:2714","by":"bayhaqi","text":"وهذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (3/ 571)","source":"own-text"}
+{"id":"bayhaqi:2726","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (1175)","source":"albani-works"}
+{"id":"bayhaqi:2735","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (4733)","source":"albani-works"}
+{"id":"bayhaqi:2740","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (372)","source":"albani-works"}
+{"id":"bayhaqi:2753","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (541)","source":"albani-works"}
+{"id":"bayhaqi:2781","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6865)","source":"albani-works"}
 {"id":"bayhaqi:2783","by":"bayhaqi","text":"الحارث الأعور لا يحتج به، وكذلك ليث بن أبى سليم، وحديث ابن عباس وابن عمر صحيح","ref":"السنن الكبرى للبيهقي (3/ 603)","source":"own-text"}
+{"id":"bayhaqi:2807","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (331)","source":"albani-works"}
+{"id":"bayhaqi:2819","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (366)","source":"albani-works"}
+{"id":"bayhaqi:2827","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (5801) | ضعيف الجامع (2401)","source":"albani-works"}
+{"id":"bayhaqi:2839","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"إرواء الغليل (337)","source":"albani-works"}
+{"id":"bayhaqi:2860","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (321)","source":"albani-works"}
+{"id":"bayhaqi:2894","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (321)","source":"albani-works"}
 {"id":"bayhaqi:2910","by":"bayhaqi","text":"هذا إسناد صحيح","isnad":"sahih","ref":"السنن الكبرى للبيهقي (3/ 684)","source":"own-text"}
+{"id":"bayhaqi:2922","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (700)","source":"albani-works"}
+{"id":"bayhaqi:2930","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (2359)","source":"albani-works"}
+{"id":"bayhaqi:2954","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (302)","source":"albani-works"}
 {"id":"bayhaqi:2963","by":"bayhaqi","text":"هذا إسناد جيد","isnad":"jayyid","ref":"السنن الكبرى للبيهقي (4/ 37)","source":"own-text"}
+{"id":"bayhaqi:3016","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (326)","source":"albani-works"}
+{"id":"bayhaqi:3021","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (368)","source":"albani-works"}
+{"id":"bayhaqi:3032","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (2703)","source":"albani-works"}
+{"id":"bayhaqi:3067","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6286)","source":"albani-works"}
+{"id":"bayhaqi:3072","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (681)","source":"albani-works"}
+{"id":"bayhaqi:3149","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","part":true,"ref":"السلسلة الضعيفة (1238)","source":"albani-works"}
 {"id":"bayhaqi:3152","by":"bayhaqi","text":"هذا إسناد حسن","isnad":"hasan","ref":"السنن الكبرى للبيهقي (4/ 136)","source":"own-text"}
+{"id":"bayhaqi:3194","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (3274)","source":"albani-works"}
 {"id":"bayhaqi:3207","by":"bayhaqi","text":"وهذا الحديث إنما يصح موقوفا","flaws":["mawquf"],"ref":"السنن الكبرى للبيهقي (4/ 164)","source":"own-text"}
+{"id":"bayhaqi:3220","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (2926)","source":"albani-works"}
+{"id":"bayhaqi:3239","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (2715) | ضعيف الجامع (709)","source":"albani-works"}
+{"id":"bayhaqi:3243","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (2652) | ضعيف الجامع (544)","source":"albani-works"}
+{"id":"bayhaqi:3255","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"إرواء الغليل (1810)","source":"albani-works"}
+{"id":"bayhaqi:3262","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (533)","source":"albani-works"}
+{"id":"bayhaqi:3295","by":"albani","text":"وهذا إسناد صحيح على شرط الشيخين","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (1864)","source":"albani-works"}
+{"id":"bayhaqi:3312","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (647)","source":"albani-works"}
+{"id":"bayhaqi:3339","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (34)","source":"albani-works"}
+{"id":"bayhaqi:3350","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الجامع (1526)","source":"albani-works"}
 {"id":"bayhaqi:3355","by":"bayhaqi","text":"وهذا منقطع","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (4/ 247)","source":"own-text"}
+{"id":"bayhaqi:3382","by":"albani","text":"وهذا إسناد صحيح على شرط البخاري","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (497)","source":"albani-works"}
+{"id":"bayhaqi:3487","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (4484)","source":"albani-works"}
+{"id":"bayhaqi:3502","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (5458)","source":"albani-works"}
+{"id":"bayhaqi:3572","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (370)","source":"albani-works"}
+{"id":"bayhaqi:3607","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (374)","source":"albani-works"}
+{"id":"bayhaqi:3610","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (2273)","source":"albani-works"}
+{"id":"bayhaqi:3613","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (5283) | ضعيف الجامع (2835)","source":"albani-works"}
+{"id":"bayhaqi:3628","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4537)","source":"albani-works"}
+{"id":"bayhaqi:3635","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6233)","source":"albani-works"}
+{"id":"bayhaqi:3651","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الجامع (713)","source":"albani-works"}
 {"id":"bayhaqi:3652","by":"bayhaqi","text":"وهذا مرسل حسن فى مثل هذا","flaws":["mursal"],"qualified":true,"ref":"السنن الكبرى للبيهقي (4/ 407)","source":"own-text"}
+{"id":"bayhaqi:3706","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (299)","source":"albani-works"}
 {"id":"bayhaqi:3729","by":"bayhaqi","text":"وهذا موقوف، وهو محمول على ما لو عجز عن الصلاة على جنبه، وبالله التوفيق","flaws":["mawquf"],"ref":"السنن الكبرى للبيهقي (4/ 445)","source":"own-text"}
+{"id":"bayhaqi:3730","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (455)","source":"albani-works"}
+{"id":"bayhaqi:3865","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (631)","source":"albani-works"}
+{"id":"bayhaqi:3874","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (400)","source":"albani-works"}
+{"id":"bayhaqi:3877","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (684)","source":"albani-works"}
 {"id":"bayhaqi:3880","by":"bayhaqi","text":"وهذا إسناد فيه ضعف، وحديث أبى هريرة وعمران وغيرهما فى اجتماع عدد من السهو على النبى -ﷺ- ثم اقتصاره على سجدتين يخالف هذا، والله أعلم","isnad":"daif","ref":"السنن الكبرى للبيهقي (4/ 526)","source":"own-text"}
+{"id":"bayhaqi:3925","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (371)","source":"albani-works"}
+{"id":"bayhaqi:3941","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","part":true,"ref":"السلسلة الضعيفة (2983)","source":"albani-works"}
+{"id":"bayhaqi:3958","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (684)","source":"albani-works"}
+{"id":"bayhaqi:3991","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"إرواء الغليل (474)","source":"albani-works"}
 {"id":"bayhaqi:3995","by":"bayhaqi","text":"وهذا منقطع، ورواية جابر الجعفى، ولكن له شاهد من وجه آخر","flaws":["munqati"],"qualified":true,"ref":"السنن الكبرى للبيهقي (4/ 599)","source":"own-text"}
 {"id":"bayhaqi:4001","by":"bayhaqi","text":"ولم يثبت ما أثبته أبو أسامة فى آخر الحديث","ref":"السنن الكبرى للبيهقي (4/ 604)","source":"own-text"}
+{"id":"bayhaqi:4023","by":"albani","text":"منكر بزيادة: (الترحم)","hadith":"munkar","qualified":true,"scope":"matn","ref":"السلسلة الضعيفة (6981)","source":"albani-works"}
+{"id":"bayhaqi:4023","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (431)","source":"albani-works"}
 {"id":"bayhaqi:4029","by":"bayhaqi","text":"هذا هو المحفوظ عن أبى سفيان طريف السعدى، وحديث أبى سعيد يدور عليه","ref":"السنن الكبرى للبيهقي (4/ 621)","source":"own-text"}
+{"id":"bayhaqi:4035","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"إرواء الغليل (303)","source":"albani-works"}
 {"id":"bayhaqi:4060","by":"bayhaqi","text":"موسى بن عبيدة لا يحتج به، وقد اختلف عليه فى إسناده، فرواه زيد بن الحباب وأسباط بن محمد هكذا، ورواه سليمان بن بلال، عن موسى بن عبيدة، عن صالح بن سويد، عن على كذلك مرفوعا، وهو إن صح كما:","qualified":true,"ref":"السنن الكبرى للبيهقي (4/ 642)","source":"own-text"}
+{"id":"bayhaqi:4060","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (1257)","source":"albani-works"}
+{"id":"bayhaqi:4150","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"ضعيف الجامع (2441)","source":"albani-works"}
+{"id":"bayhaqi:4165","by":"albani","text":"وهذا سند صحيح","isnad":"sahih","scope":"matn","part":true,"ref":"السلسلة الصحيحة (300)","source":"albani-works"}
 {"id":"bayhaqi:4217","by":"bayhaqi","text":"وهذا الحديث صحيح عن أم سلمة من فعلها","hadith":"sahih","ref":"السنن الكبرى للبيهقي (5/ 85)","source":"own-text"}
 {"id":"bayhaqi:4231","by":"bayhaqi","text":"هذا صحيح عن ابن عباس من قوله","general":"sahih","ref":"السنن الكبرى للبيهقي (5/ 92)","source":"own-text"}
+{"id":"bayhaqi:4314","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3210)","source":"albani-works"}
+{"id":"bayhaqi:4317","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (643)","source":"albani-works"}
+{"id":"bayhaqi:4324","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (4220)","source":"albani-works"}
+{"id":"bayhaqi:4357","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1674) | ضعيف الجامع (52)","source":"albani-works"}
+{"id":"bayhaqi:4360","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (120)","source":"albani-works"}
+{"id":"bayhaqi:4375","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (516)","source":"albani-works"}
+{"id":"bayhaqi:4401","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (573)","source":"albani-works"}
+{"id":"bayhaqi:4415","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (2210)","source":"albani-works"}
+{"id":"bayhaqi:4415","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (309)","source":"albani-works"}
+{"id":"bayhaqi:4416","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3789)","source":"albani-works"}
+{"id":"bayhaqi:4439","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (480)","source":"albani-works"}
+{"id":"bayhaqi:4470","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (481)","source":"albani-works"}
+{"id":"bayhaqi:4471","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (481)","source":"albani-works"}
+{"id":"bayhaqi:4522","by":"albani","text":"صحيح. دون قوله: \" هى خير لكم من حمر النعم \"","hadith":"sahih","qualified":true,"scope":"matn","part":true,"ref":"إرواء الغليل (423)","source":"albani-works"}
+{"id":"bayhaqi:4528","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (437)","source":"albani-works"}
+{"id":"bayhaqi:4529","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (437)","source":"albani-works"}
+{"id":"bayhaqi:4573","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (422)","source":"albani-works"}
+{"id":"bayhaqi:4577","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (2333) | ضعيف الجامع (378)","source":"albani-works"}
+{"id":"bayhaqi:4652","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (455)","source":"albani-works"}
 {"id":"bayhaqi:4673","by":"bayhaqi","text":"هذا مرسل حسن","flaws":["mursal"],"qualified":true,"ref":"السنن الكبرى للبيهقي (5/ 326)","source":"own-text"}
+{"id":"bayhaqi:4677","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (560)","source":"albani-works"}
+{"id":"bayhaqi:4710","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"إرواء الغليل (452)","source":"albani-works"}
+{"id":"bayhaqi:4711","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (4079)","source":"albani-works"}
+{"id":"bayhaqi:4712","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (4079)","source":"albani-works"}
+{"id":"bayhaqi:4718","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (945)","source":"albani-works"}
+{"id":"bayhaqi:4732","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (453)","source":"albani-works"}
+{"id":"bayhaqi:4747","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (458)","source":"albani-works"}
+{"id":"bayhaqi:4831","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (418)","source":"albani-works"}
+{"id":"bayhaqi:4837","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (419)","source":"albani-works"}
+{"id":"bayhaqi:4891","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (448) | صحيح الجامع (151)","source":"albani-works"}
+{"id":"bayhaqi:4948","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (419)","source":"albani-works"}
+{"id":"bayhaqi:4986","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (467)","source":"albani-works"}
+{"id":"bayhaqi:5000","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (245)","source":"albani-works"}
+{"id":"bayhaqi:5008","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (183) | إرواء الغليل (491)","source":"albani-works"}
+{"id":"bayhaqi:5038","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (434)","source":"albani-works"}
+{"id":"bayhaqi:5047","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (2759)","source":"albani-works"}
+{"id":"bayhaqi:5054","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (1883)","source":"albani-works"}
+{"id":"bayhaqi:5072","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"إرواء الغليل (489)","source":"albani-works"}
+{"id":"bayhaqi:5119","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (547)","source":"albani-works"}
 {"id":"bayhaqi:5197","by":"bayhaqi","text":"وهذا حديث في إسناده ضعف","ref":"السنن الكبرى للبيهقي (5/ 603)","source":"own-text"}
 {"id":"bayhaqi:5199","by":"bayhaqi","text":"إسناد هذا الحديث ضعيف","isnad":"daif","ref":"السنن الكبرى للبيهقي (5/ 605)","source":"own-text"}
+{"id":"bayhaqi:5199","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (1822) | ضعيف الجامع (150)","source":"albani-works"}
 {"id":"bayhaqi:5202","by":"bayhaqi","text":"وهذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (5/ 606)","source":"own-text"}
+{"id":"bayhaqi:5232","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (4625)","source":"albani-works"}
+{"id":"bayhaqi:5254","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (3264)","source":"albani-works"}
+{"id":"bayhaqi:5273","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (541)","source":"albani-works"}
 {"id":"bayhaqi:5277","by":"bayhaqi","text":"تفرد به السرى بن إسماعيل وهو ضعيف","ref":"السنن الكبرى للبيهقي (6/ 35)","source":"own-text"}
+{"id":"bayhaqi:5364","by":"albani","text":"منكر لا أصل له","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (609) | السلسلة الضعيفة (2698)","source":"albani-works"}
+{"id":"bayhaqi:5364","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (656)","source":"albani-works"}
+{"id":"bayhaqi:5380","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3664)","source":"albani-works"}
+{"id":"bayhaqi:5411","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5695)","source":"albani-works"}
+{"id":"bayhaqi:5426","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3327)","source":"albani-works"}
+{"id":"bayhaqi:5428","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4453) | ضعيف الجامع (5088)","source":"albani-works"}
+{"id":"bayhaqi:5431","by":"albani","text":"فالحديث حسن بمجموعهما","hadith":"hasan","scope":"matn","ref":"السلسلة الصحيحة (2142) | صحيح الجامع (5039)","source":"albani-works"}
+{"id":"bayhaqi:5481","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (1885)","source":"albani-works"}
+{"id":"bayhaqi:5488","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (4594)","source":"albani-works"}
+{"id":"bayhaqi:5556","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (299)","source":"albani-works"}
+{"id":"bayhaqi:5632","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (3427)","source":"albani-works"}
+{"id":"bayhaqi:5646","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (592) | صحيح الجامع (3111)","source":"albani-works"}
+{"id":"bayhaqi:5649","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"إرواء الغليل (593)","source":"albani-works"}
+{"id":"bayhaqi:5650","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"إرواء الغليل (593)","source":"albani-works"}
 {"id":"bayhaqi:5672","by":"bayhaqi","text":"وهذا حديث حسن الإسناد صحيح","qualified":true,"ref":"السنن الكبرى للبيهقي (6/ 242)","source":"own-text"}
+{"id":"bayhaqi:5673","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","part":true,"ref":"إرواء الغليل (603)","source":"albani-works"}
+{"id":"bayhaqi:5682","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","part":true,"ref":"ضعيف الجامع (2662)","source":"albani-works"}
 {"id":"bayhaqi:5683","by":"bayhaqi","text":"الحكم بن عبد الله متروك، ومعاوية بن يحيى ضعيف، ولا يصح هذا عن الزهرى","ref":"السنن الكبرى للبيهقي (6/ 247)","source":"own-text"}
+{"id":"bayhaqi:5687","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (5708) | صحيح الجامع (5771)","source":"albani-works"}
 {"id":"bayhaqi:5698","by":"bayhaqi","text":"وهذا الحديث وإن كان فيه إرسال فهو مرسل جيد؛ فطارق من كبار التابعين، وممن رأى النبى - ﷺ - وإن لم يسمع منه، ولحديثه هذا شواهد، منها ما:","flaws":["mursal"],"qualified":true,"ref":"السنن الكبرى للبيهقي (6/ 257)","source":"own-text"}
+{"id":"bayhaqi:5727","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (143)","source":"albani-works"}
+{"id":"bayhaqi:5736","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (598)","source":"albani-works"}
 {"id":"bayhaqi:5753","by":"bayhaqi","text":"وهذا خطأ فاحش؛ إنما رواه عبد الرزاق عن معمر عن ابن شهاب الزهرى عن سعيد بن المسيب من قوله غير مرفوع","ref":"السنن الكبرى للبيهقي (6/ 285)","source":"own-text"}
+{"id":"bayhaqi:5753","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (2824)","source":"albani-works"}
+{"id":"bayhaqi:5760","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (467)","source":"albani-works"}
+{"id":"bayhaqi:5761","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (467)","source":"albani-works"}
+{"id":"bayhaqi:5808","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4194)","source":"albani-works"}
+{"id":"bayhaqi:5828","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (4863)","source":"albani-works"}
+{"id":"bayhaqi:5876","by":"albani","text":"وهذا سند صحيح","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (137)","source":"albani-works"}
+{"id":"bayhaqi:5893","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (619)","source":"albani-works"}
 {"id":"bayhaqi:5914","by":"bayhaqi","text":"وهذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (6/ 370)","source":"own-text"}
+{"id":"bayhaqi:5914","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"ضعيف الجامع (596)","source":"albani-works"}
+{"id":"bayhaqi:5916","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (286)","source":"albani-works"}
 {"id":"bayhaqi:5951","by":"bayhaqi","text":"هذا إسناد صحيح إن كان الحسن بن علي الرقي هذا حفظه، ولم أجد له فيما رواه من ذلك بعد متابعا، والله أعلم","isnad":"sahih","qualified":true,"ref":"السنن الكبرى للبيهقي (6/ 393)","source":"own-text"}
+{"id":"bayhaqi:5959","by":"albani","text":"وهذا إسناد حسن","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (2385)","source":"albani-works"}
+{"id":"bayhaqi:5959","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (6821)","source":"albani-works"}
+{"id":"bayhaqi:5967","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (2692)","source":"albani-works"}
 {"id":"bayhaqi:5969","by":"bayhaqi","text":"وهذا منقطع، إلا أن فيه ذكر الجمعة","flaws":["munqati"],"qualified":true,"ref":"السنن الكبرى للبيهقي (6/ 403)","source":"own-text"}
+{"id":"bayhaqi:5991","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (809)","source":"albani-works"}
+{"id":"bayhaqi:5997","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (201)","source":"albani-works"}
+{"id":"bayhaqi:6016","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (6208)","source":"albani-works"}
 {"id":"bayhaqi:6026","by":"bayhaqi","text":"هذا هو الصحيح مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (6/ 432)","source":"own-text"}
+{"id":"bayhaqi:6057","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الجامع (5519)","source":"albani-works"}
+{"id":"bayhaqi:6061","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (1209)","source":"albani-works"}
+{"id":"bayhaqi:6062","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (1673)","source":"albani-works"}
+{"id":"bayhaqi:6063","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (736) | صحيح الجامع (6470)","source":"albani-works"}
 {"id":"bayhaqi:6171","by":"bayhaqi","text":"هذا منقطع","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (6/ 518)","source":"own-text"}
+{"id":"bayhaqi:6204","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (2455) | ضعيف الجامع (4620)","source":"albani-works"}
 {"id":"bayhaqi:6218","by":"bayhaqi","text":"هذا مرسل، وقد طلبته في سائر الروايات بكتابه إلى عمرو بن حزم فلم أجده، والله أعلم","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (6/ 545)","source":"own-text"}
+{"id":"bayhaqi:6357","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (4225)","source":"albani-works"}
+{"id":"bayhaqi:6386","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (657)","source":"albani-works"}
 {"id":"bayhaqi:6406","by":"bayhaqi","text":"هذا مرسل؛ أبو قلابة لم يسمعه من النعمان بن بشير، إنما رواه عن رجل عن النعمان، وليس فيه هذه اللفظة الأخيرة:","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (7/ 34)","source":"own-text"}
+{"id":"bayhaqi:6495","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (1002) | ضعيف الترغيب والترهيب (1145)","source":"albani-works"}
 {"id":"bayhaqi:6517","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (7/ 103)","source":"own-text"}
+{"id":"bayhaqi:6519","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (674)","source":"albani-works"}
+{"id":"bayhaqi:6524","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (681)","source":"albani-works"}
+{"id":"bayhaqi:6529","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (678)","source":"albani-works"}
 {"id":"bayhaqi:6530","by":"bayhaqi","text":"هذا منقطع","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (7/ 113)","source":"own-text"}
+{"id":"bayhaqi:6530","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (4416)","source":"albani-works"}
+{"id":"bayhaqi:6543","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1042)","source":"albani-works"}
+{"id":"bayhaqi:6563","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (3074) | ضعيف الجامع (1607)","source":"albani-works"}
 {"id":"bayhaqi:6594","by":"bayhaqi","text":"هذا موقوف","flaws":["mawquf"],"ref":"السنن الكبرى للبيهقي (7/ 149)","source":"own-text"}
+{"id":"bayhaqi:6622","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (4301)","source":"albani-works"}
+{"id":"bayhaqi:6657","by":"albani","text":"وهذا إسناد صحيح رجاله ثقات","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (2504)","source":"albani-works"}
+{"id":"bayhaqi:6677","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (1971) | صحيح الجامع (6739)","source":"albani-works"}
+{"id":"bayhaqi:6698","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"إرواء الغليل (269)","source":"albani-works"}
 {"id":"bayhaqi:6702","by":"bayhaqi","text":"هذا مرسل وراويه ضعيف","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (7/ 208)","source":"own-text"}
+{"id":"bayhaqi:6702","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (4625)","source":"albani-works"}
+{"id":"bayhaqi:6702","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (5713)","source":"albani-works"}
+{"id":"bayhaqi:6745","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","part":true,"ref":"السلسلة الضعيفة (3639) | ضعيف الجامع (3111)","source":"albani-works"}
+{"id":"bayhaqi:6751","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","part":true,"ref":"السلسلة الضعيفة (6382)","source":"albani-works"}
+{"id":"bayhaqi:6837","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (744)","source":"albani-works"}
+{"id":"bayhaqi:6913","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (3478)","source":"albani-works"}
+{"id":"bayhaqi:6925","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (964)","source":"albani-works"}
 {"id":"bayhaqi:6930","by":"bayhaqi","text":"هذا حديث ضعيف","hadith":"daif","ref":"السنن الكبرى للبيهقي (7/ 333)","source":"own-text"}
+{"id":"bayhaqi:6938","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (739)","source":"albani-works"}
 {"id":"bayhaqi:6948","by":"bayhaqi","text":"أبو ماجد مجهول، ويحيى الجابر ضعفه جماعة من أهل النقل والله أعلم","flaws":["majhul"],"ref":"السنن الكبرى للبيهقي (7/ 342)","source":"own-text"}
+{"id":"bayhaqi:6985","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5771) | صحيح الجامع (5708)","source":"albani-works"}
+{"id":"bayhaqi:7020","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الجامع (3477)","source":"albani-works"}
+{"id":"bayhaqi:7045","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"إرواء الغليل (732) | صحيح الجامع (669)","source":"albani-works"}
 {"id":"bayhaqi:7051","by":"bayhaqi","text":"هذا هو الصحيح، حديث أبى إبراهيم الأشهلى موصول","ref":"السنن الكبرى للبيهقي (7/ 396)","source":"own-text"}
+{"id":"bayhaqi:7084","by":"albani","text":"وهذا إسناد صحيح رجاله كلهم ثقات","isnad":"sahih","scope":"matn","part":true,"ref":"السلسلة الصحيحة (3031)","source":"albani-works"}
 {"id":"bayhaqi:7131","by":"bayhaqi","text":"وهذا إسناد صحيح وإن كان موقوفا، رواه جماعة عن أبى إسحاق","isnad":"sahih","flaws":["mawquf"],"qualified":true,"ref":"السنن الكبرى للبيهقي (7/ 437)","source":"own-text"}
 {"id":"bayhaqi:7138","by":"bayhaqi","text":"هذا إسناد ضعيف","isnad":"daif","ref":"السنن الكبرى للبيهقي (7/ 440)","source":"own-text"}
+{"id":"bayhaqi:7162","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (4478)","source":"albani-works"}
+{"id":"bayhaqi:7169","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"إرواء الغليل (765)","source":"albani-works"}
 {"id":"bayhaqi:7173","by":"bayhaqi","text":"وهذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (7/ 458)","source":"own-text"}
+{"id":"bayhaqi:7191","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (883)","source":"albani-works"}
+{"id":"bayhaqi:7198","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (770) | صحيح الجامع (5441)","source":"albani-works"}
+{"id":"bayhaqi:7233","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (767)","source":"albani-works"}
+{"id":"bayhaqi:7268","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (7191)","source":"albani-works"}
+{"id":"bayhaqi:7269","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (739)","source":"albani-works"}
 {"id":"bayhaqi:7313","by":"bayhaqi","text":"ليس هذا بمحفوظ، وإنما المشهور عن سفيان: عن عبيد الله عن نافع عن ابن عمر موقوفا","ref":"السنن الكبرى للبيهقي (8/ 13)","source":"own-text"}
+{"id":"bayhaqi:7398","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (4912)","source":"albani-works"}
 {"id":"bayhaqi:7413","by":"bayhaqi","text":"وهذا مرسل، إلا أن الشافعى ﵀ أكده بالاستدلال بالخبر الأول، وبما روى عن الصحابة -﵃- في ذلك","flaws":["mursal"],"qualified":true,"ref":"السنن الكبرى للبيهقي (8/ 87)","source":"own-text"}
+{"id":"bayhaqi:7446","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (3544)","source":"albani-works"}
+{"id":"bayhaqi:7466","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (4904)","source":"albani-works"}
+{"id":"bayhaqi:7473","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5401)","source":"albani-works"}
+{"id":"bayhaqi:7477","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5412)","source":"albani-works"}
+{"id":"bayhaqi:7478","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5401)","source":"albani-works"}
+{"id":"bayhaqi:7484","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الجامع (3718)","source":"albani-works"}
+{"id":"bayhaqi:7493","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (1242)","source":"albani-works"}
+{"id":"bayhaqi:7494","by":"albani","text":"باطل","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (4014) | ضعيف الجامع (3997)","source":"albani-works"}
 {"id":"bayhaqi:7517","by":"bayhaqi","text":"هذا إسناد مجهول","flaws":["majhul"],"ref":"السنن الكبرى للبيهقي (8/ 145)","source":"own-text"}
+{"id":"bayhaqi:7546","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4377) | ضعيف الجامع (4895)","source":"albani-works"}
+{"id":"bayhaqi:7560","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (799)","source":"albani-works"}
 {"id":"bayhaqi:7646","by":"bayhaqi","text":"وهذا مرسل، وهو المحفوظ، وروى من وجه آخر موصولا عن أنس","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (8/ 214)","source":"own-text"}
+{"id":"bayhaqi:7714","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (3164)","source":"albani-works"}
 {"id":"bayhaqi:7724","by":"bayhaqi","text":"عبد الرحمن بن زيد بن أسلم ضعيف","ref":"السنن الكبرى للبيهقي (8/ 254)","source":"own-text"}
+{"id":"bayhaqi:7732","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (853)","source":"albani-works"}
+{"id":"bayhaqi:7738","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (99)","source":"albani-works"}
+{"id":"bayhaqi:7741","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (5057)","source":"albani-works"}
+{"id":"bayhaqi:7747","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (847)","source":"albani-works"}
+{"id":"bayhaqi:7748","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5413)","source":"albani-works"}
 {"id":"bayhaqi:7759","by":"bayhaqi","text":"وهذا موقوف","flaws":["mawquf"],"ref":"السنن الكبرى للبيهقي (8/ 275)","source":"own-text"}
+{"id":"bayhaqi:7760","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"إرواء الغليل (835)","source":"albani-works"}
+{"id":"bayhaqi:7767","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3570)","source":"albani-works"}
+{"id":"bayhaqi:7771","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (3666) | ضعيف الجامع (3173)","source":"albani-works"}
+{"id":"bayhaqi:7773","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (847)","source":"albani-works"}
+{"id":"bayhaqi:7781","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (242)","source":"albani-works"}
+{"id":"bayhaqi:7803","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (3665) | ضعيف الجامع (3172)","source":"albani-works"}
+{"id":"bayhaqi:7808","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"إرواء الغليل (859)","source":"albani-works"}
+{"id":"bayhaqi:7838","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"إرواء الغليل (2170)","source":"albani-works"}
+{"id":"bayhaqi:7859","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (3642)","source":"albani-works"}
+{"id":"bayhaqi:7907","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","part":true,"ref":"ضعيف الترغيب والترهيب (522)","source":"albani-works"}
+{"id":"bayhaqi:7917","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (900)","source":"albani-works"}
+{"id":"bayhaqi:7965","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (1458)","source":"albani-works"}
 {"id":"bayhaqi:7972","by":"bayhaqi","text":"هذا مرسل؛ عبد الرحمن لم يدرك معاذ بن جبل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (8/ 401)","source":"own-text"}
+{"id":"bayhaqi:7981","by":"albani","text":"باطل","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (6768)","source":"albani-works"}
+{"id":"bayhaqi:7986","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (914)","source":"albani-works"}
+{"id":"bayhaqi:7989","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6534)","source":"albani-works"}
 {"id":"bayhaqi:7993","by":"bayhaqi","text":"وهذا إسناد صحيح","isnad":"sahih","ref":"السنن الكبرى للبيهقي (8/ 413)","source":"own-text"}
+{"id":"bayhaqi:8030","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (6964)","source":"albani-works"}
+{"id":"bayhaqi:8058","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (908)","source":"albani-works"}
 {"id":"bayhaqi:8082","by":"bayhaqi","text":"هذا مرسل، وقد روى موصولا بذكر جابر بن عبد الله فيه","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (8/ 457)","source":"own-text"}
+{"id":"bayhaqi:8098","by":"albani","text":"وهذا إسناد صحيح على شرط مسلم","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (1394)","source":"albani-works"}
+{"id":"bayhaqi:8098","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (607)","source":"albani-works"}
+{"id":"bayhaqi:8116","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (914)","source":"albani-works"}
+{"id":"bayhaqi:8153","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (6070)","source":"albani-works"}
+{"id":"bayhaqi:8192","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (200)","source":"albani-works"}
+{"id":"bayhaqi:8197","by":"albani","text":"وهذا إسناد صحيح رجاله كلهم ثقات","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (562)","source":"albani-works"}
 {"id":"bayhaqi:8205","by":"bayhaqi","text":"هذا حديث يعرف بطلحة بن عمرو المكي وهو ضعيف، واختلف عليه؛ فقيل عنه هكذا، وقيل عنه عن عطاء عن أبي هريرة، وروي من وجه آخر ضعيف عن أبي هريرة، ومن وجه ضعيف عن ابن عمر","ref":"السنن الكبرى للبيهقي (8/ 529)","source":"own-text"}
+{"id":"bayhaqi:8208","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (746)","source":"albani-works"}
+{"id":"bayhaqi:8210","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6583)","source":"albani-works"}
 {"id":"bayhaqi:8219","by":"bayhaqi","text":"هذا هو المحفوظ من حديث الثوري","ref":"السنن الكبرى للبيهقي (8/ 536)","source":"own-text"}
+{"id":"bayhaqi:8219","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (6414)","source":"albani-works"}
+{"id":"bayhaqi:8220","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6414)","source":"albani-works"}
+{"id":"bayhaqi:8237","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (927)","source":"albani-works"}
+{"id":"bayhaqi:8289","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (905) | صحيح الجامع (3807)","source":"albani-works"}
+{"id":"bayhaqi:8332","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (963)","source":"albani-works"}
+{"id":"bayhaqi:8344","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (932)","source":"albani-works"}
+{"id":"bayhaqi:8386","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3490)","source":"albani-works"}
+{"id":"bayhaqi:8400","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (3574) | ضعيف الجامع (2908)","source":"albani-works"}
 {"id":"bayhaqi:8417","by":"bayhaqi","text":"وهذا إسناد صحيح","isnad":"sahih","ref":"السنن الكبرى للبيهقي (9/ 50)","source":"own-text"}
+{"id":"bayhaqi:8421","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3854)","source":"albani-works"}
+{"id":"bayhaqi:8423","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (3854)","source":"albani-works"}
+{"id":"bayhaqi:8462","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (404)","source":"albani-works"}
 {"id":"bayhaqi:8464","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (9/ 74)","source":"own-text"}
+{"id":"bayhaqi:8495","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (951)","source":"albani-works"}
+{"id":"bayhaqi:8496","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (951)","source":"albani-works"}
+{"id":"bayhaqi:8520","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"إرواء الغليل (947)","source":"albani-works"}
+{"id":"bayhaqi:8526","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (945)","source":"albani-works"}
+{"id":"bayhaqi:8529","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1781)","source":"albani-works"}
 {"id":"bayhaqi:8530","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (9/ 112)","source":"own-text"}
+{"id":"bayhaqi:8530","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (3868)","source":"albani-works"}
+{"id":"bayhaqi:8532","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (3430)","source":"albani-works"}
+{"id":"bayhaqi:8541","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (964)","source":"albani-works"}
+{"id":"bayhaqi:8553","by":"albani","text":"وهذا إسناد جيد","isnad":"jayyid","scope":"matn","part":true,"ref":"السلسلة الصحيحة (3202)","source":"albani-works"}
+{"id":"bayhaqi:8580","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (584)","source":"albani-works"}
 {"id":"bayhaqi:8597","by":"bayhaqi","text":"وهذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (9/ 146)","source":"own-text"}
+{"id":"bayhaqi:8646","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (966)","source":"albani-works"}
+{"id":"bayhaqi:8654","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4768) | ضعيف الجامع (6174)","source":"albani-works"}
+{"id":"bayhaqi:8661","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4378) | ضعيف الجامع (4896)","source":"albani-works"}
+{"id":"bayhaqi:8667","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (966)","source":"albani-works"}
+{"id":"bayhaqi:8689","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (980)","source":"albani-works"}
+{"id":"bayhaqi:8700","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (992)","source":"albani-works"}
+{"id":"bayhaqi:8704","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (992)","source":"albani-works"}
 {"id":"bayhaqi:8712","by":"bayhaqi","text":"هذا هو المحفوظ عن قتادة عن الحسن عن النبى - ﷺ - مرسلا","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (9/ 216)","source":"own-text"}
+{"id":"bayhaqi:8739","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1230)","source":"albani-works"}
+{"id":"bayhaqi:8741","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (213)","source":"albani-works"}
+{"id":"bayhaqi:8766","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (6003)","source":"albani-works"}
+{"id":"bayhaqi:8767","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (3990)","source":"albani-works"}
+{"id":"bayhaqi:8806","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1003)","source":"albani-works"}
+{"id":"bayhaqi:8828","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (981)","source":"albani-works"}
+{"id":"bayhaqi:8871","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1003)","source":"albani-works"}
+{"id":"bayhaqi:8990","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"إرواء الغليل (1002)","source":"albani-works"}
+{"id":"bayhaqi:8994","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (996)","source":"albani-works"}
+{"id":"bayhaqi:8998","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (211)","source":"albani-works"}
+{"id":"bayhaqi:9001","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","part":true,"ref":"السلسلة الضعيفة (210)","source":"albani-works"}
 {"id":"bayhaqi:9003","by":"bayhaqi","text":"هذا إسناد ضعيف","isnad":"daif","ref":"السنن الكبرى للبيهقي (9/ 381)","source":"own-text"}
+{"id":"bayhaqi:9026","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1047)","source":"albani-works"}
+{"id":"bayhaqi:9027","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1047)","source":"albani-works"}
+{"id":"bayhaqi:9107","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"صحيح الجامع (5058)","source":"albani-works"}
+{"id":"bayhaqi:9111","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الجامع (4435)","source":"albani-works"}
+{"id":"bayhaqi:9121","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (5944)","source":"albani-works"}
+{"id":"bayhaqi:9134","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1012)","source":"albani-works"}
+{"id":"bayhaqi:9182","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (1867)","source":"albani-works"}
+{"id":"bayhaqi:9225","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1037)","source":"albani-works"}
 {"id":"bayhaqi:9254","by":"bayhaqi","text":"هذا منقطع","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (9/ 507)","source":"own-text"}
 {"id":"bayhaqi:9267","by":"bayhaqi","text":"هذا إسناد ضعيف، وما قبله موقوف، وحديث أم الحصين حديث صحيح، وبالله التوفيق","isnad":"daif","ref":"السنن الكبرى للبيهقي (9/ 513)","source":"own-text"}
 {"id":"bayhaqi:9282","by":"bayhaqi","text":"وهذا مرسل جيد","flaws":["mursal"],"qualified":true,"ref":"السنن الكبرى للبيهقي (9/ 521)","source":"own-text"}
+{"id":"bayhaqi:9283","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الجامع (2422)","source":"albani-works"}
 {"id":"bayhaqi:9286","by":"bayhaqi","text":"هذا منقطع","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (9/ 524)","source":"own-text"}
+{"id":"bayhaqi:9304","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3175)","source":"albani-works"}
+{"id":"bayhaqi:9309","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4169) | ضعيف الجامع (4337)","source":"albani-works"}
+{"id":"bayhaqi:9375","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (3954)","source":"albani-works"}
+{"id":"bayhaqi:9376","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3954)","source":"albani-works"}
+{"id":"bayhaqi:9403","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (481)","source":"albani-works"}
+{"id":"bayhaqi:9474","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1085)","source":"albani-works"}
 {"id":"bayhaqi:9487","by":"bayhaqi","text":"وإسناده ضعيف:","isnad":"daif","ref":"السنن الكبرى للبيهقي (10/ 38)","source":"own-text"}
+{"id":"bayhaqi:9510","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (4774)","source":"albani-works"}
+{"id":"bayhaqi:9546","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (404)","source":"albani-works"}
 {"id":"bayhaqi:9547","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (10/ 71)","source":"own-text"}
 {"id":"bayhaqi:9549","by":"bayhaqi","text":"تفرد به موسى بن عبيدة وهو ضعيف، ولم يدرك أخوه عليا - ﵁ -","ref":"السنن الكبرى للبيهقي (10/ 72)","source":"own-text"}
+{"id":"bayhaqi:9675","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1047)","source":"albani-works"}
+{"id":"bayhaqi:9744","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1123) | صحيح الجامع (5502)","source":"albani-works"}
+{"id":"bayhaqi:9763","by":"albani","text":"فالحديث صحيح","hadith":"sahih","scope":"matn","ref":"السلسلة الصحيحة (3046)","source":"albani-works"}
+{"id":"bayhaqi:9790","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (985)","source":"albani-works"}
+{"id":"bayhaqi:9811","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1917) | ضعيف الجامع (5574)","source":"albani-works"}
 {"id":"bayhaqi:9864","by":"bayhaqi","text":"هذا منقطع، وهو يزيد بن نعيم الأسلمى بلا شك، وقد روى ما فى حديثه أو أكثره عن جماعة من أصحاب النبى -ﷺ-","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (10/ 236)","source":"own-text"}
 {"id":"bayhaqi:9880","by":"bayhaqi","text":"هذا هو الصحيح","ref":"السنن الكبرى للبيهقي (10/ 245)","source":"own-text"}
+{"id":"bayhaqi:9884","by":"albani","text":"وجملة القول أن الحديث بمجموع هذه الطرق صحيح بلا ريب","hadith":"sahih","scope":"matn","ref":"السلسلة الصحيحة (2464)","source":"albani-works"}
+{"id":"bayhaqi:9915","by":"albani","text":"منكر بذكر (الإمام)","hadith":"munkar","qualified":true,"scope":"matn","ref":"السلسلة الضعيفة (6554)","source":"albani-works"}
+{"id":"bayhaqi:9944","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1964)","source":"albani-works"}
 {"id":"bayhaqi:9945","by":"bayhaqi","text":"زياد بن سفيان هذا مجهول، والإسناد ضعيف","flaws":["majhul"],"ref":"السنن الكبرى للبيهقي (10/ 279)","source":"own-text"}
+{"id":"bayhaqi:9963","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3899)","source":"albani-works"}
+{"id":"bayhaqi:9968","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الجامع (4003)","source":"albani-works"}
+{"id":"bayhaqi:10036","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1057)","source":"albani-works"}
+{"id":"bayhaqi:10110","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"إرواء الغليل (1031)","source":"albani-works"}
+{"id":"bayhaqi:10162","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6968)","source":"albani-works"}
+{"id":"bayhaqi:10174","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1135)","source":"albani-works"}
+{"id":"bayhaqi:10185","by":"albani","text":"صحيح موقوفا","hadith":"sahih","flaws":["mawquf"],"qualified":true,"scope":"matn","part":true,"ref":"إرواء الغليل (1136)","source":"albani-works"}
+{"id":"bayhaqi:10196","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1009)","source":"albani-works"}
 {"id":"bayhaqi:10368","by":"bayhaqi","text":"هذا إسناد مجهول","flaws":["majhul"],"ref":"السنن الكبرى للبيهقي (10/ 504)","source":"own-text"}
+{"id":"bayhaqi:10369","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (47)","source":"albani-works"}
+{"id":"bayhaqi:10371","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (971)","source":"albani-works"}
+{"id":"bayhaqi:10390","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (1180)","source":"albani-works"}
+{"id":"bayhaqi:10408","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"صحيح الجامع (2545)","source":"albani-works"}
+{"id":"bayhaqi:10414","by":"albani","text":"وهذا إسناد حسن رجاله ثقات","isnad":"hasan","scope":"matn","part":true,"ref":"السلسلة الصحيحة (2271)","source":"albani-works"}
+{"id":"bayhaqi:10418","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (4455)","source":"albani-works"}
+{"id":"bayhaqi:10426","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (6890)","source":"albani-works"}
+{"id":"bayhaqi:10430","by":"albani","text":"وهذا سند صحيح","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (22)","source":"albani-works"}
+{"id":"bayhaqi:10430","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (2691)","source":"albani-works"}
+{"id":"bayhaqi:10437","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (4064)","source":"albani-works"}
+{"id":"bayhaqi:10445","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (763)","source":"albani-works"}
+{"id":"bayhaqi:10459","by":"albani","text":"فالحديث حسن","hadith":"hasan","scope":"matn","ref":"السلسلة الصحيحة (1379) | صحيح الجامع (732)","source":"albani-works"}
 {"id":"bayhaqi:10486","by":"bayhaqi","text":"صالح بن عبد الله منكر الحديث","ref":"السنن الكبرى للبيهقي (10/ 563)","source":"own-text"}
 {"id":"bayhaqi:10496","by":"bayhaqi","text":"هذا هو المحفوظ مرسلا","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (11/ 6)","source":"own-text"}
+{"id":"bayhaqi:10501","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (157)","source":"albani-works"}
+{"id":"bayhaqi:10509","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (900)","source":"albani-works"}
+{"id":"bayhaqi:10515","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1294)","source":"albani-works"}
+{"id":"bayhaqi:10520","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1292)","source":"albani-works"}
+{"id":"bayhaqi:10559","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (2950)","source":"albani-works"}
+{"id":"bayhaqi:10566","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1336)","source":"albani-works"}
+{"id":"bayhaqi:10567","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (5089)","source":"albani-works"}
 {"id":"bayhaqi:10577","by":"bayhaqi","text":"هذا هو الصحيح","ref":"السنن الكبرى للبيهقي (11/ 51)","source":"own-text"}
+{"id":"bayhaqi:10610","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1346)","source":"albani-works"}
+{"id":"bayhaqi:10630","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6930)","source":"albani-works"}
+{"id":"bayhaqi:10643","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6934)","source":"albani-works"}
+{"id":"bayhaqi:10644","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3447)","source":"albani-works"}
 {"id":"bayhaqi:10660","by":"bayhaqi","text":"وهذا مرسل جيد شاهد لما تقدم","flaws":["mursal"],"qualified":true,"ref":"السنن الكبرى للبيهقي (11/ 102)","source":"own-text"}
 {"id":"bayhaqi:10665","by":"bayhaqi","text":"هذا إسناد صحيح؛ ومن أثبت سماع الحسن البصري من سمرة بن جندب عده موصولا، ومن لم يثبته فهو مرسل جيد انضم إلى مرسل سعيد بن المسيب والقاسم بن أبي بزة وقول أبي بكر الصديق - ﵁ -:","isnad":"sahih","ref":"السنن الكبرى للبيهقي (11/ 104)","source":"own-text"}
+{"id":"bayhaqi:10667","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"إرواء الغليل (1351)","source":"albani-works"}
+{"id":"bayhaqi:10691","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1364)","source":"albani-works"}
+{"id":"bayhaqi:10709","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1294)","source":"albani-works"}
+{"id":"bayhaqi:10722","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1364)","source":"albani-works"}
+{"id":"bayhaqi:10726","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1437)","source":"albani-works"}
+{"id":"bayhaqi:10746","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6934)","source":"albani-works"}
+{"id":"bayhaqi:10807","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1292)","source":"albani-works"}
+{"id":"bayhaqi:10815","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1320)","source":"albani-works"}
 {"id":"bayhaqi:10826","by":"bayhaqi","text":"هذا هو المحفوظ مرسل، وقد رواه إسماعيل بن مسلم عن الحسن عن أنس بن مالك","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (11/ 181)","source":"own-text"}
+{"id":"bayhaqi:10836","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1321)","source":"albani-works"}
+{"id":"bayhaqi:10838","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1320)","source":"albani-works"}
+{"id":"bayhaqi:10852","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (3756)","source":"albani-works"}
 {"id":"bayhaqi:10869","by":"bayhaqi","text":"وهذا منقطع","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (11/ 204)","source":"own-text"}
+{"id":"bayhaqi:10928","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (5421)","source":"albani-works"}
+{"id":"bayhaqi:10930","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1308)","source":"albani-works"}
+{"id":"bayhaqi:10958","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1476) | صحيح الجامع (6967)","source":"albani-works"}
+{"id":"bayhaqi:10959","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1292)","source":"albani-works"}
+{"id":"bayhaqi:10963","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (6231)","source":"albani-works"}
+{"id":"bayhaqi:10984","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"صحيح الجامع (3132)","source":"albani-works"}
+{"id":"bayhaqi:10991","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1297)","source":"albani-works"}
+{"id":"bayhaqi:11027","by":"albani","text":"باطل","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (668)","source":"albani-works"}
+{"id":"bayhaqi:11028","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (3908)","source":"albani-works"}
 {"id":"bayhaqi:11033","by":"bayhaqi","text":"هذا منقطع","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (11/ 292)","source":"own-text"}
+{"id":"bayhaqi:11056","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6080)","source":"albani-works"}
+{"id":"bayhaqi:11083","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (4162)","source":"albani-works"}
 {"id":"bayhaqi:11100","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (11/ 329)","source":"own-text"}
+{"id":"bayhaqi:11114","by":"albani","text":"وهذا إسناد صحيح","isnad":"sahih","scope":"matn","part":true,"ref":"السلسلة الصحيحة (1303)","source":"albani-works"}
+{"id":"bayhaqi:11151","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4566)","source":"albani-works"}
 {"id":"bayhaqi:11179","by":"bayhaqi","text":"هذا إسناد ضعيف","isnad":"daif","ref":"السنن الكبرى للبيهقي (11/ 371)","source":"own-text"}
+{"id":"bayhaqi:11185","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5029)","source":"albani-works"}
+{"id":"bayhaqi:11239","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (5464)","source":"albani-works"}
+{"id":"bayhaqi:11242","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (5464)","source":"albani-works"}
+{"id":"bayhaqi:11270","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1342)","source":"albani-works"}
+{"id":"bayhaqi:11276","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (1760)","source":"albani-works"}
 {"id":"bayhaqi:11294","by":"bayhaqi","text":"إسماعيل بن إبراهيم بن مهاجر ضعيف، وأبوه غير قوى، واختلف عليه؛ فروى عنه هكذا، وروى عنه عن أبيه عن مجاهد عن عبد الله بن عمرو مرفوعا ببعض معناه","ref":"السنن الكبرى للبيهقي (11/ 430)","source":"own-text"}
+{"id":"bayhaqi:11313","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (3000) | ضعيف الجامع (1439)","source":"albani-works"}
+{"id":"bayhaqi:11314","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"ضعيف الجامع (5008)","source":"albani-works"}
+{"id":"bayhaqi:11317","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1409)","source":"albani-works"}
+{"id":"bayhaqi:11321","by":"albani","text":"مرسل","flaws":["mursal"],"scope":"matn","part":true,"ref":"إرواء الغليل (1406)","source":"albani-works"}
 {"id":"bayhaqi:11327","by":"bayhaqi","text":"هذا منقطع، وكذلك حديث ابن سيرين","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (11/ 447)","source":"own-text"}
+{"id":"bayhaqi:11329","by":"albani","text":"مرسل","flaws":["mursal"],"scope":"matn","ref":"إرواء الغليل (1406)","source":"albani-works"}
+{"id":"bayhaqi:11335","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (3169)","source":"albani-works"}
 {"id":"bayhaqi:11348","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (11/ 458)","source":"own-text"}
+{"id":"bayhaqi:11378","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1437)","source":"albani-works"}
+{"id":"bayhaqi:11485","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1430)","source":"albani-works"}
+{"id":"bayhaqi:11491","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (291)","source":"albani-works"}
+{"id":"bayhaqi:11498","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1418)","source":"albani-works"}
 {"id":"bayhaqi:11510","by":"bayhaqi","text":"عطاء بن عجلان ضعيف، والروايات في تحمل أبي قتادة دين الميت أصح، والله أعلم","ref":"السنن الكبرى للبيهقي (11/ 553)","source":"own-text"}
+{"id":"bayhaqi:11527","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"إرواء الغليل (1415) | ضعيف الجامع (6309)","source":"albani-works"}
+{"id":"bayhaqi:11554","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4580)","source":"albani-works"}
+{"id":"bayhaqi:11565","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (7110)","source":"albani-works"}
+{"id":"bayhaqi:11593","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"إرواء الغليل (1516)","source":"albani-works"}
 {"id":"bayhaqi:11603","by":"bayhaqi","text":"عمر بن قيس المكي ضعيف لا يحتج به، ومن دونه أيضا ضعيف","ref":"السنن الكبرى للبيهقي (12/ 31)","source":"own-text"}
+{"id":"bayhaqi:11629","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"إرواء الغليل (1516)","source":"albani-works"}
+{"id":"bayhaqi:11664","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1532)","source":"albani-works"}
 {"id":"bayhaqi:11699","by":"bayhaqi","text":"محمد بن الحارث البصرى متروك، ومحمد بن عبد الرحمن البيلمانى ضعيف، ضعفهما يحيى بن معين وغيره من أئمة أهل الحديث","ref":"السنن الكبرى للبيهقي (12/ 85)","source":"own-text"}
 {"id":"bayhaqi:11700","by":"bayhaqi","text":"تفرد به عبد الله بن بزيع وهو ضعيف، ومن دونه إلى شيخ شيخنا لا يحتج بهما","ref":"السنن الكبرى للبيهقي (12/ 86)","source":"own-text"}
+{"id":"bayhaqi:11707","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (4802) | ضعيف الجامع (6293)","source":"albani-works"}
 {"id":"bayhaqi:11710","by":"bayhaqi","text":"هذا هو الصواب، مرسل","ref":"السنن الكبرى للبيهقي (12/ 90)","source":"own-text"}
+{"id":"bayhaqi:11752","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","part":true,"ref":"ضعيف الجامع (2)","source":"albani-works"}
+{"id":"bayhaqi:11764","by":"albani","text":"منكر جدا","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (7023)","source":"albani-works"}
+{"id":"bayhaqi:11764","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (943)","source":"albani-works"}
 {"id":"bayhaqi:11805","by":"bayhaqi","text":"تفرد به عباد بن كثير الرملى وهو ضعيف","ref":"السنن الكبرى للبيهقي (12/ 148)","source":"own-text"}
+{"id":"bayhaqi:11805","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (1067)","source":"albani-works"}
+{"id":"bayhaqi:11807","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (990)","source":"albani-works"}
+{"id":"bayhaqi:11866","by":"albani","text":"وهذا إسناد جيد رجاله ثقات","isnad":"jayyid","scope":"matn","ref":"السلسلة الصحيحة (2801)","source":"albani-works"}
 {"id":"bayhaqi:11868","by":"bayhaqi","text":"وهذا أيضا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (12/ 187)","source":"own-text"}
+{"id":"bayhaqi:11885","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (4299)","source":"albani-works"}
+{"id":"bayhaqi:11898","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (4118)","source":"albani-works"}
+{"id":"bayhaqi:11904","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (6632)","source":"albani-works"}
 {"id":"bayhaqi:11959","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (12/ 230)","source":"own-text"}
 {"id":"bayhaqi:11971","by":"bayhaqi","text":"حارثة هذا ضعيف","ref":"السنن الكبرى للبيهقي (12/ 236)","source":"own-text"}
+{"id":"bayhaqi:11989","by":"albani","text":"فالحديث به حسن عندي","hadith":"hasan","scope":"matn","part":true,"ref":"السلسلة الصحيحة (251)","source":"albani-works"}
+{"id":"bayhaqi:11995","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (3065)","source":"albani-works"}
+{"id":"bayhaqi:11995","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (1591)","source":"albani-works"}
 {"id":"bayhaqi:12004","by":"bayhaqi","text":"هذا مرسل، وبمعناه رواه أيضا يحيى بن سعيد الأنصاري، وهو أيضا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (12/ 252)","source":"own-text"}
+{"id":"bayhaqi:12010","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1582)","source":"albani-works"}
+{"id":"bayhaqi:12028","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الجامع (6282)","source":"albani-works"}
+{"id":"bayhaqi:12029","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الجامع (6282)","source":"albani-works"}
 {"id":"bayhaqi:12035","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (12/ 273)","source":"own-text"}
+{"id":"bayhaqi:12052","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1303)","source":"albani-works"}
+{"id":"bayhaqi:12069","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"إرواء الغليل (1601)","source":"albani-works"}
+{"id":"bayhaqi:12092","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6058)","source":"albani-works"}
+{"id":"bayhaqi:12096","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1607)","source":"albani-works"}
 {"id":"bayhaqi:12137","by":"bayhaqi","text":"هذا مرسل، وقد روى موصولا:","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (12/ 329)","source":"own-text"}
 {"id":"bayhaqi:12142","by":"bayhaqi","text":"هذا منقطع وقد رويناه موصولا:","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (12/ 332)","source":"own-text"}
+{"id":"bayhaqi:12153","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (361)","source":"albani-works"}
+{"id":"bayhaqi:12153","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (645)","source":"albani-works"}
+{"id":"bayhaqi:12195","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1564)","source":"albani-works"}
+{"id":"bayhaqi:12226","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"إرواء الغليل (1558)","source":"albani-works"}
+{"id":"bayhaqi:12281","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (2282)","source":"albani-works"}
+{"id":"bayhaqi:12339","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (1455)","source":"albani-works"}
+{"id":"bayhaqi:12340","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (1474)","source":"albani-works"}
+{"id":"bayhaqi:12353","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1675)","source":"albani-works"}
+{"id":"bayhaqi:12356","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"إرواء الغليل (1715)","source":"albani-works"}
+{"id":"bayhaqi:12370","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5422)","source":"albani-works"}
+{"id":"bayhaqi:12371","by":"albani","text":"ضعيف بهذا اللفظ","hadith":"daif","qualified":true,"scope":"matn","ref":"إرواء الغليل (1672)","source":"albani-works"}
 {"id":"bayhaqi:12372","by":"bayhaqi","text":"إسحاق بن عبد الله لا يحتج به، إلا أن شواهده تقويه، والله أعلم","qualified":true,"ref":"السنن الكبرى للبيهقي (12/ 455)","source":"own-text"}
+{"id":"bayhaqi:12403","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (4653) | ضعيف الجامع (5837)","source":"albani-works"}
+{"id":"bayhaqi:12468","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1690)","source":"albani-works"}
 {"id":"bayhaqi:12479","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (12/ 509)","source":"own-text"}
+{"id":"bayhaqi:12503","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1690)","source":"albani-works"}
 {"id":"bayhaqi:12515","by":"bayhaqi","text":"هذا غير ثابت","ref":"السنن الكبرى للبيهقي (12/ 526)","source":"own-text"}
 {"id":"bayhaqi:12556","by":"bayhaqi","text":"هذا مرسل؛ الشعبى لم يدرك أيام عمر، غير أنه مرسل جيد","flaws":["mursal"],"qualified":true,"ref":"السنن الكبرى للبيهقي (12/ 546)","source":"own-text"}
+{"id":"bayhaqi:12615","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (328)","source":"albani-works"}
 {"id":"bayhaqi:12646","by":"bayhaqi","text":"محمد بن السائب الكلبى لا يحتج به","ref":"السنن الكبرى للبيهقي (12/ 596)","source":"own-text"}
+{"id":"bayhaqi:12646","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"إرواء الغليل (1710)","source":"albani-works"}
+{"id":"bayhaqi:12662","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (6198)","source":"albani-works"}
 {"id":"bayhaqi:12663","by":"bayhaqi","text":"عطاء الخراساني غير قوي","ref":"السنن الكبرى للبيهقي (13/ 6)","source":"own-text"}
+{"id":"bayhaqi:12663","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"إرواء الغليل (1656)","source":"albani-works"}
+{"id":"bayhaqi:12689","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (3419)","source":"albani-works"}
+{"id":"bayhaqi:12761","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1580)","source":"albani-works"}
 {"id":"bayhaqi:12764","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (13/ 59)","source":"own-text"}
+{"id":"bayhaqi:12792","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2365)","source":"albani-works"}
+{"id":"bayhaqi:12794","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"إرواء الغليل (1456)","source":"albani-works"}
 {"id":"bayhaqi:12797","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (13/ 78)","source":"own-text"}
+{"id":"bayhaqi:12816","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (2925)","source":"albani-works"}
+{"id":"bayhaqi:12826","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"صحيح الجامع (6029)","source":"albani-works"}
 {"id":"bayhaqi:12969","by":"bayhaqi","text":"هذا إسناد فيه ضعف، وهو مشهور عند أهل المغازى","isnad":"daif","ref":"السنن الكبرى للبيهقي (13/ 187)","source":"own-text"}
+{"id":"bayhaqi:12988","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (6072)","source":"albani-works"}
 {"id":"bayhaqi:13011","by":"bayhaqi","text":"وهذا هو المحفوظ، مرسل","ref":"السنن الكبرى للبيهقي (13/ 216)","source":"own-text"}
+{"id":"bayhaqi:13011","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الجامع (3698)","source":"albani-works"}
 {"id":"bayhaqi:13087","by":"bayhaqi","text":"إبراهيم بن إسماعيل ومطرف بن مازن ضعيفان، وفى رواية الجماعة عن الزهرى عن ابن المسيب عن جبير كفاية","ref":"السنن الكبرى للبيهقي (13/ 264)","source":"own-text"}
 {"id":"bayhaqi:13162","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (13/ 313)","source":"own-text"}
+{"id":"bayhaqi:13207","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4739)","source":"albani-works"}
+{"id":"bayhaqi:13254","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"إرواء الغليل (859)","source":"albani-works"}
+{"id":"bayhaqi:13283","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (877)","source":"albani-works"}
+{"id":"bayhaqi:13323","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (868)","source":"albani-works"}
+{"id":"bayhaqi:13327","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (7250)","source":"albani-works"}
 {"id":"bayhaqi:13400","by":"bayhaqi","text":"موسى بن عبد الرحمن هذا ضعيف جدا، ولم يثبت في هذا إسناد، والله أعلم","ref":"السنن الكبرى للبيهقي (13/ 468)","source":"own-text"}
+{"id":"bayhaqi:13531","by":"albani","text":"موضوع بهذا التمام","hadith":"mawdu","qualified":true,"scope":"matn","ref":"السلسلة الضعيفة (6285)","source":"albani-works"}
+{"id":"bayhaqi:13576","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1781)","source":"albani-works"}
+{"id":"bayhaqi:13580","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (2509)","source":"albani-works"}
 {"id":"bayhaqi:13581","by":"bayhaqi","text":"وهذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (13/ 585)","source":"own-text"}
+{"id":"bayhaqi:13583","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3124)","source":"albani-works"}
+{"id":"bayhaqi:13586","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (2941)","source":"albani-works"}
+{"id":"bayhaqi:13605","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1784)","source":"albani-works"}
+{"id":"bayhaqi:13607","by":"albani","text":"فالحديث صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"السلسلة الصحيحة (1849) | صحيح الجامع (3330)","source":"albani-works"}
+{"id":"bayhaqi:13617","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (859)","source":"albani-works"}
+{"id":"bayhaqi:13620","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (389)","source":"albani-works"}
+{"id":"bayhaqi:13670","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"إرواء الغليل (1812)","source":"albani-works"}
+{"id":"bayhaqi:13676","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1799)","source":"albani-works"}
 {"id":"bayhaqi:13697","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (14/ 65)","source":"own-text"}
 {"id":"bayhaqi:13711","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (14/ 72)","source":"own-text"}
+{"id":"bayhaqi:13740","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1839)","source":"albani-works"}
+{"id":"bayhaqi:13751","by":"albani","text":"صحيح. دون الجملة الأخيرة","hadith":"sahih","qualified":true,"scope":"matn","ref":"إرواء الغليل (1841)","source":"albani-works"}
+{"id":"bayhaqi:13756","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"إرواء الغليل (1842)","source":"albani-works"}
 {"id":"bayhaqi:13811","by":"bayhaqi","text":"هذا إسناد ضعيف، وليس فيه أنها كانت صغيرة، وللنبى -ﷺ- فى باب النكاح ما ليس لغيره، وكان أولى بالمؤمنين من أنفسهم، وبذلك تولى تزويجها دون عمها العباس بن عبد المطلب إن كان فعل ذلك، والله أعلم","isnad":"daif","qualified":true,"ref":"السنن الكبرى للبيهقي (14/ 130)","source":"own-text"}
+{"id":"bayhaqi:13814","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1828)","source":"albani-works"}
+{"id":"bayhaqi:13834","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (7557)","source":"albani-works"}
+{"id":"bayhaqi:13835","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (7557)","source":"albani-works"}
+{"id":"bayhaqi:13845","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"إرواء الغليل (1933)","source":"albani-works"}
+{"id":"bayhaqi:13846","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"إرواء الغليل (1933)","source":"albani-works"}
+{"id":"bayhaqi:13846","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (2733)","source":"albani-works"}
+{"id":"bayhaqi:13857","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1825)","source":"albani-works"}
+{"id":"bayhaqi:13872","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (2928)","source":"albani-works"}
 {"id":"bayhaqi:13880","by":"bayhaqi","text":"هذا مرسل حسن","flaws":["mursal"],"qualified":true,"ref":"السنن الكبرى للبيهقي (14/ 167)","source":"own-text"}
 {"id":"bayhaqi:13884","by":"bayhaqi","text":"هذا منقطع بين شجاع وابن جريج، حيث لم يسم شجاع بعض أصحابه","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (14/ 169)","source":"own-text"}
 {"id":"bayhaqi:13898","by":"bayhaqi","text":"هذا منقطع، وفيما قبله كفاية","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (14/ 178)","source":"own-text"}
+{"id":"bayhaqi:13903","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"إرواء الغليل (1926)","source":"albani-works"}
+{"id":"bayhaqi:13921","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"إرواء الغليل (1853)","source":"albani-works"}
+{"id":"bayhaqi:13945","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (321)","source":"albani-works"}
+{"id":"bayhaqi:13949","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"إرواء الغليل (1824)","source":"albani-works"}
+{"id":"bayhaqi:13951","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (1092)","source":"albani-works"}
+{"id":"bayhaqi:14010","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2067)","source":"albani-works"}
 {"id":"bayhaqi:14032","by":"bayhaqi","text":"هذا مرسل، وبمعناه ذكره غيره من أهل التفسير","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (14/ 256)","source":"own-text"}
+{"id":"bayhaqi:14078","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (385)","source":"albani-works"}
+{"id":"bayhaqi:14079","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (6331)","source":"albani-works"}
+{"id":"bayhaqi:14080","by":"albani","text":"باطل","hadith":"mawdu","scope":"matn","part":true,"ref":"السلسلة الضعيفة (388)","source":"albani-works"}
+{"id":"bayhaqi:14081","by":"albani","text":"باطل","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (6112)","source":"albani-works"}
 {"id":"bayhaqi:14197","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (14/ 342)","source":"own-text"}
 {"id":"bayhaqi:14198","by":"bayhaqi","text":"هذا موصول","ref":"السنن الكبرى للبيهقي (14/ 342)","source":"own-text"}
+{"id":"bayhaqi:14206","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (2199) | ضعيف الجامع (280)","source":"albani-works"}
+{"id":"bayhaqi:14211","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (279)","source":"albani-works"}
+{"id":"bayhaqi:14230","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2005)","source":"albani-works"}
+{"id":"bayhaqi:14231","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2005)","source":"albani-works"}
+{"id":"bayhaqi:14232","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2005)","source":"albani-works"}
+{"id":"bayhaqi:14233","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2005)","source":"albani-works"}
+{"id":"bayhaqi:14234","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (933)","source":"albani-works"}
+{"id":"bayhaqi:14235","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2005)","source":"albani-works"}
 {"id":"bayhaqi:14247","by":"bayhaqi","text":"هذا مرسل موقوف","flaws":["mawquf","mursal"],"ref":"السنن الكبرى للبيهقي (14/ 368)","source":"own-text"}
+{"id":"bayhaqi:14316","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1037)","source":"albani-works"}
 {"id":"bayhaqi:14358","by":"bayhaqi","text":"هذا غريب بهذا الإسناد إن كان الرقاشى حفظه، والله أعلم","flaws":["gharib"],"qualified":true,"ref":"السنن الكبرى للبيهقي (14/ 429)","source":"own-text"}
 {"id":"bayhaqi:14452","by":"bayhaqi","text":"هذا منقطع","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (14/ 479)","source":"own-text"}
+{"id":"bayhaqi:14488","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (5453)","source":"albani-works"}
+{"id":"bayhaqi:14489","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (5396)","source":"albani-works"}
 {"id":"bayhaqi:14498","by":"bayhaqi","text":"أبو هارون العبدى غير محتج به","ref":"السنن الكبرى للبيهقي (14/ 501)","source":"own-text"}
+{"id":"bayhaqi:14498","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (4376) | ضعيف الجامع (4892)","source":"albani-works"}
+{"id":"bayhaqi:14507","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (1567)","source":"albani-works"}
 {"id":"bayhaqi:14522","by":"bayhaqi","text":"هذا إسناد صحيح، وقد سمى فيه معقل بن سنان وهو صحابى مشهور","isnad":"sahih","ref":"السنن الكبرى للبيهقي (14/ 516)","source":"own-text"}
 {"id":"bayhaqi:14567","by":"bayhaqi","text":"وهذا غير محفوظ، وابن لهيعة غير محتج به","ref":"السنن الكبرى للبيهقي (14/ 538)","source":"own-text"}
+{"id":"bayhaqi:14609","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"صحيح الجامع (5823)","source":"albani-works"}
+{"id":"bayhaqi:14641","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1948)","source":"albani-works"}
+{"id":"bayhaqi:14660","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"إرواء الغليل (1954)","source":"albani-works"}
+{"id":"bayhaqi:14718","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"إرواء الغليل (1951)","source":"albani-works"}
+{"id":"bayhaqi:14741","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (6256)","source":"albani-works"}
+{"id":"bayhaqi:14746","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1978)","source":"albani-works"}
+{"id":"bayhaqi:14757","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5336)","source":"albani-works"}
+{"id":"bayhaqi:14768","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"السلسلة الصحيحة (393)","source":"albani-works"}
+{"id":"bayhaqi:14768","by":"albani","text":"وهذا إسناد صحيح رجاله كلهم ثقات","isnad":"sahih","scope":"matn","part":true,"ref":"السلسلة الصحيحة (393)","source":"albani-works"}
 {"id":"bayhaqi:14774","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (15/ 78)","source":"own-text"}
+{"id":"bayhaqi:14798","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","part":true,"ref":"السلسلة الضعيفة (4198)","source":"albani-works"}
+{"id":"bayhaqi:14798","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الجامع (4415)","source":"albani-works"}
 {"id":"bayhaqi:14800","by":"bayhaqi","text":"إسناده حسن إلا أنه يفارق النثار في المعنى، والله أعلم","isnad":"hasan","qualified":true,"ref":"السنن الكبرى للبيهقي (15/ 92)","source":"own-text"}
 {"id":"bayhaqi:14804","by":"bayhaqi","text":"هذا مرسل جيد","flaws":["mursal"],"qualified":true,"ref":"السنن الكبرى للبيهقي (15/ 94)","source":"own-text"}
 {"id":"bayhaqi:14814","by":"bayhaqi","text":"عيسى بن ميمون ضعيف","ref":"السنن الكبرى للبيهقي (15/ 99)","source":"own-text"}
+{"id":"bayhaqi:14814","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (967)","source":"albani-works"}
+{"id":"bayhaqi:14820","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1998)","source":"albani-works"}
+{"id":"bayhaqi:14823","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (3148)","source":"albani-works"}
+{"id":"bayhaqi:14829","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (3515)","source":"albani-works"}
+{"id":"bayhaqi:14842","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3149)","source":"albani-works"}
+{"id":"bayhaqi:14877","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (429)","source":"albani-works"}
+{"id":"bayhaqi:14878","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (429)","source":"albani-works"}
+{"id":"bayhaqi:14879","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (429)","source":"albani-works"}
+{"id":"bayhaqi:14920","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (6819)","source":"albani-works"}
+{"id":"bayhaqi:14945","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (4611)","source":"albani-works"}
+{"id":"bayhaqi:14976","by":"albani","text":"الحديث صحيح","hadith":"sahih","scope":"matn","ref":"السلسلة الصحيحة (632)","source":"albani-works"}
+{"id":"bayhaqi:15004","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"إرواء الغليل (2040)","source":"albani-works"}
 {"id":"bayhaqi:15007","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (15/ 210)","source":"own-text"}
+{"id":"bayhaqi:15016","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2059)","source":"albani-works"}
 {"id":"bayhaqi:15171","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (15/ 299)","source":"own-text"}
 {"id":"bayhaqi:15190","by":"bayhaqi","text":"وهذا مرسل، وراويه سليمان بن أرقم، وهو ضعيف","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (15/ 311)","source":"own-text"}
+{"id":"bayhaqi:15199","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"إرواء الغليل (2047)","source":"albani-works"}
+{"id":"bayhaqi:15220","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (6290)","source":"albani-works"}
+{"id":"bayhaqi:15232","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (107)","source":"albani-works"}
+{"id":"bayhaqi:15265","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (3651)","source":"albani-works"}
 {"id":"bayhaqi:15312","by":"bayhaqi","text":"هذا إسناد صحيح موصول","isnad":"sahih","ref":"السنن الكبرى للبيهقي (15/ 378)","source":"own-text"}
 {"id":"bayhaqi:15363","by":"bayhaqi","text":"هذا مرسل، وقد مضى موصولا ببعض معناه","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (15/ 407)","source":"own-text"}
 {"id":"bayhaqi:15368","by":"bayhaqi","text":"هذا مرسل، وهو شاهد للموصول قبله","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (15/ 410)","source":"own-text"}
+{"id":"bayhaqi:15388","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4127)","source":"albani-works"}
 {"id":"bayhaqi:15394","by":"bayhaqi","text":"وهذا الحديث بهذا الإسناد باطل؛ يحيى بن صالح الأيلى أحاديثه غير محفوظة","ref":"السنن الكبرى للبيهقي (15/ 434)","source":"own-text"}
+{"id":"bayhaqi:15421","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (1427) | إرواء الغليل (2367)","source":"albani-works"}
+{"id":"bayhaqi:15469","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2059)","source":"albani-works"}
+{"id":"bayhaqi:15537","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2067)","source":"albani-works"}
+{"id":"bayhaqi:15610","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2114)","source":"albani-works"}
+{"id":"bayhaqi:15625","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2129)","source":"albani-works"}
+{"id":"bayhaqi:15657","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (2931) | ضعيف الجامع (1253)","source":"albani-works"}
 {"id":"bayhaqi:15681","by":"bayhaqi","text":"وهذا منقطع","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (15/ 601)","source":"own-text"}
 {"id":"bayhaqi:15771","by":"bayhaqi","text":"هذا مرسل، وروى من وجه آخر:","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (16/ 41)","source":"own-text"}
+{"id":"bayhaqi:15787","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2158)","source":"albani-works"}
 {"id":"bayhaqi:15847","by":"bayhaqi","text":"هذا منقطع، وقد روى موصولا من أوجه أخر، ولا يثبت مثلها","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (16/ 85)","source":"own-text"}
+{"id":"bayhaqi:15852","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"إرواء الغليل (2170)","source":"albani-works"}
+{"id":"bayhaqi:15869","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5191)","source":"albani-works"}
+{"id":"bayhaqi:15897","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (5071)","source":"albani-works"}
+{"id":"bayhaqi:15934","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (3649)","source":"albani-works"}
+{"id":"bayhaqi:15943","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2481)","source":"albani-works"}
+{"id":"bayhaqi:15948","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2365)","source":"albani-works"}
 {"id":"bayhaqi:16016","by":"bayhaqi","text":"هذا خطأ من وجهين؛ أحدهما وصله بذكر ابن عمر فيه، وإنما هو عن ابن البيلمانى عن النبى -ﷺ- مرسلا، والآخر روايته عن إبراهيم عن ربيعة، وإنما يرويه إبراهيم عن ابن المنكدر، والحمل فيه على عمار بن مطر الرهاوى؛ فقد كان يقلب الأسانيد ويسرق الأحاديث، حتى كثر ذلك في رواياته وسقط عن حد الاحتجاج به:","ref":"السنن الكبرى للبيهقي (16/ 180)","source":"own-text"}
+{"id":"bayhaqi:16034","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (6363)","source":"albani-works"}
 {"id":"bayhaqi:16044","by":"bayhaqi","text":"المثنى بن الصباح ضعيف لا يحتج به","ref":"السنن الكبرى للبيهقي (16/ 196)","source":"own-text"}
+{"id":"bayhaqi:16090","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (2638)","source":"albani-works"}
+{"id":"bayhaqi:16093","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2197)","source":"albani-works"}
 {"id":"bayhaqi:16094","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (16/ 223)","source":"own-text"}
+{"id":"bayhaqi:16097","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6374)","source":"albani-works"}
 {"id":"bayhaqi:16122","by":"bayhaqi","text":"هذا غير محفوظ، وقد قيل: عن إسماعيل بن أمية عن سعيد بن المسيب عن النبي -ﷺ-","ref":"السنن الكبرى للبيهقي (16/ 240)","source":"own-text"}
 {"id":"bayhaqi:16138","by":"bayhaqi","text":"هذا منقطع، وقد روى موصولا:","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (16/ 248)","source":"own-text"}
+{"id":"bayhaqi:16169","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (1795)","source":"albani-works"}
 {"id":"bayhaqi:16185","by":"bayhaqi","text":"هذا منقطع، وقد رويناه موصولا ومرسلا فى باب قتل الإمام","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (16/ 277)","source":"own-text"}
+{"id":"bayhaqi:16192","by":"albani","text":"فالحديث حسن عندي بمجموع الطريقين","hadith":"hasan","scope":"matn","ref":"السلسلة الصحيحة (2190) | صحيح الجامع (5414)","source":"albani-works"}
+{"id":"bayhaqi:16194","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"إرواء الغليل (2235)","source":"albani-works"}
 {"id":"bayhaqi:16195","by":"bayhaqi","text":"هذا منقطع","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (16/ 282)","source":"own-text"}
+{"id":"bayhaqi:16206","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2237)","source":"albani-works"}
+{"id":"bayhaqi:16217","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"إرواء الغليل (2199)","source":"albani-works"}
+{"id":"bayhaqi:16255","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"إرواء الغليل (2247)","source":"albani-works"}
+{"id":"bayhaqi:16277","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2285)","source":"albani-works"}
+{"id":"bayhaqi:16312","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (4240)","source":"albani-works"}
 {"id":"bayhaqi:16331","by":"bayhaqi","text":"هذا إسناد ضعيف؛ محمد بن عبيد الله العرزمي والحارث بن نبهان ضعيفان","isnad":"daif","ref":"السنن الكبرى للبيهقي (16/ 351)","source":"own-text"}
+{"id":"bayhaqi:16331","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (4018) | ضعيف الجامع (4005)","source":"albani-works"}
+{"id":"bayhaqi:16360","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2285)","source":"albani-works"}
+{"id":"bayhaqi:16386","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"إرواء الغليل (2250)","source":"albani-works"}
 {"id":"bayhaqi:16500","by":"bayhaqi","text":"وهذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (16/ 430)","source":"own-text"}
 {"id":"bayhaqi:16535","by":"bayhaqi","text":"هذا منقطع، وما قبله محتمل لاستحقاق الدية؛ فإنها بالدم تستحق، والله أعلم","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (16/ 455)","source":"own-text"}
 {"id":"bayhaqi:16578","by":"bayhaqi","text":"إسماعيل بن مسلم ضعيف","ref":"السنن الكبرى للبيهقي (16/ 487)","source":"own-text"}
+{"id":"bayhaqi:16578","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1446)","source":"albani-works"}
+{"id":"bayhaqi:16603","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (4452)","source":"albani-works"}
 {"id":"bayhaqi:16607","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (16/ 502)","source":"own-text"}
+{"id":"bayhaqi:16708","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (1578)","source":"albani-works"}
+{"id":"bayhaqi:16728","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (2504)","source":"albani-works"}
+{"id":"bayhaqi:16762","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (6263)","source":"albani-works"}
+{"id":"bayhaqi:16763","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (6574)","source":"albani-works"}
+{"id":"bayhaqi:16769","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2452)","source":"albani-works"}
 {"id":"bayhaqi:16849","by":"bayhaqi","text":"هذا منقطع بين مكحول ومعاذ","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (17/ 61)","source":"own-text"}
+{"id":"bayhaqi:16849","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (2795)","source":"albani-works"}
 {"id":"bayhaqi:16897","by":"bayhaqi","text":"عمر بن حفص المكي ضعيف","ref":"السنن الكبرى للبيهقي (17/ 91)","source":"own-text"}
 {"id":"bayhaqi:16917","by":"bayhaqi","text":"هذا منقطع، وروي من وجه آخر موصولا، وليس بشئ","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (17/ 104)","source":"own-text"}
+{"id":"bayhaqi:16960","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2471)","source":"albani-works"}
+{"id":"bayhaqi:17006","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2196)","source":"albani-works"}
+{"id":"bayhaqi:17020","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (717)","source":"albani-works"}
+{"id":"bayhaqi:17049","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2341)","source":"albani-works"}
+{"id":"bayhaqi:17101","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2350) | صحيح الترغيب والترهيب (2422)","source":"albani-works"}
 {"id":"bayhaqi:17110","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (17/ 218)","source":"own-text"}
+{"id":"bayhaqi:17139","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (259)","source":"albani-works"}
 {"id":"bayhaqi:17164","by":"bayhaqi","text":"هذا منقطع، وكأنه إن صح، ادعى جهالة فعزره ولم يرجمه، والله أعلم","flaws":["munqati"],"qualified":true,"ref":"السنن الكبرى للبيهقي (17/ 246)","source":"own-text"}
+{"id":"bayhaqi:17167","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (587)","source":"albani-works"}
+{"id":"bayhaqi:17169","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2326)","source":"albani-works"}
+{"id":"bayhaqi:17182","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2326)","source":"albani-works"}
+{"id":"bayhaqi:17211","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2365)","source":"albani-works"}
 {"id":"bayhaqi:17238","by":"bayhaqi","text":"هذا منقطع","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (17/ 287)","source":"own-text"}
+{"id":"bayhaqi:17239","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2410)","source":"albani-works"}
+{"id":"bayhaqi:17241","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2402)","source":"albani-works"}
+{"id":"bayhaqi:17286","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2414)","source":"albani-works"}
+{"id":"bayhaqi:17346","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"إرواء الغليل (2436)","source":"albani-works"}
+{"id":"bayhaqi:17359","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"إرواء الغليل (1516)","source":"albani-works"}
+{"id":"bayhaqi:17380","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"إرواء الغليل (2423)","source":"albani-works"}
+{"id":"bayhaqi:17393","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2196)","source":"albani-works"}
+{"id":"bayhaqi:17421","by":"albani","text":"منكر بجملة: (إسقاء الصغير)","hadith":"munkar","qualified":true,"scope":"matn","ref":"السلسلة الضعيفة (6328)","source":"albani-works"}
+{"id":"bayhaqi:17421","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (4548)","source":"albani-works"}
+{"id":"bayhaqi:17450","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2373)","source":"albani-works"}
+{"id":"bayhaqi:17465","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2375)","source":"albani-works"}
+{"id":"bayhaqi:17471","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4732)","source":"albani-works"}
 {"id":"bayhaqi:17628","by":"bayhaqi","text":"هذا إسناد ضعيف، والمحفوظ موقوف:","isnad":"daif","qualified":true,"ref":"السنن الكبرى للبيهقي (17/ 509)","source":"own-text"}
 {"id":"bayhaqi:17630","by":"bayhaqi","text":"الحجاج بن أرطاة لا يحتج به","ref":"السنن الكبرى للبيهقي (17/ 510)","source":"own-text"}
+{"id":"bayhaqi:17630","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1935)","source":"albani-works"}
+{"id":"bayhaqi:17647","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (4568)","source":"albani-works"}
+{"id":"bayhaqi:17651","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2180)","source":"albani-works"}
+{"id":"bayhaqi:17658","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5524)","source":"albani-works"}
+{"id":"bayhaqi:17717","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2227)","source":"albani-works"}
+{"id":"bayhaqi:17721","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (2586) | ضعيف الجامع (484)","source":"albani-works"}
+{"id":"bayhaqi:17736","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (3607)","source":"albani-works"}
 {"id":"bayhaqi:17753","by":"bayhaqi","text":"أبو جزى والسرى بن إسماعيل ضعيفان","ref":"السنن الكبرى للبيهقي (17/ 577)","source":"own-text"}
+{"id":"bayhaqi:17793","by":"albani","text":"فهو إسناد جيد","isnad":"jayyid","scope":"matn","part":true,"ref":"السلسلة الصحيحة (3190)","source":"albani-works"}
+{"id":"bayhaqi:17808","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6073)","source":"albani-works"}
+{"id":"bayhaqi:17831","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (6300)","source":"albani-works"}
+{"id":"bayhaqi:17836","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1208)","source":"albani-works"}
 {"id":"bayhaqi:17845","by":"bayhaqi","text":"هذا مرسل، وكذلك ما قبله","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (18/ 63)","source":"own-text"}
+{"id":"bayhaqi:17881","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (4481)","source":"albani-works"}
+{"id":"bayhaqi:17885","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1199)","source":"albani-works"}
 {"id":"bayhaqi:17894","by":"bayhaqi","text":"وهذا مرسل جيد","flaws":["mursal"],"qualified":true,"ref":"السنن الكبرى للبيهقي (18/ 92)","source":"own-text"}
+{"id":"bayhaqi:18000","by":"albani","text":"وهذا إسناد حسن إن شاء الله تعالى","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (2561)","source":"albani-works"}
 {"id":"bayhaqi:18018","by":"bayhaqi","text":"وهذا منقطع ولا تقوم به الحجة","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (18/ 175)","source":"own-text"}
+{"id":"bayhaqi:18025","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1234)","source":"albani-works"}
 {"id":"bayhaqi:18028","by":"bayhaqi","text":"وهذا منقطع وإسناده ضعيف","isnad":"daif","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (18/ 182)","source":"own-text"}
+{"id":"bayhaqi:18098","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (1795)","source":"albani-works"}
 {"id":"bayhaqi:18123","by":"bayhaqi","text":"وهذا إسناد ضعيف لا يحتج بمثله","isnad":"daif","ref":"السنن الكبرى للبيهقي (18/ 245)","source":"own-text"}
+{"id":"bayhaqi:18139","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"إرواء الغليل (1204)","source":"albani-works"}
 {"id":"bayhaqi:18207","by":"bayhaqi","text":"وهذا أيضا منقطع وضعيف","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (18/ 301)","source":"own-text"}
 {"id":"bayhaqi:18252","by":"bayhaqi","text":"هذا إسناد فيه ضعف، وقد روى من وجه آخر عن ميمون بن مهران عن النبى - ﷺ - مرسلا","isnad":"daif","ref":"السنن الكبرى للبيهقي (18/ 331)","source":"own-text"}
+{"id":"bayhaqi:18252","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"إرواء الغليل (2424)","source":"albani-works"}
 {"id":"bayhaqi:18302","by":"bayhaqi","text":"هذا منقطع؛ قبيصة لم يدرك عمر، وقتادة عن على منقطع","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (18/ 364)","source":"own-text"}
 {"id":"bayhaqi:18306","by":"bayhaqi","text":"ياسين بن معاذ الزيات كوفي ضعيف جرحه يحيى بن معين والبخاري وغيرهما من الحفاظ","ref":"السنن الكبرى للبيهقي (18/ 366)","source":"own-text"}
+{"id":"bayhaqi:18333","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1717)","source":"albani-works"}
+{"id":"bayhaqi:18368","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (5276)","source":"albani-works"}
+{"id":"bayhaqi:18543","by":"albani","text":"الحديث صحيح لغيره","hadith":"sahih","scope":"matn","part":true,"ref":"السلسلة الصحيحة (902)","source":"albani-works"}
 {"id":"bayhaqi:18706","by":"bayhaqi","text":"هذا لا يثبت بهذا الإسناد","ref":"السنن الكبرى للبيهقي (19/ 38)","source":"own-text"}
 {"id":"bayhaqi:18709","by":"bayhaqi","text":"هذا منقطع، وليس الرواية الموصولة، وروي من وجه آخر منقطعا:","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (19/ 40)","source":"own-text"}
 {"id":"bayhaqi:18718","by":"bayhaqi","text":"وهذا منقطع","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (19/ 44)","source":"own-text"}
+{"id":"bayhaqi:18782","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (5053)","source":"albani-works"}
+{"id":"bayhaqi:18956","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"غاية المرام (41)","source":"albani-works"}
+{"id":"bayhaqi:18958","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (540)","source":"albani-works"}
+{"id":"bayhaqi:19026","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1533)","source":"albani-works"}
+{"id":"bayhaqi:19055","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1153)","source":"albani-works"}
+{"id":"bayhaqi:19103","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3884)","source":"albani-works"}
+{"id":"bayhaqi:19104","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (65)","source":"albani-works"}
+{"id":"bayhaqi:19105","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (64)","source":"albani-works"}
+{"id":"bayhaqi:19144","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1154)","source":"albani-works"}
+{"id":"bayhaqi:19166","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (1795)","source":"albani-works"}
+{"id":"bayhaqi:19189","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1137)","source":"albani-works"}
 {"id":"bayhaqi:19190","by":"bayhaqi","text":"عمرو بن خالد ضعيف","ref":"السنن الكبرى للبيهقي (19/ 326)","source":"own-text"}
+{"id":"bayhaqi:19190","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (6829)","source":"albani-works"}
 {"id":"bayhaqi:19200","by":"bayhaqi","text":"هذا مرسل، وإجماع أكثر الأمة عليه يؤكده","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (19/ 330)","source":"own-text"}
+{"id":"bayhaqi:19208","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (539)","source":"albani-works"}
+{"id":"bayhaqi:19235","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1156)","source":"albani-works"}
+{"id":"bayhaqi:19258","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1161)","source":"albani-works"}
+{"id":"bayhaqi:19259","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (6118)","source":"albani-works"}
+{"id":"bayhaqi:19283","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (4106) | ضعيف الجامع (3595)","source":"albani-works"}
+{"id":"bayhaqi:19309","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (1814)","source":"albani-works"}
+{"id":"bayhaqi:19325","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (5100)","source":"albani-works"}
+{"id":"bayhaqi:19330","by":"albani","text":"حسن إن شاء الله","hadith":"hasan","scope":"matn","ref":"إرواء الغليل (1173)","source":"albani-works"}
 {"id":"bayhaqi:19335","by":"bayhaqi","text":"هذا مرسل؛ ابن أبي زكريا لم يسمع من أبى الدرداء","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (19/ 398)","source":"own-text"}
+{"id":"bayhaqi:19335","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (5460)","source":"albani-works"}
+{"id":"bayhaqi:19382","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2485)","source":"albani-works"}
+{"id":"bayhaqi:19385","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2488)","source":"albani-works"}
+{"id":"bayhaqi:19386","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2488)","source":"albani-works"}
+{"id":"bayhaqi:19401","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6968)","source":"albani-works"}
+{"id":"bayhaqi:19403","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (879)","source":"albani-works"}
+{"id":"bayhaqi:19435","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2499)","source":"albani-works"}
+{"id":"bayhaqi:19462","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2484)","source":"albani-works"}
+{"id":"bayhaqi:19479","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2484)","source":"albani-works"}
+{"id":"bayhaqi:19514","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2539)","source":"albani-works"}
+{"id":"bayhaqi:19562","by":"albani","text":"وهذا إسناد حسن رجاله ثقات","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (622)","source":"albani-works"}
 {"id":"bayhaqi:19567","by":"bayhaqi","text":"سليمان بن أرقم ضعيف","ref":"السنن الكبرى للبيهقي (19/ 512)","source":"own-text"}
+{"id":"bayhaqi:19567","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1524)","source":"albani-works"}
 {"id":"bayhaqi:19568","by":"bayhaqi","text":"عطاف بن خالد ضعيف","ref":"السنن الكبرى للبيهقي (19/ 513)","source":"own-text"}
+{"id":"bayhaqi:19568","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1411) | ضعيف الجامع (1889) | ضعيف الجامع (1906)","source":"albani-works"}
+{"id":"bayhaqi:19606","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (4442) | ضعيف الجامع (5067)","source":"albani-works"}
+{"id":"bayhaqi:19647","by":"albani","text":"وهذا سند صحيح على شرط الشيخين","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (2522)","source":"albani-works"}
+{"id":"bayhaqi:19653","by":"albani","text":"شاذ","hadith":"shadh","scope":"matn","part":true,"ref":"السلسلة الضعيفة (1532)","source":"albani-works"}
 {"id":"bayhaqi:19657","by":"bayhaqi","text":"عبد الجبار بن عمر غير محتج به","ref":"السنن الكبرى للبيهقي (19/ 559)","source":"own-text"}
 {"id":"bayhaqi:19690","by":"bayhaqi","text":"هذا إسناد مجهول لا تقوم بمثله الحجة","flaws":["majhul"],"ref":"السنن الكبرى للبيهقي (19/ 579)","source":"own-text"}
+{"id":"bayhaqi:19700","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5382)","source":"albani-works"}
 {"id":"bayhaqi:19707","by":"bayhaqi","text":"ليس هذا بالقوي","ref":"السنن الكبرى للبيهقي (19/ 588)","source":"own-text"}
 {"id":"bayhaqi:19732","by":"bayhaqi","text":"هذا منقطع","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (19/ 599)","source":"own-text"}
 {"id":"bayhaqi:19750","by":"bayhaqi","text":"عبد الله بن مروان هذا مجهول","flaws":["majhul"],"ref":"السنن الكبرى للبيهقي (19/ 613)","source":"own-text"}
 {"id":"bayhaqi:19757","by":"bayhaqi","text":"هذا موقوف","flaws":["mawquf"],"ref":"السنن الكبرى للبيهقي (19/ 617)","source":"own-text"}
+{"id":"bayhaqi:19770","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (6838)","source":"albani-works"}
 {"id":"bayhaqi:19772","by":"bayhaqi","text":"هذا حديث ضعيف؛ عيسى بن إبراهيم الهاشمي هذا من شيوخ بقية منكر الحديث، ضعفه يحيى بن معين والبخاري وغيرهما","hadith":"daif","ref":"السنن الكبرى للبيهقي (20/ 13)","source":"own-text"}
+{"id":"bayhaqi:19778","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1506)","source":"albani-works"}
+{"id":"bayhaqi:19779","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1506)","source":"albani-works"}
+{"id":"bayhaqi:19820","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6960)","source":"albani-works"}
 {"id":"bayhaqi:19825","by":"bayhaqi","text":"وهذا منقطع","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (20/ 43)","source":"own-text"}
+{"id":"bayhaqi:19852","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2560)","source":"albani-works"}
+{"id":"bayhaqi:19853","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2560)","source":"albani-works"}
+{"id":"bayhaqi:19858","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2561)","source":"albani-works"}
+{"id":"bayhaqi:19862","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2563)","source":"albani-works"}
+{"id":"bayhaqi:19898","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5391)","source":"albani-works"}
 {"id":"bayhaqi:19908","by":"bayhaqi","text":"هذا منقطع، فإن كان فى الأصل صحيحا، فالمقصود منه البيان أن الذنب وإن عظم لم يكن موجبا للنار متى ما صحت العقيدة، وكان ممن سبقت له المغفرة، وليس هذا التعيين لأحد بعد النبى -ﷺ-","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (20/ 89)","source":"own-text"}
 {"id":"bayhaqi:19949","by":"bayhaqi","text":"تفرد به حميد بن مالك وهو مجهول، واختلف عليه فى إسناده، فقيل هكذا","flaws":["majhul"],"ref":"السنن الكبرى للبيهقي (20/ 115)","source":"own-text"}
 {"id":"bayhaqi:19950","by":"bayhaqi","text":"هذا موقوف","flaws":["mawquf"],"ref":"السنن الكبرى للبيهقي (20/ 116)","source":"own-text"}
 {"id":"bayhaqi:20010","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (20/ 148)","source":"own-text"}
+{"id":"bayhaqi:20011","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (7120)","source":"albani-works"}
+{"id":"bayhaqi:20013","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (7120)","source":"albani-works"}
 {"id":"bayhaqi:20018","by":"bayhaqi","text":"هذا إسناد ضعيف، وما قبله ليس بالقوى","isnad":"daif","ref":"السنن الكبرى للبيهقي (20/ 152)","source":"own-text"}
+{"id":"bayhaqi:20040","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"إرواء الغليل (2047)","source":"albani-works"}
+{"id":"bayhaqi:20076","by":"albani","text":"وهذا سند حسن إن شاء الله تعالى","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (2859)","source":"albani-works"}
+{"id":"bayhaqi:20086","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2590)","source":"albani-works"}
+{"id":"bayhaqi:20088","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2590)","source":"albani-works"}
+{"id":"bayhaqi:20089","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2590)","source":"albani-works"}
+{"id":"bayhaqi:20092","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"إرواء الغليل (2587)","source":"albani-works"}
 {"id":"bayhaqi:20095","by":"bayhaqi","text":"وهذا منقطع؛ الزبير الحنظلى لم يسمع من عمران","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (20/ 189)","source":"own-text"}
+{"id":"bayhaqi:20095","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"إرواء الغليل (2587)","source":"albani-works"}
 {"id":"bayhaqi:20100","by":"bayhaqi","text":"وهذا إسناد موصول إلا أن الأمر بالتكفير عن يمينه موقوف فيه على عمران وسمرة، وأما الهياج بن عمران فإنه مختلف فى اسمه فقيل هكذا، وقيل حيان بن عمران البرجمى","flaws":["mawquf"],"qualified":true,"ref":"السنن الكبرى للبيهقي (20/ 192)","source":"own-text"}
+{"id":"bayhaqi:20102","by":"albani","text":"وهذا إسناد صحيح رجاله كلهم ثقات","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (479)","source":"albani-works"}
+{"id":"bayhaqi:20102","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (1982)","source":"albani-works"}
 {"id":"bayhaqi:20103","by":"bayhaqi","text":"هذا إسناد صحيح","isnad":"sahih","ref":"السنن الكبرى للبيهقي (20/ 194)","source":"own-text"}
+{"id":"bayhaqi:20117","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2591)","source":"albani-works"}
 {"id":"bayhaqi:20148","by":"bayhaqi","text":"هذا إسناد ضعيف","isnad":"daif","ref":"السنن الكبرى للبيهقي (20/ 221)","source":"own-text"}
 {"id":"bayhaqi:20151","by":"bayhaqi","text":"ولا يصح سماع الحسن من عمران، ففيه إرسال، والله أعلم","ref":"السنن الكبرى للبيهقي (20/ 222)","source":"own-text"}
+{"id":"bayhaqi:20162","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (971)","source":"albani-works"}
+{"id":"bayhaqi:20190","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1186)","source":"albani-works"}
 {"id":"bayhaqi:20227","by":"bayhaqi","text":"هذا مرسل، وهو الصحيح","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (20/ 265)","source":"own-text"}
+{"id":"bayhaqi:20239","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5696)","source":"albani-works"}
+{"id":"bayhaqi:20240","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5695)","source":"albani-works"}
 {"id":"bayhaqi:20241","by":"bayhaqi","text":"هذا هو المحفوظ مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (20/ 272)","source":"own-text"}
+{"id":"bayhaqi:20247","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1142)","source":"albani-works"}
 {"id":"bayhaqi:20294","by":"bayhaqi","text":"العلاء بن كثير هذا شامي منكر الحديث","ref":"السنن الكبرى للبيهقي (20/ 298)","source":"own-text"}
+{"id":"bayhaqi:20296","by":"albani","text":"وهذا إسناد حسن رجاله ثقات","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (1795)","source":"albani-works"}
 {"id":"bayhaqi:20308","by":"bayhaqi","text":"تفرد به القاسم العمري وهو ضعيف، والحديث الصحيح في الباب قبله يؤدي معناه","ref":"السنن الكبرى للبيهقي (20/ 306)","source":"own-text"}
+{"id":"bayhaqi:20308","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (6209)","source":"albani-works"}
 {"id":"bayhaqi:20410","by":"bayhaqi","text":"محمد بن الفرات الكوفي ضعيف","ref":"السنن الكبرى للبيهقي (20/ 360)","source":"own-text"}
 {"id":"bayhaqi:20474","by":"bayhaqi","text":"هذا مرسل، وقد رويناه في كتاب الصلح موصولا","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (20/ 394)","source":"own-text"}
+{"id":"bayhaqi:20478","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (6076)","source":"albani-works"}
+{"id":"bayhaqi:20481","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (1827)","source":"albani-works"}
 {"id":"bayhaqi:20489","by":"bayhaqi","text":"هذا إسناد فيه ضعف","isnad":"daif","ref":"السنن الكبرى للبيهقي (20/ 402)","source":"own-text"}
 {"id":"bayhaqi:20515","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (20/ 416)","source":"own-text"}
 {"id":"bayhaqi:20597","by":"bayhaqi","text":"هذا إسناد فيه ضعف","isnad":"daif","ref":"السنن الكبرى للبيهقي (20/ 459)","source":"own-text"}
+{"id":"bayhaqi:20602","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"إرواء الغليل (2669)","source":"albani-works"}
+{"id":"bayhaqi:20603","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"إرواء الغليل (2669)","source":"albani-works"}
+{"id":"bayhaqi:20613","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الجامع (1238)","source":"albani-works"}
+{"id":"bayhaqi:20628","by":"albani","text":"الحديث صحيح","hadith":"sahih","scope":"matn","ref":"السلسلة الصحيحة (3458)","source":"albani-works"}
 {"id":"bayhaqi:20630","by":"bayhaqi","text":"هذا موقوف وهو الصحيح","flaws":["mawquf"],"ref":"السنن الكبرى للبيهقي (20/ 476)","source":"own-text"}
 {"id":"bayhaqi:20631","by":"bayhaqi","text":"هذا منقطع فيما بين الثقفي وعمر -﵁-","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (20/ 476)","source":"own-text"}
 {"id":"bayhaqi:20653","by":"bayhaqi","text":"عمر بن راشد هذا ليس بالقوي؛ قد ضعفه أحمد بن حنبل ويحيى بن معين وغيرهما من أئمة أهل النقل","ref":"السنن الكبرى للبيهقي (20/ 488)","source":"own-text"}
 {"id":"bayhaqi:20698","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (20/ 514)","source":"own-text"}
 {"id":"bayhaqi:20761","by":"bayhaqi","text":"هذا منقطع","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (20/ 542)","source":"own-text"}
+{"id":"bayhaqi:20776","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"إرواء الغليل (2642)","source":"albani-works"}
 {"id":"bayhaqi:20777","by":"bayhaqi","text":"هذا إسناد صحيح إلا أنه منقطع، وهو مع ما روينا عن عمر في القسامة، يؤكد أحدهما صاحبه فيما اجتمعا فيه من مذهب عمر -﵁- في رد اليمين على المدعي، وفي هذا المرسل زيادة مذهب عثمان والمقداد -﵄-، والله أعلم","isnad":"sahih","flaws":["munqati"],"qualified":true,"ref":"السنن الكبرى للبيهقي (20/ 551)","source":"own-text"}
+{"id":"bayhaqi:20811","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (3649)","source":"albani-works"}
 {"id":"bayhaqi:20817","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (21/ 27)","source":"own-text"}
+{"id":"bayhaqi:20841","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (1878)","source":"albani-works"}
+{"id":"bayhaqi:20847","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (4168)","source":"albani-works"}
+{"id":"bayhaqi:20881","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1094) | ضعيف الجامع (1904)","source":"albani-works"}
+{"id":"bayhaqi:20895","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"صحيح الجامع (7237)","source":"albani-works"}
 {"id":"bayhaqi:20954","by":"bayhaqi","text":"هذا مرسل حسن وله شواهد","flaws":["mursal"],"qualified":true,"ref":"السنن الكبرى للبيهقي (21/ 94)","source":"own-text"}
+{"id":"bayhaqi:20984","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (1748)","source":"albani-works"}
 {"id":"bayhaqi:21004","by":"bayhaqi","text":"هذا مرسل","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (21/ 117)","source":"own-text"}
+{"id":"bayhaqi:21021","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (1782)","source":"albani-works"}
+{"id":"bayhaqi:21031","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (1748)","source":"albani-works"}
+{"id":"bayhaqi:21118","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5838)","source":"albani-works"}
 {"id":"bayhaqi:21168","by":"bayhaqi","text":"هذا مرسل، وهو يؤكد ما قبله","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (21/ 204)","source":"own-text"}
+{"id":"bayhaqi:21201","by":"albani","text":"وهذا إسناد حسن رجاله كلهم ثقات","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (845)","source":"albani-works"}
 {"id":"bayhaqi:21220","by":"bayhaqi","text":"هذا هو المحفوظ؛ حديث همام عن فرقد، وأخطأ فيه بعضهم على همام؛ فقال: عنه عن قتادة عن يزيد","ref":"السنن الكبرى للبيهقي (21/ 230)","source":"own-text"}
+{"id":"bayhaqi:21262","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (6682)","source":"albani-works"}
+{"id":"bayhaqi:21337","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (2158)","source":"albani-works"}
+{"id":"bayhaqi:21397","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1654)","source":"albani-works"}
 {"id":"bayhaqi:21412","by":"bayhaqi","text":"وهذا منقطع، وراويه الحجاج بن أرطاة، وهو غير محتج به","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (21/ 341)","source":"own-text"}
+{"id":"bayhaqi:21419","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1654)","source":"albani-works"}
+{"id":"bayhaqi:21443","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1746)","source":"albani-works"}
+{"id":"bayhaqi:21444","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1746)","source":"albani-works"}
+{"id":"bayhaqi:21455","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"إرواء الغليل (1752)","source":"albani-works"}
+{"id":"bayhaqi:21460","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6939)","source":"albani-works"}
+{"id":"bayhaqi:21461","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (7157)","source":"albani-works"}
+{"id":"bayhaqi:21463","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (7157)","source":"albani-works"}
 {"id":"bayhaqi:21464","by":"bayhaqi","text":"هذا وهم من يحيى بن سليم أو من دونه، فى الإسناد والمتن جميعا، فإن الحفاظ إنما رووه عن عبيد الله بن عمر عن عبد الله بن دينار عن ابن عمر عن النبى -ﷺ- أنه نهى عن بيع الولاء وعن هبته","ref":"السنن الكبرى للبيهقي (21/ 370)","source":"own-text"}
+{"id":"bayhaqi:21464","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (7157)","source":"albani-works"}
 {"id":"bayhaqi:21481","by":"bayhaqi","text":"هذا مرسل، وفيه تأكيد لقول ابن عباس فى نسخ آية المعاقدة فى الميراث، ولكن يوصى له، ويحسن إليه","flaws":["mursal"],"qualified":true,"ref":"السنن الكبرى للبيهقي (21/ 378)","source":"own-text"}
+{"id":"bayhaqi:21490","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (6033)","source":"albani-works"}
 {"id":"bayhaqi:21515","by":"bayhaqi","text":"هذا مرسل، وقد روى من أوجه أخر مرسلا، وبعضها يؤكد بعضا، وقد مضى ذلك بشواهده مع قول على وزيد -﵄- فيه فى كتاب الفرائض","flaws":["mursal"],"ref":"السنن الكبرى للبيهقي (21/ 395)","source":"own-text"}
+{"id":"bayhaqi:21535","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1690)","source":"albani-works"}
 {"id":"bayhaqi:21550","by":"bayhaqi","text":"هذا إسناد صحيح، ويحتمل أن يكون الأسود حدثه عن عمر وابن مسعود جميعا، والله أعلم","isnad":"sahih","ref":"السنن الكبرى للبيهقي (21/ 410)","source":"own-text"}
+{"id":"bayhaqi:21564","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (747)","source":"albani-works"}
+{"id":"bayhaqi:21639","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1256)","source":"albani-works"}
+{"id":"bayhaqi:21664","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"إرواء الغليل (1674)","source":"albani-works"}
+{"id":"bayhaqi:21674","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"إرواء الغليل (1770)","source":"albani-works"}
+{"id":"bayhaqi:21689","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (650)","source":"albani-works"}
 {"id":"bayhaqi:21812","by":"bayhaqi","text":"أبو بكر ابن أبى سبرة ضعيف لا يحتج به، إلا أنه قد روى عن غيره عن حسين بهذا اللفظ","qualified":true,"ref":"السنن الكبرى للبيهقي (21/ 528)","source":"own-text"}
 {"id":"bayhaqi:21817","by":"bayhaqi","text":"وهو ضعيف","general":"daif","ref":"السنن الكبرى للبيهقي (21/ 531)","source":"own-text"}
 {"id":"bayhaqi:21818","by":"bayhaqi","text":"هذا منقطع","flaws":["munqati"],"ref":"السنن الكبرى للبيهقي (21/ 532)","source":"own-text"}
+{"id":"bayhaqi:21821","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (1777)","source":"albani-works"}

@@ -106,7 +106,8 @@ class Files(unittest.TestCase):
     def test_class_has_its_word_in_the_text(self):
         """تصنيف لا توجد كلمته في نص الحكم خطأ، إلا المقتطع وما صُحّح بقيد."""
         fixed = {k for k, f in load_fixes().items() if "set" in f}
-        also = {"daif": r"|ليس\b.*\bب(?:القوي|ذاك)|له بالضعف|ضغيف", "sahih": "|له بالصحة", "hasan": "|له بالحسن"}   # الرموز من الجامع الصغير
+        also = {"daif": r"|ليس\b.*\bب(?:القوي|ذاك)|له بالضعف|ضغيف", "sahih": "|له بالصحة", "hasan": "|له بالحسن",
+                "mawdu": "|كذب", "daif_jiddan": "|ضعيف الإسناد جدا"}   # الرموز من الجامع الصغير
         word = {k: re.compile(p + also.get(k, "")) for p, k in GRADES}
         bad = []
         for r in rows():
@@ -126,8 +127,8 @@ class Files(unittest.TestCase):
         "darimi": (3377, "50275e68b55754a4"),
         "hakim": (8037, "28f6444c79395d21"),
         "ibnabishaybah": (20637, "41f3c82423e5b5b2"),
-        "ibnhibban": (6271, "b5becb1a756ee76b"),
-        "ibnkhuzaymah": (1581, "4b7fab221fc709e9"),
+        "ibnhibban": (6308, "f915f84af9a4556f"),
+        "ibnkhuzaymah": (1582, "66a5e4ad75d373f6"),
         "ibnmajah": (4298, "89ae16cf09ae42ae"),
         "tirmidhi": (3377, "cadbb50b99ab30ad"),
     }

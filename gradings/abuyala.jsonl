@@ -69,6 +69,7 @@
 {"id":"abuyala:72","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:73","by":"husayn_asad","text":"إسناده تالف","isnad":"daif_jiddan"}
 {"id":"abuyala:73","by":"haythami","text":"رواه أبو يعلى والطبراني في الأوسط، وفيه جارية بن الهرم الفقيمي، وهو متروك الحديث.","qualified":true,"ref":"مجمع الزوائد (615)","source":"majma-zawaid"}
+{"id":"abuyala:73","by":"albani","text":"منكر جدا بذكر: (الرد)","hadith":"munkar","qualified":true,"scope":"matn","ref":"السلسلة الضعيفة (6774)","source":"albani-works"}
 {"id":"abuyala:74","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:75","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:76","by":"husayn_asad","text":"أخرجه البخاري"}
@@ -79,7 +80,9 @@
 {"id":"abuyala:81","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:82","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:83","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:83","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (1730)","source":"albani-works"}
 {"id":"abuyala:84","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:84","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (1730)","source":"albani-works"}
 {"id":"abuyala:85","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:85","by":"haythami","text":"رواه أبو يعلى، والبزار، وفيه محمد بن إسماعيل الوساوسي، وهو ضعيف جدا.","qualified":true,"ref":"مجمع الزوائد (4583)","source":"majma-zawaid"}
 {"id":"abuyala:89","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -138,12 +141,14 @@
 {"id":"abuyala:135","by":"husayn_asad","text":"إسناده ضعيف لانقطاعه","isnad":"daif","flaws":["munqati"]}
 {"id":"abuyala:136","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:136","by":"haythami","text":"رواه أبو يعلى، وفيه عثمان بن مطر، وهو ضعيف.","ref":"مجمع الزوائد (17574)","source":"majma-zawaid"}
+{"id":"abuyala:136","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"ضعيف الجامع (3795)","source":"albani-works"}
 {"id":"abuyala:137","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:138","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:139","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:140","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:142","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:143","by":"husayn_asad","text":"رجاله ثقات"}
+{"id":"abuyala:143","by":"albani","text":"الحديث صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"السلسلة الصحيحة (430)","source":"albani-works"}
 {"id":"abuyala:144","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:145","by":"husayn_asad","text":"رجاله رجال الصحيح"}
 {"id":"abuyala:146","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -170,6 +175,7 @@
 {"id":"abuyala:166","by":"husayn_asad","text":"رجاله رجال الصحيح"}
 {"id":"abuyala:167","by":"husayn_asad","text":"رجاله رجال الصحيح"}
 {"id":"abuyala:167","by":"haythami","text":"رواه أبو يعلى، ورجاله موثقون.","ref":"مجمع الزوائد (4555)","source":"majma-zawaid"}
+{"id":"abuyala:167","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (847)","source":"albani-works"}
 {"id":"abuyala:168","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:169","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:169","by":"haythami","text":"رواه أبو يعلى ورجاله ثقات.","ref":"مجمع الزوائد (10778)","source":"majma-zawaid"}
@@ -412,6 +418,7 @@
 {"id":"abuyala:401","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:402","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:403","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"abuyala:403","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (5594)","source":"albani-works"}
 {"id":"abuyala:404","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:405","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:406","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -507,6 +514,7 @@
 {"id":"abuyala:487","by":"haythami","text":"رواه أبو يعلى، وفيه صالح بن موسى الطلحي، وهو متروك.","ref":"مجمع الزوائد (6045)","source":"majma-zawaid"}
 {"id":"abuyala:488","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:488","by":"haythami","text":"رواه أبو يعلى والبزار ورجاله رجال الصحيح، وزاد البزار في أوله: \" «ألا أدلكم على ما يكفر الله به الخطايا» \"، وزاد في أحد طريقيه رجلا وهو أبو العياس غير مسمى وقال: إنه مجهول، قلت: أبو العياس بالياء المثناة آخر الحروف والسين المهملة.","qualified":true,"ref":"مجمع الزوائد (2122)","source":"majma-zawaid"}
+{"id":"abuyala:488","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (191) | صحيح الترغيب والترهيب (449) | صحيح الترغيب والترهيب (313) | صحيح الجامع (926)","source":"albani-works"}
 {"id":"abuyala:489","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:489","by":"haythami","text":"رواه أبو يعلى، ورجاله ثقات.","ref":"مجمع الزوائد (9955)","source":"majma-zawaid"}
 {"id":"abuyala:490","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -515,6 +523,7 @@
 {"id":"abuyala:494","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:495","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:495","by":"haythami","text":"رواه أبو يعلى، ورجاله رجال الصحيح خلا عاصم بن حمزة وهو ثقة ثبت.","qualified":true,"ref":"مجمع الزوائد (3389)","source":"majma-zawaid"}
+{"id":"abuyala:495","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (6232)","source":"albani-works"}
 {"id":"abuyala:496","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:497","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:497","by":"haythami","text":"رواه أحمد وأبو يعلى وفيه الحارث وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (3595)","source":"majma-zawaid"}
@@ -524,6 +533,7 @@
 {"id":"abuyala:501","by":"haythami","text":"رواه أبو يعلى، وفيه محمد بن القاسم أبو إبراهيم، وثقه ابن معين، وضعفه أحمد وكذبه.","ref":"مجمع الزوائد (8326)","source":"majma-zawaid"}
 {"id":"abuyala:502","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:502","by":"haythami","text":"رواه أبو يعلى، وفيه راو لم يسم، وبقية رجاله ثقات.","ref":"مجمع الزوائد (18246)","source":"majma-zawaid"}
+{"id":"abuyala:502","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الترغيب والترهيب (1269)","source":"albani-works"}
 {"id":"abuyala:503","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:504","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:505","by":"haythami","text":"رواه أبو يعلى عن القواريري، عن منصور بن عبد الله الثقفي القواريري، روى عن سفيان، وذكر ابن حبان في الثقات منصور بن عبد الله يروي عن الزهري، وكان يطلب الحديث مع ابن عيينة، والظاهر أنه هو، وبقية رجاله ثقات.","ref":"مجمع الزوائد (9672)","source":"majma-zawaid"}
@@ -554,6 +564,7 @@
 {"id":"abuyala:531","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:532","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:532","by":"haythami","text":"رواه أبو يعلى وفيه محمد بن الحجاج اللخمي وهو كذاب.","ref":"مجمع الزوائد (2244)","source":"majma-zawaid"}
+{"id":"abuyala:532","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"ضعيف الجامع (3181)","source":"albani-works"}
 {"id":"abuyala:533","by":"husayn_asad","text":"إسناده منقطع","flaws":["munqati"]}
 {"id":"abuyala:536","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:537","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -688,6 +699,7 @@
 {"id":"abuyala:666","by":"haythami","text":"رواه أبو يعلى، وفيه عبد الملك بن مسلم، قال البخاري: لم يصح حديثه.","ref":"مجمع الزوائد (12028)","source":"majma-zawaid"}
 {"id":"abuyala:667","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:668","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"abuyala:668","by":"albani","text":"وهذا إسناد جيد","isnad":"jayyid","scope":"matn","part":true,"ref":"السلسلة الصحيحة (340)","source":"albani-works"}
 {"id":"abuyala:669","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:670","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:671","by":"haythami","text":"رواه أحمد، وأبو يعلى، والطبراني في الكبير، وعبد الله بن عطاء وثقه أبو حاتم، وضعفه ابن معين، وبقية رجاله ثقات.","qualified":true,"ref":"مجمع الزوائد (5992)","source":"majma-zawaid"}
@@ -706,6 +718,7 @@
 {"id":"abuyala:684","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:684","by":"haythami","text":"رواه أبو يعلى، وفيه محمد بن الحسن بن زبالة، وهو ضعيف جدا.","ref":"مجمع الزوائد (10237)","source":"majma-zawaid"}
 {"id":"abuyala:685","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
+{"id":"abuyala:685","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (5190)","source":"albani-works"}
 {"id":"abuyala:686","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:687","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:688","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -720,6 +733,7 @@
 {"id":"abuyala:696","by":"husayn_asad","text":"رجاله رجال الصحيح"}
 {"id":"abuyala:697","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:697","by":"haythami","text":"رواه أبو يعلى والبزار بإسنادين وأحد إسنادي البزار رجاله رجال الصحيح، خلا محمد بن مسلم بن عائذ وهو ثقة.","qualified":true,"ref":"مجمع الزوائد (9525)","source":"majma-zawaid"}
+{"id":"abuyala:697","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (855)","source":"albani-works"}
 {"id":"abuyala:698","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:699","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:700","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -728,11 +742,13 @@
 {"id":"abuyala:702","by":"haythami","text":"رواه أبو يعلى وفيه موسى بن محمد بن حيان ضعفه أبو زرعة وضبطه الذهبي بالجيم.","ref":"مجمع الزوائد (2748)","source":"majma-zawaid"}
 {"id":"abuyala:703","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:704","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"abuyala:704","by":"albani","text":"حسن موقوف","hadith":"hasan","flaws":["mawquf"],"scope":"matn","ref":"صحيح الترغيب والترهيب (576)","source":"albani-works"}
 {"id":"abuyala:705","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:706","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:707","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:708","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:708","by":"haythami","text":"رواه أبو يعلى والبزار، وفيه مجالد بن سعيد وقد ضعفه الناس، ووثقه النسائي في رواية.","qualified":true,"ref":"مجمع الزوائد (3125)","source":"majma-zawaid"}
+{"id":"abuyala:708","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (443)","source":"albani-works"}
 {"id":"abuyala:710","by":"husayn_asad","text":"إسناده ضعيف لانقطاعه","isnad":"daif","flaws":["munqati"]}
 {"id":"abuyala:711","by":"husayn_asad","text":"رجاله رجال الصحيح"}
 {"id":"abuyala:713","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -805,6 +821,7 @@
 {"id":"abuyala:778","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:780","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:780","by":"haythami","text":"رواه أبو يعلى والبزار، وفيه رجل لم يسم، وبقية رجاله رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (17802)","source":"majma-zawaid"}
+{"id":"abuyala:780","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4296)","source":"albani-works"}
 {"id":"abuyala:782","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:783","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:785","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -874,6 +891,7 @@
 {"id":"abuyala:847","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:848","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:849","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:849","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (814) | صحيح الترغيب والترهيب (2462)","source":"albani-works"}
 {"id":"abuyala:850","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:851","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:851","by":"haythami","text":"رواه أبو يعلى والبزار، وفيه مصعب بن مصعب وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (12091)","source":"majma-zawaid"}
@@ -900,6 +918,7 @@
 {"id":"abuyala:871","by":"husayn_asad","text":"رجاله ثقات غير أنه منقطع","flaws":["munqati"]}
 {"id":"abuyala:871","by":"haythami","text":"رواه أبو يعلى والبزار ورجال أبي يعلى رجال الصحيح إلا أن مكحولا لم يدرك أبا عبادة.","qualified":true,"ref":"مجمع الزوائد (9236)","source":"majma-zawaid"}
 {"id":"abuyala:872","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:872","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (233)","source":"albani-works"}
 {"id":"abuyala:873","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:874","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:875","by":"husayn_asad","text":"رجاله ثقات"}
@@ -923,6 +942,7 @@
 {"id":"abuyala:894","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:895","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:895","by":"haythami","text":"رواه أبو يعلى والطبراني في الكبير، ورجاله ثقات.","qualified":true,"ref":"مجمع الزوائد (1803)","source":"majma-zawaid"}
+{"id":"abuyala:895","by":"albani","text":"وهذا إسناد جيد رجاله كلهم ثقات","isnad":"jayyid","scope":"matn","ref":"السلسلة الصحيحة (396)","source":"albani-works"}
 {"id":"abuyala:896","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:897","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:897","by":"haythami","text":"رواه أبو يعلى، والطبراني في الكبير بنحوه، ورجال الجميع ثقات.","qualified":true,"ref":"مجمع الزوائد (5984)","source":"majma-zawaid"}
@@ -953,6 +973,7 @@
 {"id":"abuyala:919","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:921","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:921","by":"haythami","text":"رواه أبو يعلى والطبراني في الكبير والأوسط إلا أنه قال: سلامة بن قيصر، وفيه ابن لهيعة، وفيه كلام.","qualified":true,"ref":"مجمع الزوائد (5085)","source":"majma-zawaid"}
+{"id":"abuyala:921","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (574)","source":"albani-works"}
 {"id":"abuyala:922","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:923","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:925","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -964,7 +985,9 @@
 {"id":"abuyala:930","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:930","by":"haythami","text":"رواه أبو يعلى والطبراني في الأوسط، وأحمد أتم من هذا وأطول، وتقدم حديث أحمد في باب النهي عن النهبة ورجال أحمد رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (9757)","source":"majma-zawaid"}
 {"id":"abuyala:931","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:931","by":"albani","text":"وهذا إسناد صحيح","isnad":"sahih","scope":"matn","part":true,"ref":"السلسلة الصحيحة (2970)","source":"albani-works"}
 {"id":"abuyala:932","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:932","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (2558)","source":"albani-works"}
 {"id":"abuyala:933","by":"husayn_asad","text":"إسناده ضعيف لانقطاعه","isnad":"daif","flaws":["munqati"]}
 {"id":"abuyala:935","by":"husayn_asad","text":"إسناده فيه لين","isnad":"daif"}
 {"id":"abuyala:936","by":"husayn_asad","text":"رجاله ثقات"}
@@ -1027,7 +1050,11 @@
 {"id":"abuyala:988","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:989","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:990","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
+{"id":"abuyala:990","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (5270)","source":"albani-works"}
+{"id":"abuyala:990","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (5524)","source":"albani-works"}
 {"id":"abuyala:991","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:991","by":"albani","text":"وهذا إسناد صحيح على شرط الشيخين","isnad":"sahih","scope":"matn","part":true,"ref":"السلسلة الصحيحة (2430)","source":"albani-works"}
+{"id":"abuyala:991","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (7419)","source":"albani-works"}
 {"id":"abuyala:992","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:993","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:994","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -1038,10 +1065,12 @@
 {"id":"abuyala:998","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"abuyala:999","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1000","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:1000","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (3746)","source":"albani-works"}
 {"id":"abuyala:1001","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1002","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1003","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1004","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:1004","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (2611)","source":"albani-works"}
 {"id":"abuyala:1005","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1006","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1007","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -1070,8 +1099,10 @@
 {"id":"abuyala:1028","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1029","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1030","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:1030","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5361)","source":"albani-works"}
 {"id":"abuyala:1031","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:1032","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
+{"id":"abuyala:1032","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4764)","source":"albani-works"}
 {"id":"abuyala:1033","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1034","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1035","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -1085,8 +1116,10 @@
 {"id":"abuyala:1043","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1043","by":"haythami","text":"رواه أبو يعلى وفيه ابن لهيعة وفيه كلام.","ref":"مجمع الزوائد (3026)","source":"majma-zawaid"}
 {"id":"abuyala:1044","by":"husayn_asad","text":"رجاله ثقات"}
+{"id":"abuyala:1044","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3252)","source":"albani-works"}
 {"id":"abuyala:1045","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:1046","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:1046","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الترغيب والترهيب (914)","source":"albani-works"}
 {"id":"abuyala:1047","by":"husayn_asad","text":"صالح بن حاتم وثقه ابن حبان وباقي رجاله ثقات"}
 {"id":"abuyala:1048","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:1049","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -1097,6 +1130,7 @@
 {"id":"abuyala:1052","by":"husayn_asad","text":"صدقة بن الربيع وثقه ابن حبان والهيثمي وباقي رجاله ثقات"}
 {"id":"abuyala:1052","by":"haythami","text":"رواه أبو يعلى، ورجاله ثقات.","ref":"مجمع الزوائد (12027)","source":"majma-zawaid"}
 {"id":"abuyala:1053","by":"haythami","text":"رواه أبو يعلى، ورجاله رجال الصحيح غير صدقة بن الربيع، وهو ثقة..","ref":"مجمع الزوائد (17866)","source":"majma-zawaid"}
+{"id":"abuyala:1053","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5653)","source":"albani-works"}
 {"id":"abuyala:1054","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:1055","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1055","by":"haythami","text":"رواه أبو يعلى، وفيه عطية العوفي، وهو ضعيف، وقد وثق.","ref":"مجمع الزوائد (8582)","source":"majma-zawaid"}
@@ -1106,7 +1140,9 @@
 {"id":"abuyala:1059","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1060","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:1061","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:1061","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (3429)","source":"albani-works"}
 {"id":"abuyala:1062","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:1062","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (3143) | ضعيف الجامع (1774)","source":"albani-works"}
 {"id":"abuyala:1063","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1064","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1065","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -1138,10 +1174,12 @@
 {"id":"abuyala:1087","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1088","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1088","by":"haythami","text":"رواه أبو يعلى، والطبراني في الكبير والأوسط، وفيه عطية وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (9200)","source":"majma-zawaid"}
+{"id":"abuyala:1088","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (1001)","source":"albani-works"}
 {"id":"abuyala:1089","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1090","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1091","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1091","by":"haythami","text":"رواه أبو يعلى، ورجاله رجال الصحيح. قلت: وتأتي أحاديث بنحو هذا في الخلافة إن شاء الله تعالى.","ref":"مجمع الزوائد (7012)","source":"majma-zawaid"}
+{"id":"abuyala:1091","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (1818)","source":"albani-works"}
 {"id":"abuyala:1092","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1093","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:1094","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -1161,6 +1199,7 @@
 {"id":"abuyala:1107","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1108","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"abuyala:1109","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:1110","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (4876)","source":"albani-works"}
 {"id":"abuyala:1111","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:1112","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1113","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -1195,12 +1234,14 @@
 {"id":"abuyala:1140","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1141","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:1142","by":"husayn_asad","text":"إسناده ضعيف ولكن الحديث صحيح","hadith":"sahih","isnad":"daif","qualified":true}
+{"id":"abuyala:1142","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (2517)","source":"albani-works"}
 {"id":"abuyala:1143","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:1144","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1145","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:1146","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:1147","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:1147","by":"haythami","text":"رواه أبو يعلى، وإسناده حسن.","isnad":"hasan","ref":"مجمع الزوائد (18728)","source":"majma-zawaid"}
+{"id":"abuyala:1147","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (3731)","source":"albani-works"}
 {"id":"abuyala:1148","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1149","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1152","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -1261,6 +1302,8 @@
 {"id":"abuyala:1206","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1207","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1208","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:1208","by":"albani","text":"وهذا إسناد صحيح على شرط مسلم","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (2413)","source":"albani-works"}
+{"id":"abuyala:1208","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (7146)","source":"albani-works"}
 {"id":"abuyala:1209","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1210","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1211","by":"husayn_asad","text":"إسناده بفرعيه ضعيف"}
@@ -1275,6 +1318,7 @@
 {"id":"abuyala:1220","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:1221","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:1222","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"abuyala:1222","by":"albani","text":"إسناده حسن","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (1981)","source":"albani-works"}
 {"id":"abuyala:1223","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1224","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1225","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -1332,6 +1376,7 @@
 {"id":"abuyala:1274","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1275","by":"husayn_asad","text":"إسناده فيه ضعيفان"}
 {"id":"abuyala:1275","by":"haythami","text":"رواه أحمد، وأبو يعلى، ورجاله وثقوا على ضعف فيهم.","qualified":true,"ref":"مجمع الزوائد (18644)","source":"majma-zawaid"}
+{"id":"abuyala:1275","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (2190)","source":"albani-works"}
 {"id":"abuyala:1277","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1278","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1279","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -1375,6 +1420,7 @@
 {"id":"abuyala:1318","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1319","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1320","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"abuyala:1320","by":"albani","text":"إسناده حسن","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (1981)","source":"albani-works"}
 {"id":"abuyala:1321","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:1322","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1323","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -1397,6 +1443,7 @@
 {"id":"abuyala:1341","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1342","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:1342","by":"haythami","text":"رواه أبو يعلى، ورجاله موثقون ورواه الطبراني في الأوسط بنحوه.","qualified":true,"ref":"مجمع الزوائد (3677)","source":"majma-zawaid"}
+{"id":"abuyala:1342","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (318)","source":"albani-works"}
 {"id":"abuyala:1343","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1344","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1345","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -1414,6 +1461,7 @@
 {"id":"abuyala:1355","by":"haythami","text":"رواه أحمد بطوله وأبو يعلى أيضا إلا أنه قال: \" «ما منكم من رجل يخرج من بيته متطهرا فيصلي مع المسلمين الصلاة الجامعة» \". وفيه عبد الله بن محمد بن عقيل، وفي الاحتجاج به خلاف وقد وثقه غير واحد.","qualified":true,"ref":"مجمع الزوائد (2518)","source":"majma-zawaid"}
 {"id":"abuyala:1356","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1357","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:1357","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1732)","source":"albani-works"}
 {"id":"abuyala:1358","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1360","by":"husayn_asad","text":"أخرجه البخاري ومسلم"}
 {"id":"abuyala:1361","by":"husayn_asad","text":"الحديث صحيح فقد أخرجه البخاري","hadith":"sahih"}
@@ -1441,29 +1489,36 @@
 {"id":"abuyala:1382","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1383","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1384","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:1384","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الترغيب والترهيب (946)","source":"albani-works"}
 {"id":"abuyala:1385","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1385","by":"haythami","text":"رواه أحمد، وأبو يعلى، وإسناده حسن على ما فيه من ضعف.","qualified":true,"ref":"مجمع الزوائد (18340)","source":"majma-zawaid"}
 {"id":"abuyala:1386","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1386","by":"haythami","text":"رواه أحمد وأبو يعلى، وإسنادهما حسن.","isnad":"hasan","qualified":true,"ref":"مجمع الزوائد (18762)","source":"majma-zawaid"}
 {"id":"abuyala:1386.2","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:1386.2","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (3429)","source":"albani-works"}
 {"id":"abuyala:1387","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:1387","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (3683)","source":"albani-works"}
 {"id":"abuyala:1388","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1388","by":"haythami","text":"رواه أحمد، وأبو يعلى، وفيه ضعفاء وثقوا.","qualified":true,"ref":"مجمع الزوائد (18583)","source":"majma-zawaid"}
+{"id":"abuyala:1388","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4349)","source":"albani-works"}
 {"id":"abuyala:1389","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1390","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1390","by":"haythami","text":"رواه أحمد، وأبو يعلى، وإسناده حسن على ضعف في راويه.","qualified":true,"ref":"مجمع الزوائد (18347)","source":"majma-zawaid"}
 {"id":"abuyala:1391","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1392","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1392","by":"haythami","text":"رواه أبو يعلى بإسناد حسن على ضعف فيه.","isnad":"hasan","ref":"مجمع الزوائد (18398)","source":"majma-zawaid"}
+{"id":"abuyala:1392","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (662)","source":"albani-works"}
 {"id":"abuyala:1393","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1393","by":"haythami","text":"رواه أبو يعلى، ورجاله وثقوا، وفيهم ضعف.","ref":"مجمع الزوائد (16802)","source":"majma-zawaid"}
 {"id":"abuyala:1394","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:1394","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (3143) | ضعيف الجامع (1774)","source":"albani-works"}
 {"id":"abuyala:1395","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1396","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1397","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1397","by":"haythami","text":"رواه أبو يعلى، وإسناده حسن.","isnad":"hasan","ref":"مجمع الزوائد (17321)","source":"majma-zawaid"}
 {"id":"abuyala:1398","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1399","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:1399","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (1650)","source":"albani-works"}
 {"id":"abuyala:1400","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1401","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1402","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -1505,6 +1560,7 @@
 {"id":"abuyala:1438","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1438","by":"haythami","text":"رواه أبو يعلى، والبزار، والطبراني، ورجالهم رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (16687)","source":"majma-zawaid"}
 {"id":"abuyala:1439","by":"husayn_asad","text":"رجاله ثقات"}
+{"id":"abuyala:1439","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (2431)","source":"albani-works"}
 {"id":"abuyala:1440","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:1441","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1443","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -1555,6 +1611,7 @@
 {"id":"abuyala:1493","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1494","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1494","by":"haythami","text":"رواه أبو يعلى والطبراني، وفيه زبان بن فائد، وثقه أبو حاتم وضعفه غيره، وبقية رجال أبي يعلى ثقات.","qualified":true,"ref":"مجمع الزوائد (13392)","source":"majma-zawaid"}
+{"id":"abuyala:1494","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (1477)","source":"albani-works"}
 {"id":"abuyala:1495","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1496","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:1497","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -1664,6 +1721,7 @@
 {"id":"abuyala:1601","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1601","by":"haythami","text":"رواه أبو يعلى، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (14543)","source":"majma-zawaid"}
 {"id":"abuyala:1602","by":"husayn_asad","text":"إسناده تالف","isnad":"daif_jiddan"}
+{"id":"abuyala:1602","by":"albani","text":"باطل","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (4895)","source":"albani-works"}
 {"id":"abuyala:1603","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1603","by":"haythami","text":"رواه أبو يعلى، والطبراني في الكبير والأوسط، وفيه الوليد بن الفضل العنزي، وهو ضعيف جدا.","qualified":true,"ref":"مجمع الزوائد (14432)","source":"majma-zawaid"}
 {"id":"abuyala:1604","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -1681,6 +1739,7 @@
 {"id":"abuyala:1616","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1617","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:1617","by":"haythami","text":"رواه أبو يعلى، وفيه سليمان الشاذكوني، وهو متروك.","ref":"مجمع الزوائد (18059)","source":"majma-zawaid"}
+{"id":"abuyala:1617","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (236) | السلسلة الضعيفة (1293) | ضعيف الترغيب والترهيب (1870)","source":"albani-works"}
 {"id":"abuyala:1620","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1622","by":"haythami","text":"رواه أبو يعلى والطبراني في الأوسط، وفيه عبد الرحمن بن عمرو بن جبلة وهو متروك.","qualified":true,"ref":"مجمع الزوائد (12290)","source":"majma-zawaid"}
 {"id":"abuyala:1623","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -1736,6 +1795,7 @@
 {"id":"abuyala:1671","by":"haythami","text":"رواه أبو يعلى وفيه يحيى بن عقبة بن أبي العيزار وهو منكر الحديث.","ref":"مجمع الزوائد (2685)","source":"majma-zawaid"}
 {"id":"abuyala:1672","by":"husayn_asad","text":"رجاله رجال الصحيح"}
 {"id":"abuyala:1672","by":"haythami","text":"رواه أبو يعلى، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (5431)","source":"majma-zawaid"}
+{"id":"abuyala:1673","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (2344)","source":"albani-works"}
 {"id":"abuyala:1674","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1675","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:1676","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -1804,6 +1864,7 @@
 {"id":"abuyala:1743","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1744","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1745","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:1745","by":"albani","text":"وهذا إسناد حسن","isnad":"hasan","ref":"السلسلة الصحيحة (3562)","source":"albani-works"}
 {"id":"abuyala:1746","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1747","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1748","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -1824,6 +1885,7 @@
 {"id":"abuyala:1762","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1763","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1763","by":"haythami","text":"رواه أبو يعلى، وفيه من لم أعرفه.","ref":"مجمع الزوائد (3416)","source":"majma-zawaid"}
+{"id":"abuyala:1763","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (404)","source":"albani-works"}
 {"id":"abuyala:1764","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1766","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1767","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -1854,16 +1916,20 @@
 {"id":"abuyala:1790","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1791","by":"husayn_asad","text":"رجاله رجال الصحيح عدا إبراهيم","qualified":true}
 {"id":"abuyala:1791","by":"haythami","text":"رواه أبو يعلى، ورجاله رجال الصحيح غير إبراهيم بن الحجاج الشامي، وهو ثقة.","ref":"مجمع الزوائد (17028)","source":"majma-zawaid"}
+{"id":"abuyala:1791","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (346)","source":"albani-works"}
 {"id":"abuyala:1792","by":"husayn_asad","text":"إسناده حسن (وكذا قال شعيب الأرناؤوط على هامش مسند أحمد ١٧/ ١٠٤: إسناده حسن)","isnad":"hasan"}
 {"id":"abuyala:1792","by":"haythami","text":"رواه أبو يعلى، وإسناده حسن. ولجابر حديث رواه أبو داود باختصار.","isnad":"hasan","ref":"مجمع الزوائد (5969)","source":"majma-zawaid"}
 {"id":"abuyala:1793","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1794","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1794","by":"haythami","text":"رواه أبو يعلى، وفيه عمر بن نبهان، وهو متروك.","ref":"مجمع الزوائد (16925)","source":"majma-zawaid"}
+{"id":"abuyala:1794","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (654) | ضعيف الجامع (2541)","source":"albani-works"}
 {"id":"abuyala:1795","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1796","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1797","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:1797","by":"albani","text":"الحديث صحيح","hadith":"sahih","scope":"matn","ref":"السلسلة الصحيحة (1760) | صحيح الجامع (2747)","source":"albani-works"}
 {"id":"abuyala:1798","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1799","by":"haythami","text":"رواه أبو يعلى والطبراني في الأوسط بنحوه وفي الكبير باختصار، ورجال أبي يعلى ثقات.","qualified":true,"ref":"مجمع الزوائد (3126)","source":"majma-zawaid"}
+{"id":"abuyala:1799","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (719)","source":"albani-works"}
 {"id":"abuyala:1800","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1801","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1802","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -1881,6 +1947,8 @@
 {"id":"abuyala:1811","by":"haythami","text":"رواه البزار وأبو يعلى بنحوه إلا أنه قال: إن رسول الله - صلى الله عليه وسلم - عاد مريضا فرآه يصلي على وسادة فرمى بها فأخذ عودا يصلي عليه فرمى به ورجال البزار رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (2894)","source":"majma-zawaid"}
 {"id":"abuyala:1812","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1812","by":"haythami","text":"رواه أبو يعلى، وفيه محمد بن أبي حميد، وهو ضعيف.","ref":"مجمع الزوائد (17199)","source":"majma-zawaid"}
+{"id":"abuyala:1812","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (180)","source":"albani-works"}
+{"id":"abuyala:1812","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"ضعيف الترغيب والترهيب (1017)","source":"albani-works"}
 {"id":"abuyala:1813","by":"haythami","text":"رواه أبو يعلى، وفيه يزيد بن أبان الرقاشي، وهو ضعيف.","ref":"مجمع الزوائد (697)","source":"majma-zawaid"}
 {"id":"abuyala:1814","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1815","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -1922,6 +1990,7 @@
 {"id":"abuyala:1852","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1854","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1854","by":"haythami","text":"رواه أبو يعلى، وفيه يوسف بن محمد بن المنكدر، وهو متروك.","ref":"مجمع الزوائد (198)","source":"majma-zawaid"}
+{"id":"abuyala:1854","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (2795)","source":"albani-works"}
 {"id":"abuyala:1855","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1856","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1857","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -1932,6 +2001,7 @@
 {"id":"abuyala:1862","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:1863","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:1864","by":"husayn_asad","text":"رجاله رجال الصحيح"}
+{"id":"abuyala:1865","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (5427)","source":"albani-works"}
 {"id":"abuyala:1866","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1867","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1867","by":"haythami","text":"رواه أبو يعلى، والطبراني في الأوسط، وفيه يوسف بن محمد بن المنكدر، وقد وثق على ضعفه، وبقية رجالهما رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (17212)","source":"majma-zawaid"}
@@ -1955,6 +2025,7 @@
 {"id":"abuyala:1879","by":"husayn_asad","text":"رجاله رجال الصحيح"}
 {"id":"abuyala:1880","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1881","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:1881","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (163) | ضعيف الجامع (495)","source":"albani-works"}
 {"id":"abuyala:1882","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1883","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:1884","by":"husayn_asad","text":"إسناده ليس بذاك","isnad":"daif"}
@@ -2078,6 +2149,7 @@
 {"id":"abuyala:1998","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:1999","by":"husayn_asad","text":"إسناده قوي","isnad":"jayyid"}
 {"id":"abuyala:1999","by":"haythami","text":"رواه أبو يعلى، ورجاله رجال الصحيح غير إسحاق بن أبي إسرائيل، وهو ثقة مأمون.","ref":"مجمع الزوائد (17710)","source":"majma-zawaid"}
+{"id":"abuyala:1999","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (866)","source":"albani-works"}
 {"id":"abuyala:2000","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:2001","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2002","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -2120,11 +2192,14 @@
 {"id":"abuyala:2039","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:2040","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2041","by":"haythami","text":"رواه أبو يعلى، والطبراني في الأوسط، وفيه خالد بن إسماعيل المخزومي، وهو متروك.","qualified":true,"ref":"مجمع الزوائد (7316)","source":"majma-zawaid"}
+{"id":"abuyala:2041","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (659)","source":"albani-works"}
+{"id":"abuyala:2041","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (2243)","source":"albani-works"}
 {"id":"abuyala:2043","by":"husayn_asad","text":"إسناده مسلسل بالضعفاء"}
 {"id":"abuyala:2043","by":"haythami","text":"رواه أبو يعلى، وفيه من لم أعرفهم.","ref":"مجمع الزوائد (17747)","source":"majma-zawaid"}
 {"id":"abuyala:2044","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2045","by":"husayn_asad","text":"رجاله رجال الصحيح"}
 {"id":"abuyala:2045","by":"haythami","text":"رواه أبو يعلى، والطبراني في الأوسط، وفيه عبد المجيد بن أبي رواد، وهو ثقة وفيه ضعف.","qualified":true,"ref":"مجمع الزوائد (7893)","source":"majma-zawaid"}
+{"id":"abuyala:2045","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (2133) | صحيح الجامع (171)","source":"albani-works"}
 {"id":"abuyala:2046","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2046","by":"haythami","text":"رواه أبو يعلى والبزار إلا أنه قال: «فقال الأعرابي: مم تضحكون؟ من جاهل يسأل عالما؟ فقال النبي - صلى الله عليه وسلم -: \" لا ولكنها تخلق خلقا، أو تنشق عنها ثمار أهل الجنة» \". والطبراني في الصغير والأوسط إلا أنه قال: فقال النبي - صلى الله عليه وسلم -: \" «مم تضحكون؟ من جاهل يسأل عالما؟ لا يا أعرابي، ولكنها تنشق عنها ثمار الجنة» \". ورجال أبي يعلى، والطبراني، رجال الصحيح غير مجالد بن سعيد، وقد وثق.","qualified":true,"ref":"مجمع الزوائد (18735)","source":"majma-zawaid"}
 {"id":"abuyala:2047","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -2176,7 +2251,9 @@
 {"id":"abuyala:2093","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2094","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2094","by":"haythami","text":"رواه أبو يعلى، وفيه مبشر بن عبيد، وهو متروك.","ref":"مجمع الزوائد (7446) | مجمع الزوائد (7511)","source":"majma-zawaid"}
+{"id":"abuyala:2095","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (1651)","source":"albani-works"}
 {"id":"abuyala:2096","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:2096","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","part":true,"ref":"السلسلة الضعيفة (163) | ضعيف الجامع (495)","source":"albani-works"}
 {"id":"abuyala:2097","by":"husayn_asad","text":"رجاله رجال الصحيح"}
 {"id":"abuyala:2098","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2101","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -2212,6 +2289,7 @@
 {"id":"abuyala:2132","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2133","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2133.2","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:2133.2","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (3211)","source":"albani-works"}
 {"id":"abuyala:2134","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2135","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2136","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -2279,6 +2357,7 @@
 {"id":"abuyala:2196","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2197","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2198","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
+{"id":"abuyala:2198","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (732)","source":"albani-works"}
 {"id":"abuyala:2199","by":"husayn_asad","text":"إسناده ضعيف ولكن الحديث صحيح","hadith":"sahih","isnad":"daif","qualified":true}
 {"id":"abuyala:2200","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2201","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -2292,6 +2371,7 @@
 {"id":"abuyala:2208","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2209","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:2210","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:2210","by":"albani","text":"الحديث صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"السلسلة الصحيحة (2492)","source":"albani-works"}
 {"id":"abuyala:2211","by":"husayn_asad","text":"رجاله رجال الصحيح"}
 {"id":"abuyala:2213","by":"husayn_asad","text":"رجاله ثقات لكنه منقطع","flaws":["munqati"]}
 {"id":"abuyala:2214","by":"husayn_asad","text":"رجاله رجال الصحيح"}
@@ -2351,6 +2431,7 @@
 {"id":"abuyala:2265","by":"husayn_asad","text":"الحديث صحيح","hadith":"sahih"}
 {"id":"abuyala:2265","by":"haythami","text":"رواه أبو يعلى، وأحمد أتم منه، وقال فيه: غير أني كنت عزيزا بين ظهرانيهم. ورجال أحمد رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (15660)","source":"majma-zawaid"}
 {"id":"abuyala:2266","by":"husayn_asad","text":"الحديث صحيح","hadith":"sahih"}
+{"id":"abuyala:2266","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3325)","source":"albani-works"}
 {"id":"abuyala:2267","by":"husayn_asad","text":"الحديث صحيح","hadith":"sahih"}
 {"id":"abuyala:2268","by":"husayn_asad","text":"الحديث صحيح","hadith":"sahih"}
 {"id":"abuyala:2269","by":"husayn_asad","text":"رجاله رجال الصحيح"}
@@ -2414,9 +2495,12 @@
 {"id":"abuyala:2325","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2326","by":"husayn_asad","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"abuyala:2327","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:2327","by":"albani","text":"وهذا إسناد جيد","isnad":"jayyid","ref":"السلسلة الصحيحة (3184)","source":"albani-works"}
 {"id":"abuyala:2328","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2329","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:2329","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (2016)","source":"albani-works"}
 {"id":"abuyala:2330","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:2330","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (213)","source":"albani-works"}
 {"id":"abuyala:2331","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:2332","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2333","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -2437,14 +2521,18 @@
 {"id":"abuyala:2348","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2349","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2349","by":"haythami","text":"رواه أبو يعلى بتمامه، ورواه الطبراني في الكبير بلفظ: \" «بني الإسلام على خمس: شهادة أن لا إله إلا الله، والصلاة، وصيام رمضان، فمن ترك واحدة منهن كان كافرا حلال الدم» \". فاقتصر على ثلاثة منها ولم يذكر كلام ابن عباس الموقوف. وإسناده حسن.","qualified":true,"ref":"مجمع الزوائد (140)","source":"majma-zawaid"}
+{"id":"abuyala:2349","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (94) | ضعيف الجامع (3696)","source":"albani-works"}
 {"id":"abuyala:2350","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2350","by":"haythami","text":"رواه أبو يعلى، ورجاله رجال الصحيح غير إبراهيم بن الحجاج الشامي وهو ثقة.","ref":"مجمع الزوائد (14171)","source":"majma-zawaid"}
+{"id":"abuyala:2350","by":"albani","text":"وهذا إسناد صحيح","isnad":"sahih","part":true,"ref":"السلسلة الصحيحة (3315)","source":"albani-works"}
 {"id":"abuyala:2351","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2352","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2353","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2353","by":"haythami","text":"رواه أحمد، والطبراني في الكبير والأوسط، وأبو يعلى، والبزار، وزادوا كلهم على أحمد: \" آيبون \". ورجالهم رجال الصحيح إلا بعض أسانيد الطبراني.","qualified":true,"ref":"مجمع الزوائد (17084)","source":"majma-zawaid"}
 {"id":"abuyala:2354","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2354","by":"haythami","text":"رواه أبو يعلى، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (10428)","source":"majma-zawaid"}
+{"id":"abuyala:2354","by":"albani","text":"وهذا إسناد جيد","isnad":"jayyid","scope":"matn","ref":"السلسلة الصحيحة (2201)","source":"albani-works"}
+{"id":"abuyala:2354","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5463)","source":"albani-works"}
 {"id":"abuyala:2355","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2356","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2357","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -2458,6 +2546,7 @@
 {"id":"abuyala:2364","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2365","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2365","by":"haythami","text":"رواه أبو يعلى والطبراني في الكبير والأوسط، ورجال أبي يعلى ثقات.","qualified":true,"ref":"مجمع الزوائد (3839)","source":"majma-zawaid"}
+{"id":"abuyala:2365","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (3452)","source":"albani-works"}
 {"id":"abuyala:2366","by":"husayn_asad","text":"أخرجه البخاري"}
 {"id":"abuyala:2367","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2368","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -2501,6 +2590,7 @@
 {"id":"abuyala:2407","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2408","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:2408","by":"haythami","text":"رواه أبو يعلى، ورجاله رجال الصحيح، غير الحاكم بن أبان وهو ثقة. ورواه البزار إلا أنه قال: عن ابن عباس أن النبي - صلى الله عليه وسلم - سئل.","qualified":true,"ref":"مجمع الزوائد (11250)","source":"majma-zawaid"}
+{"id":"abuyala:2408","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3591)","source":"albani-works"}
 {"id":"abuyala:2409","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2410","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2411","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -2527,14 +2617,17 @@
 {"id":"abuyala:2430","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2433","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2434","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:2434","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1076)","source":"albani-works"}
 {"id":"abuyala:2435","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2436","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2437","by":"husayn_asad","text":"إسناده لين","isnad":"daif"}
 {"id":"abuyala:2437","by":"haythami","text":"رواه أبو يعلى، وفيه مبارك بن حسان، وقد وثق، وبقية رجاله رجال الصحيح.","ref":"مجمع الزوائد (17686)","source":"majma-zawaid"}
+{"id":"abuyala:2437","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (79)","source":"albani-works"}
 {"id":"abuyala:2438","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2439","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2440","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2441","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:2441","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (5960)","source":"albani-works"}
 {"id":"abuyala:2443","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2444","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:2444","by":"haythami","text":"رواه أبو يعلى والطبراني في الأوسط، ورجال أبي يعلى رجال الصحيح غير الحسن بن كثير، ووثقه ابن حبان، وعبد الوهاب بن الورد اسمه وهيب بن الورد، كما ذكر شيخ الحفاظ المزي.","qualified":true,"ref":"مجمع الزوائد (12952)","source":"majma-zawaid"}
@@ -2557,6 +2650,7 @@
 {"id":"abuyala:2458","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2459","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2460","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:2460","by":"albani","text":"منكر جدا","hadith":"munkar","scope":"matn","part":true,"ref":"السلسلة الضعيفة (6256)","source":"albani-works"}
 {"id":"abuyala:2462","by":"husayn_asad","text":"رجاله رجال الصحيح"}
 {"id":"abuyala:2463","by":"husayn_asad","text":"رجاله رجال الصحيح"}
 {"id":"abuyala:2464","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -2582,6 +2676,7 @@
 {"id":"abuyala:2484","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2485","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2486","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"abuyala:2487","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4384)","source":"albani-works"}
 {"id":"abuyala:2488","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2489","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2489","by":"haythami","text":"رواه أبو يعلى، وفيه مندل بن علي وهو ضعيف.","ref":"مجمع الزوائد (10514)","source":"majma-zawaid"}
@@ -2650,6 +2745,7 @@
 {"id":"abuyala:2554","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2555","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2556","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:2556","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (7957)","source":"albani-works"}
 {"id":"abuyala:2557","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"abuyala:2557","by":"haythami","text":"رواه أبو يعلى والبزار والطبراني في الكبير، ورجاله رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (1958)","source":"majma-zawaid"}
 {"id":"abuyala:2558","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -2680,8 +2776,10 @@
 {"id":"abuyala:2584","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2585","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2585","by":"haythami","text":"رواه أبو يعلى والطبراني في الكبير باختصار قوله: في القرآن، ورجال أبي يعلى رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (741)","source":"majma-zawaid"}
+{"id":"abuyala:2585","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (94)","source":"albani-works"}
 {"id":"abuyala:2586","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2586","by":"haythami","text":"رواه أبو يعلى، والبزار، والطبراني، ورجاله وثقوا، وفي بعضهم خلاف.","qualified":true,"ref":"مجمع الزوائد (16433)","source":"majma-zawaid"}
+{"id":"abuyala:2586","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (6267)","source":"albani-works"}
 {"id":"abuyala:2587","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2589","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2590","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -2696,6 +2794,7 @@
 {"id":"abuyala:2599","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2601","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2601","by":"haythami","text":"رواه أحمد وأبو يعلى، وفيه: الحجاج بن أرطاة وفيه ضعف.","qualified":true,"ref":"مجمع الزوائد (2315)","source":"majma-zawaid"}
+{"id":"abuyala:2601","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (5814)","source":"albani-works"}
 {"id":"abuyala:2602","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2603","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2604","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -2708,6 +2807,7 @@
 {"id":"abuyala:2610","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2611","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:2611","by":"haythami","text":"رواه أبو يعلى، وفيه عمرو بن حصين، وهو متروك.","ref":"مجمع الزوائد (8875)","source":"majma-zawaid"}
+{"id":"abuyala:2611","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (4458)","source":"albani-works"}
 {"id":"abuyala:2612","by":"husayn_asad","text":"إسناد تالف","isnad":"daif_jiddan"}
 {"id":"abuyala:2612","by":"haythami","text":"رواه أبو يعلى، وفيه يحيى بن العلاء، وهو متروك.","ref":"مجمع الزوائد (7509)","source":"majma-zawaid"}
 {"id":"abuyala:2613","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -2786,6 +2886,7 @@
 {"id":"abuyala:2676","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2676","by":"haythami","text":"رواه أبو يعلى وإسناده حسن قلت: ويأتي حديث أبي هريرة في فضل الصوم.","isnad":"hasan","ref":"مجمع الزوائد (3785)","source":"majma-zawaid"}
 {"id":"abuyala:2677","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:2677","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (364)","source":"albani-works"}
 {"id":"abuyala:2678","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2679","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2679","by":"haythami","text":"رواه أبو يعلى، ورجاله ثقات.","ref":"مجمع الزوائد (10949)","source":"majma-zawaid"}
@@ -2809,6 +2910,7 @@
 {"id":"abuyala:2697","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:2698","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:2699","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"abuyala:2699","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (2562)","source":"albani-works"}
 {"id":"abuyala:2700","by":"husayn_asad","text":"رجاله رجال الصحيح"}
 {"id":"abuyala:2701","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:2702","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -2823,6 +2925,7 @@
 {"id":"abuyala:2711","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2711","by":"haythami","text":"رواه أبو يعلى والطبراني في الثلاثة، وفيه محمد بن يحيى بن أبي سمينة وقد وثقه أبو حاتم وابن حبان وغيرهما وفيه كلام لا يضر، وبقية رجاله ثقات.","qualified":true,"ref":"مجمع الزوائد (8223)","source":"majma-zawaid"}
 {"id":"abuyala:2712","by":"husayn_asad","text":"إسناده صحيح إلى ابن عباس وهو موقوف عليه","isnad":"sahih","flaws":["mawquf"]}
+{"id":"abuyala:2712","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (733)","source":"albani-works"}
 {"id":"abuyala:2714","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2714","by":"haythami","text":"رواه أبو يعلى وفيه حبان بن علي وهو ضعيف وقد وثق.","ref":"مجمع الزوائد (9675)","source":"majma-zawaid"}
 {"id":"abuyala:2715","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -2861,9 +2964,11 @@
 {"id":"abuyala:2747","by":"husayn_asad","text":"رجاله ثقات إلا أنه مرسل","flaws":["mursal"],"qualified":true}
 {"id":"abuyala:2748","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:2748","by":"haythami","text":"رواه أبو يعلى، ورجاله ثقات، إن كان عبيد بن سعد صحابي وإلا فهو مرسل.","flaws":["mursal"],"qualified":true,"ref":"مجمع الزوائد (7305)","source":"majma-zawaid"}
+{"id":"abuyala:2748","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (2509)","source":"albani-works"}
 {"id":"abuyala:2749","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2750","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:2751","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:2751","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","part":true,"ref":"السلسلة الضعيفة (4581)","source":"albani-works"}
 {"id":"abuyala:2752","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2753","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2754","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -2873,28 +2978,35 @@
 {"id":"abuyala:2758","by":"husayn_asad","text":"رجاله ثقات غير أن الحديث صحيح","hadith":"sahih","qualified":true}
 {"id":"abuyala:2759","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2760","by":"haythami","text":"رواه أبو يعلى والطبراني في الصغير والأوسط ورجالهما رجال الصحيح غير ميمون بن نجيح ووثقه ابن حبان.","qualified":true,"ref":"مجمع الزوائد (13399)","source":"majma-zawaid"}
+{"id":"abuyala:2760","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (1475)","source":"albani-works"}
 {"id":"abuyala:2761","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2762","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:2762","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (5234)","source":"albani-works"}
 {"id":"abuyala:2763","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2764","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2764","by":"haythami","text":"رواه أبو يعلى، وفيه نوح بن ذكوان، وغيره من الضعفاء.","ref":"مجمع الزوائد (8777)","source":"majma-zawaid"}
+{"id":"abuyala:2764","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (5883)","source":"albani-works"}
 {"id":"abuyala:2765","by":"husayn_asad","text":"إسناده سلسلة من العلل"}
 {"id":"abuyala:2766","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2767","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2767","by":"haythami","text":"رواه أبو يعلى، وفيه إسماعيل بن مسلم المكي، وهو ضعيف.","ref":"مجمع الزوائد (6358)","source":"majma-zawaid"}
 {"id":"abuyala:2768","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:2768","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5059)","source":"albani-works"}
 {"id":"abuyala:2769","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2770","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2771","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2772","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2773","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2773","by":"haythami","text":"رواه أبو يعلى، وفيه يزيد بن أبان الرقاشي، وهو ضعيف.","ref":"مجمع الزوائد (11630)","source":"majma-zawaid"}
+{"id":"abuyala:2773","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1558) | ضعيف الجامع (4134)","source":"albani-works"}
 {"id":"abuyala:2774","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2775","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:2775","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (5164)","source":"albani-works"}
 {"id":"abuyala:2776","by":"husayn_asad","text":"رجاله رجال الصحيح"}
 {"id":"abuyala:2777","by":"husayn_asad","text":"رجاله رجال الصحيح"}
 {"id":"abuyala:2778","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2778","by":"haythami","text":"رواه أبو يعلى، وفيه إسماعيل بن مسلم المكي، وهو ضعيف.","ref":"مجمع الزوائد (12845)","source":"majma-zawaid"}
+{"id":"abuyala:2778","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (162)","source":"albani-works"}
 {"id":"abuyala:2781","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2782","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2783","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -2907,6 +3019,9 @@
 {"id":"abuyala:2790","by":"husayn_asad","text":"إسناده مسلسل بالضعفاء"}
 {"id":"abuyala:2790","by":"haythami","text":"رواه أبو يعلى، وفيه سويد بن عبد العزيز، وهو متروك.","ref":"مجمع الزوائد (14178)","source":"majma-zawaid"}
 {"id":"abuyala:2790","by":"haythami","text":"رواه أبو يعلى، وفيه سويد بن عبد العزيز، وهو متروك الحديث.","ref":"مجمع الزوائد (760)","source":"majma-zawaid"}
+{"id":"abuyala:2790","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (5882)","source":"albani-works"}
+{"id":"abuyala:2790","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"ضعيف الترغيب والترهيب (851)","source":"albani-works"}
+{"id":"abuyala:2790","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (2161)","source":"albani-works"}
 {"id":"abuyala:2791","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2792","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2793","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -3027,6 +3142,7 @@
 {"id":"abuyala:2903","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2904","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:2905","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"abuyala:2905","by":"albani","text":"وهذا إسناد صحيح على شرط الشيخين","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (2757)","source":"albani-works"}
 {"id":"abuyala:2906","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:2907","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2908","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -3045,6 +3161,7 @@
 {"id":"abuyala:2921","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2922","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:2923","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"abuyala:2923","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","part":true,"ref":"السلسلة الضعيفة (6906)","source":"albani-works"}
 {"id":"abuyala:2924","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2925","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2926","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -3081,6 +3198,7 @@
 {"id":"abuyala:2957","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2958","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:2959","by":"husayn_asad","text":"إسناده واه جدا","isnad":"daif_jiddan"}
+{"id":"abuyala:2959","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (1657)","source":"albani-works"}
 {"id":"abuyala:2960","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:2960","by":"haythami","text":"رواه أبو يعلى، وفيه درست بن حمزة، وهو ضعيف.","ref":"مجمع الزوائد (17987)","source":"majma-zawaid"}
 {"id":"abuyala:2961","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -3152,6 +3270,7 @@
 {"id":"abuyala:3028","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3029","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3032","by":"husayn_asad","text":"إسناده رجاله ثقات"}
+{"id":"abuyala:3035","by":"albani","text":"وهذا إسناد صحيح","isnad":"sahih","scope":"matn","part":true,"ref":"السلسلة الصحيحة (1965)","source":"albani-works"}
 {"id":"abuyala:3036","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3037","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3038","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -3175,6 +3294,7 @@
 {"id":"abuyala:3057","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3058","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:3058","by":"haythami","text":"رواه أحمد، وأبو يعلى، وفيه أبو هلال، وهو ثقة، وفيه كلام.","qualified":true,"ref":"مجمع الزوائد (4745)","source":"majma-zawaid"}
+{"id":"abuyala:3058","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (2977)","source":"albani-works"}
 {"id":"abuyala:3061","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3062","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3063","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -3196,6 +3316,7 @@
 {"id":"abuyala:3079","by":"haythami","text":"رواه الطبراني في الأوسط، وأبو يعلى، ورجال الطبراني رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (17748)","source":"majma-zawaid"}
 {"id":"abuyala:3080","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3080","by":"haythami","text":"رواه أبو يعلى وفيه فهد بن حبان وهو ضعيف، ورواه البزار، وفيه عبيد الله بن سلم صاحب السابري ولم أعرفه وبقية رجاله رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (3747)","source":"majma-zawaid"}
+{"id":"abuyala:3080","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5845)","source":"albani-works"}
 {"id":"abuyala:3081","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3082","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3083","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -3236,6 +3357,7 @@
 {"id":"abuyala:3118","by":"haythami","text":"رواه أبو يعلى، والطبراني في الأوسط. وفيه الحجاج بن أرطاة، وهو ثقة، ولكنه مدلس.","qualified":true,"ref":"مجمع الزوائد (5972)","source":"majma-zawaid"}
 {"id":"abuyala:3119","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3120","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:3120","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (1657)","source":"albani-works"}
 {"id":"abuyala:3121","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:3122","by":"haythami","text":"رواه أبو يعلى، ورجاله رجال الصحيح غير محمد بن مهدي، وهو ثقة.","ref":"مجمع الزوائد (18624)","source":"majma-zawaid"}
 {"id":"abuyala:3124","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -3401,6 +3523,7 @@
 {"id":"abuyala:3284","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3285","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3286","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"abuyala:3286","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5845)","source":"albani-works"}
 {"id":"abuyala:3287","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3288","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3289","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -3413,8 +3536,10 @@
 {"id":"abuyala:3296","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3297","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3297","by":"haythami","text":"رواه أبو يعلى والبزار والطبراني في الأوسط، وفيه بشار بن الحكم، ضعفه أبو زرعة وابن حبان، وقال ابن عدي: أرجو أنه لا بأس به.","qualified":true,"ref":"مجمع الزوائد (1139)","source":"majma-zawaid"}
+{"id":"abuyala:3297","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (2999) | ضعيف الترغيب والترهيب (133)","source":"albani-works"}
 {"id":"abuyala:3298","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3298","by":"haythami","text":"رواه أبو يعلى والطبراني في الأوسط، ورجال أبي يعلى ثقات.","qualified":true,"ref":"مجمع الزوائد (12672)","source":"majma-zawaid"}
+{"id":"abuyala:3298","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","part":true,"ref":"صحيح الجامع (4048)","source":"albani-works"}
 {"id":"abuyala:3300","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3300","by":"haythami","text":"رواه أبو يعلى، ورجاله ثقات.","ref":"مجمع الزوائد (4733)","source":"majma-zawaid"}
 {"id":"abuyala:3301","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -3424,6 +3549,8 @@
 {"id":"abuyala:3304","by":"haythami","text":"رواه أبو يعلى، ورجاله رجال الصحيح غير غسان بن برزين، وهو ثقة.","ref":"مجمع الزوائد (18219)","source":"majma-zawaid"}
 {"id":"abuyala:3305","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3305","by":"haythami","text":"رواه أبو يعلى، وفيه عبد الواحد بن ثابت، وهو ضعيف.","ref":"مجمع الزوائد (4886)","source":"majma-zawaid"}
+{"id":"abuyala:3305","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (996)","source":"albani-works"}
+{"id":"abuyala:3305","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (4540)","source":"albani-works"}
 {"id":"abuyala:3306","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3307","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3308","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -3462,6 +3589,7 @@
 {"id":"abuyala:3339","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3340","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3340","by":"haythami","text":"رواه أبو يعلى، وفيه عبد الواحد بن ثابت الباهلي، وهو ضعيف.","ref":"مجمع الزوائد (4841)","source":"majma-zawaid"}
+{"id":"abuyala:3340","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (2945)","source":"albani-works"}
 {"id":"abuyala:3341","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3342","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3343","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -3495,9 +3623,11 @@
 {"id":"abuyala:3370","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3371","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3371","by":"haythami","text":"رواه أبو يعلى، وفيه يوسف بن عطية، وهو متروك.","ref":"مجمع الزوائد (17001)","source":"majma-zawaid"}
+{"id":"abuyala:3371","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (4175)","source":"albani-works"}
 {"id":"abuyala:3372","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3373","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3373","by":"haythami","text":"رواه أبو يعلى ورجاله رجال الصحيح.","ref":"مجمع الزوائد (13775)","source":"majma-zawaid"}
+{"id":"abuyala:3373","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (1062)","source":"albani-works"}
 {"id":"abuyala:3374","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3375","by":"husayn_asad","text":"أخرجه مسلم"}
 {"id":"abuyala:3376","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -3537,8 +3667,10 @@
 {"id":"abuyala:3404","by":"haythami","text":"رواه أبو يعلى، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (13575)","source":"majma-zawaid"}
 {"id":"abuyala:3405","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3405","by":"haythami","text":"رواه أبو يعلى، وفيه عثمان بن مطر وهو ضعيف.","ref":"مجمع الزوائد (13739)","source":"majma-zawaid"}
+{"id":"abuyala:3405","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (204)","source":"albani-works"}
 {"id":"abuyala:3406","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:3406","by":"haythami","text":"رواه الطبراني في الأوسط، وأبو يعلى والبزار، وفيه صالح المري وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (2030)","source":"majma-zawaid"}
+{"id":"abuyala:3406","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (1883)","source":"albani-works"}
 {"id":"abuyala:3407","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3408","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3408","by":"haythami","text":"رواه أبو يعلى، والبزار باختصار، ورجال البزار رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (4001)","source":"majma-zawaid"}
@@ -3550,6 +3682,7 @@
 {"id":"abuyala:3413","by":"haythami","text":"رواه أبو يعلى، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (15730)","source":"majma-zawaid"}
 {"id":"abuyala:3414","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3415","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:3415","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الجامع (5898)","source":"albani-works"}
 {"id":"abuyala:3416","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3416","by":"haythami","text":"رواه أبو يعلى، والبزار، وفيه روح بن المسيب وثقه ابن معين، والبزار، وضعفه ابن حبان وابن عدي.","qualified":true,"ref":"مجمع الزوائد (7628)","source":"majma-zawaid"}
 {"id":"abuyala:3418","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -3562,6 +3695,7 @@
 {"id":"abuyala:3424","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3425","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3425","by":"haythami","text":"رواه أبو يعلى والبزار، ورجال أبي يعلى ثقات.","qualified":true,"ref":"مجمع الزوائد (13812)","source":"majma-zawaid"}
+{"id":"abuyala:3425","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (2790)","source":"albani-works"}
 {"id":"abuyala:3426","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3427","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3428","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -3575,6 +3709,7 @@
 {"id":"abuyala:3433","by":"haythami","text":"رواه أبو يعلى، والبزار بنحوه، والطبراني في الصغير والأوسط، ورجالهم ثقات. قلت: وقد تقدمت لهذا طرق في الإيمان في باب الإسلام يجب ما قبله.","qualified":true,"ref":"مجمع الزوائد (16814)","source":"majma-zawaid"}
 {"id":"abuyala:3434","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:3434","by":"haythami","text":"رواه أبو يعلى، وفيه الأزور: أبو غالب البصري، وهو ضعيف.","ref":"مجمع الزوائد (17634)","source":"majma-zawaid"}
+{"id":"abuyala:3434","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (1952)","source":"albani-works"}
 {"id":"abuyala:3435","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:3435","by":"haythami","text":"رواه أبو يعلى، عن شيخه: محمد بن بحر، عن أبي ميمون شيخ من أهل البصرة، لم أعرفهما، وبقية رجاله رجال الصحيح.","ref":"مجمع الزوائد (17635)","source":"majma-zawaid"}
 {"id":"abuyala:3436","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -3586,11 +3721,13 @@
 {"id":"abuyala:3442","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:3443","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:3443","by":"haythami","text":"رواه أبو يعلى والطبراني في الأوسط، وفيه بزيع أبو الخليل، وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (661)","source":"majma-zawaid"}
+{"id":"abuyala:3443","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (453)","source":"albani-works"}
 {"id":"abuyala:3444","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3444","by":"haythami","text":"رواه أبو يعلى، ورجاله ثقات.","ref":"مجمع الزوائد (3649)","source":"majma-zawaid"}
 {"id":"abuyala:3445","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3446","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3447","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:3448","by":"albani","text":"وهذا إسناد صحيح رجاله ثقات","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (295)","source":"albani-works"}
 {"id":"abuyala:3449","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3450","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3451","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -3619,14 +3756,17 @@
 {"id":"abuyala:3473","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3474","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3475","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:3475","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (5845)","source":"albani-works"}
 {"id":"abuyala:3476","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3477","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3477","by":"haythami","text":"رواه أبو يعلى، وفيه من لم أعرفه.","ref":"مجمع الزوائد (4210)","source":"majma-zawaid"}
+{"id":"abuyala:3477","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"ضعيف الترغيب والترهيب (1136)","source":"albani-works"}
 {"id":"abuyala:3478","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3479","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3479","by":"haythami","text":"رواه أحمد، وأبو يعلى، والبزار، والطبراني، ورجاله رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (10210)","source":"majma-zawaid"}
 {"id":"abuyala:3480","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3481","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:3481","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (3515)","source":"albani-works"}
 {"id":"abuyala:3482","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:3483","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3484","by":"husayn_asad","text":"إسناده تالف","isnad":"daif_jiddan"}
@@ -3635,6 +3775,7 @@
 {"id":"abuyala:3487","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:3488","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3488","by":"haythami","text":"رواه أبو يعلى، وفيه علي بن أبي سارة، وهو ضعيف.","ref":"مجمع الزوائد (376)","source":"majma-zawaid"}
+{"id":"abuyala:3488","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (1281) | ضعيف الترغيب والترهيب (1549) | ضعيف الجامع (5132)","source":"albani-works"}
 {"id":"abuyala:3489","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3490","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3490","by":"haythami","text":"رواه أبو يعلى، وفيه أبو علي بن أبي سارة (*)، وهو متروك.","ref":"مجمع الزوائد (18550)","source":"majma-zawaid"}
@@ -3647,6 +3788,7 @@
 {"id":"abuyala:3495","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3496","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3496","by":"haythami","text":"رواه أبو يعلى، وإسناده حسن.","isnad":"hasan","ref":"مجمع الزوائد (17547)","source":"majma-zawaid"}
+{"id":"abuyala:3496","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (1961)","source":"albani-works"}
 {"id":"abuyala:3497","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3498","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3499","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -3714,6 +3856,7 @@
 {"id":"abuyala:3561","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3562","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3563","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:3563","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5059)","source":"albani-works"}
 {"id":"abuyala:3564","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3565","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:3567","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -3775,6 +3918,7 @@
 {"id":"abuyala:3621","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3622","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:3622","by":"haythami","text":"رواه أبو يعلى والطبراني في الأوسط بنحوه، ورجال أبي يعلى رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (13038)","source":"majma-zawaid"}
+{"id":"abuyala:3622","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (2795)","source":"albani-works"}
 {"id":"abuyala:3623","by":"husayn_asad","text":"إسناده قوي","isnad":"jayyid"}
 {"id":"abuyala:3624","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:3624","by":"haythami","text":"رواه أبو يعلى، والطبراني في الصغير وزاد: \" «يا بني، إذا خرجت من بيتك فلا يقعن بصرك على أحد من أهل القبلة إلا ظننت أنه له الفضل عليك. يا بني، إن ذلك من سنتي، ومن أحيا سنتي فقد أحبني، ومن أحبني كان معي في الجنة» \". وفيه محمد بن الحسن بن أبي يزيد، وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (1470)","source":"majma-zawaid"}
@@ -3809,6 +3953,7 @@
 {"id":"abuyala:3652","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3654","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3655","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
+{"id":"abuyala:3655","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1660)","source":"albani-works"}
 {"id":"abuyala:3656","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:3657","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3658","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -3835,6 +3980,7 @@
 {"id":"abuyala:3678","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3679","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3680","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:3680","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3405)","source":"albani-works"}
 {"id":"abuyala:3681","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:3682","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3683","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -3951,8 +4097,10 @@
 {"id":"abuyala:3791","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3792","by":"husayn_asad","text":"رجاله رجال الصحيح"}
 {"id":"abuyala:3792","by":"haythami","text":"رواه أبو يعلى، والبزار، والطبراني في الأوسط، ورجال أبي يعلى رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (4883)","source":"majma-zawaid"}
+{"id":"abuyala:3792","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (1076)","source":"albani-works"}
 {"id":"abuyala:3793","by":"husayn_asad","text":"رجاله رجال الصحيح"}
 {"id":"abuyala:3794","by":"husayn_asad","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
+{"id":"abuyala:3794","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (497)","source":"albani-works"}
 {"id":"abuyala:3796","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3796","by":"haythami","text":"رواه أبو يعلى، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (8543)","source":"majma-zawaid"}
 {"id":"abuyala:3797","by":"husayn_asad","text":"إسناده صحيح على شرط البخاري ومسلم وهو حديث صحيح","hadith":"sahih","isnad":"sahih"}
@@ -4102,6 +4250,7 @@
 {"id":"abuyala:3938","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3939","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3939","by":"haythami","text":"رواه أبو يعلى، عن محمد، ولم ينسبه، فلم أعرفه، وبقية رجاله ثقات.","ref":"مجمع الزوائد (4479)","source":"majma-zawaid"}
+{"id":"abuyala:3939","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"ضعيف الترغيب والترهيب (484)","source":"albani-works"}
 {"id":"abuyala:3940","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3941","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3942","by":"husayn_asad","text":"إسناده ضعيف، أخرجه البخاري ومسلم","isnad":"daif"}
@@ -4117,17 +4266,20 @@
 {"id":"abuyala:3950","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3951","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3952","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:3952","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (3663)","source":"albani-works"}
 {"id":"abuyala:3953","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3954","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3955","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:3955","by":"haythami","text":"رواه أبو يعلى، وفيه حفص بن عمر قاضي حلب وهو ضعيف.","ref":"مجمع الزوائد (2898)","source":"majma-zawaid"}
 {"id":"abuyala:3956","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3957","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:3957","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (3663)","source":"albani-works"}
 {"id":"abuyala:3959","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3960","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3961","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3962","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3963","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:3963","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (3663)","source":"albani-works"}
 {"id":"abuyala:3964","by":"husayn_asad","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"abuyala:3965","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:3966","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -4242,11 +4394,13 @@
 {"id":"abuyala:4064","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4065","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4066","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:4066","by":"albani","text":"وهذا إسناد صحيح على شرط مسلم","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (1895)","source":"albani-works"}
 {"id":"abuyala:4067","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4068","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4069","by":"husayn_asad","text":"رجاله رجال الصحيح"}
 {"id":"abuyala:4070","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4071","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:4072","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (818)","source":"albani-works"}
 {"id":"abuyala:4073","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4074","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4075","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -4272,12 +4426,14 @@
 {"id":"abuyala:4093","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4094","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4094","by":"haythami","text":"رواه أبو يعلى، وفيه يزيد الرقاشي، وفيه كلام وقد وثق.","ref":"مجمع الزوائد (5133)","source":"majma-zawaid"}
+{"id":"abuyala:4094","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"ضعيف الجامع (3989)","source":"albani-works"}
 {"id":"abuyala:4095","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4096","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4096","by":"haythami","text":"رواه أبو يعلى، وإسناده حسن.","isnad":"hasan","ref":"مجمع الزوائد (15943)","source":"majma-zawaid"}
 {"id":"abuyala:4097","by":"husayn_asad","text":"إسناده ضعيف ولكن الحديث صحيح","hadith":"sahih","isnad":"daif","qualified":true}
 {"id":"abuyala:4098","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4098","by":"haythami","text":"رواه أبو يعلى، وفيه يزيد الرقاشي، وهو ضعيف.","ref":"مجمع الزوائد (412)","source":"majma-zawaid"}
+{"id":"abuyala:4098","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (2938)","source":"albani-works"}
 {"id":"abuyala:4099","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4100","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4101","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -4295,6 +4451,7 @@
 {"id":"abuyala:4109","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4110","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4110","by":"haythami","text":"رواه أبو يعلى، وفيه موسى بن عبيدة الربذي، وهو ضعيف.","ref":"مجمع الزوائد (16781)","source":"majma-zawaid"}
+{"id":"abuyala:4110","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4481) | ضعيف الترغيب والترهيب (224)","source":"albani-works"}
 {"id":"abuyala:4111","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4112","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4112","by":"haythami","text":"رواه أبو يعلى، وفيه يزيد الرقاشي، وفيه كلام، وقد وثق.","ref":"مجمع الزوائد (4224)","source":"majma-zawaid"}
@@ -4304,18 +4461,22 @@
 {"id":"abuyala:4114","by":"haythami","text":"رواه أبو يعلى، وفيه ليث بن أبي سليم، ويزيد الرقاشي، وقد وثقا على ضعفهما، وبقية رجاله رجال الصحيح.","ref":"مجمع الزوائد (17169)","source":"majma-zawaid"}
 {"id":"abuyala:4115","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:4116","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
+{"id":"abuyala:4116","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (1643)","source":"albani-works"}
 {"id":"abuyala:4117","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4118","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4118","by":"haythami","text":"رواه أبو يعلى، وفيه عبيس وهو متروك، ويأتي الحديث بتمامه في باب في عمال السوء وأعوان الظلمة في كتاب الخلافة.","ref":"مجمع الزوائد (11550)","source":"majma-zawaid"}
 {"id":"abuyala:4119","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:4120","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4120","by":"haythami","text":"رواه أبو يعلى، وفيه يزيد الرقاشي، وهو ضعيف، وقد وثق.","ref":"مجمع الزوائد (1644)","source":"majma-zawaid"}
+{"id":"abuyala:4120","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (241)","source":"albani-works"}
 {"id":"abuyala:4121","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4121","by":"haythami","text":"رواه أبو يعلى، وفيه مدلسون.","ref":"مجمع الزوائد (17654)","source":"majma-zawaid"}
 {"id":"abuyala:4122","by":"husayn_asad","text":"إسناده تالف","isnad":"daif_jiddan"}
+{"id":"abuyala:4122","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (2036)","source":"albani-works"}
 {"id":"abuyala:4123","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4124","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4124","by":"haythami","text":"رواه أبو يعلى، وفيه يزيد الرقاشي، ضعفه شعبة وغيره، ووثقه ابن معين وابن عدي.","ref":"مجمع الزوائد (1597)","source":"majma-zawaid"}
+{"id":"abuyala:4124","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (211)","source":"albani-works"}
 {"id":"abuyala:4125","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4126","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:4127","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -4332,12 +4493,14 @@
 {"id":"abuyala:4133","by":"haythami","text":"رواه أبو يعلى، وفيه موسى بن عبيدة الربذي وهو ضعيف.","ref":"مجمع الزوائد (11332)","source":"majma-zawaid"}
 {"id":"abuyala:4134","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:4134","by":"haythami","text":"رواه أبو يعلى، وأضعف من فيه يزيد الرقاشي، وقد وثق على ضعفه.","ref":"مجمع الزوائد (18604)","source":"majma-zawaid"}
+{"id":"abuyala:4134","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (6889)","source":"albani-works"}
 {"id":"abuyala:4135","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4135","by":"haythami","text":"رواه أبو يعلى مقتصرا على اثنتين من الخمس، وفيه يزيد الرقاشي وهو ضعيف، ووثقه ابن عدي.","ref":"مجمع الزوائد (11861)","source":"majma-zawaid"}
 {"id":"abuyala:4136","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:4137","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4138","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:4138","by":"haythami","text":"رواه أبو يعلى، وفيه يزيد الرقاشي ضعفه شعبة وغيره، ووثقه ابن عدي وابن معين في رواية.","ref":"مجمع الزوائد (1872)","source":"majma-zawaid"}
+{"id":"abuyala:4140","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (2579)","source":"albani-works"}
 {"id":"abuyala:4141","by":"haythami","text":"رواه أحمد، وأبو يعلى، والبزار، والطبراني في الأوسط، وفيه ميمون المرئي، وثقه جماعة، وفيه ضعف، وبقية رجال أحمد رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (16764)","source":"majma-zawaid"}
 {"id":"abuyala:4142","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4143","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
@@ -4370,6 +4533,7 @@
 {"id":"abuyala:4168","by":"husayn_asad","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"abuyala:4169","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:4170","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:4170","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (4986)","source":"albani-works"}
 {"id":"abuyala:4171","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4172","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4173","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -4389,7 +4553,9 @@
 {"id":"abuyala:4186","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4187","by":"husayn_asad","text":"الحديث صحيح","hadith":"sahih"}
 {"id":"abuyala:4187","by":"haythami","text":"رواه أحمد وأبو يعلى والبزار، ورجاله رجال الصحيح إلا علي بن زيد، وقد شاركه فيه حميد ويونس بن عبيد.","qualified":true,"ref":"مجمع الزوائد (168)","source":"majma-zawaid"}
+{"id":"abuyala:4187","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (2555)","source":"albani-works"}
 {"id":"abuyala:4188","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:4188","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (632)","source":"albani-works"}
 {"id":"abuyala:4189","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4190","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4191","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -4405,6 +4571,7 @@
 {"id":"abuyala:4200","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4201","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4201","by":"haythami","text":"رواه أبو يعلى، وفيه راو لم يسم، وبقية رجاله ثقات.","ref":"مجمع الزوائد (7566)","source":"majma-zawaid"}
+{"id":"abuyala:4201","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (450)","source":"albani-works"}
 {"id":"abuyala:4202","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:4203","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4204","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -4421,6 +4588,7 @@
 {"id":"abuyala:4213","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:4213","by":"haythami","text":"رواه أبو يعلى والطبراني إلا أنه قال: زينب بدل ربيبة. وفي إسنادهما محمد بن زياد الترجمي وهو اليشكري وهو كذاب.","qualified":true,"ref":"مجمع الزوائد (14126)","source":"majma-zawaid"}
 {"id":"abuyala:4216","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"abuyala:4216","by":"albani","text":"وهذا إسناد حسن رجاله كلهم ثقات","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (314)","source":"albani-works"}
 {"id":"abuyala:4217","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4218","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4218","by":"haythami","text":"رواه أحمد، وأبو يعلى بنحوه، إلا أنه قال: «تبسم رسول الله - صلى الله عليه وسلم»، ثم قال: فذكره، ورجال أحمد ثقات، وأحد أسانيد أبي يعلى رجاله رجال الصحيح غير أبي بحر ثعلبة وهو ثقة.","qualified":true,"ref":"مجمع الزوائد (11907)","source":"majma-zawaid"}
@@ -4428,6 +4596,7 @@
 {"id":"abuyala:4220","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:4223","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4223","by":"haythami","text":"رواه أبو يعلى، ورجاله ثقات.","ref":"مجمع الزوائد (17774)","source":"majma-zawaid"}
+{"id":"abuyala:4223","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (545)","source":"albani-works"}
 {"id":"abuyala:4224","by":"haythami","text":"رواه أبو يعلى والبزار بنحوه، وفيه ليث بن أبي سليم وهو مدلس، وبقية رجال أبي يعلى رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (11937)","source":"majma-zawaid"}
 {"id":"abuyala:4225","by":"husayn_asad","text":"إسناده مسلسل في الضعفاء"}
 {"id":"abuyala:4225","by":"haythami","text":"رواه الطبراني في الكبير وأبو يعلى، وفيه ليث بن أبي سليم، وهو ثقة ; ولكنه مدلس.","qualified":true,"ref":"مجمع الزوائد (5000)","source":"majma-zawaid"}
@@ -4464,13 +4633,16 @@
 {"id":"abuyala:4251","by":"haythami","text":"رواه أبو يعلى، وفيه ابن سنان عن أنس، وعنه يزيد بن أبي حبيب، ولم أر من ذكره.","ref":"مجمع الزوائد (1149)","source":"majma-zawaid"}
 {"id":"abuyala:4252","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4252","by":"haythami","text":"رواه أبو يعلى، وفيه ابن إسحاق، وهو مدلس.","ref":"مجمع الزوائد (13565)","source":"majma-zawaid"}
+{"id":"abuyala:4252","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (2552)","source":"albani-works"}
 {"id":"abuyala:4253","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4254","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4255","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4256","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4256","by":"haythami","text":"رواه أبو يعلى، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (12652)","source":"majma-zawaid"}
+{"id":"abuyala:4256","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (1572) | صحيح الترغيب والترهيب (2677)","source":"albani-works"}
 {"id":"abuyala:4257","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4257","by":"haythami","text":"رواه أبو يعلى، ورجاله رجال الصحيح إلا أن يزيد بن سنان لم يسمع من أنس، والله أعلم.","qualified":true,"ref":"مجمع الزوائد (18169)","source":"majma-zawaid"}
+{"id":"abuyala:4257","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (2926)","source":"albani-works"}
 {"id":"abuyala:4258","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4258","by":"haythami","text":"رواه أبو يعلى، ورجاله وثقوا، إلا أن ابن إسحاق مدلس.","qualified":true,"ref":"مجمع الزوائد (13673)","source":"majma-zawaid"}
 {"id":"abuyala:4259","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -4524,9 +4696,11 @@
 {"id":"abuyala:4298","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:4299","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:4299","by":"haythami","text":"رواه أبو يعلى وفيه جابر الجعفي وهو ضعيف.","ref":"مجمع الزوائد (3795)","source":"majma-zawaid"}
+{"id":"abuyala:4299","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (1992)","source":"albani-works"}
 {"id":"abuyala:4300","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4301","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4301","by":"haythami","text":"رواه أبو يعلى، وفيه عدي بن أبي عمارة وهو ضعيف.","ref":"مجمع الزوائد (11560)","source":"majma-zawaid"}
+{"id":"abuyala:4301","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1367) | ضعيف الترغيب والترهيب (904) | ضعيف الجامع (1480)","source":"albani-works"}
 {"id":"abuyala:4302","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4303","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4303","by":"haythami","text":"رواه أبو يعلى، وفيه زياد النميري، وهو ضعيف عند الجمهور.","ref":"مجمع الزوائد (18580)","source":"majma-zawaid"}
@@ -4538,6 +4712,7 @@
 {"id":"abuyala:4309","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4311","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4312","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:4313","by":"albani","text":"سنده صحيح رجاله كلهم ثقات","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (148)","source":"albani-works"}
 {"id":"abuyala:4314","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4315","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4315","by":"haythami","text":"رواه أبو يعلى والبزار والطبراني في الأوسط، وفيه عثمان بن سعد، وثقه أبو نعيم وأبو حاتم، وضعفه جماعة.","qualified":true,"ref":"مجمع الزوائد (3682)","source":"majma-zawaid"}
@@ -4567,11 +4742,14 @@
 {"id":"abuyala:4338","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:4339","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:4341","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
+{"id":"abuyala:4341","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (2240)","source":"albani-works"}
 {"id":"abuyala:4342","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4343","by":"haythami","text":"رواه أحمد، وأبو يعلى، وفيه أعين البصري، ذكره ابن أبي حاتم، ولم يجرحه، ولم يوثقه، وبقية رجاله رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (7156)","source":"majma-zawaid"}
 {"id":"abuyala:4345","by":"haythami","text":"رواه أحمد وأبو يعلى والطبراني في الأوسط، وفيه أسماء الصيقل ; ولم أجد من روى عنه غير أبي إسحاق.","qualified":true,"ref":"مجمع الزوائد (5442)","source":"majma-zawaid"}
 {"id":"abuyala:4346","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:4346","by":"haythami","text":"رواه أبو يعلى والطبراني في الأوسط بنحوه إلا أنه قال: \" لا يريان النار \". ورجال أبي يعلى ثقات.","qualified":true,"ref":"مجمع الزوائد (9488)","source":"majma-zawaid"}
+{"id":"abuyala:4346","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (3325)","source":"albani-works"}
+{"id":"abuyala:4346","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (4113)","source":"albani-works"}
 {"id":"abuyala:4347","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:4348","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:4349","by":"haythami","text":"رواه أبو يعلى، وفيه عبد الرحيم بن زيد العمي، وهو متروك.","ref":"مجمع الزوائد (7309)","source":"majma-zawaid"}
@@ -4595,11 +4773,13 @@
 {"id":"abuyala:4366","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4367","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4368","by":"haythami","text":"رواه أبو يعلى، والبزار، والطبراني في الأوسط، وفيه أبو الربيع السمان، وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (8380) | مجمع الزوائد (8389)","source":"majma-zawaid"}
+{"id":"abuyala:4368","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (4687) | ضعيف الجامع (5954)","source":"albani-works"}
 {"id":"abuyala:4370","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4371","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4372","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4373","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4373","by":"haythami","text":"رواه أبو يعلى من رواية أبي الحويرث عن عائشة، والظاهر أنه خالد بن الحويرث وهو ثقة، وبقية رجاله رجال الصحيح.","ref":"مجمع الزوائد (2859)","source":"majma-zawaid"}
+{"id":"abuyala:4373","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (5623) | السلسلة الضعيفة (5816)","source":"albani-works"}
 {"id":"abuyala:4374","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4375","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4376","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -4614,11 +4794,14 @@
 {"id":"abuyala:4383","by":"husayn_asad","text":"رجاله رجال الصحيح"}
 {"id":"abuyala:4384","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4384","by":"haythami","text":"رواه أبو يعلى، والطبراني في الأوسط، وفيه هشام بن عبد الله بن عكرمة. ضعفه ابن حبان.","qualified":true,"ref":"مجمع الزوائد (6237)","source":"majma-zawaid"}
+{"id":"abuyala:4384","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (2489)","source":"albani-works"}
+{"id":"abuyala:4384","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (905)","source":"albani-works"}
 {"id":"abuyala:4385","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4385","by":"haythami","text":"رواه أبو يعلى، ورجاله ثقات.","ref":"مجمع الزوائد (4869)","source":"majma-zawaid"}
 {"id":"abuyala:4386","by":"husayn_asad","text":"إسناده لين","isnad":"daif"}
 {"id":"abuyala:4386","by":"haythami","text":"رواه أبو يعلى، وفيه مصعب بن ثابت وثقه ابن حبان، وضعفه جماعة.","ref":"مجمع الزوائد (6460)","source":"majma-zawaid"}
 {"id":"abuyala:4387","by":"husayn_asad","text":"إسناده لين","isnad":"daif"}
+{"id":"abuyala:4387","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (2746)","source":"albani-works"}
 {"id":"abuyala:4388","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:4389","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4389","by":"haythami","text":"رواه أبو يعلى، ورجاله ثقات إلا: أن ابن إسحاق مدلس، وهو ثقة.","qualified":true,"ref":"مجمع الزوائد (15703)","source":"majma-zawaid"}
@@ -4641,6 +4824,7 @@
 {"id":"abuyala:4406","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:4407","by":"husayn_asad","text":"رجاله رجال الصحيح"}
 {"id":"abuyala:4408","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"abuyala:4408","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (1408)","source":"albani-works"}
 {"id":"abuyala:4409","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:4410","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:4411","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -4675,6 +4859,7 @@
 {"id":"abuyala:4440","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4441","by":"husayn_asad","text":"رجاله رجال الصحيح"}
 {"id":"abuyala:4442","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:4442","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (1712)","source":"albani-works"}
 {"id":"abuyala:4443","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4445","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4446","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -4706,6 +4891,7 @@
 {"id":"abuyala:4471","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4472","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4473","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:4473","by":"albani","text":"وهذا إسناد صحيح","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (1542)","source":"albani-works"}
 {"id":"abuyala:4474","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4475","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4476","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -4764,6 +4950,7 @@
 {"id":"abuyala:4526","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4527","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4528","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:4528","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (6569)","source":"albani-works"}
 {"id":"abuyala:4529","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4530","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4531","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -4821,7 +5008,9 @@
 {"id":"abuyala:4589","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4590","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:4591","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:4591","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (1865)","source":"albani-works"}
 {"id":"abuyala:4592","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:4592","by":"albani","text":"فالحديث بمجموع الطريقين حسن","hadith":"hasan","scope":"matn","ref":"السلسلة الصحيحة (1889) | صحيح الجامع (3626)","source":"albani-works"}
 {"id":"abuyala:4593","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4594","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4595","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -4831,6 +5020,7 @@
 {"id":"abuyala:4599","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4601","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4602","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:4602","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (961)","source":"albani-works"}
 {"id":"abuyala:4603","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:4604","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4605","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -4877,6 +5067,7 @@
 {"id":"abuyala:4645","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4646","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4647","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:4648","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (1166)","source":"albani-works"}
 {"id":"abuyala:4649","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4651","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:4652","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -4891,6 +5082,7 @@
 {"id":"abuyala:4660","by":"husayn_asad","text":"رجاله رجال الصحيح"}
 {"id":"abuyala:4661","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:4661","by":"haythami","text":"رواه أبو يعلى وفيه عثمان بن عطاء الخراساني وثقه دحيم وضعفه البخاري ومسلم وابن معين وغيرهم.","ref":"مجمع الزوائد (2775)","source":"majma-zawaid"}
+{"id":"abuyala:4661","by":"albani","text":"منكر جدا","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (6579)","source":"albani-works"}
 {"id":"abuyala:4662","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4663","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4664","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -4980,6 +5172,7 @@
 {"id":"abuyala:4745","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4745","by":"haythami","text":"رواه أبو يعلى، والطبراني في الأوسط، وفيه عمر بن سعيد النصري وهو ضعيف وليث بن أبي سليم مدلس.","qualified":true,"ref":"مجمع الزوائد (9016)","source":"majma-zawaid"}
 {"id":"abuyala:4746","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"abuyala:4746","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (1865)","source":"albani-works"}
 {"id":"abuyala:4747","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4748","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:4749","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -4995,6 +5188,7 @@
 {"id":"abuyala:4757","by":"haythami","text":"رواه أبو يعلى، ورجاله رجال الصحيح غير مالك بن أبي الرجال، وقد وثقه ابن حبان، ولم يضعفه أحد.","ref":"مجمع الزوائد (10748)","source":"majma-zawaid"}
 {"id":"abuyala:4758","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:4759","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
+{"id":"abuyala:4759","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (2855) | ضعيف الجامع (903)","source":"albani-works"}
 {"id":"abuyala:4760","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:4760","by":"haythami","text":"رواه أبو يعلى، وفيه عبد الرحمن بن ثابت بن ثوبان، وثقه دحيم وجماعة، وضعفه ابن معين وغيره، وبقية رجاله رجال الصحيح.","ref":"مجمع الزوائد (13317)","source":"majma-zawaid"}
 {"id":"abuyala:4761","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -5081,6 +5275,7 @@
 {"id":"abuyala:4838","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4839","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4840","by":"husayn_asad","text":"إسناده لين","isnad":"daif"}
+{"id":"abuyala:4840","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (2746)","source":"albani-works"}
 {"id":"abuyala:4841","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4842","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4843","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -5158,6 +5353,7 @@
 {"id":"abuyala:4910","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4911","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4911","by":"haythami","text":"رواه أبو يعلى، وفيه مسلم بن خالد الزنجي، وفيه كلام، وقد وثق.","ref":"مجمع الزوائد (5156)","source":"majma-zawaid"}
+{"id":"abuyala:4911","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (619)","source":"albani-works"}
 {"id":"abuyala:4912","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4913","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4914","by":"husayn_asad","text":"إسناده تالف","isnad":"daif_jiddan"}
@@ -5166,6 +5362,7 @@
 {"id":"abuyala:4917","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4918","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4918","by":"haythami","text":"رواه أبو يعلى عن شيخه عمرو بن الحصين، وهو متروك.","ref":"مجمع الزوائد (8471)","source":"majma-zawaid"}
+{"id":"abuyala:4918","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (39) | ضعيف الجامع (5861)","source":"albani-works"}
 {"id":"abuyala:4919","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:4920","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4920","by":"haythami","text":"رواه أبو يعلى، وإسناده حسن.","isnad":"hasan","ref":"مجمع الزوائد (14210)","source":"majma-zawaid"}
@@ -5199,9 +5396,11 @@
 {"id":"abuyala:4949","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4950","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4950","by":"haythami","text":"رواه أبو يعلى، وفيه يوسف بن ميمون، وثقه ابن حبان، وضعفه الجمهور، وبقية رجاله رجال الصحيح.","ref":"مجمع الزوائد (17528)","source":"majma-zawaid"}
+{"id":"abuyala:4950","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (6689) | ضعيف الترغيب والترهيب (1829)","source":"albani-works"}
 {"id":"abuyala:4951","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4952","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:4954","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:4954","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (961)","source":"albani-works"}
 {"id":"abuyala:4955","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:4955","by":"haythami","text":"رواه أبو يعلى والبزار باختصار، وفيه مجالد، وهو حسن الحديث، وبقية رجاله رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (15311)","source":"majma-zawaid"}
 {"id":"abuyala:4956","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -5262,11 +5461,13 @@
 {"id":"abuyala:5009","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:5010","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:5012","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:5012","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4329) | ضعيف الترغيب والترهيب (1827)","source":"albani-works"}
 {"id":"abuyala:5013","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5014","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:5015","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5016","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5017","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"abuyala:5017","by":"albani","text":"وهذا إسناد حسن","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (312)","source":"albani-works"}
 {"id":"abuyala:5018","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:5019","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:5021","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -5340,6 +5541,7 @@
 {"id":"abuyala:5084","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5085","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:5086","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"abuyala:5086","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (1101)","source":"albani-works"}
 {"id":"abuyala:5087","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5087","by":"haythami","text":"رواه أبو يعلى، والطبراني في الأوسط، وفيه عبد الأعلى بن عامر الثعلبي، وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (7724)","source":"majma-zawaid"}
 {"id":"abuyala:5088","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -5349,6 +5551,7 @@
 {"id":"abuyala:5092","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:5093","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5093","by":"haythami","text":"رواه أبو يعلى والطبراني في الأوسط، وإسناده حسن.","qualified":true,"ref":"مجمع الزوائد (5351)","source":"majma-zawaid"}
+{"id":"abuyala:5093","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (1130)","source":"albani-works"}
 {"id":"abuyala:5094","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5095","by":"husayn_asad","text":"إسناده ضعيف ولكن الحديث صحيح","hadith":"sahih","isnad":"daif","qualified":true}
 {"id":"abuyala:5096","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -5374,11 +5577,13 @@
 {"id":"abuyala:5116","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5117","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5117","by":"haythami","text":"رواه أبو يعلى، وفيه إبراهيم بن مسلم الهجري، وهو ضعيف.","ref":"مجمع الزوائد (17653)","source":"majma-zawaid"}
+{"id":"abuyala:5117","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (18) | ضعيف الجامع (5355)","source":"albani-works"}
 {"id":"abuyala:5118","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5119","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5120","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5121","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5122","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:5122","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (2221)","source":"albani-works"}
 {"id":"abuyala:5123","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5124","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5125","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -5526,6 +5731,7 @@
 {"id":"abuyala:5269","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5269","by":"haythami","text":"رواه أبو يعلى، والطبراني، وزاد: \" «سيحبسه عليكم» \". وفيه معروف بن حسان، وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (17105)","source":"majma-zawaid"}
 {"id":"abuyala:5270","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:5270","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (1830)","source":"albani-works"}
 {"id":"abuyala:5271","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5272","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:5273","by":"haythami","text":"رواه أبو يعلى، وفيه جرير بن أيوب، وهو ضعيف.","ref":"مجمع الزوائد (4781)","source":"majma-zawaid"}
@@ -5554,6 +5760,7 @@
 {"id":"abuyala:5295","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:5296","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:5297","by":"haythami","text":"رواه أحمد، وأبو يعلى والطبراني والبزار، إلا أنه قال: \" وذهاب غمي \"، مكان: \" همي \". ورجال أحمد وأبي يعلى رجال الصحيح غير أبي سلمة الجهني، وقد وثقه ابن حبان.","qualified":true,"ref":"مجمع الزوائد (17445)","source":"majma-zawaid"}
+{"id":"abuyala:5297","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (1822)","source":"albani-works"}
 {"id":"abuyala:5298","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:5299","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5299","by":"haythami","text":"رواه أحمد، وأبو يعلى، وفيه فرقد السبخي وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (5997)","source":"majma-zawaid"}
@@ -5623,6 +5830,7 @@
 {"id":"abuyala:5366","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:5367","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:5368","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"abuyala:5368","by":"albani","text":"وهذا إسناد حسن","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (312)","source":"albani-works"}
 {"id":"abuyala:5369","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:5370","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:5372","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -5659,11 +5867,13 @@
 {"id":"abuyala:5401","by":"haythami","text":"رواه أبو يعلى، وفيه العباس بن الفضل الأنصاري وهو ضعيف.","ref":"مجمع الزوائد (10560)","source":"majma-zawaid"}
 {"id":"abuyala:5402","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:5403","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:5403","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (2989)","source":"albani-works"}
 {"id":"abuyala:5404","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5405","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5406","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5407","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5408","by":"husayn_asad","text":"رجاله ثقات"}
+{"id":"abuyala:5408","by":"albani","text":"صحيح موقوف","hadith":"sahih","flaws":["mawquf"],"scope":"matn","ref":"صحيح الترغيب والترهيب (3048)","source":"albani-works"}
 {"id":"abuyala:5409","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5410","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:5411","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -5760,6 +5970,7 @@
 {"id":"abuyala:5501","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5502","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5502","by":"haythami","text":"رواه أبو يعلى، وفيه أصرم بن حوشب وهو كذاب.","ref":"مجمع الزوائد (1698)","source":"majma-zawaid"}
+{"id":"abuyala:5502","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (2697)","source":"albani-works"}
 {"id":"abuyala:5503","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:5505","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:5506","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -5827,6 +6038,7 @@
 {"id":"abuyala:5566","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:5567","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:5567","by":"haythami","text":"رواه أبو يعلى والطبراني في الأوسط وفيه الوازع بن نافع وهو متروك.","qualified":true,"ref":"مجمع الزوائد (7953)","source":"majma-zawaid"}
+{"id":"abuyala:5567","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (4561)","source":"albani-works"}
 {"id":"abuyala:5568","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5569","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:5570","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -5871,6 +6083,7 @@
 {"id":"abuyala:5612","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:5613","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:5613","by":"haythami","text":"رواه الطبراني في الكبير، وأبو يعلى، وفيه علي بن عروة، وهو كذاب.","qualified":true,"ref":"مجمع الزوائد (4764)","source":"majma-zawaid"}
+{"id":"abuyala:5613","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (5726)","source":"albani-works"}
 {"id":"abuyala:5614","by":"husayn_asad","text":"إسناده حسن وأخرجه مسلم","isnad":"hasan"}
 {"id":"abuyala:5615","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:5616","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -5932,6 +6145,7 @@
 {"id":"abuyala:5667","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:5668","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:5669","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:5669","by":"albani","text":"وهذا إسناد صحيح على شرط البخاري","isnad":"sahih","scope":"matn","part":true,"ref":"السلسلة الصحيحة (1432)","source":"albani-works"}
 {"id":"abuyala:5670","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:5671","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:5672","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
@@ -5972,6 +6186,7 @@
 {"id":"abuyala:5707","by":"husayn_asad","text":"رجاله ثقات غير عبد الرحمن بن نعيم"}
 {"id":"abuyala:5708","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"abuyala:5708","by":"haythami","text":"رواه أبو يعلى، ورجاله وثقوا.","ref":"مجمع الزوائد (17871)","source":"majma-zawaid"}
+{"id":"abuyala:5708","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4452)","source":"albani-works"}
 {"id":"abuyala:5709","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:5710","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:5711","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -6011,8 +6226,10 @@
 {"id":"abuyala:5743","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5744","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:5744","by":"haythami","text":"رواه أبو يعلى، والطبراني، وفيه عكرمة بن خالد بن سلمة، وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (7233)","source":"majma-zawaid"}
+{"id":"abuyala:5744","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (2051)","source":"albani-works"}
 {"id":"abuyala:5745","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:5746","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:5746","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"ضعيف الترغيب والترهيب (1100)","source":"albani-works"}
 {"id":"abuyala:5747","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:5748","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:5749","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -6127,6 +6344,7 @@
 {"id":"abuyala:5854","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5855","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:5856","by":"haythami","text":"رواه أبو يعلى، وفيه عثمان بن عبد الرحمن الزهري، متفق على ضعفه.","ref":"مجمع الزوائد (842)","source":"majma-zawaid"}
+{"id":"abuyala:5856","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (3409) | ضعيف الجامع (2457)","source":"albani-works"}
 {"id":"abuyala:5857","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:5858","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:5859","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -6268,8 +6486,11 @@
 {"id":"abuyala:6003","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6004","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6004","by":"haythami","text":"رواه الطبراني في الأوسط وأبو يعلى، وفيه رشدين بن سعد وفيه كلام ووثقه بعضهم.","qualified":true,"ref":"مجمع الزوائد (2041)","source":"majma-zawaid"}
+{"id":"abuyala:6004","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (3977)","source":"albani-works"}
 {"id":"abuyala:6005","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:6005","by":"haythami","text":"رواه أبو يعلى، وإسناده حسن.","isnad":"hasan","ref":"مجمع الزوائد (4018)","source":"majma-zawaid"}
+{"id":"abuyala:6005","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (2266)","source":"albani-works"}
+{"id":"abuyala:6005","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"ضعيف الجامع (2251)","source":"albani-works"}
 {"id":"abuyala:6006","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:6006","by":"haythami","text":"رواه أبو يعلى، وفيه عبيس بن ميمون، وهو متروك.","ref":"مجمع الزوائد (6897)","source":"majma-zawaid"}
 {"id":"abuyala:6007","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -6281,6 +6502,7 @@
 {"id":"abuyala:6013","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"abuyala:6014","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6014","by":"haythami","text":"رواه أبو يعلى والطبراني في الأوسط ورجاله رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (9324)","source":"majma-zawaid"}
+{"id":"abuyala:6014","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (1244)","source":"albani-works"}
 {"id":"abuyala:6015","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6016","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6017","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -6291,10 +6513,12 @@
 {"id":"abuyala:6024","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:6025","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6025","by":"haythami","text":"رواه أبو يعلى، ورجاله رجال الصحيح غير إسماعيل بن عبد الله بن خالد، وهو ثقة.","ref":"مجمع الزوائد (18348)","source":"majma-zawaid"}
+{"id":"abuyala:6025","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (3589)","source":"albani-works"}
 {"id":"abuyala:6026","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:6027","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:6028","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6029","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"abuyala:6029","by":"albani","text":"وهذا إسناد جيد رجاله كلهم ثقات","isnad":"jayyid","scope":"matn","ref":"السلسلة الصحيحة (604)","source":"albani-works"}
 {"id":"abuyala:6030","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6031","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6032","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -6367,6 +6591,7 @@
 {"id":"abuyala:6094","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6095","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6095","by":"haythami","text":"رواه أبو يعلى، وفي رواية له: \" «يكون له عند الله المنزلة الرفيعة» \"،، ورجاله ثقات.","ref":"مجمع الزوائد (3741)","source":"majma-zawaid"}
+{"id":"abuyala:6095","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (3408)","source":"albani-works"}
 {"id":"abuyala:6096","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6097","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6098","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -6406,11 +6631,14 @@
 {"id":"abuyala:6129","by":"haythami","text":"رواه أبو يعلى، ورجاله رجال الصحيح غير إسحاق بن أبي إسرائيل، وهو ثقة.","ref":"مجمع الزوائد (12817)","source":"majma-zawaid"}
 {"id":"abuyala:6130","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6130","by":"haythami","text":"رواه أبو يعلى والطبراني في الأوسط، وفيه ليث بن أبي سليم، وهو ثقة ولكنه مدلس، وبقية رجاله ثقات.","qualified":true,"ref":"مجمع الزوائد (5092)","source":"majma-zawaid"}
+{"id":"abuyala:6130","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (576)","source":"albani-works"}
 {"id":"abuyala:6131","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6132","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6133","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6134","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:6134","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (2590)","source":"albani-works"}
 {"id":"abuyala:6135","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
+{"id":"abuyala:6135","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (3756)","source":"albani-works"}
 {"id":"abuyala:6136","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6137","by":"husayn_asad","text":"إسناده منقطع","flaws":["munqati"]}
 {"id":"abuyala:6137","by":"haythami","text":"رواه أحمد، وأبو يعلى، وفيه أبو مراية ; ولم أجد من وثقه ولا جرحه، وبقية رجاله ثقات.","qualified":true,"ref":"مجمع الزوائد (4015)","source":"majma-zawaid"}
@@ -6420,18 +6648,24 @@
 {"id":"abuyala:6141","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"abuyala:6142","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6143","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
+{"id":"abuyala:6143","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (4727)","source":"albani-works"}
 {"id":"abuyala:6144","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"abuyala:6144","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4827)","source":"albani-works"}
 {"id":"abuyala:6145","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6146","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:6147","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6147","by":"haythami","text":"رواه أبو يعلى، ورجاله رجال الصحيح غير ضمام بن إسماعيل، وهو ثقة.","ref":"مجمع الزوائد (16800)","source":"majma-zawaid"}
+{"id":"abuyala:6147","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (1529)","source":"albani-works"}
 {"id":"abuyala:6148","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:6148","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (3004)","source":"albani-works"}
 {"id":"abuyala:6149","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6149","by":"haythami","text":"رواه أبو يعلى، ورجاله رجال الصحيح غير ضمام بن إسماعيل، وهو ثقة.","ref":"مجمع الزوائد (17693)","source":"majma-zawaid"}
 {"id":"abuyala:6150","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6150","by":"haythami","text":"رواه أبو يعلى، ورجاله ثقات.","ref":"مجمع الزوائد (3797)","source":"majma-zawaid"}
+{"id":"abuyala:6150","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (2002)","source":"albani-works"}
 {"id":"abuyala:6151","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6151","by":"haythami","text":"رواه أبو يعلى والطبراني في الأوسط ولفظه: «إن رجلا قام من عند النبي - صلى الله عليه وسلم - فرأوا في قيامه عجزا، فقالوا: ما أعجز فلانا! فقال رسول الله - صلى الله عليه وسلم -: \" أكلتم أخاكم واغتبتموه» \". وفي إسنادهما محمد بن أبي حميد ويقال له: حماد وهو ضعيف جدا.","qualified":true,"ref":"مجمع الزوائد (13144)","source":"majma-zawaid"}
+{"id":"abuyala:6151","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"ضعيف الترغيب والترهيب (1681)","source":"albani-works"}
 {"id":"abuyala:6152","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6153","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6154","by":"husayn_asad","text":"رجاله ثقات"}
@@ -6474,6 +6708,7 @@
 {"id":"abuyala:6191","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:6191","by":"haythami","text":"رواه أبو يعلى، وفيه عبد الله مولى بني أمية، ولم أجد من ذكره، بقية رجاله رجال الصحيح.","ref":"مجمع الزوائد (6642)","source":"majma-zawaid"}
 {"id":"abuyala:6192","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:6192","by":"albani","text":"وبالجملة، فالحديث صحيح بلا ريب","hadith":"sahih","scope":"matn","ref":"السلسلة الصحيحة (2506)","source":"albani-works"}
 {"id":"abuyala:6193","by":"husayn_asad","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"abuyala:6194","by":"husayn_asad","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"abuyala:6195","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -6634,12 +6869,15 @@
 {"id":"abuyala:6350","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6351","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6352","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:6352","by":"albani","text":"باطل","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (136)","source":"albani-works"}
 {"id":"abuyala:6353","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6354","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6355","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6356","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6356","by":"haythami","text":"رواه أبو يعلى، وفيه الحسن بن علي الهاشمي، وهو ضعيف.","ref":"مجمع الزوائد (291)","source":"majma-zawaid"}
 {"id":"abuyala:6357","by":"haythami","text":"رواه أبو يعلى وفيه ابن إسحاق وهو مدلس، وبقية رجاله ثقات.","ref":"مجمع الزوائد (9456)","source":"majma-zawaid"}
+{"id":"abuyala:6357","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (1114) | صحيح الترغيب والترهيب (1267)","source":"albani-works"}
+{"id":"abuyala:6357","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"السلسلة الضعيفة (745)","source":"albani-works"}
 {"id":"abuyala:6358","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:6359","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:6361","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -6687,6 +6925,7 @@
 {"id":"abuyala:6403","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6403","by":"haythami","text":"رواه أحمد وأبو يعلى عن شيخ عن أبي هريرة، وبقية رجاله ثقات.","qualified":true,"ref":"مجمع الزوائد (12243)","source":"majma-zawaid"}
 {"id":"abuyala:6404","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:6404","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4652) | ضعيف الجامع (5836)","source":"albani-works"}
 {"id":"abuyala:6405","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6406","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6407","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -6695,16 +6934,19 @@
 {"id":"abuyala:6410","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6411","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6411","by":"haythami","text":"رواه أبو يعلى وفيه ليث بن أبي سليم وهو ثقة مدلس وقد عنعنه.","ref":"مجمع الزوائد (2664)","source":"majma-zawaid"}
+{"id":"abuyala:6411","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (269)","source":"albani-works"}
 {"id":"abuyala:6412","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6413","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6414","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6415","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6416","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6417","by":"haythami","text":"رواه أبو يعلى، ورجاله ثقات.","ref":"مجمع الزوائد (16662)","source":"majma-zawaid"}
+{"id":"abuyala:6417","by":"albani","text":"ضعيف بهذا السياق","hadith":"daif","qualified":true,"scope":"matn","ref":"السلسلة الضعيفة (5419)","source":"albani-works"}
 {"id":"abuyala:6418","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6419","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:6420","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6420","by":"haythami","text":"رواه أبو يعلى والطبراني في الأوسط، إلا أنه قال: \" فسق شبابكم \"، وفي إسناد أبي يعلى موسى بن عبيدة وهو متروك، وفي إسناد الطبراني جرير بن المسلم ولم أعرفه، والراوي عنه شيخ الطبراني همام بن يحيى لم أعرفه.","qualified":true,"ref":"مجمع الزوائد (12210)","source":"majma-zawaid"}
+{"id":"abuyala:6420","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (5204)","source":"albani-works"}
 {"id":"abuyala:6422","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"abuyala:6423","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6424","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -6764,6 +7006,7 @@
 {"id":"abuyala:6476","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6477","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:6478","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
+{"id":"abuyala:6478","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (1906)","source":"albani-works"}
 {"id":"abuyala:6479","by":"husayn_asad","text":"إسناده فيه ضعيفان"}
 {"id":"abuyala:6480","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6481","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -6849,12 +7092,14 @@
 {"id":"abuyala:6558","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6559","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6559","by":"haythami","text":"رواه أبو يعلى ورجاله رجال الصحيح.","ref":"مجمع الزوائد (3406)","source":"majma-zawaid"}
+{"id":"abuyala:6559","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (669)","source":"albani-works"}
 {"id":"abuyala:6560","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:6561","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6562","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6563","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:6564","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:6565","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
+{"id":"abuyala:6565","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (2319)","source":"albani-works"}
 {"id":"abuyala:6566","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:6567","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:6568","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -6875,7 +7120,9 @@
 {"id":"abuyala:6582","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"abuyala:6583","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:6583","by":"haythami","text":"رواه أبو يعلى، وفيه عبيد بن نسطاس مولى كثير بن الصلت، ولم أجد من ترجمه، وبقية رجاله ثقات.","ref":"مجمع الزوائد (6286)","source":"majma-zawaid"}
+{"id":"abuyala:6583","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (1701)","source":"albani-works"}
 {"id":"abuyala:6584","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:6584","by":"albani","text":"وهذا إسناد جيد رجاله كلهم ثقات","isnad":"jayyid","scope":"matn","ref":"السلسلة الصحيحة (2733)","source":"albani-works"}
 {"id":"abuyala:6585","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6585","by":"haythami","text":"رواه أحمد، وأبو يعلى، ورجال أحمد ثقات.","qualified":true,"ref":"مجمع الزوائد (4654)","source":"majma-zawaid"}
 {"id":"abuyala:6586","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -6942,12 +7189,14 @@
 {"id":"abuyala:6637","by":"haythami","text":"رواه أبو يعلى وفيه عبد الأعلى بن أبي المساور وهو ضعيف.","ref":"مجمع الزوائد (2073)","source":"majma-zawaid"}
 {"id":"abuyala:6638","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6638","by":"haythami","text":"رواه أبو يعلى وفيه عبد الأعلى بن أبي المساور وهو ضعيف.","ref":"مجمع الزوائد (3813)","source":"majma-zawaid"}
+{"id":"abuyala:6638","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4998) | ضعيف الترغيب والترهيب (1997)","source":"albani-works"}
 {"id":"abuyala:6639","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:6640","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6641","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6642","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:6643","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:6644","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"abuyala:6644","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (3552)","source":"albani-works"}
 {"id":"abuyala:6645","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6646","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6646","by":"haythami","text":"رواه أبو يعلى، وفيه عصام بن طليق، وهو ضعيف.","ref":"مجمع الزوائد (18180)","source":"majma-zawaid"}
@@ -6955,9 +7204,11 @@
 {"id":"abuyala:6648","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:6649","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6649","by":"haythami","text":"رواه أبو يعلى موقوفا في آخر حديث، ورجاله رجال الصحيح.","flaws":["mawquf"],"ref":"مجمع الزوائد (17195)","source":"majma-zawaid"}
+{"id":"abuyala:6649","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (1519)","source":"albani-works"}
 {"id":"abuyala:6650","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6651","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"abuyala:6651","by":"haythami","text":"رواه أبو يعلى، وفيه عبد السلام بن عجلان، وثقه أبو حاتم وابن حبان، وقال: يخطئ ويخالف، وبقية رجاله ثقات.","ref":"مجمع الزوائد (13519)","source":"majma-zawaid"}
+{"id":"abuyala:6651","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (5374)","source":"albani-works"}
 {"id":"abuyala:6652","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"abuyala:6653","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6654","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -7015,7 +7266,9 @@
 {"id":"abuyala:6698","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:6698","by":"haythami","text":"رواه أبو يعلى والبزار والطبراني في الكبير، وفيه موسى بن عبيدة الربذي، وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (876)","source":"majma-zawaid"}
 {"id":"abuyala:6699","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:6699","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"ضعيف الترغيب والترهيب (1741)","source":"albani-works"}
 {"id":"abuyala:6700","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
+{"id":"abuyala:6700","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (4841)","source":"albani-works"}
 {"id":"abuyala:6701","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6701","by":"haythami","text":"رواه أبو يعلى والطبراني ورجالهما ثقات وفي بعضهم خلاف، إلا أن جعفر بن تمام بن العباس لم يسمع من جده، والله أعلم.","qualified":true,"ref":"مجمع الزوائد (13238)","source":"majma-zawaid"}
 {"id":"abuyala:6702","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -7027,6 +7280,7 @@
 {"id":"abuyala:6708","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6709","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6709","by":"haythami","text":"رواه أبو يعلى والطبراني في الأوسط باختصار، وإسناد أبي يعلى حسن.","isnad":"hasan","qualified":true,"ref":"مجمع الزوائد (13271)","source":"majma-zawaid"}
+{"id":"abuyala:6709","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","part":true,"ref":"السلسلة الضعيفة (6801)","source":"albani-works"}
 {"id":"abuyala:6710","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6711","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6712","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -7061,6 +7315,7 @@
 {"id":"abuyala:6740","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6741","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6741","by":"haythami","text":"رواه الطبراني، وأبو يعلى، وفيه شيبة بن نعامة ولا يجوز الاحتجاج به.","qualified":true,"ref":"مجمع الزوائد (15014)","source":"majma-zawaid"}
+{"id":"abuyala:6741","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (4324)","source":"albani-works"}
 {"id":"abuyala:6742","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6742","by":"haythami","text":"رواه أبو يعلى عن الحسين بن علي بن الأسود، ضعفه الأزدي، ووثقه ابن حبان ويحيى بن جعدة لم يدرك فاطمة.","ref":"مجمع الزوائد (13793)","source":"majma-zawaid"}
 {"id":"abuyala:6743","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -7071,7 +7326,9 @@
 {"id":"abuyala:6748","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6749","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6749","by":"haythami","text":"رواه أبو يعلى، ورجاله ثقات إلا أن زينب بنت علي لم تسمع من فاطمة فيما أحسب، والله أعلم.","qualified":true,"ref":"مجمع الزوائد (16432)","source":"majma-zawaid"}
+{"id":"abuyala:6749","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"السلسلة الضعيفة (6541)","source":"albani-works"}
 {"id":"abuyala:6750","by":"haythami","text":"رواه أبو يعلى عن عيسى بن سالم، عن وهب بن عبد الرحمن القرشي، ولم أعرفه، وبقية رجاله ثقات.","ref":"مجمع الزوائد (7250)","source":"majma-zawaid"}
+{"id":"abuyala:6750","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","part":true,"ref":"السلسلة الضعيفة (6427)","source":"albani-works"}
 {"id":"abuyala:6751","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6752","by":"husayn_asad","text":"رجاله رجال الصحيح"}
 {"id":"abuyala:6753","by":"husayn_asad","text":"رجاله ثقات"}
@@ -7084,6 +7341,7 @@
 {"id":"abuyala:6760","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6760","by":"haythami","text":"رواه أبو يعلى، وفيه حكيم بن جبير، وهو متروك، ضعفه الجمهور، وقال أبو حاتم: محله الصدق إن شاء الله.","ref":"مجمع الزوائد (9629)","source":"majma-zawaid"}
 {"id":"abuyala:6761","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:6761","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3785)","source":"albani-works"}
 {"id":"abuyala:6762","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:6763","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6764","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -7105,12 +7363,15 @@
 {"id":"abuyala:6778","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:6779","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:6779","by":"haythami","text":"رواه أبو يعلى، وفيه يحيى بن العلاء وهو كذاب.","ref":"مجمع الزوائد (8327)","source":"majma-zawaid"}
+{"id":"abuyala:6779","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (1412)","source":"albani-works"}
 {"id":"abuyala:6780","by":"husayn_asad","text":"إسناده تالف","isnad":"daif_jiddan"}
 {"id":"abuyala:6780","by":"haythami","text":"رواه أبو يعلى، وفيه مروان بن سالم الغفاري، وهو متروك.","ref":"مجمع الزوائد (6206)","source":"majma-zawaid"}
+{"id":"abuyala:6780","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"السلسلة الضعيفة (321) | ضعيف الجامع (5881)","source":"albani-works"}
 {"id":"abuyala:6781","by":"husayn_asad","text":"إسناده تالف","isnad":"daif_jiddan"}
 {"id":"abuyala:6782","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6783","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6783","by":"haythami","text":"رواه أبو يعلى، وفيه أبو هشام القناد؛ قال الذهبي: لا يكاد يعرف، ولم أجد لغيره فيه كلاما.","ref":"مجمع الزوائد (6321)","source":"majma-zawaid"}
+{"id":"abuyala:6783","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (5943)","source":"albani-works"}
 {"id":"abuyala:6784","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"abuyala:6785","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:6785","by":"haythami","text":"رواه أبو يعلى، وفيه عمر بن شبيب، وثقه ابن معين في رواية وضعفه الجمهور، وكذلك يوسف بن ميمون الصباغ وثقه ابن حبان وغيره، وضعفه الجمهور، ومنصور بن أبي مزاحم ثقة.","ref":"مجمع الزوائد (12262)","source":"majma-zawaid"}
@@ -7133,6 +7394,7 @@
 {"id":"abuyala:6802","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6803","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:6803","by":"haythami","text":"رواه أبو يعلى، وفيه عمر بن هارون البلخي، وهو متروك.","ref":"مجمع الزوائد (18060)","source":"majma-zawaid"}
+{"id":"abuyala:6803","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (1871)","source":"albani-works"}
 {"id":"abuyala:6804","by":"husayn_asad","text":"إسناده قوي","isnad":"jayyid"}
 {"id":"abuyala:6805","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6806","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -7205,6 +7467,7 @@
 {"id":"abuyala:6868","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"abuyala:6869","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6869","by":"haythami","text":"رواه أبو يعلى، ورجاله رجال الصحيح غير عمران بن ظبيان، وقد وثقه ابن حبان، وفيه ضعف.","ref":"مجمع الزوائد (10800)","source":"majma-zawaid"}
+{"id":"abuyala:6869","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (1459)","source":"albani-works"}
 {"id":"abuyala:6870","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6870","by":"haythami","text":"رواه أبو يعلى، والطبراني في الكبير، وفيه أبو بكر بن أبي مريم، وفيه ضعف لاختلاطه.","qualified":true,"ref":"مجمع الزوائد (4251)","source":"majma-zawaid"}
 {"id":"abuyala:6871","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
@@ -7217,6 +7480,7 @@
 {"id":"abuyala:6876","by":"haythami","text":"رواه أبو يعلى، والطبراني إلا أنه قال: عن أبي رهم قال: شهدت أنا وأخي خيبر، والباقي بنحوه. وفيه إسحاق بن أبي فروة وهو متروك.","qualified":true,"ref":"مجمع الزوائد (9762)","source":"majma-zawaid"}
 {"id":"abuyala:6877","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"abuyala:6877","by":"haythami","text":"رواه أبو يعلى، والطبراني، ورجال الطبراني ثقات كلهم.","qualified":true,"ref":"مجمع الزوائد (7705)","source":"majma-zawaid"}
+{"id":"abuyala:6877","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (1962)","source":"albani-works"}
 {"id":"abuyala:6878","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6879","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6880","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
@@ -7226,6 +7490,7 @@
 {"id":"abuyala:6883","by":"haythami","text":"رواه أبو يعلى والطبراني، وفي إسناد أبي يعلى محمد بن سلمة بن كهيل، وثقه ابن حبان وضعفه غيره، وبقية رجاله رجال الصحيح، وقال: عن عامر بن سعد، عن أبيه، وعن أم سلمة. وقال الطبراني: عن عامر بن سعد، عن أبيه، عن أم سلمة. فالله أعلم.","qualified":true,"ref":"مجمع الزوائد (14644)","source":"majma-zawaid"}
 {"id":"abuyala:6884","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6885","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
+{"id":"abuyala:6885","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (1168)","source":"albani-works"}
 {"id":"abuyala:6886","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:6887","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6888","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -7262,6 +7527,7 @@
 {"id":"abuyala:6922","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"abuyala:6923","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6924","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:6924","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"السلسلة الضعيفة (2195)","source":"albani-works"}
 {"id":"abuyala:6925","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:6926","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6927","by":"husayn_asad","text":"رجاله وثقوا"}
@@ -7305,6 +7571,7 @@
 {"id":"abuyala:6963","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6964","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:6965","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:6965","by":"albani","text":"وهذا إسناد صحيح","isnad":"sahih","part":true,"ref":"السلسلة الصحيحة (2927)","source":"albani-works"}
 {"id":"abuyala:6966","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"abuyala:6966","by":"haythami","text":"رواه أبو يعلى، والطبراني إلا أنه قال: \" في كوز \" بدل \" تور \". ورجال أبي يعلى رجال الصحيح خلا حسان بن مخارق، وقد وثقه ابن حبان.","qualified":true,"ref":"مجمع الزوائد (8287)","source":"majma-zawaid"}
 {"id":"abuyala:6967","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -7351,10 +7618,12 @@
 {"id":"abuyala:7005","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:7006","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:7007","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"abuyala:7007","by":"albani","text":"الحديث صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"السلسلة الصحيحة (1924) | صحيح الجامع (3906)","source":"albani-works"}
 {"id":"abuyala:7008","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:7010","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:7011","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:7012","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"abuyala:7012","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (2129)","source":"albani-works"}
 {"id":"abuyala:7013","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:7014","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:7015","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -7481,6 +7750,7 @@
 {"id":"abuyala:7136","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:7137","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:7137","by":"haythami","text":"رواه أبو يعلى، وفيه محمد بن سعد المؤذن ولم أعرفه.","ref":"مجمع الزوائد (3332)","source":"majma-zawaid"}
+{"id":"abuyala:7137","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (5055) | ضعيف الترغيب والترهيب (327)","source":"albani-works"}
 {"id":"abuyala:7138","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:7139","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:7140","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -7555,6 +7825,7 @@
 {"id":"abuyala:7193","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:7194","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:7195","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
+{"id":"abuyala:7195","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (556)","source":"albani-works"}
 {"id":"abuyala:7196","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:7197","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:7198","by":"husayn_asad","text":"إسناده فيه ضعيفان"}
@@ -7583,6 +7854,7 @@
 {"id":"abuyala:7213","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:7214","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:7214","by":"haythami","text":"رواه أبو يعلى والطبراني، ورجاله رجال الصحيح غير يحيى بن جعدة، وهو ثقة.","qualified":true,"ref":"مجمع الزوائد (17854)","source":"majma-zawaid"}
+{"id":"abuyala:7214","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (3317)","source":"albani-works"}
 {"id":"abuyala:7215","by":"husayn_asad","text":"رجاله ثقات لكن فيه جهالة","flaws":["majhul"],"qualified":true}
 {"id":"abuyala:7217","by":"husayn_asad","text":"رجاله ثقات لكن فيه جهالة","flaws":["majhul"],"qualified":true}
 {"id":"abuyala:7218","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -7597,6 +7869,7 @@
 {"id":"abuyala:7228","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:7229","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:7229","by":"haythami","text":"رواه أبو يعلى، والطبراني، ورجال أبي يعلى رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (7468)","source":"majma-zawaid"}
+{"id":"abuyala:7229","by":"albani","text":"وهذا إسناد صحيح","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (1206)","source":"albani-works"}
 {"id":"abuyala:7230","by":"husayn_asad","text":"رجاله ثقات غير أنه مرسل","flaws":["mursal"]}
 {"id":"abuyala:7231","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:7231","by":"haythami","text":"رواه أبو يعلى والطبراني في الكبير، وفيه يزيد الرقاشي، وفيه كلام.","qualified":true,"ref":"مجمع الزوائد (5348)","source":"majma-zawaid"}
@@ -7616,6 +7889,7 @@
 {"id":"abuyala:7245","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:7246","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:7246","by":"haythami","text":"رواه أبو يعلى وفيه من لم أعرفه.","ref":"مجمع الزوائد (7946)","source":"majma-zawaid"}
+{"id":"abuyala:7246","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"ضعيف الترغيب والترهيب (1304)","source":"albani-works"}
 {"id":"abuyala:7247","by":"husayn_asad","text":"رجاله ثقات"}
 {"id":"abuyala:7248","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:7249","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -7642,6 +7916,7 @@
 {"id":"abuyala:7273","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:7274","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:7275","by":"haythami","text":"رواه أحمد، وأبو يعلى، والطبراني بنحوه، ورجال الطبراني وأبي يعلى ثقات، وفي رجال أحمد راو لم يسم، وبقية رجاله ثقات والظاهر أن الراوي الذي سقط عنه أحمد: هو سليمان بن يسار.","qualified":true,"ref":"مجمع الزوائد (18145)","source":"majma-zawaid"}
+{"id":"abuyala:7275","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (2415) | صحيح الترغيب والترهيب (2860)","source":"albani-works"}
 {"id":"abuyala:7276","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:7278","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:7279","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -7813,8 +8088,10 @@
 {"id":"abuyala:7438","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:7440","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:7440","by":"haythami","text":"رواه أبو يعلى والطبراني، وفيه زياد بن المنذر وهو كذاب.","qualified":true,"ref":"مجمع الزوائد (10915)","source":"majma-zawaid"}
+{"id":"abuyala:7440","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","scope":"matn","ref":"ضعيف الترغيب والترهيب (2072)","source":"albani-works"}
 {"id":"abuyala:7440.2","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:7440.3","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
+{"id":"abuyala:7440.3","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","ref":"ضعيف الجامع (1844)","source":"albani-works"}
 {"id":"abuyala:7440.4","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:7440.4","by":"haythami","text":"رواه أبو يعلى، وأبو هلال صاحب أبي برزة لم أعرفه، ويزيد بن أبي زياد مختلف فيه، وبقية رجاله ثقات.","ref":"مجمع الزوائد (17336)","source":"majma-zawaid"}
 {"id":"abuyala:7441","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
@@ -7841,6 +8118,7 @@
 {"id":"abuyala:7462","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:7463","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:7468","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
+{"id":"abuyala:7468","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","part":true,"ref":"ضعيف الجامع (1515)","source":"albani-works"}
 {"id":"abuyala:7469","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}
 {"id":"abuyala:7470","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:7471","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -7857,6 +8135,7 @@
 {"id":"abuyala:7482","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:7483","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:7483","by":"haythami","text":"رواه أبو يعلى، والطبراني، وفيه من لم أعرفهم.","qualified":true,"ref":"مجمع الزوائد (17956)","source":"majma-zawaid"}
+{"id":"abuyala:7483","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الجامع (2911)","source":"albani-works"}
 {"id":"abuyala:7484","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"abuyala:7485","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:7486","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -7865,6 +8144,7 @@
 {"id":"abuyala:7488","by":"haythami","text":"رواه أحمد وأبو يعلى والطبراني، ورجال أحمد رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (12349)","source":"majma-zawaid"}
 {"id":"abuyala:7489","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:7489","by":"haythami","text":"رواه أبو يعلى، وفيه أبو يحيى التميمي الكوفي وهو ضعيف.","ref":"مجمع الزوائد (3608)","source":"majma-zawaid"}
+{"id":"abuyala:7489","by":"albani","text":"موضوع","hadith":"mawdu","scope":"matn","part":true,"ref":"السلسلة الضعيفة (3857)","source":"albani-works"}
 {"id":"abuyala:7490","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:7491","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
 {"id":"abuyala:7492","by":"husayn_asad","text":"إسناده ضعيف جدا","isnad":"daif_jiddan"}
@@ -7886,6 +8166,7 @@
 {"id":"abuyala:7502","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:7503","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:7504","by":"husayn_asad","text":"رجاله ثقات"}
+{"id":"abuyala:7504","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (3849)","source":"albani-works"}
 {"id":"abuyala:7505","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:7505","by":"haythami","text":"رواه أبو يعلى، والطبراني في الثلاثة، وفيه ابن لهيعة، وحديثه حسن وفيه ضعف. وبقية رجاله ثقات، وله طريق في الكبير ضعيفة.","qualified":true,"ref":"مجمع الزوائد (9613)","source":"majma-zawaid"}
 {"id":"abuyala:7506","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
@@ -7901,6 +8182,7 @@
 {"id":"abuyala:7515","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:7516","by":"husayn_asad","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"abuyala:7516","by":"haythami","text":"رواه أبو يعلى، والطبراني في الكبير، وفيه عبد الله بن جعفر والد علي بن المديني، وهو ضعيف.","qualified":true,"ref":"مجمع الزوائد (5911)","source":"majma-zawaid"}
+{"id":"abuyala:7516","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (773) | ضعيف الجامع (187)","source":"albani-works"}
 {"id":"abuyala:7517","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:7518","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:7518","by":"haythami","text":"رواه أبو يعلى، ورجاله رجال الصحيح.","ref":"مجمع الزوائد (14372)","source":"majma-zawaid"}
@@ -7935,6 +8217,7 @@
 {"id":"abuyala:7547","by":"haythami","text":"رواه أبو يعلى، والطبراني ورجالهما رجال الصحيح غير موسى بن يعقوب الزمعي، ووثقه جماعة.","qualified":true,"ref":"مجمع الزوائد (14277)","source":"majma-zawaid"}
 {"id":"abuyala:7548","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"abuyala:7548","by":"haythami","text":"رواه أبو يعلى والطبراني في الكبير، ورجال أبي يعلى رجال الصحيح.","qualified":true,"ref":"مجمع الزوائد (5141)","source":"majma-zawaid"}
+{"id":"abuyala:7548","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (1012)","source":"albani-works"}
 {"id":"abuyala:7549","by":"husayn_asad","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"abuyala:7550","by":"husayn_asad","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"abuyala:7551","by":"husayn_asad","text":"إسناده حسن","isnad":"hasan"}

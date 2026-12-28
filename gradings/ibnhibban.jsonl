@@ -305,6 +305,8 @@
 {"id":"ibnhibban:158","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (158): «الإرواء» (781)، ويأتي (1443): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:159","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ibnhibban:159","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (159): «الإرواء» (1/ 32/3)، «الصحيحة» (2903): ق","source":"taliqat-hisan"}
+{"id":"ibnhibban:160","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnhibban:160","by":"albani","text":"صحيح بلفظ: «عملا» مكان: «توبة»","hadith":"sahih","qualified":true,"ref":"التعليقات الحسان (160): «الصحيحة» (369)، «الإرواء» (5/ 32)","source":"taliqat-hisan"}
 {"id":"ibnhibban:161","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ibnhibban:161","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (161): «التعليق الرغيب» (3/ 122): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:162","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
@@ -904,8 +906,10 @@
 {"id":"ibnhibban:480","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (480): «الصحيحة» (522 و795)","source":"taliqat-hisan"}
 {"id":"ibnhibban:481","by":"arnaout","text":"إسناد محمد بن كثير صحيح على شرط الشيخين غير عطاء"}
 {"id":"ibnhibban:481","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (481): «الصحيحة» (879)، وهو قطعة من الحديث الآتي برقم (5664)","source":"taliqat-hisan"}
-{"id":"ibnhibban:482","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"ibnhibban:482","by":"arnaout","text":"رجاله ثقات على شرط مسلم"}
 {"id":"ibnhibban:482","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (482): «الصحيحة» (791)","source":"taliqat-hisan"}
+{"id":"ibnhibban:483","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"ibnhibban:483","by":"albani","text":"ضعيف","hadith":"daif","ref":"التعليقات الحسان (483): «الضعيفة» (2369)","source":"taliqat-hisan"}
 {"id":"ibnhibban:484","by":"arnaout","text":"رجاله ثقات رجال مسلم"}
 {"id":"ibnhibban:484","by":"albani","text":"صحيح لغيره","hadith":"sahih","ref":"التعليقات الحسان (484): «الصحيحة» (1298)","source":"taliqat-hisan"}
 {"id":"ibnhibban:485","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
@@ -970,8 +974,9 @@
 {"id":"ibnhibban:515","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (516): «الارواء» (5/ 254/1430): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:516","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ibnhibban:516","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (517): «الارواء» (8/ 163/2525): ق","source":"taliqat-hisan"}
-{"id":"ibnhibban:517","by":"arnaout","text":"إسناده صحيح رجاله رجال صحيح غير شراحبيل بن شريك","isnad":"sahih"}
 {"id":"ibnhibban:517","by":"albani","text":"ضعيف مضطرب الإسناد","hadith":"daif","flaws":["mudtarib"],"qualified":true,"ref":"التعليقات الحسان (518): «الضعيفة» (1265)، والمرفوع ثابت دون قوله: «في قبرها» - «الضعيفة» (2808)","source":"taliqat-hisan"}
+{"id":"ibnhibban:518","by":"arnaout","text":"إسناده صحيح رجاله رجال صحيح غير شراحبيل بن شريك","isnad":"sahih"}
+{"id":"ibnhibban:518","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (519): «الصحيحة» (103)","source":"taliqat-hisan"}
 {"id":"ibnhibban:519","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:519","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (520): انظر ما قبله","source":"taliqat-hisan"}
 {"id":"ibnhibban:520","by":"arnaout","text":"إسناده قوي ابن عجلان: هو محمد","isnad":"jayyid"}
@@ -997,8 +1002,10 @@
 {"id":"ibnhibban:530","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","ref":"التعليقات الحسان (531): «الضعيفة» (5771)","source":"taliqat-hisan"}
 {"id":"ibnhibban:531","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:531","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (532): «الصحيحة» (1464): ق","source":"taliqat-hisan"}
-{"id":"ibnhibban:532","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
+{"id":"ibnhibban:532","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:532","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (533): «الصحيحة» (472): م","source":"taliqat-hisan"}
+{"id":"ibnhibban:533","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
+{"id":"ibnhibban:533","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (534): «الصحيحة» (504): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:534","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:534","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (535): «الصحيحة» (2341): م","source":"taliqat-hisan"}
 {"id":"ibnhibban:535","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
@@ -1053,6 +1060,51 @@
 {"id":"ibnhibban:560","by":"albani","text":"حسن","hadith":"hasan","ref":"التعليقات الحسان (561): انظر الحديث (555)","source":"taliqat-hisan"}
 {"id":"ibnhibban:561","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ibnhibban:561","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (562): «الصحيحة» (3214): ق","source":"taliqat-hisan"}
+{"id":"ibnhibban:562","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","ref":"التعليقات الحسان (563): «الروض النضير» (360)","source":"taliqat-hisan"}
+{"id":"ibnhibban:563","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (564): «المشكاة» (5017/التحقيق الثاني): ق","source":"taliqat-hisan"}
+{"id":"ibnhibban:564","by":"albani","text":"صحيح لغيره","hadith":"sahih","ref":"التعليقات الحسان (565): «الصحيحة» (3253)","source":"taliqat-hisan"}
+{"id":"ibnhibban:565","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (566): «المشكاة» - أيضا ، «الصحيحة» (3253): ق","source":"taliqat-hisan"}
+{"id":"ibnhibban:566","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","ref":"التعليقات الحسان (567): «الصحيحة» (450)","source":"taliqat-hisan"}
+{"id":"ibnhibban:567","by":"albani","text":"حسن","hadith":"hasan","ref":"التعليقات الحسان (567): «الارواء» (1319)","source":"taliqat-hisan"}
+{"id":"ibnhibban:568","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (567): «الصحيحة» (324)، «صحيح أبي داود» (1890)","source":"taliqat-hisan"}
+{"id":"ibnhibban:569","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","ref":"التعليقات الحسان (568): «الصحيحة» (3253)","source":"taliqat-hisan"}
+{"id":"ibnhibban:570","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (569): «الصحيحة» (417 و1199)","source":"taliqat-hisan"}
+{"id":"ibnhibban:571","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (570): «الصحيحة» (3253)","source":"taliqat-hisan"}
+{"id":"ibnhibban:572","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (571): «الصحيحة» (1044): م","source":"taliqat-hisan"}
+{"id":"ibnhibban:573","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (572): «التعليق الرغيب» (4/ 47 - 48)","source":"taliqat-hisan"}
+{"id":"ibnhibban:574","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (573): «التعليق الرغيب» (4/ 45): م","source":"taliqat-hisan"}
+{"id":"ibnhibban:575","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (574): «المشكاة» (5011)","source":"taliqat-hisan"}
+{"id":"ibnhibban:576","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (575): م، انظر الحديث (571)","source":"taliqat-hisan"}
+{"id":"ibnhibban:577","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (576): «التعليق الرغيب» (4/ 47)","source":"taliqat-hisan"}
+{"id":"ibnhibban:578","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (577): م (1/ 132 - 133)","source":"taliqat-hisan"}
+{"id":"ibnhibban:579","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (578): ق - مضى (562)","source":"taliqat-hisan"}
+{"id":"ibnhibban:580","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (579): «الصحيحة» (1402)","source":"taliqat-hisan"}
+{"id":"ibnhibban:581","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (580): «الصحيحة» - أيضا","source":"taliqat-hisan"}
+{"id":"ibnhibban:582","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (581): «الصحيحة» - أيضا","source":"taliqat-hisan"}
+{"id":"ibnhibban:583","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (582): «الصحيحة» - أيضا : ق","source":"taliqat-hisan"}
+{"id":"ibnhibban:584","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (583): «الصحيحة» - أيضا","source":"taliqat-hisan"}
+{"id":"ibnhibban:585","by":"albani","text":"ضعيف","hadith":"daif","ref":"التعليقات الحسان (584): «الضعيفة» (2128)","source":"taliqat-hisan"}
+{"id":"ibnhibban:586","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (585): «الصحيحة» (228): م","source":"taliqat-hisan"}
+{"id":"ibnhibban:587","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (586): «صحيح الأدب المفرد» (843): ق","source":"taliqat-hisan"}
+{"id":"ibnhibban:588","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (587): «صحيح الادب المفرد» (881): م","source":"taliqat-hisan"}
+{"id":"ibnhibban:589","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (588): «مختصر الشمائل» (74/ 104)","source":"taliqat-hisan"}
+{"id":"ibnhibban:590","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (589): «الصحيحة» (74)","source":"taliqat-hisan"}
+{"id":"ibnhibban:591","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (590): «الصحيحة» - أيضا","source":"taliqat-hisan"}
+{"id":"ibnhibban:592","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (591): وهو مكرر ما قبله","source":"taliqat-hisan"}
+{"id":"ibnhibban:593","by":"albani","text":"ضعيف","hadith":"daif","ref":"التعليقات الحسان (592): «الموارد» (2367)","source":"taliqat-hisan"}
+{"id":"ibnhibban:594","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (593): «الموارد» (2366)","source":"taliqat-hisan"}
+{"id":"ibnhibban:595","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (594): «الصحيحة» (2501)، «جلباب المرأة» (ص 77 / الطبعة الجديدة): ق","source":"taliqat-hisan"}
+{"id":"ibnhibban:596","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","ref":"التعليقات الحسان (595): المصدر نفسه","source":"taliqat-hisan"}
+{"id":"ibnhibban:597","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (596): المصدر نفسه","source":"taliqat-hisan"}
+{"id":"ibnhibban:598","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (597): «الارواء» (776): خ","source":"taliqat-hisan"}
+{"id":"ibnhibban:599","by":"albani","text":"ضعيف","hadith":"daif","ref":"التعليقات الحسان (598): «الارواء» (3/ 246)","source":"taliqat-hisan"}
+{"id":"ibnhibban:600","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (599): «صحيح الادب المفرد» (729): ق","source":"taliqat-hisan"}
+{"id":"ibnhibban:601","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (600): ق، وهو مكرر ما قبله","source":"taliqat-hisan"}
+{"id":"ibnhibban:602","by":"albani","text":"حسن","hadith":"hasan","ref":"التعليقات الحسان (601): «المشكاة» (4734/التحقيق الثاني)","source":"taliqat-hisan"}
+{"id":"ibnhibban:603","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (602): «الصحيحة» (1330): م","source":"taliqat-hisan"}
+{"id":"ibnhibban:604","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (603): «الصحيحة» (255)، «التعليق الرغيب» (2/ 173)","source":"taliqat-hisan"}
+{"id":"ibnhibban:605","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (604): «الصحيحة» - أيضا","source":"taliqat-hisan"}
+{"id":"ibnhibban:606","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (605): «صحيح أبي داود» (2246): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:607","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:607","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (606): «الصحيحة» (683): خ","source":"taliqat-hisan"}
 {"id":"ibnhibban:608","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
@@ -1581,6 +1633,8 @@
 {"id":"ibnhibban:890","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (887): «صحيح أبي داود» (1329)","source":"taliqat-hisan"}
 {"id":"ibnhibban:891","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:891","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (888): «صحيح أبي داود» (1341)","source":"taliqat-hisan"}
+{"id":"ibnhibban:892","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnhibban:892","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (889): «صحيح أبي داود» (1341): م بجملة المزامير","source":"taliqat-hisan"}
 {"id":"ibnhibban:893","by":"albani","text":"صحيح لغيره","hadith":"sahih","ref":"التعليقات الحسان (890): «صحيح أبي داود» (1342)، «الصحيحة» (3411) دون اسم «الحنان» وقوله: «ياحي يا قيوم»!","source":"taliqat-hisan"}
 {"id":"ibnhibban:894","by":"albani","text":"ضعيف","hadith":"daif","ref":"التعليقات الحسان (891): «الضعيفة» (1362)","source":"taliqat-hisan"}
 {"id":"ibnhibban:895","by":"albani","text":"ضعيف","hadith":"daif","ref":"التعليقات الحسان (892): انظر ما قبله","source":"taliqat-hisan"}
@@ -1854,6 +1908,8 @@
 {"id":"ibnhibban:1035","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1032): «الصحيحة» (4/ 328)","source":"taliqat-hisan"}
 {"id":"ibnhibban:1036","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:1036","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1033): تقدم برقم (1016)","source":"taliqat-hisan"}
+{"id":"ibnhibban:1037","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
+{"id":"ibnhibban:1037","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","ref":"التعليقات الحسان (1034): «الصحيحة» (115)، «الروض» (177)","source":"taliqat-hisan"}
 {"id":"ibnhibban:1038","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:1038","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1035): «التعليق الرغيب» (1/ 97): م","source":"taliqat-hisan"}
 {"id":"ibnhibban:1039","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1036): «التعليق الرغيب» (1/ 161)","source":"taliqat-hisan"}
@@ -2777,6 +2833,8 @@
 {"id":"ibnhibban:1525","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1523): انظر (1490)","source":"taliqat-hisan"}
 {"id":"ibnhibban:1526","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:1526","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1524): «صحيح أبي داود» (446)","source":"taliqat-hisan"}
+{"id":"ibnhibban:1527","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
+{"id":"ibnhibban:1527","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1525): «صحيح سنن النسائي» (519): م (2/ 118)","source":"taliqat-hisan"}
 {"id":"ibnhibban:1528","by":"arnaout","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
 {"id":"ibnhibban:1528","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1526): «صحيح أبي داود» (245): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:1529","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
@@ -3231,6 +3289,7 @@
 {"id":"ibnhibban:1763","by":"arnaout","text":"إسناد صحيح","isnad":"sahih"}
 {"id":"ibnhibban:1763","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1760): «صحيح سنن ابن ماجه» (1430): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:1764","by":"albani","text":"منكر","hadith":"munkar","ref":"التعليقات الحسان (1761): «التعليق الرغيب» (1/ 114 و115 و116)، والصحيح المحفوظ: «عند حضور الصلاة»؛ كما تقدم (1717)","source":"taliqat-hisan"}
+{"id":"ibnhibban:1765","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1762): خ","source":"taliqat-hisan"}
 {"id":"ibnhibban:1766","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
 {"id":"ibnhibban:1766","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1763): «صحيح أبي داود» (788): ق أتم منه، ويأتي بعده","source":"taliqat-hisan"}
 {"id":"ibnhibban:1767","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
@@ -3260,8 +3319,10 @@
 {"id":"ibnhibban:1780","by":"albani","text":"صحيح لغيره؛ دون لفظ (ثلاثا)؛ إلا الذي بين المعقوفين، فنقلته من موضعه الذي يليه؛ لأنه محله في شاهده من حديث أبي سعيد الخدري","hadith":"sahih","qualified":true,"ref":"التعليقات الحسان (1777): «صفة الصلاة»، «الإرواء» (2/ 51 - 57)، «المشكاة» (816 و817)","source":"taliqat-hisan"}
 {"id":"ibnhibban:1781","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:1781","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1778): «صحيح أبي داود» (762): ق","source":"taliqat-hisan"}
-{"id":"ibnhibban:1782","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
-{"id":"ibnhibban:1782","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1779): «الإرواء» (302)، «صحيح أبي داود» (780): ق، ويأتي بزيادة لفظة (1783) | التعليقات الحسان (1780): «الصحيحة» (1062 و1223)","source":"taliqat-hisan"}
+{"id":"ibnhibban:1782","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
+{"id":"ibnhibban:1782","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1779): «الإرواء» (302)، «صحيح أبي داود» (780): ق، ويأتي بزيادة لفظة (1783)","source":"taliqat-hisan"}
+{"id":"ibnhibban:1783","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
+{"id":"ibnhibban:1783","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1780): «الصحيحة» (1062 و1223)","source":"taliqat-hisan"}
 {"id":"ibnhibban:1784","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:1784","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1781): «الإرواء» (502)، «صحيح أبي داود» (779): م","source":"taliqat-hisan"}
 {"id":"ibnhibban:1785","by":"arnaout","text":"إسناده قوي","isnad":"jayyid"}
@@ -3283,8 +3344,12 @@
 {"id":"ibnhibban:1794","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1791): م انظر (1781)","source":"taliqat-hisan"}
 {"id":"ibnhibban:1795","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:1795","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1792): م - انظر (1781)","source":"taliqat-hisan"}
+{"id":"ibnhibban:1796","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
+{"id":"ibnhibban:1796","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1793): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:1797","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:1797","by":"albani","text":"ضعيف","hadith":"daif","ref":"التعليقات الحسان (1794): «التعليق على ابن خزيمة» (499)","source":"taliqat-hisan"}
+{"id":"ibnhibban:1798","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnhibban:1798","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1795): «صحيح أبي داود» (751): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:1799","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:1799","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1796): م نحوه دون لفظ «الجهر» - انظر ما قبله","source":"taliqat-hisan"}
 {"id":"ibnhibban:1800","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
@@ -3310,8 +3375,10 @@
 {"id":"ibnhibban:1810","by":"albani","text":"حسن","hadith":"hasan","ref":"التعليقات الحسان (1807): انظر ما قبله","source":"taliqat-hisan"}
 {"id":"ibnhibban:1811","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:1811","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1808): «الصحيحة» (3/ 485)","source":"taliqat-hisan"}
-{"id":"ibnhibban:1812","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
+{"id":"ibnhibban:1812","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:1812","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1809): «التعليق الرغيب» (2/ 244)، «الصحيحة» (3/ 485)","source":"taliqat-hisan"}
+{"id":"ibnhibban:1813","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
+{"id":"ibnhibban:1813","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1810): «صفة الصلاة»، «صحيح أبي داود» (1262): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:1814","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:1814","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1811): م","source":"taliqat-hisan"}
 {"id":"ibnhibban:1815","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
@@ -3334,11 +3401,12 @@
 {"id":"ibnhibban:1823","by":"albani","text":"حسن","hadith":"hasan","ref":"التعليقات الحسان (1820): «صفة الصلاة»","source":"taliqat-hisan"}
 {"id":"ibnhibban:1824","by":"arnaout","text":"إسناده صحيح على شرط الشيخين غير حماد بن سلمة","isnad":"sahih"}
 {"id":"ibnhibban:1824","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1821): «صفة الصلاة»","source":"taliqat-hisan"}
+{"id":"ibnhibban:1825","by":"arnaout","text":"إسناده صحيح على شرطهما غير الوليد- وهو ابن مسلم ابن مسلم بن شهاب العنبري - فإنه من رجال مسلم","isnad":"sahih"}
+{"id":"ibnhibban:1825","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1822): «صفة الصلاة»: م","source":"taliqat-hisan"}
 {"id":"ibnhibban:1826","by":"arnaout","text":"إسناد صحيح على شرط البخاري","isnad":"sahih"}
 {"id":"ibnhibban:1826","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1823): «صحيح أبي داود» (764): خ","source":"taliqat-hisan"}
 {"id":"ibnhibban:1827","by":"arnaout","text":"إسناده حسن من أجل سماك","isnad":"hasan"}
-{"id":"ibnhibban:1827.2","by":"arnaout","text":"إسناده حسن من أجل سماك","isnad":"hasan"}
-{"id":"ibnhibban:1827.2","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","ref":"التعليقات الحسان (1824): «صحيح أبي داود» (767)","source":"taliqat-hisan"}
+{"id":"ibnhibban:1827","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","ref":"التعليقات الحسان (1824): «صحيح أبي داود» (767)","source":"taliqat-hisan"}
 {"id":"ibnhibban:1828","by":"arnaout","text":"إسناده صحيح على شرطهما غير الوليد بن مسلم- وهو أبو بشر- كما هو مقيد في الرواية السابقة \"١٨٢٥","isnad":"sahih"}
 {"id":"ibnhibban:1828","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1825): «صحيح أبي داود» (766): م","source":"taliqat-hisan"}
 {"id":"ibnhibban:1829","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
@@ -3406,6 +3474,7 @@
 {"id":"ibnhibban:1861","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1858): «صحيح أبي داود» (712): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:1862","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:1862","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1859)","source":"taliqat-hisan"}
+{"id":"ibnhibban:1863","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1860): «صحيح أبي داود» (330): م، خ نحوه","source":"taliqat-hisan"}
 {"id":"ibnhibban:1864","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
 {"id":"ibnhibban:1864","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1861): ق - انظر (1858)","source":"taliqat-hisan"}
 {"id":"ibnhibban:1865","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
@@ -3534,8 +3603,10 @@
 {"id":"ibnhibban:1929","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1926): «صحيح أبي داود» (821): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:1930","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:1930","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1927): ق - انظر ما قبله","source":"taliqat-hisan"}
-{"id":"ibnhibban:1931","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
+{"id":"ibnhibban:1931","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:1931","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1928): «صحيح أبي داود» (822): م","source":"taliqat-hisan"}
+{"id":"ibnhibban:1932","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
+{"id":"ibnhibban:1932","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1929): «صحيح أبي داود» (823): م","source":"taliqat-hisan"}
 {"id":"ibnhibban:1933","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:1933","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (1930): «صحيح أبي داود» (823)، «الروض النضير» (758): م - ببعض اختصار","source":"taliqat-hisan"}
 {"id":"ibnhibban:1934","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
@@ -3741,8 +3812,10 @@
 {"id":"ibnhibban:2040","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (2038): «صحيح أبي داود» (566)","source":"taliqat-hisan"}
 {"id":"ibnhibban:2041","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ibnhibban:2041","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (2039): انظر ما قبله","source":"taliqat-hisan"}
-{"id":"ibnhibban:2042","by":"arnaout","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
+{"id":"ibnhibban:2042","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
 {"id":"ibnhibban:2042","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (2040): م (2/ 131)","source":"taliqat-hisan"}
+{"id":"ibnhibban:2043","by":"arnaout","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
+{"id":"ibnhibban:2043","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (2041): «صحيح أبي داود» (568): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:2044","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:2044","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (2042): «مختصر مسلم» (243)","source":"taliqat-hisan"}
 {"id":"ibnhibban:2045","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
@@ -3857,6 +3930,8 @@
 {"id":"ibnhibban:2104","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (2101): «الإرواء» (2/ 119)، «صحيح أبي داود» (618): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:2105","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
 {"id":"ibnhibban:2105","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (2102): «الصحيحة» (850)، «الإرواء» (155 و314)","source":"taliqat-hisan"}
+{"id":"ibnhibban:2106","by":"arnaout","text":"إسناده قوي على شرط مسلم","isnad":"jayyid"}
+{"id":"ibnhibban:2106","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (2103): انظر ما قبله","source":"taliqat-hisan"}
 {"id":"ibnhibban:2107","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ibnhibban:2107","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (2104): «الإرواء» (2/ 119 - 120): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:2108","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
@@ -4054,6 +4129,7 @@
 {"id":"ibnhibban:2212","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnhibban:2212","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (2209): «الصحيحة» (1094): م","source":"taliqat-hisan"}
 {"id":"ibnhibban:2213","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (2210)","source":"taliqat-hisan"}
+{"id":"ibnhibban:2214","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","ref":"التعليقات الحسان (2211): انظر (2208)","source":"taliqat-hisan"}
 {"id":"ibnhibban:2215","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnhibban:2215","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","ref":"التعليقات الحسان (2212): «الصحيحة» (1094): م","source":"taliqat-hisan"}
 {"id":"ibnhibban:2216","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
@@ -4956,8 +5032,10 @@
 {"id":"ibnhibban:2681","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (2671): ق - انظر (2648)","source":"taliqat-hisan"}
 {"id":"ibnhibban:2682","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
 {"id":"ibnhibban:2682","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (2672): ق - انظر ما قبله","source":"taliqat-hisan"}
-{"id":"ibnhibban:2683","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
-{"id":"ibnhibban:2683","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (2673): «صحيح أبي داود» (943): ق | التعليقات الحسان (2674): ق - انظر (2665)","source":"taliqat-hisan"}
+{"id":"ibnhibban:2683","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
+{"id":"ibnhibban:2683","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (2673): «صحيح أبي داود» (943): ق","source":"taliqat-hisan"}
+{"id":"ibnhibban:2684","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
+{"id":"ibnhibban:2684","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (2674): ق - انظر (2665)","source":"taliqat-hisan"}
 {"id":"ibnhibban:2685","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ibnhibban:2685","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (2675): انظر ما قبله","source":"taliqat-hisan"}
 {"id":"ibnhibban:2686","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
@@ -5010,8 +5088,10 @@
 {"id":"ibnhibban:2710","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (2699): خ (874) مختصرا","source":"taliqat-hisan"}
 {"id":"ibnhibban:2711","by":"arnaout","text":"رجاله ثقات رجال الشيخين غير الربيع -وهو ابن البراء- ذكره المؤلف في \"الثقات"}
 {"id":"ibnhibban:2711","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (2700): «صحيح أبي داود» (2339)","source":"taliqat-hisan"}
-{"id":"ibnhibban:2712","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
-{"id":"ibnhibban:2712","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (2701): انظر ما قبله | التعليقات الحسان (2702): م","source":"taliqat-hisan"}
+{"id":"ibnhibban:2712","by":"arnaout","text":"إسناده قوي","isnad":"jayyid"}
+{"id":"ibnhibban:2712","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (2701): انظر ما قبله","source":"taliqat-hisan"}
+{"id":"ibnhibban:2713","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnhibban:2713","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (2702): م","source":"taliqat-hisan"}
 {"id":"ibnhibban:2714","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ibnhibban:2714","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (2703): «صحيح أبي داود» (2482): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:2715","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
@@ -5753,6 +5833,8 @@
 {"id":"ibnhibban:3090","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (3079): انظر ما قبله","source":"taliqat-hisan"}
 {"id":"ibnhibban:3091","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
 {"id":"ibnhibban:3091","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (3080): انظر ما قبله","source":"taliqat-hisan"}
+{"id":"ibnhibban:3092","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
+{"id":"ibnhibban:3092","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (3081): انظر ما قبله","source":"taliqat-hisan"}
 {"id":"ibnhibban:3093","by":"arnaout","text":"حديث صحيح، وإسناده ضعيف لضعف شريك -وهو عبد الله- فإنه سيء الحفظ","hadith":"sahih"}
 {"id":"ibnhibban:3093","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (3082): «الأحكام» (109): م","source":"taliqat-hisan"}
 {"id":"ibnhibban:3094","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
@@ -5871,6 +5953,8 @@
 {"id":"ibnhibban:3151","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (3141): «الأحكام» - أيضا : ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:3152","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:3152","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (3142): «الأحكام» - أيضا : ق","source":"taliqat-hisan"}
+{"id":"ibnhibban:3153","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (3143): «الصحيحة» (269)","source":"taliqat-hisan"}
+{"id":"ibnhibban:3154","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (3144): «صحيح النسائي» (1761)","source":"taliqat-hisan"}
 {"id":"ibnhibban:3155","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ibnhibban:3155","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (3145): مضى (3137)","source":"taliqat-hisan"}
 {"id":"ibnhibban:3156","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
@@ -6147,6 +6231,8 @@
 {"id":"ibnhibban:3299","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (3288): «صحيح أبي داود» (1428): ق دون فعل ابن عمر، وله (خ) معناه","source":"taliqat-hisan"}
 {"id":"ibnhibban:3300","by":"arnaout","text":"إسناده صحيح شرطهما","isnad":"sahih"}
 {"id":"ibnhibban:3300","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (3289)","source":"taliqat-hisan"}
+{"id":"ibnhibban:3301","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
+{"id":"ibnhibban:3301","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (3290): «صحيح أبي داود» (1429)، «الإرواء» (831): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:3302","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:3302","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (3291): «الإرواء» (3/ 314): م","source":"taliqat-hisan"}
 {"id":"ibnhibban:3303","by":"arnaout","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
@@ -6593,6 +6679,8 @@
 {"id":"ibnhibban:3529","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (3521): ق انظر (3515)","source":"taliqat-hisan"}
 {"id":"ibnhibban:3530","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ibnhibban:3530","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (3522): مكرر (3519)","source":"taliqat-hisan"}
+{"id":"ibnhibban:3531","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
+{"id":"ibnhibban:3531","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (3523): «صحيح أبي داود» (2054)، «الإرواء» (932): خ","source":"taliqat-hisan"}
 {"id":"ibnhibban:3532","by":"arnaout","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
 {"id":"ibnhibban:3532","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (3524): «صحيح أبي داود» (2049 - 2053)","source":"taliqat-hisan"}
 {"id":"ibnhibban:3533","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
@@ -8006,6 +8094,7 @@
 {"id":"ibnhibban:4257","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (4243): انظر ما قبله","source":"taliqat-hisan"}
 {"id":"ibnhibban:4258","by":"arnaout","text":"إسناده قوي","isnad":"jayyid"}
 {"id":"ibnhibban:4258","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (4244): انظر ما قبله","source":"taliqat-hisan"}
+{"id":"ibnhibban:4259","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (4245): «المشكاة» (2770)، «الإرواء» (1626)","source":"taliqat-hisan"}
 {"id":"ibnhibban:4260","by":"albani","text":"صحيح بما قبله","hadith":"sahih","ref":"التعليقات الحسان (4246)","source":"taliqat-hisan"}
 {"id":"ibnhibban:4261","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
 {"id":"ibnhibban:4261","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (4247): المصدر السابق","source":"taliqat-hisan"}
@@ -8102,7 +8191,7 @@
 {"id":"ibnhibban:4309","by":"arnaout","text":"إسناده صحيح على شرط مسلم غير حميد بن زنجوية","isnad":"sahih"}
 {"id":"ibnhibban:4309","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (4297): «الصحيحة» (1756)","source":"taliqat-hisan"}
 {"id":"ibnhibban:4310","by":"arnaout","text":"إسناده قوي على شرط مسلم","isnad":"jayyid"}
-{"id":"ibnhibban:4311.2","by":"albani","text":"ضعيف","hadith":"daif","ref":"التعليقات الحسان (4299): «ضعيف أبي داود» (386)","source":"taliqat-hisan"}
+{"id":"ibnhibban:4311","by":"albani","text":"ضعيف","hadith":"daif","ref":"التعليقات الحسان (4299): «ضعيف أبي داود» (386)","source":"taliqat-hisan"}
 {"id":"ibnhibban:4312","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ibnhibban:4312","by":"albani","text":"ضعيف","hadith":"daif","ref":"التعليقات الحسان (4292): «المشكاة» (3832/التحقيق الثاني)","source":"taliqat-hisan"}
 {"id":"ibnhibban:4313","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
@@ -8409,8 +8498,10 @@
 {"id":"ibnhibban:4467","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (4450): «النسائي» (4025): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:4468","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
 {"id":"ibnhibban:4468","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (4451): ابن ماجه (2578): ق","source":"taliqat-hisan"}
-{"id":"ibnhibban:4469","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
+{"id":"ibnhibban:4469","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
 {"id":"ibnhibban:4469","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (4452): ق - انظر ما قبله","source":"taliqat-hisan"}
+{"id":"ibnhibban:4470","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
+{"id":"ibnhibban:4470","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (4453): ق - انظر ما قبله","source":"taliqat-hisan"}
 {"id":"ibnhibban:4471","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:4471","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (4455): انظر ما قبله","source":"taliqat-hisan"}
 {"id":"ibnhibban:4472","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
@@ -8870,6 +8961,12 @@
 {"id":"ibnhibban:4705","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (4685): انظر (4680)","source":"taliqat-hisan"}
 {"id":"ibnhibban:4706","by":"arnaout","text":"إسناد صحيح","isnad":"sahih"}
 {"id":"ibnhibban:4706","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (4686): مضى تحت (4605)","source":"taliqat-hisan"}
+{"id":"ibnhibban:4707","by":"arnaout","text":"إسناده صحيح على شرط الشيحين","isnad":"sahih"}
+{"id":"ibnhibban:4707","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (4687): «الصحيحة» (1631)","source":"taliqat-hisan"}
+{"id":"ibnhibban:4708","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
+{"id":"ibnhibban:4708","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (4688): «صحيح أبي داود» (2262)","source":"taliqat-hisan"}
+{"id":"ibnhibban:4709","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
+{"id":"ibnhibban:4709","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (4689): «صحيح أبي داود» (227)، «تخريج فقه السيرة» (210): م","source":"taliqat-hisan"}
 {"id":"ibnhibban:4710","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:4710","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (4690): انظر التعليق في الحاشية","source":"taliqat-hisan"}
 {"id":"ibnhibban:4711","by":"arnaout","text":"إسناد صحيح","isnad":"sahih"}
@@ -9373,6 +9470,8 @@
 {"id":"ibnhibban:4966","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (4945): «الإرواء» (1297)، «أحاديث البيوع»: ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:4967","by":"arnaout","text":"إسناده قوي","isnad":"jayyid"}
 {"id":"ibnhibban:4967","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (4946): «الإرواء» (1283)، «البيوع»","source":"taliqat-hisan"}
+{"id":"ibnhibban:4968","by":"arnaout","text":"إسناده صحيح على شرط الشيخينن وهو في \"الموطأ\" ٢/٦٨٤ في البيوع: باب ما ينهي عنه من المساومة والمبايعة","isnad":"sahih"}
+{"id":"ibnhibban:4968","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (4947): «الإرواء» (1318)، «غاية المرام» (335)، «البيوع»: ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:4969","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:4969","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (4948): «أحاديث البيوع»، «الصحيحة» (3236)","source":"taliqat-hisan"}
 {"id":"ibnhibban:4970","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
@@ -9987,10 +10086,15 @@
 {"id":"ibnhibban:5293","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5269): مضى (4522)","source":"taliqat-hisan"}
 {"id":"ibnhibban:5294","by":"arnaout","text":"إسناده صحيح على شرط الشيخين وهو في\"الموطأ\" ٢/٥٦٤ في النكاح","isnad":"sahih"}
 {"id":"ibnhibban:5294","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5270): «الإرواء» (1948): ق","source":"taliqat-hisan"}
+{"id":"ibnhibban:5295","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnhibban:5295","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5271): «صحيح أبي داود» (664)","source":"taliqat-hisan"}
+{"id":"ibnhibban:5296","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","ref":"التعليقات الحسان (5272): «آداب الزفاف» (170 - عمان)","source":"taliqat-hisan"}
 {"id":"ibnhibban:5297","by":"arnaout","text":"إسناد صحيح على شرط مسلم رجاله الشيخين غير يزيد بن خمير فمن رجال مسلم وأخرجه احمد ٤/١٨٨ و١٨٩ و١٩٠ ومسلم ٢٠٤٢ في الأشربة: باب استحباب وضع النوى خارج التمرة وأبو…","truncated":true,"isnad":"sahih"}
 {"id":"ibnhibban:5297","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5273): «آداب الزفاف» (ص 166)، «صحيح الترغيب» (911): م","source":"taliqat-hisan"}
 {"id":"ibnhibban:5298","by":"arnaout","text":"إسناده صحيح على شرط مسلم وهو مكرر ما قبل ابن أبي عدي هو محمد بن إبراهيم","isnad":"sahih"}
 {"id":"ibnhibban:5298","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5274): المصدر نفسه: م","source":"taliqat-hisan"}
+{"id":"ibnhibban:5299","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
+{"id":"ibnhibban:5299","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5275): المصدر نفسه","source":"taliqat-hisan"}
 {"id":"ibnhibban:5300","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ibnhibban:5300","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5276): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:5301","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
@@ -10028,6 +10132,8 @@
 {"id":"ibnhibban:5324","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5300/*): «الصحيحة» - أيضا","source":"taliqat-hisan"}
 {"id":"ibnhibban:5325","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5301): «المشكاة» (4275) «الصحيحة» (3178)","source":"taliqat-hisan"}
 {"id":"ibnhibban:5326","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5302): «مختصر الشمائل» (179)، «صحيح أبي داود» (105)","source":"taliqat-hisan"}
+{"id":"ibnhibban:5327","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnhibban:5327","by":"albani","text":"حسن","hadith":"hasan","ref":"التعليقات الحسان (5303): «الصحيحة» (385)","source":"taliqat-hisan"}
 {"id":"ibnhibban:5328","by":"arnaout","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
 {"id":"ibnhibban:5328","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5304): «صحيح أبي داود» (24): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:5329","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
@@ -10097,6 +10203,8 @@
 {"id":"ibnhibban:5362","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5338): انظر ما قبله","source":"taliqat-hisan"}
 {"id":"ibnhibban:5363","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:5363","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5339): انظر ما قبله","source":"taliqat-hisan"}
+{"id":"ibnhibban:5364","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
+{"id":"ibnhibban:5364","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5340): انظر ما قبله","source":"taliqat-hisan"}
 {"id":"ibnhibban:5365","by":"arnaout","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"ibnhibban:5365","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5341): «المشكاة» (4503)، «الصحيحة» (1708)","source":"taliqat-hisan"}
 {"id":"ibnhibban:5366","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
@@ -10186,6 +10294,7 @@
 {"id":"ibnhibban:5431","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5407): ق - انظر ما قبله","source":"taliqat-hisan"}
 {"id":"ibnhibban:5432","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5408): انظر ما قبله","source":"taliqat-hisan"}
 {"id":"ibnhibban:5433","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5409): ق","source":"taliqat-hisan"}
+{"id":"ibnhibban:5434","by":"albani","text":"صحيح لغيره","hadith":"sahih","ref":"التعليقات الحسان (5410): «الإرواء» (1/ 305/277)","source":"taliqat-hisan"}
 {"id":"ibnhibban:5435","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5411): ق - انظر (5405)","source":"taliqat-hisan"}
 {"id":"ibnhibban:5436","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","ref":"التعليقات الحسان (5412): «التعليق الرغيب» (3/ 102)","source":"taliqat-hisan"}
 {"id":"ibnhibban:5437","by":"albani","text":"ضعيف","hadith":"daif","ref":"التعليقات الحسان (5413): «غاية المرام» (38)","source":"taliqat-hisan"}
@@ -10415,7 +10524,7 @@
 {"id":"ibnhibban:5558","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:5558","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5532): «الصحيحة» (363)","source":"taliqat-hisan"}
 {"id":"ibnhibban:5559","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
-{"id":"ibnhibban:5559","by":"albani","text":"حسن","hadith":"hasan","ref":"التعليقات الحسان (567): «الارواء» (1319) | التعليقات الحسان (5533): «الإرواء» (1319)","source":"taliqat-hisan"}
+{"id":"ibnhibban:5559","by":"albani","text":"حسن","hadith":"hasan","ref":"التعليقات الحسان (5533): «الإرواء» (1319)","source":"taliqat-hisan"}
 {"id":"ibnhibban:5560","by":"arnaout","text":"إسناده صحيح على شرط الصحيح","isnad":"sahih"}
 {"id":"ibnhibban:5560","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5534): «الصحيحة» (324)، «صحيح أبي داود» (1890)","source":"taliqat-hisan"}
 {"id":"ibnhibban:5561","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
@@ -10790,6 +10899,10 @@
 {"id":"ibnhibban:5755","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5725): ق، وهو مكرر ما قبله","source":"taliqat-hisan"}
 {"id":"ibnhibban:5756","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnhibban:5756","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5726): «الصحيحة» (892)","source":"taliqat-hisan"}
+{"id":"ibnhibban:5757","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
+{"id":"ibnhibban:5757","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5727): ق - انظر ما قبله","source":"taliqat-hisan"}
+{"id":"ibnhibban:5758","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
+{"id":"ibnhibban:5758","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5728): «غاية المرام» (426)، «نقد الكتاني» (36)، «الصحيحة» (2667): م","source":"taliqat-hisan"}
 {"id":"ibnhibban:5759","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:5759","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5729): انظر ما قبله","source":"taliqat-hisan"}
 {"id":"ibnhibban:5760","by":"arnaout","text":"إسناده صحيح رجاله ثقات رجال الصحيح غير راشد بن سعد","isnad":"sahih"}
@@ -10800,6 +10913,8 @@
 {"id":"ibnhibban:5762","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5732): «الصحيحة» (3074): م","source":"taliqat-hisan"}
 {"id":"ibnhibban:5763","by":"arnaout","text":"إسناده قوي","isnad":"jayyid"}
 {"id":"ibnhibban:5763","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","ref":"التعليقات الحسان (5733): «التعليق الرغيب» (3/ 177)","source":"taliqat-hisan"}
+{"id":"ibnhibban:5764","by":"arnaout","text":"إسناده صحيح على شرط الصحيح","isnad":"sahih"}
+{"id":"ibnhibban:5764","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5734): «الصحيحة» (190)","source":"taliqat-hisan"}
 {"id":"ibnhibban:5765","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ibnhibban:5765","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5735): «الصحيحة» (1034)، «غاية المرام» (433): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:5766","by":"arnaout","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
@@ -10839,8 +10954,10 @@
 {"id":"ibnhibban:5783","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5753): «تخريج فقه السيرة» (27)، «مختصر الشمائل» (207): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:5784","by":"arnaout","text":"إسناده صحيح على الشرط الشيخيين","isnad":"sahih"}
 {"id":"ibnhibban:5784","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5754): انظر ما قبله","source":"taliqat-hisan"}
-{"id":"ibnhibban:5785","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
+{"id":"ibnhibban:5785","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ibnhibban:5785","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5755): «الصحيحة» (763)","source":"taliqat-hisan"}
+{"id":"ibnhibban:5786","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
+{"id":"ibnhibban:5786","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5756): وهو مكرر (4687)","source":"taliqat-hisan"}
 {"id":"ibnhibban:5787","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:5787","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5757): «صحيح الأدب المفرد» (649): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:5788","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
@@ -10851,6 +10968,8 @@
 {"id":"ibnhibban:5790","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5760): «مختصر الشمائل» (204)","source":"taliqat-hisan"}
 {"id":"ibnhibban:5791","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnhibban:5791","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5761): «الصحيحة» (82): م","source":"taliqat-hisan"}
+{"id":"ibnhibban:5792","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
+{"id":"ibnhibban:5792","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5762): «الصحيحة» (3194)، «تخريج فقه السيرة» (445): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:5793","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:5793","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5763): «الصحيحة» - أيضا -: خ","source":"taliqat-hisan"}
 {"id":"ibnhibban:5794","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
@@ -10933,6 +11052,8 @@
 {"id":"ibnhibban:5833","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5803): «الروض» (1172): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:5834","by":"arnaout","text":"إسناده صحيح على شرط الشيخين ابوسعيد الأشج: هو عبد الله بن سعيد بن حصين الكندي","isnad":"sahih"}
 {"id":"ibnhibban:5834","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5804): ق - انظر ما قبله","source":"taliqat-hisan"}
+{"id":"ibnhibban:5835","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnhibban:5835","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5805): «الصحيحة» (915): م","source":"taliqat-hisan"}
 {"id":"ibnhibban:5836","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:5836","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5806): «الإرواء» (1177)","source":"taliqat-hisan"}
 {"id":"ibnhibban:5837","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
@@ -11271,6 +11392,8 @@
 {"id":"ibnhibban:6009","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5977): «ابن ماجه» (2677): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:6010","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:6010","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5978): خ (4498)","source":"taliqat-hisan"}
+{"id":"ibnhibban:6011","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnhibban:6011","by":"albani","text":"حسن","hadith":"hasan","ref":"التعليقات الحسان (5979): «ابن ماجه» (2628)","source":"taliqat-hisan"}
 {"id":"ibnhibban:6012","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:6012","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5980): «الترمذي» (1423)","source":"taliqat-hisan"}
 {"id":"ibnhibban:6013","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
@@ -11285,6 +11408,8 @@
 {"id":"ibnhibban:6017","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5985): المصدر نفسه: ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:6018","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ibnhibban:6018","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5986): ق - انظر ما قبله","source":"taliqat-hisan"}
+{"id":"ibnhibban:6019","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"ibnhibban:6019","by":"albani","text":"ضعيف","hadith":"daif","ref":"التعليقات الحسان (5987): انظر التعليق","source":"taliqat-hisan"}
 {"id":"ibnhibban:6020","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:6020","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (5988): م - مضى (5985)، وهذا أتم","source":"taliqat-hisan"}
 {"id":"ibnhibban:6021","by":"arnaout","text":"حديث صحيح","hadith":"sahih"}
@@ -11376,6 +11501,8 @@
 {"id":"ibnhibban:6064","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (6032): «غاية المرام» (392)، وهو مختصر (6029)","source":"taliqat-hisan"}
 {"id":"ibnhibban:6065","by":"arnaout","text":"إسناده حسن على شرط مسلم سماك: صدوق لا يرقى حديثه إلى رتبة الصحيح","isnad":"hasan"}
 {"id":"ibnhibban:6065","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (6033): «غاية المرام» (65): م","source":"taliqat-hisan"}
+{"id":"ibnhibban:6066","by":"arnaout","text":"إسناده صحيح على شرطهما","isnad":"sahih"}
+{"id":"ibnhibban:6066","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (6034): انظر ما بعده","source":"taliqat-hisan"}
 {"id":"ibnhibban:6067","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:6067","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (6035): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:6068","by":"arnaout","text":"إسناده صحيح على شرط الشيخين عفان: هو ابن مسلم","isnad":"sahih"}
@@ -11457,7 +11584,7 @@
 {"id":"ibnhibban:6109","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (6076): مضى قريبا (6071)","source":"taliqat-hisan"}
 {"id":"ibnhibban:6110","by":"arnaout","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnhibban:6110","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","ref":"التعليقات الحسان (6077): انظر ما بعده","source":"taliqat-hisan"}
-{"id":"ibnhibban:6111.2","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","ref":"التعليقات الحسان (6078): «الصحيحة» (2027)، «التعليق على الروضة الندية»، «البيوع»","source":"taliqat-hisan"}
+{"id":"ibnhibban:6111","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","ref":"التعليقات الحسان (6078): «الصحيحة» (2027)، «التعليق على الروضة الندية»، «البيوع»","source":"taliqat-hisan"}
 {"id":"ibnhibban:6112","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnhibban:6112","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (6079): «الإرواء» (1556)","source":"taliqat-hisan"}
 {"id":"ibnhibban:6113","by":"arnaout","text":"إسناده صحيح على شرط الشيخين وأخرجه مسلم \"٢٢٠١\" في السلام: باب جواز أخذ الأجرة على الرقية بالقرآن والأذكار","isnad":"sahih"}
@@ -12505,7 +12632,7 @@
 {"id":"ibnhibban:6647","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (6613): «الصحيحة» (3059): م","source":"taliqat-hisan"}
 {"id":"ibnhibban:6648","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (6614): «تخريج فضائل الشام»","source":"taliqat-hisan"}
 {"id":"ibnhibban:6649","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (6615)","source":"taliqat-hisan"}
-{"id":"ibnhibban:6650.2","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","ref":"التعليقات الحسان (6616): انظر التعليقات","source":"taliqat-hisan"}
+{"id":"ibnhibban:6650","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","ref":"التعليقات الحسان (6616): انظر التعليقات","source":"taliqat-hisan"}
 {"id":"ibnhibban:6651","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (6617): «الصحيحة» (1683)","source":"taliqat-hisan"}
 {"id":"ibnhibban:6652","by":"albani","text":"صحيح لغيره دون ما بين الهلالين","hadith":"sahih","qualified":true,"ref":"التعليقات الحسان (6618): «صحيح الموارد» (1588)","source":"taliqat-hisan"}
 {"id":"ibnhibban:6653","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (6619): ق","source":"taliqat-hisan"}
@@ -12630,7 +12757,7 @@
 {"id":"ibnhibban:6773","by":"albani","text":"ضعيف","hadith":"daif","ref":"التعليقات الحسان (6735): «الضعيفة» (4299)","source":"taliqat-hisan"}
 {"id":"ibnhibban:6774","by":"albani","text":"حسن","hadith":"hasan","ref":"التعليقات الحسان (6736): «صحيح أبي داود» (1426)","source":"taliqat-hisan"}
 {"id":"ibnhibban:6775","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (6737): «الصحيحة» (274): م","source":"taliqat-hisan"}
-{"id":"ibnhibban:6776.2","by":"albani","text":"ضعيف","hadith":"daif","ref":"التعليقات الحسان (6738): «الضعيفة» (1300)","source":"taliqat-hisan"}
+{"id":"ibnhibban:6776","by":"albani","text":"ضعيف","hadith":"daif","ref":"التعليقات الحسان (6738): «الضعيفة» (1300)","source":"taliqat-hisan"}
 {"id":"ibnhibban:6777","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (6739): «الصحيحة» (1935)","source":"taliqat-hisan"}
 {"id":"ibnhibban:6778","by":"albani","text":"ضعيف","hadith":"daif","ref":"التعليقات الحسان (6740): «المشكاة» (5486/ التحقيق الثاني)","source":"taliqat-hisan"}
 {"id":"ibnhibban:6779","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (6741): «شرح الطحاوية» (500 - التاسعة)، «الصحيحة» (2457)، «قصة المسيح»","source":"taliqat-hisan"}
@@ -12700,7 +12827,7 @@
 {"id":"ibnhibban:6843","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (6804): «الصحيحة» (3083): م","source":"taliqat-hisan"}
 {"id":"ibnhibban:6844","by":"albani","text":"صحيح لغيره","hadith":"sahih","ref":"التعليقات الحسان (6805): «الصحيحة» (3211)","source":"taliqat-hisan"}
 {"id":"ibnhibban:6845","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (6806): «التعليق الرغيب» (4/ 191): خ، م؛ لكن ليس عنده الجملة الاخيرة","source":"taliqat-hisan"}
-{"id":"ibnhibban:6846.2","by":"albani","text":"صحيح بما قبله","hadith":"sahih","ref":"التعليقات الحسان (6807)","source":"taliqat-hisan"}
+{"id":"ibnhibban:6846","by":"albani","text":"صحيح بما قبله","hadith":"sahih","ref":"التعليقات الحسان (6807)","source":"taliqat-hisan"}
 {"id":"ibnhibban:6847","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","ref":"التعليقات الحسان (6808): «تحذير الساجد» (ص 26 - 27)","source":"taliqat-hisan"}
 {"id":"ibnhibban:6848","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (6809): «الصحيحة» (3016): م باللفظ الذي بعده","source":"taliqat-hisan"}
 {"id":"ibnhibban:6849","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (6810): المصدر نفسه: م","source":"taliqat-hisan"}
@@ -13183,6 +13310,7 @@
 {"id":"ibnhibban:7255","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (7211): «ظلال الجنة» (2/ 478/988 - 891): ق","source":"taliqat-hisan"}
 {"id":"ibnhibban:7256","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ibnhibban:7256","by":"albani","text":"ضعيف","hadith":"daif","ref":"التعليقات الحسان (7212): «الضعيفة» (2901)","source":"taliqat-hisan"}
+{"id":"ibnhibban:7257","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ibnhibban:7257","by":"albani","text":"ضعيف","hadith":"daif","ref":"التعليقات الحسان (7213): «ضعيف الأدب المفرد» (116/ 754)","source":"taliqat-hisan"}
 {"id":"ibnhibban:7258","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnhibban:7258","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (7214): «الصحيحة» (1409)","source":"taliqat-hisan"}
@@ -13490,6 +13618,7 @@
 {"id":"ibnhibban:7413","by":"arnaout","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ibnhibban:7413","by":"albani","text":"حسن لغيره","hadith":"hasan","ref":"التعليقات الحسان (7370): «التعليق الرغيب» (4/ 258)","source":"taliqat-hisan"}
 {"id":"ibnhibban:7414","by":"arnaout","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnhibban:7414","by":"albani","text":"صحيح لغيره","hadith":"sahih","ref":"التعليقات الحسان (7371): «ظلال الجنة» (715 - 716)، وانظر التعليق على الحديث (7203)","source":"taliqat-hisan"}
 {"id":"ibnhibban:7415","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ibnhibban:7415","by":"albani","text":"صحيح","hadith":"sahih","ref":"التعليقات الحسان (7372): «الصحيحة» (112)","source":"taliqat-hisan"}
 {"id":"ibnhibban:7416","by":"albani","text":"صحيح لغيره","hadith":"sahih","ref":"التعليقات الحسان (7373): انظر الحديث (7371)","source":"taliqat-hisan"}

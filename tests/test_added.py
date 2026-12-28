@@ -1,13 +1,14 @@
 """توحيد الرسم (scripts/spelling.py)، والأحاديث المضافة، والنصوص غير المعدودة (scripts/hadith_ids.py)."""
 import json
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from export_release import strip_vowels, taraf  # noqa: E402
-from hadith_ids import load, load_extras  # noqa: E402
+from hadith_ids import load, load_extras, merge_added  # noqa: E402
 from spelling import BOOKS, unify  # noqa: E402
 
 
@@ -89,6 +90,34 @@ class Added(unittest.TestCase):
             extras = load_extras(c)
             self.assertTrue(extras)
             self.assertFalse({e["id"] for e in extras} & {r["id"] for r in load(c) if r["type"] == "hadith"})
+
+    def test_added_with_its_own_bab(self):
+        """باب سقط مع حديثه: إن كان عنوانه في النسخة أُدرج الحديث بعد العنوان، وإلا فبعد سابقه."""
+        def h(i, n):
+            return {"type": "hadith", "id": i, "numbers": {}, "text": "نص", "kitab": {"n": 1}, "bab": {"n": n, "title": str(n)}}
+        recs = [h("x:1", 1), {"type": "bab", "kitab": {"n": 1}, "bab": {"n": 2, "title": "2"}}, h("x:3", 2)]
+        row = {"collection": "x", "mode": "insert", "text": "نص", "numbers": {}, "source": {}, "place": "", "reason": ""}
+        rows = [{**row, "id": "x:2", "after": "x:1", "bab": {"n": 2, "title": "2"}},
+                {**row, "id": "x:4", "after": "x:3", "bab": {"n": 5, "title": "5"}}]
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "decisions").mkdir()
+            (Path(d) / "decisions/added-hadiths.json").write_text(json.dumps({"added": rows}), encoding="utf-8")
+            got = merge_added(recs, "x", Path(d))
+        self.assertEqual([r.get("id") for r in got], ["x:1", None, "x:2", "x:3", "x:4"])
+        self.assertEqual([r["bab"]["n"] for r in got], [1, 2, 2, 2, 5])
+
+
+class Complete(unittest.TestCase):
+    """ما كشفه حصر الأحاديث الناقصة (2026-12-28) لا يعود."""
+
+    def test_no_hadith_is_joined_to_the_one_before(self):
+        self.assertEqual([r["id"] for r in load("daraqutni") if (r.get("numbers") or {}).get("repeated_in_source")], [])
+
+    def test_lost_pages_of_ibn_hibban_are_here(self):
+        rows = [r for r in load("ibnhibban") if r["type"] == "hadith"]
+        self.assertLessEqual(set(range(562, 607)), {n for r in rows for n in r["numbers"]["printed"]})
+        texts = [strip_vowels(r["text"]).split() for r in rows]
+        self.assertEqual([rows[i]["id"] for i in range(1, len(rows)) if texts[i] == texts[i - 1]], [])
 
 
 class Taraf(unittest.TestCase):

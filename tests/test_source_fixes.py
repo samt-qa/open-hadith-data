@@ -110,6 +110,68 @@ class Recovered(unittest.TestCase):
         assign_ids(recs, "x")
         self.assertEqual([r["id"] for r in recs], ["x:342", "x:343.2", "x:343", "x:u3"])
 
+    def h(self, n, entry, **kw):
+        return {"type": "hadith", "numbers": {"printed": [n]}, "source": {"entry": entry}, "text": "نص",
+                "kitab": {"n": 1}, "bab": {"n": 1, "title": "أ"}, "loc": [{"juz": 1, "page": 9}], **kw}
+
+    def test_corrected_number_keeps_its_id(self):
+        recs = [self.h(217, 5, seq=1)]
+        run(fix("نض", "نص", number=217, printed_as=216, keep_id=216), recs)
+        self.assertEqual(recs[0]["numbers"], {"printed": [217], "printed_as": [216]})
+        self.assertEqual(assign_ids(recs, "x")[0]["id"], "x:216")
+
+    def test_two_source_numbers_are_kept(self):
+        recs = [self.h(481, 5)]
+        run(fix("نض", "نص", number=481, printed_as=[481, 482]), recs)
+        self.assertEqual(recs[0]["numbers"]["printed_as"], [481, 482])
+
+    def test_pages_missing_from_the_source(self):
+        a, b = self.h(7, 5), self.h(7, 5)
+        run(fix("نض", "نص", number=7, page=8), [a])
+        run(fix("نض", "نص", number=7, pages=[9, 10]), [b])
+        self.assertEqual([[x["page"] for x in r["loc"]] for r in (a, b)], [[8, 9], [9, 10]])
+
+    def test_lost_bab_gets_a_new_number_once(self):
+        recs = [self.h(1, 1), self.h(2, 5), self.h(3, 6), self.h(4, 7, bab={"n": 2, "title": "ب"})]
+        for n, e in ((2, 5), (3, 6)):
+            f = fix("نض", "نص", number=n, bab_title="ج")
+            f["entry"] = e
+            run(f, recs)
+        self.assertEqual([r["bab"]["n"] for r in recs], [1, 3, 3, 2])
+
+    def test_seq_of_text_that_was_a_record_without_number(self):
+        recs = [self.h(n, e) for n, e in ((1, 1), (2, 5), (3, 6))]
+        run(fix("نض", "نص", number=2, recovered=True, in_place=True, absorbs=1), recs)
+        self.assertEqual([r["seq"] for r in recs], [1, 2, 4])
+
+
+class RepeatedNumber(unittest.TestCase):
+    """الدارقطني يطبع 1/470 و2/470، وملف المصدر يكرر «٤٧٠ -» ← حديثان إذا أثبت ذلك إصلاح."""
+
+    def extract(self, texts, *fixes):
+        ex = Extractor("daraqutni", "9771")
+        for f in fixes:
+            ex.fixes.setdefault(f["entry"], []).append(f)
+        for i, t in enumerate(texts):
+            ex.entry(i, {"vol": "1", "page": i + 1, "text": t})
+        ex.finish()
+        return [r for r in ex.records if r["type"] == "hadith"]
+
+    def split(self, entry, text):
+        return {**fix(text, text, number=2, recovered=True), "entry": entry}
+
+    def test_in_the_next_entry(self):
+        texts = ["١ - حدثنا زيد\n٢ - حدثنا بكر\n", "٢ - حدثنا عمرو\n"]
+        self.assertEqual([r["text"] for r in self.extract(texts)], ["حدثنا زيد", "حدثنا بكر\nحدثنا عمرو"])
+        self.assertEqual([(r["numbers"]["printed"], r["text"]) for r in self.extract(texts, self.split(1, "٢ - حدثنا عمرو"))],
+                         [([1], "حدثنا زيد"), ([2], "حدثنا بكر"), ([2], "حدثنا عمرو")])
+
+    def test_in_the_same_entry(self):
+        recs = self.extract(["١ - حدثنا زيد\n٢ - حدثنا بكر\n\n٢ - حدثنا عمرو\n٣ - حدثنا سعد\n"], self.split(0, "٢ - حدثنا عمرو"))
+        self.assertEqual([(r["numbers"]["printed"], r["text"]) for r in recs],
+                         [([1], "حدثنا زيد"), ([2], "حدثنا بكر"), ([2], "حدثنا عمرو"), ([3], "حدثنا سعد")])
+        self.assertNotIn("repeated_in_source", recs[1]["numbers"])
+
 
 if __name__ == "__main__":
     unittest.main()

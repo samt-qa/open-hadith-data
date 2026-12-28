@@ -72,7 +72,7 @@
         "scope": {"type": "string", "enum": ["matn"], "description": "The ruling is on the text of the hadith in one of the scholar's compilations, not on this book's own chain."},
         "part": {"type": "boolean", "description": "The ruling covers only part of this hadith."},
         "ref": {"type": "string", "description": "Where the scholar gives the ruling."},
-        "source": {"type": "string", "enum": ["external-db", "majma-zawaid", "talkhis-dhahabi", "own-text", "taliqat-hisan"], "description": "Absent when the ruling comes from the base edition itself."}}}},
+        "source": {"type": "string", "enum": ["external-db", "majma-zawaid", "talkhis-dhahabi", "own-text", "taliqat-hisan", "albani-works"], "description": "Absent when the ruling comes from the base edition itself."}}}},
     "disputes": {"type": "array", "description": "Nine Books only: other readings, vocalisations or narrator identifications, for footnotes. See disputes/README.md.",
       "items": {"type": "object", "additionalProperties": false,
         "required": ["kind", "quote", "occurrence", "verdict", "reviewed", "adopted", "others", "note"],

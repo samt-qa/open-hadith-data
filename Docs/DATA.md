@@ -87,6 +87,7 @@ Full schema: `Docs/record.schema.json`.
 - الحديث بلا رقم: `<collection>:u<seq>`، وseq ترتيبه في ملف الاستخراج.
 - المعرّف ثابت ما دامت الطبعة ثابتة واستخراجها ثابتًا، ويحرسه فحص الانحدار (`make test`). لن يتغير معرّف في الإصدارات 0.x إلا بتغيير الطبعة، ويُذكر ذلك في سجل التغييرات.
 - **استثناء في 0.3.1:** فُصلت في مسند أحمد أحاديث كانت مدموجة، فتغيّر 96 معرّفًا: 91 في الملحق (`u…` صارت `m…`)، و`24009` ← `m1`، و`16663` ← `16662`، و`9478.2` ← `9478.3`، و`9478.3` ← `9478.4`، و`10266.2` ← `10266.3`. والمعرّفات `24009` و`16663` و`9478.2` و`9478.3` و`10266.2` صارت لأحاديث أخرى. الجدول في `Docs/changes/2026-12-24-split-ahmad.md`.
+- **بعد 0.10.0:** حُذفت سبعة معرّفات من ابن حبان لأنها تكرار للحديث نفسه في ملف المصدر: `1827.2` و`4311.2` و`6111.2` و`6650.2` و`6776.2` و`6846.2` و`6870.2`. والحديث باقٍ بالمعرّف بلا `.2`. وصُحّح رقم 13 حديثًا على المطبوع، وبقي معرّفها على الرقم القديم، فقد يخالف المعرّف `printed` فيها. التفصيل: `Docs/changes/2026-12-28-missing-hadiths.md`.
 
 - Format `<collection>:<n>` where n is the first printed number.
 - Added hadiths missing from the base copy get the preceding id plus `m` (`ahmad:381m`, then `m2`…), or their own printed number where the edition has one (`bukhari:7123`).
@@ -94,6 +95,7 @@ Full schema: `Docs/record.schema.json`.
 - Repeated numbers get `.2`, `.3`… in file order; unnumbered records get `u<seq>`; the appendix of Musnad Ahmad gets `ahmad:m<n>`.
 - Ids are stable as long as the edition and the extraction are unchanged (guarded by the regression test). An id changes only if the base edition changes, and that will be announced.
 - **Exception in 0.3.1:** merged hadiths of Musnad Ahmad were split, which changed 96 ids: 91 in the appendix (`u…` became `m…`), plus `24009` → `m1`, `16663` → `16662`, `9478.2` → `9478.3`, `9478.3` → `9478.4`, `10266.2` → `10266.3`. The ids `24009`, `16663`, `9478.2`, `9478.3` and `10266.2` now name other hadiths. Table: `Docs/changes/2026-12-24-split-ahmad.md`.
+- **After 0.10.0:** seven Ibn Hibban ids were removed because the source file repeats the same hadith: `1827.2`, `4311.2`, `6111.2`, `6650.2`, `6776.2`, `6846.2`, `6870.2`. The hadith stays under the plain number. The number of 13 hadiths was corrected against the printed edition while their id kept the old number, so `id` and `printed` may differ there.
 
 ---
 

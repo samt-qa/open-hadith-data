@@ -31,6 +31,10 @@ AR = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
 TITLE = re.compile(r'<span[^>]*data-type="title"[^>]*>(.*?)</span>', re.S)
 EMPTY_SPAN = re.compile(r'<span[^>]*>\s*</span>')
 PAGE_MARK = re.compile(r"⦗([٠-٩]+)⦘")
+# علامة بعد رقم حديث عيّنه إصلاح في decisions/source-fixes.json: الحرف U+E000 + ترتيب الإصلاح (من الاستعمال الخاص،
+# لا يقع في ملفات الشاملة) ← يُقبل الرقم مهما كان موضعه من التسلسل، ويُعرف السجل بإصلاحه بعينه
+FIX_BASE = 0xE000
+FIX_MARK = re.compile("[\ue000-\uefff]")
 NARRATOR = re.compile(r'<a href="inr://man-(\d+)">(.*?)</a>', re.S)
 MATN = re.compile(r"<hadeeth-\d+>(.*?)<hadeeth>", re.S)
 MATN_TAG = re.compile(r"<hadeeth(?:-\d+)?>")
@@ -268,6 +272,15 @@ class Extractor:
         for m in MARK.finditer(html):
             n = int(m.group(1).translate(AR))
             sub = m.group(3) or m.group(5)
+            if FIX_MARK.match(html, m.end()):
+                # رقم عيّنه إصلاح مثبت (حديث ابتلعه ما قبله، أو رقم صُحّح على المطبوع)
+                cuts.append((m, n, sub))
+                self.used.add(n)
+                if self.last_num < n <= self.last_num + 5:
+                    self.last_num = n
+                    while self.last_num + 1 in self.used:
+                        self.last_num += 1
+                continue
             at_start = not clean(html[:m.start()])
             if self.book_id == 9647 and not re.search(r"(?:^|\n)[^\S\n]*$", html[:m.start(1)]):
                 # الأدب المفرد ت الزهيري: رقم الحديث في أول السطر فقط؛ «٢٣- ب…» في سطر التخريج ليس حديثًا
@@ -402,6 +415,10 @@ class Extractor:
 
     def split(self, html, groups, cuts, vol, page, entry, margin):
         pos = 0
+        if groups and all(FIX_MARK.match(html, g[0].end()) for g in groups) and clean(html[:groups[0][2].start()]):
+            # كل أرقام المدخل من إصلاحات مثبتة ← ما قبل أولها يُعامل كما كان يُعامل المدخل بلا رقم
+            pos = groups[0][2].start()
+            self.split(html[:pos], [], [], vol, page, entry, margin)
         for m, nums, first in groups:
             before = html[pos:first.start()]
             bare = lambda s: re.sub(r"[ً-ْٰ\s،,:]", "", s)
@@ -445,6 +462,9 @@ class Extractor:
             self.seen_hadith = True
             self.new("hadith", lead, vol, page, entry, numbers=nums, margin=margin)
             pos = m.end()
+            if mark := FIX_MARK.match(html, pos):
+                self.current["_fix"] = ord(mark.group()) - FIX_BASE
+                pos = mark.end()
         rest = html[pos:]
         if clean(rest):
             if self.current is None:
@@ -631,7 +651,12 @@ class Extractor:
             # إصلاح قرّره المالك (decisions/source-fixes.json): نص بعينه في المدخل الخام، يقع فيه مرة واحدة
             if raw_text.count(f["find"]) != 1:
                 raise SystemExit(f"source fix not applicable: {f['collection']} entry {idx}: {f['item']}")
-            raw_text = raw_text.replace(f["find"], f["replace"])
+            new = f["replace"]
+            if (f.get("recovered") or f.get("keep_id")) and f.get("number") and self.profile != "muslim":
+                num = str(f["number"]).translate(str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩"))
+                new = re.sub(rf"(?<![٠-٩]){num}\s*-\s*(?:[٠-٩]+\s*-\s*)*",
+                             lambda m: m.group() + chr(FIX_BASE + len(self.fixes_applied)), new, count=1)
+            raw_text = raw_text.replace(f["find"], new)
             self.fixes_applied.append(f)
             if f.get("drop_entry"):
                 # صفحة للناشر أو المحقق (غلاف الجزء، وصف النسخ، ترجمة) وقعت بين حديثين ← لا تُستخرج
@@ -1903,8 +1928,11 @@ def attach_fixes(ex, recs):
     n_fix = sum(len(v) for v in ex.fixes.values())
     if len(ex.fixes_applied) != n_fix:
         raise SystemExit(f"source fixes applied {len(ex.fixes_applied)} of {n_fix}")
-    for f in ex.fixes_applied:
-        if f.get("title"):
+    marked = {r.pop("_fix"): r for r in recs if "_fix" in r}
+    for k, f in enumerate(ex.fixes_applied):
+        if k in marked:
+            cands = [marked[k]]
+        elif f.get("title"):
             # العنوان ما في وسم العنوان إن وُجد (ابن ماجه: عنوان يُضاف قبل رقم الحديث)، وإلا فالنص كله
             m = TITLE.search(f["replace"])
             title = clean(re.sub(r"<[^>]+>", "", m.group(1) if m else f["replace"]))
@@ -1930,15 +1958,36 @@ def attach_fixes(ex, recs):
             "item": f["item"], "from": old, "to": new,
             "source": "decisions/source-fixes.json", "witnesses": f["witnesses"], "decision": f["decision"]})
         if f.get("printed_as"):
-            r["numbers"]["printed_as"] = [f["printed_as"]]
+            r["numbers"]["printed_as"] = f["printed_as"] if isinstance(f["printed_as"], list) else [f["printed_as"]]
         if f.get("recovered"):
             r["recovered"] = True
+        if f.get("keep_id"):  # صُحّح الرقم على المطبوع، ومعرّف السجل باقٍ كما نُشر
+            r["keep_id"] = f["keep_id"]
+        if f.get("page"):  # أول الحديث في صفحة سقطت من ملف المصدر
+            r["loc"].insert(0, {"juz": r["loc"][0]["juz"], "page": f["page"]})
+        if f.get("pages"):  # صفحات الحديث في المطبوع، إذا سقط بعضها من ملف المصدر
+            r["loc"] = [{"juz": r["loc"][0]["juz"], "page": p} for p in f["pages"]]
+        if f.get("bab_title"):  # باب سقط من ملف المصدر مع أول حديثه ← رقمه بعد آخر أبواب كتابه، فلا يتغير رقم باب غيره
+            kn = r["kitab"]["n"]
+            hadiths = [x for x in recs if x["type"] == "hadith"]
+            prev = hadiths[max(0, next(i for i, x in enumerate(hadiths) if x is r) - 1)]
+            if prev["kitab"]["n"] == kn and prev["bab"].get("title") == f["bab_title"]:  # تتمة الباب نفسه
+                r["bab"] = dict(prev["bab"])
+            else:
+                r["bab"] = {"n": 1 + max(x["bab"]["n"] for x in recs if x.get("bab") and x["kitab"]["n"] == kn),
+                            "title": f["bab_title"]}
+        if f.get("in_place") or f.get("absorbs"):
+            r["_seq"] = (bool(f.get("in_place")), f.get("absorbs", 0))
     if any(r.get("recovered") for r in recs):
         # سجل فُصل حديثًا عمّا ابتلعه: seq كسري بعد سابقه («664.1»)، فلا يتغير seq غيره ولا المعرّفات المبنية عليه (u، x)
+        # in_place: كان نصه سجلًّا مستقلًّا بلا رقم (other) ← يبقى على seq نفسه
+        # absorbs: عدد السجلات بعده التي صارت تتمة له ← تُحسب أرقامها في seq
         n = k = 0
         for r in recs:
-            n, k = (n, k + 1) if r.get("recovered") else (n + 1, 0)
+            in_place, absorbs = r.pop("_seq", (False, 0))
+            n, k = (n, k + 1) if r.get("recovered") and not in_place else (n + 1, 0)
             r["seq"] = round(n + k / 10, 1) if k else n
+            n += absorbs
 
 
 def main(collection: str, book_id: str, witness: bool = False) -> int:

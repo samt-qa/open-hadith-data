@@ -17,6 +17,7 @@
 {"id":"ibnkhuzaymah:42","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:43","by":"azami","text":"نقل الحافظ في التلخيص: \" قال الشافعي في سنن حرملة: لم يسمع ابن المنكدر هذا الحديث من جابر إنما سمعه من عبد الله بن محمد بن عقيل. \" قلت: وهو حسن الحديث"}
 {"id":"ibnkhuzaymah:48","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:48","by":"albani","text":"وهذا إسناد جيد","isnad":"jayyid","scope":"matn","ref":"السلسلة الصحيحة (696)","source":"albani-works"}
 {"id":"ibnkhuzaymah:50","by":"azami","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnkhuzaymah:51","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:58","by":"azami","text":"إسناده حسن وصرح ابن إسحق بالتحديث عند ابن الجارود","isnad":"hasan"}
@@ -90,6 +91,8 @@
 {"id":"ibnkhuzaymah:190","by":"albani","text":"رجاله ثقات غير حوثرة ترجم له ابن أبي حاتم ولم يذكر فيه جرحا ولا تعديلا وقد توبع"}
 {"id":"ibnkhuzaymah:191","by":"azami","text":"رجاله ثقات غير القاسم بن بشر فلم أعرفه وقد توبع كما في الذي قبله"}
 {"id":"ibnkhuzaymah:192","by":"azami","text":"رجال إسناده ثقات غير االمهاجر بن مخلد فهو لين الحديث كما قال أبو حاتم والحديث صحيح","hadith":"sahih"}
+{"id":"ibnkhuzaymah:192","by":"albani","text":"فالحديث به صحيح","hadith":"sahih","scope":"matn","ref":"السلسلة الصحيحة (3455)","source":"albani-works"}
+{"id":"ibnkhuzaymah:192","by":"albani","text":"وإسناده حسن","isnad":"hasan","scope":"matn","ref":"السلسلة الصحيحة (3455)","source":"albani-works"}
 {"id":"ibnkhuzaymah:193","by":"azami","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnkhuzaymah:195","by":"azami","text":"إسناده صحيح رجاله رجال الصحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:196","by":"azami","text":"إسناده حسن","isnad":"hasan"}
@@ -119,6 +122,7 @@
 {"id":"ibnkhuzaymah:256","by":"azami","text":"إسناده ضعيف فيه عنعنة زكريا بن أبي زائدة ومصعب بن شيبة قال الألباني: وهو لين الحديث كما في التقريب","isnad":"daif"}
 {"id":"ibnkhuzaymah:265","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:266","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:266","by":"albani","text":"وهذا سند صحيح على شرط الشيخين","isnad":"sahih","scope":"matn","ref":"السلسلة الصحيحة (694)","source":"albani-works"}
 {"id":"ibnkhuzaymah:267","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:269","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:272","by":"albani","text":"ضعيف عطاء كان اختلط وجرير روى عنه بعد الاختلاط","hadith":"daif"}
@@ -149,6 +153,7 @@
 {"id":"ibnkhuzaymah:315","by":"azami","text":"إسناده ضعيف صهيب تفرد نعيم المجمر بالرواية عنه مقبول من الرابعة","isnad":"daif"}
 {"id":"ibnkhuzaymah:325","by":"azami","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnkhuzaymah:331","by":"albani","text":"إسناده صحيح رجاله ثقات رجال البخاري غير المهلبي وهو ثقة","isnad":"sahih"}
+{"id":"ibnkhuzaymah:335","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (480)","source":"albani-works"}
 {"id":"ibnkhuzaymah:337","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:338","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:339","by":"azami","text":"إسناده حسن","isnad":"hasan"}
@@ -194,16 +199,20 @@
 {"id":"ibnkhuzaymah:422","by":"azami","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"ibnkhuzaymah:423","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:425","by":"azami","text":"إسناده صحيح بما بعده","isnad":"sahih"}
+{"id":"ibnkhuzaymah:425","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (265)","source":"albani-works"}
 {"id":"ibnkhuzaymah:426","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:426","by":"albani","text":"صحيح لغيره","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (265)","source":"albani-works"}
 {"id":"ibnkhuzaymah:427","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:429","by":"azami","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnkhuzaymah:437","by":"azami","text":"انظر سنن البيهقي ٢ / ٢ - ٣ وتفسير الطبري ٢ / ٢١ من طريق شريك بن عبد الله القاضي وهو ضعيف"}
 {"id":"ibnkhuzaymah:439","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:439","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (293)","source":"albani-works"}
 {"id":"ibnkhuzaymah:440","by":"azami","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnkhuzaymah:441","by":"albani","text":"إسناده ضعيف أبو ثمامة مجهول الحال","isnad":"daif","flaws":["majhul"]}
 {"id":"ibnkhuzaymah:445","by":"azami","text":"رواه الدارمي في الصلاة ١٢١ من طريق سعد بن اسحق وهو ثقة لكن اختلف عليه في اسناده كما بينه المصنف","qualified":true}
 {"id":"ibnkhuzaymah:446","by":"azami","text":"محمد بن مسلم فيه ضعف لكن قد توبع كما يأتي","qualified":true}
 {"id":"ibnkhuzaymah:447","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:447","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (293)","source":"albani-works"}
 {"id":"ibnkhuzaymah:448","by":"azami","text":"إسناده صحيح بما بعده","isnad":"sahih"}
 {"id":"ibnkhuzaymah:449","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:452","by":"albani","text":"إسناده جيد وهو على شرط مسلم","isnad":"jayyid"}
@@ -223,6 +232,7 @@
 {"id":"ibnkhuzaymah:481","by":"azami","text":"إسناده ضعيف أبو الأحوص مجهول","isnad":"daif","flaws":["majhul"]}
 {"id":"ibnkhuzaymah:482","by":"albani","text":"إسناده ضعيف لما سبق","isnad":"daif"}
 {"id":"ibnkhuzaymah:483","by":"albani","text":"إسناده صحيح إن كان فهد بن سليمان المصري ثقة. . والحديث صحيح قطعا لأنه أخرجه الترمذي وابن حبان وغيرهما بإسناد آخر صحيح عن زيد بن سلام نحوه","hadith":"sahih","isnad":"sahih"}
+{"id":"ibnkhuzaymah:484","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (553)","source":"albani-works"}
 {"id":"ibnkhuzaymah:485","by":"albani","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:487","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:490","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
@@ -299,6 +309,7 @@
 {"id":"ibnkhuzaymah:641","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:642","by":"albani","text":"إسناده صحيح لولا عنعة هشيم","isnad":"sahih"}
 {"id":"ibnkhuzaymah:644","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:644","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (596)","source":"albani-works"}
 {"id":"ibnkhuzaymah:645","by":"albani","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnkhuzaymah:646","by":"albani","text":"إسناده ضعيف شريك وهو ابن عبد اله سيئ الحفظ","isnad":"daif"}
 {"id":"ibnkhuzaymah:647","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
@@ -366,9 +377,11 @@
 {"id":"ibnkhuzaymah:747","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:748","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:751","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:751","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (7969)","source":"albani-works"}
 {"id":"ibnkhuzaymah:752","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:754","by":"azami","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnkhuzaymah:755","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:755","by":"albani","text":"وهذا إسناد جيد","isnad":"jayyid","ref":"السلسلة الصحيحة (645)","source":"albani-works"}
 {"id":"ibnkhuzaymah:756","by":"azami","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnkhuzaymah:759","by":"azami","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnkhuzaymah:760","by":"azami","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
@@ -423,6 +436,7 @@
 {"id":"ibnkhuzaymah:878","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:879","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:880","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:880","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (282)","source":"albani-works"}
 {"id":"ibnkhuzaymah:881","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:885","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:887","by":"albani","text":"إسناده حسن رجاله ثقات رجال مسلم إلا أنه إنما أخرج لعلصم وهو ابن أبي بهدلة متابعة","isnad":"hasan","qualified":true}
@@ -435,6 +449,7 @@
 {"id":"ibnkhuzaymah:892","by":"albani","text":"وعيسى بن عاصم هو الأسدي الكوفي"}
 {"id":"ibnkhuzaymah:897","by":"albani","text":"إسناده ضعيف شرحبيل بن سعد كان اختلط بآخره كما في التقريب لكن له شاهد قوي موقوف سندا مرفوع حكما خرجته في التعليق الرغيب","isnad":"daif","flaws":["mawquf"],"qualified":true}
 {"id":"ibnkhuzaymah:899","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:899","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (545) | صحيح الترغيب والترهيب (3330)","source":"albani-works"}
 {"id":"ibnkhuzaymah:900","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:901","by":"azami","text":"إسناده صحيح وذكر البخاري جزءا منها معلقا في العمل في الصلاة وأخرجه النسائي من طريق عطاء بن السائب","isnad":"sahih"}
 {"id":"ibnkhuzaymah:901","by":"albani","text":"وشعبة سمع من عطاء قبل الاختلاط خلافا لجرير"}
@@ -452,9 +467,13 @@
 {"id":"ibnkhuzaymah:922","by":"azami","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnkhuzaymah:924","by":"albani","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ibnkhuzaymah:925","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:925","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (284)","source":"albani-works"}
 {"id":"ibnkhuzaymah:926","by":"albani","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:930","by":"albani","text":"إسناده صحيح وفهد بن سليمان المصري قال ابن يونس: كان ثقة ثبتا وسائر رجاله ثقات","isnad":"sahih"}
+{"id":"ibnkhuzaymah:931","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (553)","source":"albani-works"}
 {"id":"ibnkhuzaymah:932","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:937","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (31)","source":"albani-works"}
+{"id":"ibnkhuzaymah:938","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (34)","source":"albani-works"}
 {"id":"ibnkhuzaymah:939","by":"albani","text":"إسناده صحيح وقد خرجته في الصحيحة ٧٠٩","isnad":"sahih"}
 {"id":"ibnkhuzaymah:940","by":"albani","text":"إسناده ضعيف كما بينته في الضعيفة ١٠٧٥","isnad":"daif"}
 {"id":"ibnkhuzaymah:946","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
@@ -511,6 +530,7 @@
 {"id":"ibnkhuzaymah:1067","by":"albani","text":"إسناده ضعيف لاختلاط أبي اسحق السبيعي وعنعنته وفي ابن ضمرة كلام يسير لكن الحديث حسن بل صحيح له ما يشهد له","hadith":"hasan","isnad":"daif","qualified":true}
 {"id":"ibnkhuzaymah:1068","by":"azami","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnkhuzaymah:1070","by":"azami","text":"إسناده حسن عيسى بن جارية فيه لين","isnad":"hasan"}
+{"id":"ibnkhuzaymah:1071","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (1829)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1074","by":"albani","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1075","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1079","by":"albani","text":"إسناده ضعيف عمارة بن زادان قال الحافظ: صدوق كثير الخطأ. وقد صح الحديث عن عائشة دون ذكر السورتين خرجته في صحيح أبي داود وقد مضى في الكتاب ١٠٧٣ دون ذكر القراءة…","truncated":true,"isnad":"daif","qualified":true}
@@ -550,11 +570,13 @@
 {"id":"ibnkhuzaymah:1138","by":"albani","text":"أبو بكر بن أبي مريم كان اختلط"}
 {"id":"ibnkhuzaymah:1139","by":"albani","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnkhuzaymah:1140","by":"albani","text":"إسناده صحيح والتردد في راويه هل هو الحسن أو الحسين لا يضر لأن الحسن أخ الحسين!","isnad":"sahih"}
+{"id":"ibnkhuzaymah:1141","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (1586)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1142","by":"albani","text":"إسناده صحيح على شرط الشيخين وقد خرجته في الصحيحة ٦٤٣","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1143","by":"albani","text":"إسناده ضعيف من أجل سعد بن عبد الحميد","isnad":"daif"}
 {"id":"ibnkhuzaymah:1144","by":"albani","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"ibnkhuzaymah:1147","by":"albani","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1148","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:1148","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3494)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1156","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1157","by":"azami","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnkhuzaymah:1158","by":"albani","text":"إسناده ضعيف يعلى بن مملك قال الذهبي: ما حدث عنه سوى ابن أبي مليكة يعني أنه مجهول","isnad":"daif","flaws":["majhul"],"qualified":true}
@@ -562,6 +584,7 @@
 {"id":"ibnkhuzaymah:1160","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1161","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1162","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:1162","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (2639)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1163","by":"albani","text":"إسناده صحيح وأبو لبابة الذي لم يعرفه المصنف قد عرفه ابن معين وقال ثقة واسمه مروان الوراق البصري لأن ابن خزيمة ترجم على الباب بقوله \" باب استحباب قراءة بني…","truncated":true,"isnad":"sahih"}
 {"id":"ibnkhuzaymah:1165","by":"albani","text":"إسناده ضعيف شرحبيل بن سعد كان اختلط بآخره","isnad":"daif"}
 {"id":"ibnkhuzaymah:1167","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
@@ -592,6 +615,7 @@
 {"id":"ibnkhuzaymah:1203","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1206","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1207","by":"azami","text":"رواه الحاكم ١ / ٣١٣ من طريق ابن أبي مريم. قال الذهبي في التلخيص نقلا عن ابن عدي: أحاديث ابن فروخ غير محفوظة"}
+{"id":"ibnkhuzaymah:1207","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (2680) | ضعيف الترغيب والترهيب (238)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1209","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1209","by":"albani","text":"تعليقا على قوله \" ما أذنبت قط إلا صليت ركعتين \" - قال: كذا وقع للمصنف ﵀ وترجم له بما سبق ووقع في المسند وغيره أذنت من التأذين وهو الصواب كما نبهت عليه في تخريج…","truncated":true,"qualified":true}
 {"id":"ibnkhuzaymah:1210","by":"albani","text":"إسناده صحيح كما حققته في صحيح أبي داود ١١٧٢ وغيره","isnad":"sahih"}
@@ -604,6 +628,7 @@
 {"id":"ibnkhuzaymah:1216","by":"albani","text":"إسناده ضعيف كما أشار المصنف لكن له شواهد يتقوى بها لذا أوردته في صحيح أبي داود","isnad":"daif","qualified":true}
 {"id":"ibnkhuzaymah:1218","by":"albani","text":"إسناده ضعيف رجاء الأنصاري مجهول كما أشار إلى ذلك الذهبي بقوله: ما روى عنه سوى الأعمش","isnad":"daif","flaws":["majhul"],"qualified":true}
 {"id":"ibnkhuzaymah:1219","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:1219","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (1279)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1220","by":"albani","text":"إسناده ضعيف أيوب بن خالد فيه لين وأبوه مجهول العين","isnad":"daif","flaws":["majhul"]}
 {"id":"ibnkhuzaymah:1221","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1223","by":"albani","text":"سليمان لا يعرف لكن الحديث صحيح كما بينته في الصحيحة ١١٦٤ وصحيح أبي داود ١٢٨٦","hadith":"sahih","qualified":true}
@@ -635,6 +660,7 @@
 {"id":"ibnkhuzaymah:1285","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1286","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1292","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:1292","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (271)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1294","by":"albani","text":"إسناده صحيح على شرط مسلم وقد خرجته في صحيح أبي داود ٤٧٩","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1295","by":"albani","text":"إسناده صحيح وقد خرجته في صحيح أبي داود ٤٩٨ ولفظه هناك أتم","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1295","by":"azami","text":"رواه أبو داود ٤٧٩ من طريق أيوب"}
@@ -644,11 +670,14 @@
 {"id":"ibnkhuzaymah:1303","by":"albani","text":"إسناده جيد","isnad":"jayyid"}
 {"id":"ibnkhuzaymah:1304","by":"albani","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnkhuzaymah:1305","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:1305","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (573)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1306","by":"albani","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnkhuzaymah:1310","by":"albani","text":"إسناده حسن كما بينته في صحيح أبي داود ٤٩٦","isnad":"hasan"}
 {"id":"ibnkhuzaymah:1311","by":"albani","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnkhuzaymah:1313","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:1313","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (285)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1314","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:1314","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (284)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1315","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1319","by":"azami","text":"إسناده ضعيف تميم بن محمود فيه لين","isnad":"daif"}
 {"id":"ibnkhuzaymah:1319","by":"albani","text":"له شاهد في مسند أحمد ٥ / ٤٤٧ يتقوى به"}
@@ -756,17 +785,22 @@
 {"id":"ibnkhuzaymah:1485","by":"azami","text":"قال الهيثمي: رواه الطبراني في الكبير والبزار ورجال الطبراني موثقون"}
 {"id":"ibnkhuzaymah:1486","by":"azami","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ibnkhuzaymah:1489","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:1489","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (300) | صحيح الترغيب والترهيب (407)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1490","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1491","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:1491","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (303)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1492","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:1492","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (298) | صحيح الجامع (434)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1493","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1495","by":"azami","text":"إسناده حسن","isnad":"hasan"}
+{"id":"ibnkhuzaymah:1497","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (195)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1498","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1499","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1502","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1503","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1509","by":"albani","text":"رواه الترمذي وحسنه ورواه من طريق الليث بن سعد عن المقبري عن عطاء مرسلا وهو أصح وهو ضعيف لأن عطاء هذا لايعرف","flaws":["mursal"]}
 {"id":"ibnkhuzaymah:1513","by":"azami","text":"إسناده حسن","isnad":"hasan"}
+{"id":"ibnkhuzaymah:1513","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6101)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1514","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1518","by":"azami","text":"مرسل","flaws":["mursal"]}
 {"id":"ibnkhuzaymah:1518","by":"albani","text":"والحديث صحيح دون الفقرة الوسطى انظر المشكاة ١١١٢","hadith":"sahih","qualified":true}
@@ -785,10 +819,14 @@
 {"id":"ibnkhuzaymah:1545","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1547","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1549","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:1549","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (503)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1550","by":"azami","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnkhuzaymah:1551","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1553","by":"albani","text":"إسناده ضعيف عبد الله بن أبي بصير لا يعرف إلا من رواية أبي إسحق السبيعي عنه وفي إسناده اضطراب كثير بينه الحاكم في المستدرك","isnad":"daif","flaws":["mudtarib"],"qualified":true}
+{"id":"ibnkhuzaymah:1556","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (502)","source":"albani-works"}
+{"id":"ibnkhuzaymah:1557","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (493)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1558","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:1558","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (4952)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1559","by":"azami","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ibnkhuzaymah:1562","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1564","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
@@ -815,6 +853,7 @@
 {"id":"ibnkhuzaymah:1595","by":"albani","text":"إسناده ضعيف لسوء حفظ قرة لكن له طريق أخرى وشواهد كما حققته في صحيح أبي داود ٨٣٢","isnad":"daif","qualified":true}
 {"id":"ibnkhuzaymah:1597","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1598","by":"albani","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
+{"id":"ibnkhuzaymah:1600","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (510)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1606","by":"azami","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnkhuzaymah:1607","by":"albani","text":"إسناده صحيح رجاله ثقات رجال البخاري غير عبد الجبار بن العباس وهو ثقة ولا اعتداد بما تكلم فيه","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1608","by":"albani","text":"إسناده حسن صحيح فإن له طرقا أخرى عن مطرف وعثمان وهي مخرجة في صحيح أبي داود ٥٤١","isnad":"hasan_sahih"}
@@ -854,6 +893,7 @@
 {"id":"ibnkhuzaymah:1658","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1660","by":"albani","text":"فليح هو ابن سليمان الخزاعي قال الحافظ: صدوق كثير الخطأ"}
 {"id":"ibnkhuzaymah:1662","by":"albani","text":"حديث صحيح رجاله ثقات غير حميد بن الربيع وقد اختلف فيه اختلافا كثيرا ما بين مكذب وموثق كما تراه في اللسان لكن يشهد لحديثه ما قبله وما بعده","hadith":"sahih","qualified":true}
+{"id":"ibnkhuzaymah:1663","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (284)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1669","by":"albani","text":"أبو نجيب غير معروف العدالة والضبط لم يوثقه غير ابن حبان"}
 {"id":"ibnkhuzaymah:1670","by":"albani","text":"إسناده صحيح وسفيان بن وهب وهو الخولاني له صحبة","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1671","by":"albani","text":"أبو يزيد هو المكي لم يوثقه غير ابن حبان لكن الحديث قوي بما قبله","hadith":"jayyid","qualified":true}
@@ -870,9 +910,11 @@
 {"id":"ibnkhuzaymah:1687","by":"azami","text":"قال الهيثمي في المجمع ٢ / ٣٥: رواه الطبراني في الكبير ورجاله موثقون"}
 {"id":"ibnkhuzaymah:1688","by":"albani","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1689","by":"albani","text":"حديث حسن ترجم المصنف عيه: باب اختيار صلاة المرأة في حجرتها على صلاتها في دارها وصلاتها في مسجد قومها على صلاتها في مسجد النبي ﷺ وإن كانت صلاة في مسجد النبي ﷺ…","truncated":true,"hadith":"hasan","qualified":true}
+{"id":"ibnkhuzaymah:1690","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (345)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1691","by":"albani","text":"حسن بما بعده","hadith":"hasan"}
 {"id":"ibnkhuzaymah:1692","by":"albani","text":"حسن بما قبله","hadith":"hasan"}
 {"id":"ibnkhuzaymah:1693","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:1693.2","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1695","by":"azami","text":"من قباحة الثياب \" قال الألباني: كذا الأصل ولعل الصواب \" ضيق \" كما في البخاري والمسند"}
 {"id":"ibnkhuzaymah:1697","by":"albani","text":"إسناده صحيح وقد صححه أيضا ابن حبان والحاكم والذهبي وغيرهم ومن أعله بالغرابة والنكارة فما أصاب انظر الصحيحة ٢٤٧٢","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1699","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
@@ -931,7 +973,10 @@
 {"id":"ibnkhuzaymah:1802","by":"azami","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnkhuzaymah:1803","by":"albani","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1804","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:1804","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (717)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1805","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:1805","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (716)","source":"albani-works"}
+{"id":"ibnkhuzaymah:1806","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (716)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1808","by":"albani","text":"إسناده صحيح لغيره","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1809","by":"azami","text":"قال: إسناده ضعيف الحسين بن عيسى الحنفي قال الحافظ: ضعيف","isnad":"daif"}
 {"id":"ibnkhuzaymah:1810","by":"albani","text":"إسناده حسن","isnad":"hasan"}
@@ -960,6 +1005,7 @@
 {"id":"ibnkhuzaymah:1857","by":"albani","text":"إسناده حسن صحيح","isnad":"hasan_sahih"}
 {"id":"ibnkhuzaymah:1858","by":"albani","text":"إسناده حسن صحيح","isnad":"hasan_sahih"}
 {"id":"ibnkhuzaymah:1859","by":"azami","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"ibnkhuzaymah:1859","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الجامع (2656)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1861","by":"azami","text":"إسناده ضعيف قدامة بن وبرة مجهول","isnad":"daif","flaws":["majhul"]}
 {"id":"ibnkhuzaymah:1862","by":"azami","text":"إسناده ضعيف ناصح بن العلاء فيه لين","isnad":"daif"}
 {"id":"ibnkhuzaymah:1862","by":"albani","text":"لكن الحديث يشهد له ما بعده","qualified":true}
@@ -974,6 +1020,7 @@
 {"id":"ibnkhuzaymah:1882","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1883","by":"albani","text":"إسناده حسن للخلاف في أبو بكر بن عياش","isnad":"hasan"}
 {"id":"ibnkhuzaymah:1884","by":"azami","text":"إسناده ضعيف (لحال تميم مولى أبو رمانة)","isnad":"daif"}
+{"id":"ibnkhuzaymah:1884","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"ضعيف الترغيب والترهيب (590)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1885","by":"azami","text":"قال: إسناده ضعيف. قال البنا في الفتح الرباني: رواه ابن خزيمة في صحيحه والبيهقي بسند جيد","isnad":"daif"}
 {"id":"ibnkhuzaymah:1885","by":"albani","text":"كلا فإن القيسي قال الدارقطني وغيره: ضعيف وأورده العقيلي قي الضعفاء وساق له حديثين هذا أحدهما ثم قال لا يتابع عليهما"}
 {"id":"ibnkhuzaymah:1886","by":"azami","text":"إسناده ضعيف بل موضوع جرير بن أيوب البجلي قال عنه البخاري: منكر الحديث","isnad":"daif"}
@@ -985,6 +1032,7 @@
 {"id":"ibnkhuzaymah:1893","by":"azami","text":"إسناده ضعيف أبو نصر الهلالي مجهول","isnad":"daif","flaws":["majhul"]}
 {"id":"ibnkhuzaymah:1893","by":"albani","text":"قد أسقط جماعة من الثقات أبا نصر من السند وصرح ابن أبي يعقوب بالسماع من رجاء في رواية للنسائي وله شاهد ذكرته في الصحيحة ١٩٣٧"}
 {"id":"ibnkhuzaymah:1895","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:1895","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (1498)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1897","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1898","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1899","by":"albani","text":"إسناده صحيح كما قال المصنف","isnad":"sahih"}
@@ -1040,12 +1088,14 @@
 {"id":"ibnkhuzaymah:1983","by":"albani","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1984","by":"albani","text":"حديث صحيح وإسناده منقطع كما بينه المصنف","hadith":"sahih","flaws":["munqati"]}
 {"id":"ibnkhuzaymah:1986","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:1986","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الترغيب والترهيب (1005)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1987","by":"azami","text":"قال: إسناده ضعيف لما ذكر المصنف من الجهالة ووهم الحافظ فقال: صححه ابن خزيمة! ثم ذكر له عللا ثلاثة الجهالة ذكرها المصنف في الترجمة قال \" باب التغليط في إفطار…","truncated":true,"isnad":"daif","flaws":["majhul"],"qualified":true}
 {"id":"ibnkhuzaymah:1988","by":"albani","text":"إسناده ضعيف كما سبق","isnad":"daif"}
 {"id":"ibnkhuzaymah:1990","by":"albani","text":"إسناده حسن للخلاف المعروف في محمد بن عمرو","isnad":"hasan"}
 {"id":"ibnkhuzaymah:1993","by":"albani","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1994","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1996","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:1996","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (1082) | صحيح الجامع (5376)","source":"albani-works"}
 {"id":"ibnkhuzaymah:1997","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1998","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:1999","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
@@ -1064,6 +1114,7 @@
 {"id":"ibnkhuzaymah:2022","by":"albani","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2024","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2026","by":"azami","text":"إسناده حسن كذا قال الهيثمي ٣ / ١٦٢","isnad":"hasan"}
+{"id":"ibnkhuzaymah:2026","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"إرواء الغليل (926)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2031","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2038","by":"albani","text":"إسناده ثقات لولا أن التنوخي كان اختلط في آخر عمره لكن توبع كما تقدم ٢٠٢٣","qualified":true}
 {"id":"ibnkhuzaymah:2039","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
@@ -1093,6 +1144,7 @@
 {"id":"ibnkhuzaymah:2072","by":"albani","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2075","by":"albani","text":"إسناده حسن بل صحيح لولا عنعنة الحسن وهو البصري فإنه مدلس","isnad":"hasan"}
 {"id":"ibnkhuzaymah:2077","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:2077","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (4628)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2085","by":"azami","text":"علق الألباني على قوله: لا يكون \" لم \" إلا ماضي بقوله: مراده والله أعلم أن قوله \" لم يكتب عليكم صيامه \" ينفي أن يكون فرض صيامه فيما مضى من الزمن وعليه فتحمل…","truncated":true,"qualified":true}
 {"id":"ibnkhuzaymah:2088","by":"azami","text":"رواه مسلم في الصيام - ١٣٧ من طريق خالد بن ذكوان ولم يذكر ابن خزيمة الإسناد تنبيه: ترجم المصنف على هذا الباب بقوله \" باب استحباب ترك الأمهات إرضاع الأطفال يوم…","truncated":true}
 {"id":"ibnkhuzaymah:2089","by":"albani","text":"إسناده ضعيف","isnad":"daif"}
@@ -1105,6 +1157,7 @@
 {"id":"ibnkhuzaymah:2105","by":"albani","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2111","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2113","by":"albani","text":"إسناده صحيح رجاله رجال الصحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:2114","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"إرواء الغليل (950)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2115","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2116","by":"albani","text":"حديث صحيح لغيره","hadith":"sahih"}
 {"id":"ibnkhuzaymah:2119","by":"albani","text":"إسناده ضعيف لكن يشهد له ما بعده","isnad":"daif","qualified":true}
@@ -1113,6 +1166,7 @@
 {"id":"ibnkhuzaymah:2128","by":"azami","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnkhuzaymah:2129","by":"albani","text":"إسناده حسن للخلاف المعروف في عاصم وهو ابن بهدلة","isnad":"hasan"}
 {"id":"ibnkhuzaymah:2130","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:2131","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (3473) | صحيح الترغيب والترهيب (3503) | صحيح الترغيب والترهيب (953)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2135","by":"albani","text":"إسناده حسن لذاته صحيح لغيره","hadith":"sahih","isnad":"hasan"}
 {"id":"ibnkhuzaymah:2136","by":"azami","text":"إسناده ضعيف عبد الرحمن بن إسحاق ضعيف","isnad":"daif"}
 {"id":"ibnkhuzaymah:2137","by":"albani","text":"إسناده حسن لغيره","isnad":"hasan"}
@@ -1130,6 +1184,7 @@
 {"id":"ibnkhuzaymah:2156","by":"albani","text":"إسناده فيه ضعف زرعة بن ثوب أورده ابن أبي حاتم ولم يذكر فيه جرحا ولا تعديلا","isnad":"daif"}
 {"id":"ibnkhuzaymah:2157","by":"albani","text":"رجاله ثقات غير عبد الله بن عمرو القاري فلم أجد من وثقه وقال الحافظ مقبول يعني عند المتابعة ثم رأيته ذكر في التعجيل أن ابن حبان ذكره في الثقات وأن مسلما أخرج له…","truncated":true}
 {"id":"ibnkhuzaymah:2161","by":"azami","text":"إسناده ضعيف أبو بشر مجهول","isnad":"daif","flaws":["majhul"]}
+{"id":"ibnkhuzaymah:2163","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (1049)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2164","by":"albani","text":"إسناده صحيح وقد أعل بالاضطراب وليس بقادح وله طرق أخرى سالمة من الاضطراب ودعوى النسخ لا دليل عليها","isnad":"sahih","flaws":["mudtarib"]}
 {"id":"ibnkhuzaymah:2166","by":"azami","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ibnkhuzaymah:2167","by":"albani","text":"إسناده حسن","isnad":"hasan"}
@@ -1174,6 +1229,7 @@
 {"id":"ibnkhuzaymah:2248","by":"albani","text":"إسناده صحيح رجاله كلهم ثقات وكثير أبو سعيد - واسم أبيه عبيد التيمي - وإن لم يوثقه سوى ابن حبان فقد روى عنه جمع من الثقات ذكرهم في التهذيب","isnad":"sahih","qualified":true}
 {"id":"ibnkhuzaymah:2249","by":"azami","text":"إسناده ضعيف عامر العقيلي مقبول كما في التقريب","isnad":"daif"}
 {"id":"ibnkhuzaymah:2250","by":"azami","text":"إسناده حسن لغيره","isnad":"hasan"}
+{"id":"ibnkhuzaymah:2250","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (757)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2254","by":"azami","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnkhuzaymah:2255","by":"azami","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnkhuzaymah:2256","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
@@ -1224,6 +1280,7 @@
 {"id":"ibnkhuzaymah:2335","by":"azami","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnkhuzaymah:2336","by":"albani","text":"إسناده صحيح وقد توبع ابن أبان عليه","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2337","by":"azami","text":"إسناده ضعيف رواه أحمد ٦ / ٣٩٢ من طريق ابن جريج قال حدثني منبوذ رجل من آل أبي رافع قال الحافظ في التقريب: منبوذ مجهول","isnad":"daif","flaws":["majhul"]}
+{"id":"ibnkhuzaymah:2337","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (1350)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2344","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2348","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2349","by":"azami","text":"إسناده صحيح لغيره ثابت بن عمارة صدوق فيه لين لكن للحديث شواهد من حديث أبي هريرة في الزكاه وكذا له متابع من رواية أبي الحوراء انظر حديث ٢٣٤٧","isnad":"sahih","qualified":true}
@@ -1270,7 +1327,9 @@
 {"id":"ibnkhuzaymah:2433","by":"albani","text":"إسناده ضعيف لجهالة أبي فروة والنضر ضعيف ثم هو موقوف","isnad":"daif","flaws":["majhul","mawquf"]}
 {"id":"ibnkhuzaymah:2434","by":"albani","text":"حديث صحيح","hadith":"sahih"}
 {"id":"ibnkhuzaymah:2435","by":"albani","text":"إسناده ضعيف من أجل الهجري وله شاهد صحيح دون قوله \" إلى يوم القيامة \" يأتي ٢٤٤٠","isnad":"daif","qualified":true}
+{"id":"ibnkhuzaymah:2436","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (881)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2440","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:2440","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (2794)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2441","by":"albani","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ibnkhuzaymah:2443","by":"albani","text":"إسناده حسن للخلاف المعروف في ابن عجلان","isnad":"hasan"}
 {"id":"ibnkhuzaymah:2444","by":"albani","text":"إسناده صحيح ورجاله ثقات كلهم والليث لا يروي عن ابن الزبير إلا ما كان صرح له بها لسماع","isnad":"sahih","qualified":true}
@@ -1279,8 +1338,11 @@
 {"id":"ibnkhuzaymah:2447","by":"albani","text":"إسناده صحيح كما في الصحيحة ١٧١٩","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2448","by":"albani","text":"إسناده حسن صحيح","isnad":"hasan_sahih"}
 {"id":"ibnkhuzaymah:2450","by":"albani","text":"إسناده ضعيف جدا بشير بن ميمون هو الخرساني الواسطي أجمعوا على ضعفه بل قال الإمام البخاري: متهم بالوضع وأخرج حديثه هذا في الضعفاء","isnad":"daif_jiddan"}
+{"id":"ibnkhuzaymah:2451","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (882)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2456","by":"albani","text":"إسناده ضعيف زيد بن ظبيان ما روى عنه سوى ربعي بن حراش كما قال الذهبي يشير إلى أنه مجهول","isnad":"daif","flaws":["majhul"],"qualified":true}
 {"id":"ibnkhuzaymah:2457","by":"azami","text":"إسناده ضعيف الأعمش مدلس قال عنه أبو معاوية في هذا الحديث: ما أراه سمعه منه. أحمد ٥ / ٣٥٠","isnad":"daif"}
+{"id":"ibnkhuzaymah:2457","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (6823)","source":"albani-works"}
+{"id":"ibnkhuzaymah:2457","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (5814)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2459","by":"albani","text":"إسناده صحيح على شرط البخاري","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2460","by":"albani","text":"رجاله ثقات على شرط مسلم غير محمد بن أبي صفوان وهو ثقة وقد تابعه محمد بن حاتم حدثنا بهز به أخرجه مسلم"}
 {"id":"ibnkhuzaymah:2461","by":"azami","text":"إسناده صحيح عمرو بن أبي عمرو ثقة له أوهام ولم أجد متابعا له","isnad":"sahih"}
@@ -1290,6 +1352,7 @@
 {"id":"ibnkhuzaymah:2467","by":"azami","text":"إسناده حسن لغيره صالح بن أبي عريب ضعيف لكن للحديث شواهد","isnad":"hasan","qualified":true}
 {"id":"ibnkhuzaymah:2468","by":"azami","text":"إسناده ضعيف فيه يعلى بن أبي يحيى مجهول ورواه أبو داود ١٦٦٥ (الظاهر أنه حدث سقط في الطبع وهذا واضح من السند والحديث رواه أحمد في مسنده قال ثنا وكيع وعبد الرحمن…","truncated":true,"isnad":"daif","flaws":["majhul"]}
 {"id":"ibnkhuzaymah:2469","by":"azami","text":"إسناده حسن رواه أحمد ٣ / ٣٦٠ وفيه تصريح ابن اسحق بالتحديث","isnad":"hasan"}
+{"id":"ibnkhuzaymah:2470","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (2219) | ضعيف الجامع (313)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2471","by":"albani","text":"إسناده ضعيف فإن دراجا أبو السمح ذو مناكير كما قال الذهبي وغيره","isnad":"daif"}
 {"id":"ibnkhuzaymah:2472","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2473","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
@@ -1300,6 +1363,7 @@
 {"id":"ibnkhuzaymah:2486","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2487","by":"azami","text":"إسناده حسن لغيره","isnad":"hasan"}
 {"id":"ibnkhuzaymah:2490","by":"azami","text":"إسناده حسن لغيره لشواهده","isnad":"hasan"}
+{"id":"ibnkhuzaymah:2490","by":"albani","text":"حسن","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (77) | صحيح الترغيب والترهيب (275) | صحيح الترغيب والترهيب (112)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2491","by":"azami","text":"إسناده صحيح لغيره. . وفي السند سقط إذ إسماعيل بن خليفة العبسي أبي إسرائيل الملائي مات سنة ١٦٩ قبل ولادة ابن خزيمة بدهر","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2492","by":"albani","text":"إسناده صحيح لغيره رجاله ثقات غير يحيى بن أبي الحجاج وهو لين الحديث لكن تابعه هلال بن حق عن الجريري عن تمامة بن حزن القشيري به أخرجه عبد الله ابن أحمد في زوائد…","truncated":true,"isnad":"sahih","qualified":true}
 {"id":"ibnkhuzaymah:2495","by":"albani","text":"إسناده حسن لغيره","isnad":"hasan"}
@@ -1311,7 +1375,9 @@
 {"id":"ibnkhuzaymah:2504","by":"azami","text":"انظر ما سبق"}
 {"id":"ibnkhuzaymah:2506","by":"albani","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2511","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:2511","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (7112)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2512","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:2515","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (1097)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2516","by":"albani","text":"إسناده ضعيف شريك بن عبد الله ليس بالقوي","isnad":"daif"}
 {"id":"ibnkhuzaymah:2522","by":"albani","text":"إسناده صحيح رجاله كلهم ثقات","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2526","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
@@ -1322,7 +1388,9 @@
 {"id":"ibnkhuzaymah:2535","by":"albani","text":"وابن اليمان ضعيف أيضا وهو مخرج في الضعيفة ٢٧٣٤"}
 {"id":"ibnkhuzaymah:2537","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2538","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:2538","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3278)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2539","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:2539","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (3015)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2540","by":"azami","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ibnkhuzaymah:2541","by":"albani","text":"إسناده صحيح موقوف رجاله ثقات","isnad":"sahih","flaws":["mawquf"]}
 {"id":"ibnkhuzaymah:2542","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
@@ -1336,6 +1404,7 @@
 {"id":"ibnkhuzaymah:2549","by":"azami","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ibnkhuzaymah:2549","by":"albani","text":"علته الانقطاع بين الحسن وجابر وتصريحه بالسماع كما في الرواية السابقة مما لا يحتج به لأن زهير بن محمد فيه ضعف من قبل حفظه لا سيما وقد خالفه غيره فلم يذكر السماع…","truncated":true,"flaws":["munqati"]}
 {"id":"ibnkhuzaymah:2552","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:2552","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (6890)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2555","by":"albani","text":"إسناده صحيح وهو في الصحيحة ٦٨٢","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2558","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2559","by":"albani","text":"حديث صحيح وإسناده حسن لولا عنعنة ابن اسحق لكن له طرق أخرى ولذا خرجته في الصحيحة ١٥١٨","hadith":"sahih","qualified":true}
@@ -1343,7 +1412,9 @@
 {"id":"ibnkhuzaymah:2561","by":"albani","text":"إسناده حسن وهو في الصحيحة ١٧٣٠","isnad":"hasan"}
 {"id":"ibnkhuzaymah:2564","by":"albani","text":"إسناده ضعيف وإن صححه بعضهم زيد بن ظبيان ما روى عنه غير ربعي","isnad":"daif"}
 {"id":"ibnkhuzaymah:2565","by":"albani","text":"إسناده حسن لغيره","isnad":"hasan"}
+{"id":"ibnkhuzaymah:2566","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الترغيب والترهيب (3130)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2568","by":"azami","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"ibnkhuzaymah:2568","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1047)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2570","by":"azami","text":"إسناده حسن","isnad":"hasan"}
 {"id":"ibnkhuzaymah:2571","by":"albani","text":"إسناده صحيح من طريق سليمان بن بلال وهي طريق الحاكم","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2572","by":"albani","text":"إسناده ضعيف الزبير بن الوليد مجهول كما أفاده الذهبي","isnad":"daif","flaws":["majhul"]}
@@ -1365,6 +1436,7 @@
 {"id":"ibnkhuzaymah:2628","by":"azami","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ibnkhuzaymah:2630","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2631","by":"azami","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"ibnkhuzaymah:2631","by":"albani","text":"حسن لغيره","hadith":"hasan","scope":"matn","ref":"صحيح الترغيب والترهيب (1138)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2632","by":"albani","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2633","by":"albani","text":"إسناده صحيح على شرط مسلم وقد أخرجه بسند المصنف","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2634","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
@@ -1379,7 +1451,7 @@
 {"id":"ibnkhuzaymah:2652","by":"azami","text":"إسناده ضعيف فرقد بن يعقوب السبخي ضعيف","isnad":"daif"}
 {"id":"ibnkhuzaymah:2653","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2659","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
-{"id":"ibnkhuzaymah:2660","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
+{"id":"ibnkhuzaymah:2661","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2662","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2663","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2667","by":"azami","text":"إسناده حسن","isnad":"hasan"}
@@ -1406,6 +1478,7 @@
 {"id":"ibnkhuzaymah:2708","by":"albani","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2712","by":"azami","text":"إسناده منكر فيه محمد بن عون متروك","isnad":"munkar"}
 {"id":"ibnkhuzaymah:2713","by":"azami","text":"إسناده ضعيف لعنعنة ابن اسحق","isnad":"daif"}
+{"id":"ibnkhuzaymah:2713","by":"albani","text":"منكر","hadith":"munkar","scope":"matn","ref":"ضعيف الترغيب والترهيب (731)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2714","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2721","by":"azami","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ibnkhuzaymah:2723","by":"azami","text":"إسناده حسن","isnad":"hasan"}
@@ -1417,6 +1490,7 @@
 {"id":"ibnkhuzaymah:2732","by":"azami","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ibnkhuzaymah:2732","by":"albani","text":"يتقوى بما قبله لا سيما وقد أخرجه ابن حبان أيضا في صحيحه"}
 {"id":"ibnkhuzaymah:2733","by":"azami","text":"إسناده حسن","isnad":"hasan"}
+{"id":"ibnkhuzaymah:2733","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","part":true,"ref":"صحيح الجامع (4449)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2734","by":"azami","text":"إسناده ضعيف","isnad":"daif"}
 {"id":"ibnkhuzaymah:2734","by":"albani","text":"أبو الجنيد هو الحسين خالد الضرير له ترجمة في التاريخ والميزان واللسان قال ابن معين: ليس بثقة. ووقع في المصدرين الأخيرين \" خالد بن الحسين \" وهو هو انقلب عليهما"}
 {"id":"ibnkhuzaymah:2735","by":"albani","text":"إسناده صحيح لغيره فإن فضيل بن سليمان وإن كان فيه كلام من جهة حفظه مع إخراج الشيخين له فقد تابعه جرير بن عبد الحميد عند الترمذي وحسنه وثابت بن يزيد عند المصنف…","truncated":true,"isnad":"sahih"}
@@ -1444,6 +1518,7 @@
 {"id":"ibnkhuzaymah:2791","by":"azami","text":"إسناده منكر","isnad":"munkar"}
 {"id":"ibnkhuzaymah:2792","by":"albani","text":"إسناده ضعيف جدا من أجل القاسم هذا وهو الأنصاري كما في الضعيفة ٥٠٩٢","isnad":"daif_jiddan"}
 {"id":"ibnkhuzaymah:2793","by":"azami","text":"إسناده ضعيف","isnad":"daif"}
+{"id":"ibnkhuzaymah:2793","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (4774)","source":"albani-works"}
 {"id":"ibnkhuzaymah:2795","by":"albani","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2798","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:2799","by":"azami","text":"إسناده صحيح لغيره","isnad":"sahih"}
@@ -1544,6 +1619,7 @@
 {"id":"ibnkhuzaymah:3011","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:3012","by":"azami","text":"إسناده منكر أحمد بن عيسى قال عنه ابن عدي: له مناكير وقال الدارقطني: ليس بقوي وكذبه ابن طاهر","isnad":"munkar"}
 {"id":"ibnkhuzaymah:3013","by":"azami","text":"إسناده ضعيف قال الهيثمي: رواه الطبراني في الكبير والبزار بنحوه وفيه عبد الله بن المؤمل وثقه ابن سعد وغيره وفيه ضعف","isnad":"daif"}
+{"id":"ibnkhuzaymah:3013","by":"albani","text":"ضعيف","hadith":"daif","scope":"matn","ref":"السلسلة الضعيفة (1917) | ضعيف الترغيب والترهيب (732)","source":"albani-works"}
 {"id":"ibnkhuzaymah:3014","by":"azami","text":"إسناده صحيح","isnad":"sahih"}
 {"id":"ibnkhuzaymah:3017","by":"albani","text":"إسناده حسن لغيره ويزداد قوة بعمل جمع من الصحابة","isnad":"hasan"}
 {"id":"ibnkhuzaymah:3018","by":"azami","text":"إسناده حسن","isnad":"hasan"}

@@ -6,6 +6,8 @@
 - إن لم يكن للحديث رقم: "<col>:u<seq>".
 - المفصول حديثًا عمّا ابتلعه (recovered، من decisions/source-fixes.json): يُعيَّن معرّفه بعد غيره، فإن كان رقمه
   مستعملًا أخذ «.2» وما بعدها، ولا يتغير معرّف سجل سابق.
+- ما صُحّح رقمه على المطبوع بعد النشر (keep_id في القيد نفسه): يبقى معرّفه على الرقم القديم، ورقمه الصحيح في
+  numbers.printed، ورقم ملف المصدر في numbers.printed_as.
 - المضاف من نسخة أخرى (decisions/added-hadiths.json): معرّفه مكتوب في قيده، مثل "ahmad:381m"، ويُدرج
   بعد تعيين المعرّفات، فلا يغيّر معرّف سجل قبله ولا بعده.
 الترتيب ترتيب الملف (seq)، فالمعرّف ثابت ما دام الاستخراج ثابتًا (يحرسه tests/regression.sh).
@@ -37,7 +39,7 @@ def assign_ids(records, collection):
             extra = (r.get("numbers") or {}).get("mulhaq")
             r["id"] = f"{collection}:m{extra}" if extra else f"{collection}:u{r['seq']}"
             continue
-        n = printed[0]
+        n = r.get("keep_id") or printed[0]
         seen[n] += 1
         r["id"] = f"{collection}:{n}" if seen[n] == 1 else f"{collection}:{n}.{seen[n]}"
     return records
@@ -54,6 +56,7 @@ def merge_added(records, collection, root=ROOT):
     if not entries:
         return records
     pos = {r["id"]: i for i, r in enumerate(records) if "id" in r}
+    babs = {(r["kitab"]["n"], r["bab"]["n"]): i for i, r in enumerate(records) if r["type"] == "bab"}
     after = {}
     for e in entries:
         new = {"text": e["text"], "source": e["source"],
@@ -73,11 +76,14 @@ def merge_added(records, collection, root=ROOT):
         if e["id"] in pos:
             sys.exit(f"خطأ: المعرّف المضاف {e['id']} موجود")
         # القيد المتأخر قد يلي قيدًا مضافًا قبله (381m ثم 381m2)
-        anchor = e["after"] if e["after"] in pos else after[e["after"]]
-        base = records[pos[anchor]]
+        anchor = pos[e["after"]] if e["after"] in pos else after[e["after"]]
+        bab = e.get("bab") or records[anchor]["bab"]
+        # عنوان بابه في النسخة بعد سابقه ← يُدرج بعد العنوان
+        anchor = max(anchor, babs.get((records[anchor]["kitab"]["n"], bab["n"]), -1) if e.get("bab") else -1)
+        base = records[anchor]
         after[e["id"]] = anchor
         rec = {"seq": None, "type": "hadith", "collection": collection, "numbers": e["numbers"],
-               "kitab": dict(base["kitab"]), "bab": dict(base["bab"]), "id": e["id"], **new}
+               "kitab": dict(base["kitab"]), "bab": dict(bab), "id": e["id"], **new}
         rec.setdefault("loc", list(base.get("loc") or []))
         base.setdefault("_after", []).append(rec)
     out = []
