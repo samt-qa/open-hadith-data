@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from gradings import BY, G, GRADES, MARKS, OURS, classify, classify_quote, classify_tirmidhi, key, load_attribution, load_finals, load_fixes, load_misplaced, mark_final, read_external, tirmidhi  # noqa: E402
+from gradings import BY, G, GRADES, MARKS, OURS, classify, classify_quote, classify_tirmidhi, key, load_attribution, load_finals, load_fixes, load_misplaced, load_references, mark_final, read_external, tirmidhi  # noqa: E402
 from hadith_ids import COLLECTIONS, load, load_extras  # noqa: E402
 
 ISNAD = re.compile(rf"^(?:{G}) الإسناد(?!\w)")
@@ -198,13 +198,17 @@ class Files(unittest.TestCase):
         want = {i: {k: f["final"][k] for k in ("basis", "verdict", "evidence")} for i, f in load_finals().items() if "final" in f}
         got = [r for r in rows() if "final" in r]
         self.assertEqual({r["id"]: r["final"] for r in got}, want)
-        self.assertEqual((len(got), {r["by"] for r in got}), (96, {"albani"}))
-        self.assertEqual(Counter(f["basis"] for f in want.values()), {"stated": 25, "later-work": 50, "likely": 21})
+        self.assertEqual((len(got), {r["by"] for r in got}), (149, {"albani"}))
+        self.assertEqual(Counter(f["basis"] for f in want.values()), {"stated": 48, "later-work": 74, "likely": 27})
         his = defaultdict(list)
         for r in rows():
             if r["by"] == "albani" and r["id"] in load_finals():
                 his[r["id"]].append(r)
-        self.assertEqual([i for i, L in his.items() if len(L) < 2], ["abudawud:457"])   # الحكم المخالف فيه لفظ قديم في الكتاب نفسه
+        one = {i: L[0] for i, L in his.items() if len(L) < 2}
+        self.assertEqual([i for i, r in one.items() if r.get("source") != "external-db"], ["abudawud:457"])   # الحكم المخالف فيه لفظ قديم في الكتاب نفسه
+        # وما ليس له في النسائي والترمذي إلا سطر واحد فحكمه القديم في أول مرجعه، ولذلك معه qualified
+        self.assertEqual([i for i, r in one.items() if i != "abudawud:457" and not (r["qualified"] and re.match(G, r["ref"]))], [])
+        self.assertEqual({i.split(":")[0] for i in one} - {"abudawud"}, {"nasai", "tirmidhi"})
         by = {r["id"]: r for r in got}
         self.assertEqual((by["abudawud:4782"]["hadith"], by["tirmidhi:811"]["hadith"], by["abudawud:3680"]["hadith"]), ("daif", "shadh", "sahih"))
         self.assertNotIn("ibnmajah:2306", by)
@@ -218,11 +222,25 @@ class Files(unittest.TestCase):
         self.assertEqual([("final" in o, o.get("differs")) for o in L], [(False, None), (True, True)])
         with self.assertRaises(SystemExit):
             mark_final({**f, "final": {**f["final"], "row": "ج (3)"}}, L)
+        L = [{"id": "x:1", "by": "albani", "hadith": "daif"}, {"id": "x:1", "by": "albani", "hadith": "sahih", "source": "external-db"}]
+        mark_final({**f, "final": {**f["final"], "row": "external"}}, L)
+        self.assertEqual(["final" in o for o in L], [False, True])
 
     def test_rulings_put_on_the_neighbour_are_moved_back(self):
-        """النسائي 1251 و1252، و5462 و5463: وضعت القاعدة حكم كل منهما على الآخر."""
-        got = {r["id"]: r["hadith"] for r in rows() if r["by"] == "albani" and r["id"] in {f["id"] for f in load_misplaced().values()}}
-        self.assertEqual(got, {"nasai:1251": "daif", "nasai:1252": "sahih", "nasai:5462": "sahih", "nasai:5463": "daif"})
+        """وضعت القاعدة حكم الحديث على جاره. ولا يبقى بعد التصحيح حكم يخالفه."""
+        ids, got = {i for f in load_misplaced().values() for i in f.get("ids", [f["id"]])}, defaultdict(set)
+        for r in rows():
+            if r["by"] == "albani" and r["id"] in ids:
+                got[r["id"]].add(r.get("hadith") or r.get("isnad"))
+                self.assertNotIn("differs", r, r["id"])
+        self.assertEqual(got, {"nasai:1251": {"daif"}, "nasai:1252": {"sahih"}, "nasai:5462": {"sahih"}, "nasai:5463": {"daif"}, "nasai:3857": {"daif"}, "nasai:3858": {"sahih"},
+                               "abudawud:3808": {"sahih"}, "abudawud:3809": {"daif"}, "abudawud:3810": {"daif"},
+                               "tirmidhi:1144": {"daif"}, "tirmidhi:1322": {"daif"}, "tirmidhi:2392": {"sahih"}})
+
+    def test_reference_of_another_hadith_is_replaced(self):
+        want = {f["id"]: f["to"] for f in load_references().values()}
+        got = {r["id"]: r["ref"] for r in rows() if r["by"] == "albani" and r["id"] in want}
+        self.assertEqual((len(want), got), (3, want))
 
     def test_every_scholar_and_source_is_documented(self):
         readme = (ROOT / "gradings" / "README.md").read_text(encoding="utf-8")

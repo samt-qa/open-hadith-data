@@ -13,7 +13,7 @@
 تصنيف آلي لها يسهّل البحث. وقولهم «إسناده ضعيف» ليس حكمًا على الحديث كله، ولذلك فُصل الحقلان.
 وما أخطأ فيه التصنيف الآلي، كأن يأخذه من كلام عالم آخر منقول في العبارة، يُصحَّح بقيد في
 decisions/grading-fixes.json. وفيه أيضًا (attribution) ما نسبته القاعدة الخارجية إلى غير صاحبه، و(misplaced) ما وضعته على حديث
-وهو لجاره. وما اختلف فيه حكم الألباني وعُرف آخره يعلَّم بحقل `final` من decisions/albani-final.json، ولا يُحذف الحكم الآخر.
+وهو لجاره، و(references) ما وضعت معه مرجع حديث آخر. وما اختلف فيه حكم الألباني وعُرف آخره يعلَّم بحقل `final` من decisions/albani-final.json، ولا يُحذف الحكم الآخر.
 """
 import gzip
 import json
@@ -184,16 +184,30 @@ def load_misplaced():
     return {(f["ext"], f["by"]): f for f in data["misplaced"]["fixes"]}
 
 
+def load_references():
+    """أحكام صحيحة وضعت القاعدة معها مرجع حديث آخر: {("ref"، رقم الحديث في القاعدة، والعالم): القيد}."""
+    data = json.loads((ROOT / "decisions" / "grading-fixes.json").read_text(encoding="utf-8"))
+    return {("ref", f["ext"], f["by"]): f for f in data["references"]["fixes"]}
+
+
 def read_external(path, moved, seen=None):
     """أحكام ملف من external/ بعد تصحيح النسبة والموضع. ولا يُمس الملف نفسه، فهو على ما في القاعدة. و`seen` يجمع ما طُبّق من القيود."""
-    out, misplaced = read_gz(path), load_misplaced()
+    out, misplaced, references = read_gz(path), load_misplaced(), load_references()
     for r in out:
         k = r["ext"], r["by"]
         if k in misplaced:
             f = misplaced[k]
-            if r["ids"] != [f["id"]] or r["text"] != f["from"]:
+            if r["ids"] != f.get("ids", [f["id"]]) or r["text"] != f["from"]:
                 sys.exit(f"خطأ: قيد الموضع لا يطابق الحكم: {k}")
             r["text"] = f["to"]
+            if seen is not None:
+                seen.add(k)
+        k = "ref", r["ext"], r["by"]
+        if k in references:
+            f = references[k]
+            if r["ids"] != [f["id"]] or r.get("ref") != f["from"]:
+                sys.exit(f"خطأ: قيد المرجع لا يطابق الحكم: {k}")
+            r["ref"] = f["to"]
             if seen is not None:
                 seen.add(k)
         k = r["ext"], r["by"], r.get("ref")
@@ -464,7 +478,7 @@ def mark_final(f, rows):
             o["differs"] = True
     if "final" in f:
         want = f["final"]["row"]
-        hit = [o for o in his if (o.get("source") != "albani-works" if want == "own" else want in o.get("ref", "").split(" | "))]
+        hit = [o for o in his if (o.get("source") != "albani-works" if want == "own" else o.get("source") == "external-db" if want == "external" else want in o.get("ref", "").split(" | "))]
         if len(hit) != 1:
             sys.exit(f"خطأ: الحكم الأخير لا يعيّن سطرًا واحدًا: {f['id']}: {want}")
         hit[0]["final"] = {k: f["final"][k] for k in ("basis", "verdict", "evidence")}
@@ -479,7 +493,7 @@ def account(tally, moved):
                 want[kind, r["by"] or "unattributed"] += len(r["ids"])
                 if not r["ids"]:
                     sys.exit(f"خطأ: حكم بلا معرّف: {r['ext']}")
-    left = (set(moved) | set(load_misplaced())) - seen
+    left = (set(moved) | set(load_misplaced()) | set(load_references())) - seen
     if left:
         sys.exit(f"خطأ: قيود على القاعدة الخارجية لم تُطبَّق: {sorted(left, key=str)}")
     got = Counter()

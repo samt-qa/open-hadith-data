@@ -4059,7 +4059,8 @@
 {"id":"ahmad:2681","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (5746).","source":"external-db"}
 {"id":"ahmad:2682","by":"arnaout","text":"رجاله ثقات رجال الشيخين"}
 {"id":"ahmad:2682","by":"arnaout","text":"رجاله ثقات رجال الشيخين، وقد اختلف في وصله وإرساله","source":"external-db"}
-{"id":"ahmad:2682","by":"albani","text":"صحيح","hadith":"sahih","scope":"matn","ref":"صحيح الجامع (3278)","source":"albani-works"}
+{"id":"ahmad:2682","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"scope":"matn","ref":"صحيح الجامع (3278)","source":"albani-works"}
+{"id":"ahmad:2682","by":"albani","text":"وكنت أوردته في \"الصحيحة\" (986)، ثم تبين لي أنه ضعيف","hadith":"daif","differs":true,"final":{"basis":"stated","verdict":"ضعيف، والصحيح مرسل","evidence":"مثل tirmidhi:1555. هداية الرواة 3835: «وكنت أوردته في \"الصحيحة\" (986)، ثم تبين لي أنه ضعيف»؛ ضعيف أبي داود (الأم) 449: «ثم رجعت عن تصحيحه في الطبعة الجديدة»؛ ضعيف موارد الظمآن 205: «شاذ، والصحيح مرسل»"},"scope":"matn","ref":"هداية الرواة (3835)","source":"albani-works"}
 {"id":"ahmad:2683","by":"arnaout","text":"حديث صحيح","hadith":"sahih","also":["حديث صحيح رجاله ثقات"]}
 {"id":"ahmad:2684","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
 {"id":"ahmad:2685","by":"arnaout","text":"إسناده صحيح على شرط مسلم","isnad":"sahih"}
@@ -35363,7 +35364,8 @@
 {"id":"ahmad:23868","by":"arnaout","text":"حديث صحيح بطرقه وشواهده","hadith":"sahih"}
 {"id":"ahmad:23869","by":"arnaout","text":"إسناده ضعيف لضعف عاصم بن عُبيد الله: وهو ابن عاصم بن عمر بن الخطاب","isnad":"daif"}
 {"id":"ahmad:23869","by":"iraqi","text":"أخرجه أحمد واللفظ له، وأبو داود، والترمذي وصححه، إلا أنهما قالا: الحسن مكبرا، وضعفه ابن القطان.","qualified":true,"ref":"المغني (1540).","source":"external-db"}
-{"id":"ahmad:23869","by":"albani","text":"حسن إن شاء الله","hadith":"hasan","scope":"matn","ref":"إرواء الغليل (1173)","source":"albani-works"}
+{"id":"ahmad:23869","by":"albani","text":"حسن إن شاء الله","hadith":"hasan","differs":true,"scope":"matn","ref":"إرواء الغليل (1173)","source":"albani-works"}
+{"id":"ahmad:23869","by":"albani","text":"ثم ترجح لي - بعد - تضعيفه","hadith":"daif","differs":true,"final":{"basis":"stated","verdict":"ضعيف","evidence":"مثل tirmidhi:1514. السلسلة الضعيفة 6121: «فقد رجعت عن التحسين المذكور، وعاد حديث أبي رافع إلى الضعف»؛ هداية الرواة 4085: «ثم ترجح لي - بعد - تضعيفه»"},"scope":"matn","ref":"هداية الرواة (4085)","source":"albani-works"}
 {"id":"ahmad:23870","by":"arnaout","text":"إسناده ضعيف على نكارة في متنه","isnad":"daif"}
 {"id":"ahmad:23871","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}
 {"id":"ahmad:23872","by":"arnaout","text":"إسناده صحيح على شرط الشيخين","isnad":"sahih"}

@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from gradings import load_finals  # noqa: E402
-from gradings_albani_works import BOOKS, GOOD, HELD, MARKS, SAHIHAYN, SUNAN, WORKS, compare, grade_of, hidaya_verdict  # noqa: E402
+from gradings_albani_works import BOOKS, GOOD, HELD, MARKS, SAHIHAYN, SUNAN, READ, WORKS, compare, grade_of, hidaya_verdict  # noqa: E402
 from hadith_ids import load, load_extras  # noqa: E402
 
 GRADE = ("hadith", "isnad", "general")
@@ -61,11 +61,15 @@ class Rows(unittest.TestCase):
                     have.add(r["id"])
         # إلا ما أضافه المالك من حكم يخالف الموجود
         more = {i: set(f["add"]) for i, f in load_finals().items() if "add" in f}
-        self.assertEqual(have & set(by_id()), set(more))
+        read = {i: {f"{ {**WORKS, **READ}[r['work']][1]} ({r['n']})" for r in f["read"]} for i, f in load_finals().items() if "read" in f}
+        self.assertEqual(len(read), 8)
+        self.assertEqual(set(more) & set(read), set())
+        self.assertEqual(have & set(by_id()), set(more) | (set(read) & have))
+        self.assertEqual({i: refs(i) & r for i, r in read.items()}, read)
         self.assertEqual({i: refs(i) for i in more}, more)
 
     def test_every_row_says_where_it_is_from(self):
-        titles = "|".join(re.escape(t) for _, t in WORKS.values())
+        titles = "|".join(re.escape(t) for _, t in [*WORKS.values(), *READ.values()])
         one = rf"(?:{titles}) \(\d+\)"
         for r in rows():
             self.assertEqual((r["by"], r["source"]), ("albani", "albani-works"), r["id"])

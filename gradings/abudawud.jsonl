@@ -32,7 +32,7 @@
 {"id":"abudawud:14","by":"nawawi","text":"حديث ضعيف.","hadith":"daif","ref":"الخلاصة (1/ 151).","source":"external-db"}
 {"id":"abudawud:14","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (6544).","source":"external-db"}
 {"id":"abudawud:15","by":"albani","text":"ضعيف","hadith":"daif"}
-{"id":"abudawud:15","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"differs":true,"ref":"ضعيف - 3","source":"external-db"}
+{"id":"abudawud:15","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"differs":true,"final":{"basis":"later-work","verdict":"صحيح لغيره","evidence":"صحيح الترغيب والترهيب 155: «[صحيح لغيره] عن أبي سعيد الخدري»؛ صحيح أبي داود (الأم) 11: «بسبب نقل هذا الحديث من \"الضعيف\" إلى هنا»"},"ref":"ضعيف - 3","source":"external-db"}
 {"id":"abudawud:15","by":"nawawi","text":"هذا حديث حسن، رواه أحمد، وأبو داود، وغيرهما بإسناد حسن. ورواه الحاكم في المستدرك، وقال: هو حديث صحيح. وفي رواية للحاكم، قال أبو سعيد: قال النبي صلى الله عليه وسلم، في المتغوطين أن يتحدثا فإن الله يمقت على ذلك.","hadith":"hasan","isnad":"hasan","ref":"المجموع (2/ 87، 88).","source":"external-db"}
 {"id":"abudawud:15","by":"nawawi","text":"حديث حسن، رواه أبو داود، وابن ماجه، والحاكم، وقال: هو صحيح.","hadith":"hasan","ref":"الخلاصة (1/ 159).","source":"external-db"}
 {"id":"abudawud:16","by":"albani","text":"حسن","hadith":"hasan"}
@@ -1556,7 +1556,7 @@
 {"id":"abudawud:900","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"abudawud:900","by":"nawawi","text":"رواه أبو داود، وابن ماجه بإسناد صحيح.","isnad":"sahih","ref":"المجموع (3/ 430). | الخلاصة (1/ 411).","source":"external-db"}
 {"id":"abudawud:901","by":"albani","text":"ضعيف","hadith":"daif"}
-{"id":"abudawud:901","by":"albani","text":"حسن","hadith":"hasan","qualified":true,"differs":true,"ref":"ضعيف // ضعيف الجامع الصغير ( 541 ) //","source":"external-db"}
+{"id":"abudawud:901","by":"albani","text":"حسن","hadith":"hasan","qualified":true,"differs":true,"final":{"basis":"stated","verdict":"حسن","evidence":"صحيح أبي داود (الأم) 837: «لأنه تبين أنه حسن»"},"ref":"ضعيف // ضعيف الجامع الصغير ( 541 ) //","source":"external-db"}
 {"id":"abudawud:902","by":"albani","text":"ضعيف","hadith":"daif"}
 {"id":"abudawud:902","by":"nawawi","text":"رواه أبو داود، والترمذي بإسناد حسن.","isnad":"hasan","ref":"الخلاصة (1/ 412).","source":"external-db"}
 {"id":"abudawud:903","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -1573,7 +1573,7 @@
 {"id":"abudawud:908","by":"albani","text":"ضعيف","hadith":"daif"}
 {"id":"abudawud:908","by":"nawawi","text":"حديث ضعيف جدا -رواه أبو داود-؛ لأن الحارث الأعور ضعيف باتفاق المحدثين، معروف بالكذب، ولأن أبا داود قال في هذا الحديث: \"لم يسمع أبو إسحاق من الحارث إلا أربعة أحاديث\"، ليس هذا منها.","hadith":"daif_jiddan","source":"external-db"}
 {"id":"abudawud:909","by":"albani","text":"ضعيف","hadith":"daif"}
-{"id":"abudawud:909","by":"albani","text":"حسن","hadith":"hasan","qualified":true,"differs":true,"ref":"ضعيف // ضعيف الجامع الصغير ( 6345 ) ، المشكاة ( 995 ) ، ضعيف سنن النسائي ( 57 / 1195 ) //","source":"external-db"}
+{"id":"abudawud:909","by":"albani","text":"حسن","hadith":"hasan","qualified":true,"differs":true,"final":{"basis":"later-work","verdict":"حسن لغيره","evidence":"صحيح الترغيب والترهيب 554: «[حسن لغيره] وعن أبي الأحوص عن أبي ذر»؛ صحيح أبي داود (الأم) 843: «حسنته في \"الترغيب\" لشاهد»"},"ref":"ضعيف // ضعيف الجامع الصغير ( 6345 ) ، المشكاة ( 995 ) ، ضعيف سنن النسائي ( 57 / 1195 ) //","source":"external-db"}
 {"id":"abudawud:909","by":"nawawi","text":"رواه أبو داود، والنسائي بإسناد فيه رجل فيه جهالة.","flaws":["majhul"],"ref":"المجموع (4/ 96). | الخلاصة (1/ 480).","source":"external-db"}
 {"id":"abudawud:909","by":"iraqi","text":"أخرجه أبو داود، والنسائي، والحاكم وصحح إسناده من حديث أبي ذر.","ref":"المغني (459).","source":"external-db"}
 {"id":"abudawud:910","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -2375,7 +2375,7 @@
 {"id":"abudawud:1401","by":"albani","text":"ضعيف","hadith":"daif"}
 {"id":"abudawud:1401","by":"nawawi","text":"رواه أبو داود، والحاكم بإسناد حسن.","isnad":"hasan","ref":"المجموع (4/ 60).","source":"external-db"}
 {"id":"abudawud:1402","by":"albani","text":"ضعيف","hadith":"daif"}
-{"id":"abudawud:1402","by":"albani","text":"صحيح دون قوله \"ومن لم يسجدهما.....\"","hadith":"sahih","qualified":true,"differs":true,"ref":"ضعيف // ، المشكاة ( 1030 ) ، ضعيف سنن الترمذي ( 89 / 583 ) //","source":"external-db"}
+{"id":"abudawud:1402","by":"albani","text":"صحيح دون قوله \"ومن لم يسجدهما.....\"","hadith":"sahih","qualified":true,"differs":true,"final":{"basis":"later-work","verdict":"صحيح دون قوله «ومن لم يسجدهما»","evidence":"صحيح أبي داود (الأم) 1265: «إسناده حسن. وهو صحيح دون قوله»"},"ref":"ضعيف // ، المشكاة ( 1030 ) ، ضعيف سنن الترمذي ( 89 / 583 ) //","source":"external-db"}
 {"id":"abudawud:1402","by":"nawawi","text":"رواه أبو داود، والترمذي، وقالا: \"ليس إسناده بالقوي\". وهو من رواية ابن لهيعة، وهو متفق على ضعف روايته.","source":"external-db"}
 {"id":"abudawud:1403","by":"albani","text":"ضعيف","hadith":"daif"}
 {"id":"abudawud:1403","by":"ibnhajar","text":"رواه أبو داود وغيره. ضعفه أهل العلم بالحديث؛ لضعف في بعض رواته، واختلاف في إسناده.","qualified":true,"ref":"الفتح (555/2).","source":"external-db"}
@@ -2558,7 +2558,7 @@
 {"id":"abudawud:1496","by":"albani","text":"حسن","hadith":"hasan"}
 {"id":"abudawud:1496","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (1032).","source":"external-db"}
 {"id":"abudawud:1497","by":"albani","text":"ضعيف","hadith":"daif"}
-{"id":"abudawud:1497","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"differs":true,"ref":"ضعيف // ضعيف الجامع الصغير ( 6220 ) ، و سيأتي برقم ( 1050 / 4909 ) //","source":"external-db"}
+{"id":"abudawud:1497","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"differs":true,"final":{"basis":"stated","verdict":"صحيح","evidence":"ضعيف أبي داود (الأم) 263: «ينقل إلى \"الصحيح \"؛ لأنه ترجح عندي أخيرا أنه قليل التدليس»؛ صحيح الترغيب والترهيب 2468: «[صحيح] وعن عائشة ﵂: أنها سرق منها شيء»"},"ref":"ضعيف // ضعيف الجامع الصغير ( 6220 ) ، و سيأتي برقم ( 1050 / 4909 ) //","source":"external-db"}
 {"id":"abudawud:1498","by":"albani","text":"ضعيف","hadith":"daif"}
 {"id":"abudawud:1498","by":"nawawi","text":"حديث صحيح. رواه أبو داود، والترمذي، وقال: \"حديث حسن صحيح\".","hadith":"sahih","ref":"رياض الصالحين (ص 136).","source":"external-db"}
 {"id":"abudawud:1499","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -2632,6 +2632,7 @@
 {"id":"abudawud:1538","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:1539","by":"albani","text":"ضعيف","hadith":"daif"}
 {"id":"abudawud:1539","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (6972).","source":"external-db"}
+{"id":"abudawud:1539","by":"albani","text":"صحيح لغيره","hadith":"sahih","differs":true,"final":{"basis":"stated","verdict":"صحيح لغيره","evidence":"مثل nasai:5443. صحيح موارد الظمآن 2071: «ثم وجدت لهذه الزيادة شاهدا من حديث ابن عباس»؛ صحيح موارد الظمآن 2071: «ولذا قررت نقله الى \"صحيح أبي داود\"»"},"scope":"matn","ref":"صحيح موارد الظمآن (2071)","source":"albani-works"}
 {"id":"abudawud:1540","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:1540","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (1553).","source":"external-db"}
 {"id":"abudawud:1541","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -4195,6 +4196,7 @@
 {"id":"abudawud:2611","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:2611","by":"iraqi","text":"أخرجه أبو داود، والترمذي، والحاكم من حديث ابن عباس. قال الترمذي: \"حسن غريب\"، وقال الحاكم: \"صحيح على شرط الشيخين\".","ref":"المغني (2137).","source":"external-db"}
 {"id":"abudawud:2611","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (4019).","source":"external-db"}
+{"id":"abudawud:2611","by":"albani","text":"وكنت أوردته في \"الصحيحة\" (986)، ثم تبين لي أنه ضعيف","hadith":"daif","differs":true,"final":{"basis":"stated","verdict":"ضعيف، والصحيح مرسل","evidence":"مثل tirmidhi:1555. هداية الرواة 3835: «وكنت أوردته في \"الصحيحة\" (986)، ثم تبين لي أنه ضعيف»؛ ضعيف أبي داود (الأم) 449: «ثم رجعت عن تصحيحه في الطبعة الجديدة»؛ ضعيف موارد الظمآن 205: «شاذ، والصحيح مرسل»"},"ref":"هداية الرواة (3835)","source":"albani-works"}
 {"id":"abudawud:2612","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:2613","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:2614","by":"albani","text":"ضعيف","hadith":"daif"}
@@ -4970,6 +4972,7 @@
 {"id":"abudawud:3165","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (319).","source":"external-db"}
 {"id":"abudawud:3166","by":"albani","text":"ضعيف لكن الموقوف حسن","hadith":"daif","flaws":["mawquf"],"qualified":true}
 {"id":"abudawud:3166","by":"nawawi","text":"حديث حسن، رواه أبو داود، والترمذي، وقال الترمذي: \"حديث حسن\"، وقال الحاكم: \"هو صحيح على شرط مسلم\".","hadith":"hasan","ref":"المجموع (5/ 212).","source":"external-db"}
+{"id":"abudawud:3166","by":"albani","text":"لكنه يتقوى بالذي قبله، وشاهد آخر من حديث عبد الله بن عمرو - وعند ابن حبان (7/ 324/ 3053 - المؤسسة) - بسند حسن في الشواهد","hadith":"hasan","differs":true,"final":{"basis":"later-work","verdict":"حسن","evidence":"مثل tirmidhi:1028. هداية الرواة 1629: «لكنه يتقوى بالذي قبله، وشاهد آخر من حديث عبد الله بن عمرو»"},"ref":"هداية الرواة (1629)","source":"albani-works"}
 {"id":"abudawud:3167","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:3168","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:3169","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -5618,7 +5621,7 @@
 {"id":"abudawud:3618","by":"albani","text":"صحيح لغيره","hadith":"sahih","also":["صحيح بما قبله"],"ref":"صحيح ، بما قبله ( 3617 )"}
 {"id":"abudawud:3619","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:3620","by":"albani","text":"ضعيف الإسناد","isnad":"daif"}
-{"id":"abudawud:3620","by":"albani","text":"صحيح بطرقه","hadith":"sahih","qualified":true,"ref":"ضعيف الإسناد // ، المشكاة ( 3774 ) //","source":"external-db"}
+{"id":"abudawud:3620","by":"albani","text":"صحيح بطرقه","hadith":"sahih","qualified":true,"final":{"basis":"later-work","verdict":"صحيح بطرقه","evidence":"السلسلة الصحيحة 3064: «وبهذه الطريق يصير الحديث صحيحا»"},"ref":"ضعيف الإسناد // ، المشكاة ( 3774 ) //","source":"external-db"}
 {"id":"abudawud:3621","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:3622","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:3623","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -5910,12 +5913,9 @@
 {"id":"abudawud:3806","by":"albani","text":"ضعيف","hadith":"daif"}
 {"id":"abudawud:3806","by":"nawawi","text":"رواه أبو داود، والنسائي، وابن ماجه، من رواية تقية بن الوليد، عن صالح، عن يحيى بن المقدام بن معد يكرب، عن أبيه عن جده عن خالد، واتفق العلماء من أئمة الحديث وغيرهم على أنه حديث ضعيف، وقال بعضهم: هو منسوخ، روى الدارقطني، والبيهقي باسنادهما عن موسى بن هرون الحمال الحافظ، قال: هذا حديث ضعيف، قال: لا يعرف صالح بن يحيى، ولا أبوه إلا بجده، وقال البخاري: هذا الحديث فيه نظر، وقال البيهقي: هذا إسناد مضطرب، ومع اضطرابه هو مخالف لاحاديث الثقاة، يعني: في إباحة لحم الخيل، وقال الخطابي: في إسناده نظر، قال: وصالح بن يحيى بن المقدام عن أبيه عن جده، لا يعرف سماع بعضهم من بعض، وقال أبو داود: هذا الحديث منسوخ، وقال النسائي: حديث الإباحة أصح، قال: ويشبه إن كان هذا صحيحا أن يكون منسوخا، لأن قوله في الحديث الصحيح: أذن في لحوم الخيل دليل على ذلك. قال النسائي: ولا أعلم رواة غير نفيه. المجموع (9/ 4)، شرح مسلم (13/ 95، 96).","hadith":"daif","source":"external-db"}
 {"id":"abudawud:3807","by":"albani","text":"ضعيف","hadith":"daif"}
-{"id":"abudawud:3808","by":"albani","text":"صحيح ق دون قول عمرو فأخبرت. . الخ","hadith":"sahih","qualified":true}
-{"id":"abudawud:3808","by":"albani","text":"ضعيف الإسناد مضطرب","isnad":"daif","flaws":["mudtarib"],"ref":"صحيح ، مضى ( 3788 ) دون قول عمرو : فأخبرت ... إلخ","source":"external-db"}
+{"id":"abudawud:3808","by":"albani","text":"صحيح ق دون قول عمرو فأخبرت. . الخ","hadith":"sahih","qualified":true,"ref":"صحيح ، مضى ( 3788 ) دون قول عمرو : فأخبرت ... إلخ"}
 {"id":"abudawud:3809","by":"albani","text":"ضعيف الإسناد مضطرب","isnad":"daif","flaws":["mudtarib"]}
-{"id":"abudawud:3809","by":"albani","text":"صحيح","hadith":"sahih","source":"external-db"}
 {"id":"abudawud:3810","by":"albani","text":"ضعيف","hadith":"daif"}
-{"id":"abudawud:3810","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"source":"external-db"}
 {"id":"abudawud:3811","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"abudawud:3812","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:3813","by":"albani","text":"ضعيف","hadith":"daif"}
@@ -5997,7 +5997,7 @@
 {"id":"abudawud:3858","by":"albani","text":"حسن","hadith":"hasan"}
 {"id":"abudawud:3858","by":"nawawi","text":"رواه أبو داود بإسناد حسن.","isnad":"hasan","ref":"المجموع (9/ 61).","source":"external-db"}
 {"id":"abudawud:3859","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"abudawud:3859","by":"albani","text":"ضعيف عدا جملة بين كتفيه","hadith":"daif","qualified":true,"differs":true,"ref":"صحيح ابن ماجة ( 3484 )","source":"external-db"}
+{"id":"abudawud:3859","by":"albani","text":"ضعيف عدا جملة بين كتفيه","hadith":"daif","qualified":true,"differs":true,"final":{"basis":"stated","verdict":"ضعيف عدا جملة «بين كتفيه»","evidence":"السلسلة الضعيفة 1867: «وقد كنت أوردته في \" صحيح الجامع \"، فلا أدري أكان ذلك عن وهم»؛ هداية الرواة 4468: «وإسناده حسن؛ لولا أنه منقطع، كما بينته في \"الضعيفة\" (1867)»"},"ref":"صحيح ابن ماجة ( 3484 )","source":"external-db"}
 {"id":"abudawud:3859","by":"nawawi","text":"رواه أبو داود، وابن ماجه بإسنادين حسنين.","ref":"المجموع (9/ 61).","source":"external-db"}
 {"id":"abudawud:3859","by":"suyuti","text":"رمز له بالضعف","hadith":"daif","ref":"الجامع الصغير (7005).","source":"external-db"}
 {"id":"abudawud:3860","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -6040,7 +6040,7 @@
 {"id":"abudawud:3880","by":"albani","text":"صحيح الإسناد","isnad":"sahih"}
 {"id":"abudawud:3880","by":"nawawi","text":"رواه أبو داود بإسناد صحيح على شرط البخاري ومسلم.","isnad":"sahih","ref":"الأذكار (ص 272). | المجموع (9/ 68).","source":"external-db"}
 {"id":"abudawud:3881","by":"albani","text":"ضعيف","hadith":"daif"}
-{"id":"abudawud:3881","by":"albani","text":"حسن","hadith":"hasan","differs":true,"ref":"ضعيف ابن ماجة ( 2012 ) // ( 437 ) ، غاية المرام ( 242 ) ، القائد إلى تصحيح العقائد - طبع المكتب الإسلامي - الصفحة ( 101 ) //","source":"external-db"}
+{"id":"abudawud:3881","by":"albani","text":"حسن","hadith":"hasan","differs":true,"final":{"basis":"later-work","verdict":"حسن","evidence":"هداية الرواة 3132: «فالحديث - عندي - حسن، وقد صححه ابن حبان (1304)»؛ صحيح موارد الظمآن 1086: «حسن - \"المشكاة\" (3196/ التحقيق الثاني)»"},"ref":"ضعيف ابن ماجة ( 2012 ) // ( 437 ) ، غاية المرام ( 242 ) ، القائد إلى تصحيح العقائد - طبع المكتب الإسلامي - الصفحة ( 101 ) //","source":"external-db"}
 {"id":"abudawud:3882","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:3882","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (7298).","source":"external-db"}
 {"id":"abudawud:3883","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -6632,7 +6632,7 @@
 {"id":"abudawud:4271","by":"albani","text":"صحيح مقطوع","hadith":"sahih","flaws":["maqtu"]}
 {"id":"abudawud:4271","by":"suyuti","text":"رمز له بالضعف.","hadith":"daif","ref":"الجامع الصغير (8914).","source":"external-db"}
 {"id":"abudawud:4272","by":"albani","text":"منكر","hadith":"munkar"}
-{"id":"abudawud:4272","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"ref":"منكر النسائي ( 4008 ) // ضعيف سنن النسائي ( 264 ) //","source":"external-db"}
+{"id":"abudawud:4272","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"final":{"basis":"later-work","verdict":"صحيح","evidence":"السلسلة الصحيحة 2799: «ومن هذا الوجه أخرجه أبو داود (4272)»؛ السلسلة الصحيحة 2799: «فيرتقي الحديث بهما إلى مرتبة الصحيح»"},"ref":"منكر النسائي ( 4008 ) // ضعيف سنن النسائي ( 264 ) //","source":"external-db"}
 {"id":"abudawud:4273","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:4274","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:4275","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -7516,11 +7516,11 @@
 {"id":"abudawud:4890","by":"albani","text":"صحيح الإسناد","isnad":"sahih"}
 {"id":"abudawud:4890","by":"nawawi","text":"حديث حسن صحيح، رواه أبو داود بإسناد على شرط البخاري ومسلم.","hadith":"hasan_sahih","ref":"رياض الصالحين (ص 442).","source":"external-db"}
 {"id":"abudawud:4891","by":"albani","text":"ضعيف","hadith":"daif"}
-{"id":"abudawud:4891","by":"albani","text":"حسن","hadith":"hasan","qualified":true,"differs":true,"ref":"ضعيف ، الضعيفة ( 1265 )","source":"external-db"}
+{"id":"abudawud:4891","by":"albani","text":"حسن","hadith":"hasan","qualified":true,"differs":true,"final":{"basis":"later-work","verdict":"حسن دون زيادة «من قبرها»","evidence":"السلسلة الضعيفة 2808: «حسن على الأقل باجتماع رواية أبي معشر»؛ ضعيف موارد الظمآن 180: «والمرفوع ثابت دون قوله: \"في قبرها\"»"},"ref":"ضعيف ، الضعيفة ( 1265 )","source":"external-db"}
 {"id":"abudawud:4891","by":"iraqi","text":"أخرجه أبو داود، والنسائي، والحاكم من حديث عقبة بن عامر: \"من رأى عورة فسترها كان كمن أحيا موؤودة\"، زاد الحاكم من قبرها، وقال: صحيح الإسناد.","ref":"المغني (1810).","source":"external-db"}
 {"id":"abudawud:4891","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (8683).","source":"external-db"}
 {"id":"abudawud:4892","by":"albani","text":"ضعيف","hadith":"daif"}
-{"id":"abudawud:4892","by":"albani","text":"حسن","hadith":"hasan","qualified":true,"differs":true,"ref":"ضعيف ، الضعيفة ( 1265 )","source":"external-db"}
+{"id":"abudawud:4892","by":"albani","text":"حسن","hadith":"hasan","qualified":true,"differs":true,"final":{"basis":"later-work","verdict":"حسن دون زيادة «من قبرها»","evidence":"السلسلة الضعيفة 2808: «حسن على الأقل باجتماع رواية أبي معشر»؛ ضعيف موارد الظمآن 180: «والمرفوع ثابت دون قوله: \"في قبرها\"»"},"ref":"ضعيف ، الضعيفة ( 1265 )","source":"external-db"}
 {"id":"abudawud:4892","by":"iraqi","text":"أخرجه أبو داود، والنسائي، والحاكم من حديث عقبة بن عامر: \"من رأى عورة فسترها كان كمن أحيا موؤودة\"، زاد الحاكم من قبرها، وقال: صحيح الإسناد.","ref":"المغني (1810).","source":"external-db"}
 {"id":"abudawud:4892","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (8683).","source":"external-db"}
 {"id":"abudawud:4893","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -7556,7 +7556,7 @@
 {"id":"abudawud:4907","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:4908","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:4909","by":"albani","text":"ضعيف","hadith":"daif"}
-{"id":"abudawud:4909","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"differs":true,"ref":"ضعيف ، تقدم برقم ( 1497 ) // ( 321 ) //","source":"external-db"}
+{"id":"abudawud:4909","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"differs":true,"final":{"basis":"later-work","verdict":"صحيح","evidence":"صحيح الترغيب والترهيب 2468: «[صحيح] وعن عائشة ﵂: أنها سرق منها شيء»"},"ref":"ضعيف ، تقدم برقم ( 1497 ) // ( 321 ) //","source":"external-db"}
 {"id":"abudawud:4910","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:4911","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:4912","by":"albani","text":"ضعيف","hadith":"daif"}
@@ -7898,7 +7898,7 @@
 {"id":"abudawud:5104","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:5104","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (1358).","source":"external-db"}
 {"id":"abudawud:5105","by":"albani","text":"حسن","hadith":"hasan"}
-{"id":"abudawud:5105","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"ref":"حسن الترمذي ( 1566 )","source":"external-db"}
+{"id":"abudawud:5105","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"final":{"basis":"stated","verdict":"ضعيف","evidence":"السلسلة الضعيفة 6121: «فقد رجعت عن التحسين المذكور، وعاد حديث أبي رافع إلى الضعف»؛ هداية الرواة 4085: «ثم ترجح لي - بعد - تضعيفه»"},"ref":"حسن الترمذي ( 1566 )","source":"external-db"}
 {"id":"abudawud:5105","by":"nawawi","text":"صحيح رواه أبو داود، والترمذي، وغيرهما. قال الترمذي: \"حديث حسن صحيح\".","general":"sahih","ref":"المجموع (8/ 434).","source":"external-db"}
 {"id":"abudawud:5105","by":"iraqi","text":"أخرجه أحمد واللفظ له، وأبو داود، والترمذي وصححه، إلا أنهما قالا: الحسن مكبرا، وضعفه ابن القطان.","qualified":true,"ref":"المغني (1540).","source":"external-db"}
 {"id":"abudawud:5106","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -8129,7 +8129,7 @@
 {"id":"abudawud:5236","by":"iraqi","text":"أخرجه أبو داود، والترمذي من حديث عبد الله بن عمرو، وقال: حسن صحيح.","ref":"المغني (3221).","source":"external-db"}
 {"id":"abudawud:5236","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (3084).","source":"external-db"}
 {"id":"abudawud:5237","by":"albani","text":"ضعيف","hadith":"daif"}
-{"id":"abudawud:5237","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"differs":true,"ref":"ضعيف ، الضعيفة ( 176 )","source":"external-db"}
+{"id":"abudawud:5237","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"differs":true,"final":{"basis":"stated","verdict":"صحيح","evidence":"السلسلة الضعيفة 174: «تبين فيما بعد أنه جيد، كما قال الحافظ العراقي، فنقلته إلى \" الصحيحة»؛ صحيح الترغيب والترهيب 1874: «[حسن صحيح] وعن أنس»"},"ref":"ضعيف ، الضعيفة ( 176 )","source":"external-db"}
 {"id":"abudawud:5237","by":"iraqi","text":"أخرجه أبو داود من حديث أنس بإسناد جيد بلفظ: فرأى قبة مشرفة.. الحديث، والجنبذة القبة.","isnad":"jayyid","qualified":true,"ref":"المغني (4048).","source":"external-db"}
 {"id":"abudawud:5237","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (1585).","source":"external-db"}
 {"id":"abudawud:5238","by":"albani","text":"صحيح الإسناد","isnad":"sahih"}

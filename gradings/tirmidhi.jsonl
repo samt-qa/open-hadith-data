@@ -419,7 +419,7 @@
 {"id":"tirmidhi:178","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:178","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 696 )","source":"external-db"}
 {"id":"tirmidhi:178","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (9059).","source":"external-db"}
-{"id":"tirmidhi:179","by":"albani","text":"حسن","hadith":"hasan","qualified":true,"ref":"ضعيف ، الإرواء ( 239 )","source":"external-db"}
+{"id":"tirmidhi:179","by":"albani","text":"حسن","hadith":"hasan","qualified":true,"final":{"basis":"likely","verdict":"حسن لغيره","evidence":"إرواء الغليل 239: «فهو شاهد قوي لحديث الباب، فإن إسناده صحيح»؛ صحيح سنن النسائي 639: «(صحيح) - بما قبله»"},"ref":"ضعيف ، الإرواء ( 239 )","source":"external-db"}
 {"id":"tirmidhi:179","by":"nawawi","text":"رواه الترمذي، والنسائي. وهو منقطع؛ لأن أبا عبيدة لم يدرك أباه.","flaws":["munqati"],"ref":"الخلاصة (1/ 301).","source":"external-db"}
 {"id":"tirmidhi:180","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:180","by":"albani","text":"صحيح","hadith":"sahih","source":"external-db"}
@@ -1117,7 +1117,7 @@
 {"id":"tirmidhi:476","by":"albani","text":"ضعيف","hadith":"daif","ref":"ضعيف ، المشكاة ( 1318 ) // ضعيف ابن ماجة ( 292 / 1382 ) ، ضعيف الجامع ( 5549 ) //","source":"external-db"}
 {"id":"tirmidhi:476","by":"nawawi","text":"رواه الترمذي بإسناد فيه ضعف. المجموع (4/ 37)، وقال: رواه الترمذي، وابن ماجة بإسناد ضعيف. الخلاصة (1/ 571).","isnad":"daif","source":"external-db"}
 {"id":"tirmidhi:477","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:477","by":"albani","text":"ضعيف","hadith":"daif","qualified":true,"ref":"صحيح ، ابن ماجة ( 1379 )","source":"external-db"}
+{"id":"tirmidhi:477","by":"albani","text":"ضعيف","hadith":"daif","ref":"إرواء الغليل (460)","source":"external-db"}
 {"id":"tirmidhi:477","by":"nawawi","text":"حديث ضعيف، رواه الترمذي، وقال: هو حسن، مع أن عطية ضعيف فلعله اعتضد.","hadith":"daif","ref":"الخلاصة (1/ 572).","source":"external-db"}
 {"id":"tirmidhi:478","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:478","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 1157 )","source":"external-db"}
@@ -1372,7 +1372,7 @@
 {"id":"tirmidhi:577","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:577","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، صحيح أبي داود ( 1270 )","source":"external-db"}
 {"id":"tirmidhi:578","by":"tirmidhi","text":"ليس إسناده بذاك","isnad":"daif"}
-{"id":"tirmidhi:578","by":"albani","text":"حسن","hadith":"hasan","qualified":true,"ref":"ضعيف ، ضعيف أبي داود ( 250 ) // هو في ضعيف سنن أبي داود برقم ( 303 / 1402 ) ، المشكاة ( 1030 ) //","source":"external-db"}
+{"id":"tirmidhi:578","by":"albani","text":"حسن","hadith":"hasan","qualified":true,"final":{"basis":"stated","verdict":"حسن","evidence":"هداية الرواة 988: «ثم تبين أن الصواب: أن إسناده حسن»"},"ref":"ضعيف ، ضعيف أبي داود ( 250 ) // هو في ضعيف سنن أبي داود برقم ( 303 / 1402 ) ، المشكاة ( 1030 ) //","source":"external-db"}
 {"id":"tirmidhi:578","by":"nawawi","text":"رواه أبو داود، والترمذي، وضعفه. وهو من رواية ابن لهيعة؛ وهو ضعيف بالاتفاق لاختلال ضبطه. الخلاصة (2/ 625). وقال: رواه أبو داود، والترمذي، وقالا: ليس إسناده بالقوي، وهو من رواية ابن لهيعة، وهو متفق على ضعف روايته. المجموع (4/ 63).","source":"external-db"}
 {"id":"tirmidhi:578","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (5887).","source":"external-db"}
 {"id":"tirmidhi:579","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
@@ -1579,7 +1579,7 @@
 {"id":"tirmidhi:663","by":"albani","text":"ضعيف","hadith":"daif","ref":"ضعيف ، الإرواء ( 889 )","source":"external-db"}
 {"id":"tirmidhi:663","by":"suyuti","text":"رمز له بالضعف.","hadith":"daif","ref":"الجامع الصغير (1277).","source":"external-db"}
 {"id":"tirmidhi:664","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:664","by":"albani","text":"صحيح الشطر الأول منه","hadith":"sahih","qualified":true,"ref":"ضعيف ، التعليق الرغيب ( 2 / 22 ) ، الإرواء ( 885 ) // ضعيف الجامع الصغير ( 1489 ) //","source":"external-db"}
+{"id":"tirmidhi:664","by":"albani","text":"صحيح الشطر الأول منه","hadith":"sahih","qualified":true,"final":{"basis":"later-work","verdict":"الشطر الأول وحده صحيح","evidence":"هداية الرواة 1850: «لكن الشطر الأول منه صحيح بطرقه؛ ولذا فقد خرجته في \"الصحيحة\" (1908)»"},"ref":"ضعيف ، التعليق الرغيب ( 2 / 22 ) ، الإرواء ( 885 ) // ضعيف الجامع الصغير ( 1489 ) //","source":"external-db"}
 {"id":"tirmidhi:664","by":"suyuti","text":"رمز له بالضعف.","hadith":"daif","ref":"الجامع الصغير (2047)٠","source":"external-db"}
 {"id":"tirmidhi:665","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:665","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، التعليق الرغيب ( 2 / 29 ) ، صحيح أبي داود ( 1467 )","source":"external-db"}
@@ -2437,7 +2437,7 @@
 {"id":"tirmidhi:1027","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1027","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح أنظر ما قبله ( 1026 )","source":"external-db"}
 {"id":"tirmidhi:1028","by":"tirmidhi","text":"حسن","hadith":"hasan"}
-{"id":"tirmidhi:1028","by":"albani","text":"حسن","hadith":"hasan","qualified":true,"ref":"ضعيف ، ابن ماجة ( 1490 ) // ضعيف سنن ابن ماجة برقم ( 327 ) مع اختلاف في اللفظ ، ضعيف الجامع ( 5087 و 5668 ) ، أحكام الجنائز ( 100 ) //","source":"external-db"}
+{"id":"tirmidhi:1028","by":"albani","text":"حسن","hadith":"hasan","qualified":true,"final":{"basis":"later-work","verdict":"حسن","evidence":"هداية الرواة 1629: «لكنه يتقوى بالذي قبله، وشاهد آخر من حديث عبد الله بن عمرو»"},"ref":"ضعيف ، ابن ماجة ( 1490 ) // ضعيف سنن ابن ماجة برقم ( 327 ) مع اختلاف في اللفظ ، ضعيف الجامع ( 5087 و 5668 ) ، أحكام الجنائز ( 100 ) //","source":"external-db"}
 {"id":"tirmidhi:1028","by":"nawawi","text":"حديث حسن، رواه أبو داود، والترمذي، وقال الترمذي: حديث حسن، وقال الحاكم: هو صحيح على شرط مسلم.","hadith":"hasan","ref":"المجموع (5/ 212).","source":"external-db"}
 {"id":"tirmidhi:1029","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1029","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح الأحكام ( 98 )","source":"external-db"}
@@ -2749,7 +2749,7 @@
 {"id":"tirmidhi:1142","by":"albani","text":"ضعيف","hadith":"daif","ref":"ضعيف ، ابن ماجة ( 2010 ) // ضعيف ابن ماجة برقم ( 436 ) ، الإرواء ( 1992 ) //","source":"external-db"}
 {"id":"tirmidhi:1143","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 2009 )","source":"external-db"}
 {"id":"tirmidhi:1144","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
-{"id":"tirmidhi:1144","by":"albani","text":"صحيح ، وحديث عمرو بن شعيب عن أبيه عن جده ضعيف","hadith":"sahih","qualified":true,"ref":"ضعيف ، الإرواء ( 1918 ) ، ضعيف أبي داود ( 387 ) // عندنا برقم ( 490 / 2238 ) //","source":"external-db"}
+{"id":"tirmidhi:1144","by":"albani","text":"ضعيف","hadith":"daif","ref":"ضعيف ، الإرواء ( 1918 ) ، ضعيف أبي داود ( 387 ) // عندنا برقم ( 490 / 2238 ) //","source":"external-db"}
 {"id":"tirmidhi:1145","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 1891 )","source":"external-db"}
 {"id":"tirmidhi:1145.2","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1145.2","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 1891 )","source":"external-db"}
@@ -2805,8 +2805,8 @@
 {"id":"tirmidhi:1164","by":"tirmidhi","text":"حسن","hadith":"hasan"}
 {"id":"tirmidhi:1164","by":"albani","text":"ضعيف","hadith":"daif","ref":"// ضعيف الجامع الصغير ( 607 ) ، المشكاة ( 314 و 1006 ) ، ضعيف أبي داود ( 35 / 205 ) //","source":"external-db"}
 {"id":"tirmidhi:1165","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:1165","by":"albani","text":"حسن","hadith":"hasan","qualified":true,"ref":"ضعيف ، ضعيف أبي داود ( 26 ) // عندنا برقم ( 35 / 205 ) و لفظه أتم ; لكن الشطر الثاني صحيح بما بعده ( 1166 )","source":"external-db"}
-{"id":"tirmidhi:1166","by":"albani","text":"ضعيف","hadith":"daif","qualified":true,"ref":"حسن ، المشكاة ( 3195 )","source":"external-db"}
+{"id":"tirmidhi:1165","by":"albani","text":"حسن","hadith":"hasan","ref":"حسن ، المشكاة ( 3195 )","source":"external-db"}
+{"id":"tirmidhi:1166","by":"albani","text":"ضعيف","hadith":"daif","ref":"ضعيف ، ضعيف أبي داود ( 26 ) // عندنا برقم ( 35 / 205 ) و لفظه أتم ; لكن الشطر الثاني صحيح بما بعده ( 1166 )","source":"external-db"}
 {"id":"tirmidhi:1167","by":"albani","text":"ضعيف","hadith":"daif","ref":"ضعيف ، الضعيفة ( 1800 ) // ضعيف الجامع الصغير ( 5236 ) //","source":"external-db"}
 {"id":"tirmidhi:1168","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:1168","by":"albani","text":"صحيح","hadith":"sahih","source":"external-db"}
@@ -3188,7 +3188,7 @@
 {"id":"tirmidhi:1321","by":"iraqi","text":"أخرجه الترمذي، وقال: حسن غريب. والنسائي في اليوم والليلة من حديث أبي هريرة.","ref":"المغني (1104).","source":"external-db"}
 {"id":"tirmidhi:1321","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (632).","source":"external-db"}
 {"id":"tirmidhi:1322","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:1322","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"ref":"ضعيف تخريج المشكاة ( 3743 / التحقيق الثاني ) ، التعليق الرغيب ( 2 / 132 ) ، التعليق على الأحاديث المختارة رقم ( 348 و 349 ) // ضعيف الجامع الصغير ( 5799 ) //","source":"external-db"}
+{"id":"tirmidhi:1322","by":"albani","text":"ضعيف","hadith":"daif","ref":"ضعيف تخريج المشكاة ( 3743 / التحقيق الثاني ) ، التعليق الرغيب ( 2 / 132 ) ، التعليق على الأحاديث المختارة رقم ( 348 و 349 ) // ضعيف الجامع الصغير ( 5799 ) //","source":"external-db"}
 {"id":"tirmidhi:1322","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (8971).","source":"external-db"}
 {"id":"tirmidhi:1322.2","by":"iraqi","text":"أخرجه أصحاب السنن من حديث بريدة، وهو صحيح.","ref":"المغني (152).","source":"external-db"}
 {"id":"tirmidhi:1322.2","by":"unattributed","text":"صحيح","general":"sahih","source":"external-db"}
@@ -3646,7 +3646,7 @@
 {"id":"tirmidhi:1513","by":"iraqi","text":"أخرجه الترمذي وصححه.","ref":"المغني (1552).","source":"external-db"}
 {"id":"tirmidhi:1513","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (5624).","source":"external-db"}
 {"id":"tirmidhi:1514","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:1514","by":"albani","text":"ضعيف","hadith":"daif","qualified":true,"ref":"حسن ، الإرواء ( 1173 ) ، مختصر \" تحفة المودود \"","source":"external-db"}
+{"id":"tirmidhi:1514","by":"albani","text":"ضعيف","hadith":"daif","qualified":true,"final":{"basis":"stated","verdict":"ضعيف","evidence":"السلسلة الضعيفة 6121: «فقد رجعت عن التحسين المذكور، وعاد حديث أبي رافع إلى الضعف»؛ هداية الرواة 4085: «ثم ترجح لي - بعد - تضعيفه»"},"ref":"حسن ، الإرواء ( 1173 ) ، مختصر \" تحفة المودود \"","source":"external-db"}
 {"id":"tirmidhi:1514","by":"nawawi","text":"صحيح رواه أبو داود، والترمذي، وغيرهما. قال الترمذي: \"حديث حسن صحيح\".","general":"sahih","ref":"المجموع (8/ 434).","source":"external-db"}
 {"id":"tirmidhi:1514","by":"iraqi","text":"أخرجه أحمد واللفظ له، وأبو داود، والترمذي وصححه، إلا أنهما قالا: الحسن مكبرا، وضعفه ابن القطان.","qualified":true,"ref":"المغني (1540).","source":"external-db"}
 {"id":"tirmidhi:1515","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 3164 )","source":"external-db"}
@@ -3758,7 +3758,7 @@
 {"id":"tirmidhi:1554.2","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:1554.2","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 2854 )","source":"external-db"}
 {"id":"tirmidhi:1555","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:1555","by":"albani","text":"ضعيف","hadith":"daif","qualified":true,"ref":"صحيح ، الصحيحة ( 986 )","source":"external-db"}
+{"id":"tirmidhi:1555","by":"albani","text":"ضعيف","hadith":"daif","qualified":true,"final":{"basis":"stated","verdict":"ضعيف، والصحيح مرسل","evidence":"هداية الرواة 3835: «وكنت أوردته في \"الصحيحة\" (986)، ثم تبين لي أنه ضعيف»؛ ضعيف أبي داود (الأم) 449: «ثم رجعت عن تصحيحه في الطبعة الجديدة»؛ ضعيف موارد الظمآن 205: «شاذ، والصحيح مرسل»"},"ref":"صحيح ، الصحيحة ( 986 )","source":"external-db"}
 {"id":"tirmidhi:1555","by":"iraqi","text":"أخرجه أبو داود، والترمذي، والحاكم من حديث ابن عباس. قال الترمذي: حسن غريب، وقال الحاكم: صحيح على شرط الشيخين.","ref":"المغني (2137).","source":"external-db"}
 {"id":"tirmidhi:1555","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (4019).","source":"external-db"}
 {"id":"tirmidhi:1556","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -5653,7 +5653,7 @@
 {"id":"tirmidhi:2266","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
 {"id":"tirmidhi:2266","by":"albani","text":"ضعيف","hadith":"daif","ref":"ضعيف ، المشكاة ( 5368 / التحقيق الثاني ) // ضعيف الجامع الصغير ( 646 ) //","source":"external-db"}
 {"id":"tirmidhi:2267","by":"tirmidhi","text":"غريب","flaws":["gharib"]}
-{"id":"tirmidhi:2267","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"ref":"ضعيف ، الضعيفة ( 684 ) ، المشكاة ( 179 ) ، الروض النضير ( 1076 ) // ضعيف الجامع الصغير ( 2038 ) //","source":"external-db"}
+{"id":"tirmidhi:2267","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"final":{"basis":"likely","verdict":"صحيح بشاهده عن أبي ذر","evidence":"السلسلة الصحيحة 2510: «ثم وجدت أنه لم يتفرد به، فلم أر من الأمانة العلمية إلا تصحيحه»"},"ref":"ضعيف ، الضعيفة ( 684 ) ، المشكاة ( 179 ) ، الروض النضير ( 1076 ) // ضعيف الجامع الصغير ( 2038 ) //","source":"external-db"}
 {"id":"tirmidhi:2267","by":"iraqi","text":"أخرجه الترمذي من حديث أبي هريرة، وقال: غريب لا نعرفه إلا من حديث نعيم بن حماد و ) أحمد من رواية رجل عن أبي ذر.","ref":"المغني (3498).","source":"external-db"}
 {"id":"tirmidhi:2267","by":"suyuti","text":"رمز له بالضعف.","hadith":"daif","ref":"الجامع الصغير (2542).","source":"external-db"}
 {"id":"tirmidhi:2268","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -6015,7 +6015,7 @@
 {"id":"tirmidhi:2391.2","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، الإرواء ( 887 )","source":"external-db"}
 {"id":"tirmidhi:2391.2","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (4645).","source":"external-db"}
 {"id":"tirmidhi:2392","by":"tirmidhi","text":"حسن صحيح غريب","hadith":"hasan_sahih","flaws":["gharib"]}
-{"id":"tirmidhi:2392","by":"albani","text":"ضعيف","hadith":"daif","qualified":true,"ref":"صحيح ، الصحيحة ( 417 و 2515 ) // ضعيف الجامع الصغير ( 269 ) //","source":"external-db"}
+{"id":"tirmidhi:2392","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، الصحيحة ( 417 و 2515 ) // ضعيف الجامع الصغير ( 269 ) //","source":"external-db"}
 {"id":"tirmidhi:2392","by":"iraqi","text":"أخرجه أبو داود، والترمذي، وقال: حسن صحيح، والحاكم من حديث المقدام ابن معدي كرب.","ref":"المغني (1819).","source":"external-db"}
 {"id":"tirmidhi:2392","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (357).","source":"external-db"}
 {"id":"tirmidhi:2392.2","by":"tirmidhi","text":"غريب، لا نعرفه إلا من هذا الوجه، ولا نعرف ليزيد بن نعامة سماعا من النبي ﷺ","flaws":["gharib"],"qualified":true}
@@ -6106,7 +6106,7 @@
 {"id":"tirmidhi:2418","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2418","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، الصحيحة ( 845 ) ، أحكام الجنائز ( 4 )","source":"external-db"}
 {"id":"tirmidhi:2419","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"tirmidhi:2419","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"ref":"ضعيف - بهذا اللفظ - ، و الصحيح بلفظ : \" من كانت عنده مظلمة لأخيه فليتحلله ... \" ، الضعيفة ( 3641 ) // ضعيف الجامع الصغير ( 3112 ) //","source":"external-db"}
+{"id":"tirmidhi:2419","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"final":{"basis":"later-work","verdict":"صحيح","evidence":"السلسلة الصحيحة 3265: «ثم وجدت للدالاني متابعا قويا»؛ صحيح موارد الظمآن 2190: «حسن صحيح - \"الصحيحة\" (3265)»"},"ref":"ضعيف - بهذا اللفظ - ، و الصحيح بلفظ : \" من كانت عنده مظلمة لأخيه فليتحلله ... \" ، الضعيفة ( 3641 ) // ضعيف الجامع الصغير ( 3112 ) //","source":"external-db"}
 {"id":"tirmidhi:2419","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (4433).","source":"external-db"}
 {"id":"tirmidhi:2420","by":"tirmidhi","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"tirmidhi:2420","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، الصحيحة ( 1588 )","source":"external-db"}
@@ -6897,7 +6897,7 @@
 {"id":"tirmidhi:2696","by":"tirmidhi","text":"صحيح","hadith":"sahih"}
 {"id":"tirmidhi:2696","by":"albani","text":"صحيح","hadith":"sahih","source":"external-db"}
 {"id":"tirmidhi:2697","by":"tirmidhi","text":"حسن","hadith":"hasan"}
-{"id":"tirmidhi:2697","by":"albani","text":"صحيح إلا الإلواء باليد","hadith":"sahih","qualified":true,"ref":"ضعيف حجاب المرأة المسلمة ( 99 - 100 )","source":"external-db"}
+{"id":"tirmidhi:2697","by":"albani","text":"صحيح إلا الإلواء باليد","hadith":"sahih","qualified":true,"final":{"basis":"likely","verdict":"صحيح إلا الإلواء باليد","evidence":"السلسلة الصحيحة 823: «وهذا إسناد جيد، رجاله كلهم ثقات»"},"ref":"ضعيف حجاب المرأة المسلمة ( 99 - 100 )","source":"external-db"}
 {"id":"tirmidhi:2697","by":"iraqi","text":"أخرجه الترمذي من رواية عبد الحميد بن بهرام، عن شهر بن حوشب، عن أسماء بنت يزيد، وقال: حسن، وابن ماجه من رواية ابن أبي حسين عن شهر، ورواه أبو داود وقال أحمد: لا بأس به.","ref":"المغني (1932).","source":"external-db"}
 {"id":"tirmidhi:2698","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:2698","by":"albani","text":"ضعيف","hadith":"daif","source":"external-db"}
@@ -7673,7 +7673,7 @@
 {"id":"tirmidhi:2987","by":"tirmidhi","text":"حسن غريب صحيح","hadith":"hasan","flaws":["gharib"]}
 {"id":"tirmidhi:2987","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 1822 )","source":"external-db"}
 {"id":"tirmidhi:2988","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}
-{"id":"tirmidhi:2988","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"ref":"ضعيف ، المشكاة ( 74 ) // ضعيف الجامع الصغير ( 1963 ) //","source":"external-db"}
+{"id":"tirmidhi:2988","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"final":{"basis":"later-work","verdict":"صحيح لغيره","evidence":"صحيح موارد الظمآن 38: «صحيح لغيره - \"المشكاة\" (1/ 27/ 74/ التحقيق الثاني)»"},"ref":"ضعيف ، المشكاة ( 74 ) // ضعيف الجامع الصغير ( 1963 ) //","source":"external-db"}
 {"id":"tirmidhi:2988","by":"iraqi","text":"أخرجه الترمذي وحسنه، والنسائي في الكبرى من حديث ابن مسعود.","ref":"المغني (2620).","source":"external-db"}
 {"id":"tirmidhi:2988","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (2384).","source":"external-db"}
 {"id":"tirmidhi:2989","by":"tirmidhi","text":"حسن غريب","hadith":"hasan","flaws":["gharib"]}

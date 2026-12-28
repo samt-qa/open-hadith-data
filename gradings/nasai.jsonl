@@ -1213,7 +1213,7 @@
 {"id":"nasai:944","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح صفة الصلاة ، صحيح أبي داود ( 1144 )","source":"external-db"}
 {"id":"nasai:945","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح صفة الصلاة ، صحيح أبي داود ( 1142 )","source":"external-db"}
 {"id":"nasai:946","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، صحيح أبي داود ( 1141 )","source":"external-db"}
-{"id":"nasai:947","by":"albani","text":"حسن","hadith":"hasan","qualified":true,"ref":"ضعيف ، المشكاة ( 295 )","source":"external-db"}
+{"id":"nasai:947","by":"albani","text":"حسن","hadith":"hasan","qualified":true,"final":{"basis":"stated","verdict":"حسن","evidence":"أصل صفة الصلاة: «هذا هو الذي استقر عليه الرأي أخيرا؛ خلافا لما كنت ذكرته في \" تمام المنة»"},"ref":"ضعيف ، المشكاة ( 295 )","source":"external-db"}
 {"id":"nasai:948","by":"albani","text":"صحيح","hadith":"sahih","source":"external-db"}
 {"id":"nasai:949","by":"albani","text":"شاذ ، و المحفوظ أن ذلك كان في خطبة الجمعة","hadith":"shadh","ref":"شاذ ، و المحفوظ أن ذلك كان في خطبة الجمعة كما في الكتاب الآخر ( 3 / 107 ) // ( 1338 ) // ، صحيح أبي داود ( 1012 ) // ( 1100 ) //","source":"external-db"}
 {"id":"nasai:950","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 816 )","source":"external-db"}
@@ -1447,7 +1447,7 @@
 {"id":"nasai:1132","by":"nawawi","text":"رواه أبو داود بإسناد صحيح.","qualified":true,"ref":"المجموع (3/ 413، 414). | الخلاصة (1/ 396).","source":"external-db"}
 {"id":"nasai:1133","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، مضى بعضه ( 2 / 190 ) // ( 1001 ) //","source":"external-db"}
 {"id":"nasai:1134","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، مضى ( 2 / 190 ) // ( 1002 ) //","source":"external-db"}
-{"id":"nasai:1135","by":"albani","text":"ضعيف","hadith":"daif","qualified":true,"ref":"حسن الإسناد إن شاء الله // هذا الحديث قال عنه أستاذنا : \" ضعيف - ، المشكاة ( 883 ) ، ضعيف أبي داود ( 157 ) \" ، غي // ، المشكاة ( 883 ) ، ضعيف أبي داود ( 157 ) //","source":"external-db"}
+{"id":"nasai:1135","by":"albani","text":"ضعيف","hadith":"daif","qualified":true,"final":{"basis":"later-work","verdict":"ضعيف","evidence":"هداية الرواة 844: «بإسناد ضعيف؛ فيه وهب بن مانوس»؛ ضعيف سنن النسائي 51: «غير أنه في النسخة الأصل كتب تحته: (حسن الإسناد إن شاء الله)»"},"ref":"حسن الإسناد إن شاء الله // هذا الحديث قال عنه أستاذنا : \" ضعيف - ، المشكاة ( 883 ) ، ضعيف أبي داود ( 157 ) \" ، غي // ، المشكاة ( 883 ) ، ضعيف أبي داود ( 157 ) //","source":"external-db"}
 {"id":"nasai:1135","by":"nawawi","text":"رواه أبو داود، والنسائي بإسناد حسن.","isnad":"hasan","ref":"الخلاصة (1/ 414).","source":"external-db"}
 {"id":"nasai:1135","by":"iraqi","text":"أخرجه أبو داود، والنسائي بإسناد جيد، وضعفه ابن القطان.","isnad":"jayyid","ref":"المغني (496).","source":"external-db"}
 {"id":"nasai:1136","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، مضى ( 2 / 193 ) // ( 1008 ) //","source":"external-db"}
@@ -4976,8 +4976,8 @@
 {"id":"nasai:3855","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 2104 ) // ، الإرواء ( 4570 ) //","source":"external-db"}
 {"id":"nasai:3856","by":"albani","text":"صحيح","hadith":"sahih","source":"external-db"}
 {"id":"nasai:3856","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (6085).","source":"external-db"}
-{"id":"nasai:3857","by":"albani","text":"صحيح مقطوع","hadith":"sahih","flaws":["maqtu"],"qualified":true,"ref":"ضعيف موقوف ، و روي عنه مرفوعا ، الإرواء ( 149 / التحقيق الثاني )","source":"external-db"}
-{"id":"nasai:3858","by":"albani","text":"ضعيف","hadith":"daif","qualified":true,"ref":"صحيح مقطوع ، الإرواء ( 1490 )","source":"external-db"}
+{"id":"nasai:3857","by":"albani","text":"ضعيف موقوف","hadith":"daif","flaws":["mawquf"],"ref":"ضعيف موقوف ، و روي عنه مرفوعا ، الإرواء ( 149 / التحقيق الثاني )","source":"external-db"}
+{"id":"nasai:3858","by":"albani","text":"صحيح مقطوع","hadith":"sahih","flaws":["maqtu"],"ref":"صحيح مقطوع ، الإرواء ( 1490 )","source":"external-db"}
 {"id":"nasai:3859","by":"albani","text":"صحيح مقطوع","hadith":"sahih","flaws":["maqtu"],"ref":"صحيح مقطوع ، الإرواء ( 1490 )","source":"external-db"}
 {"id":"nasai:3860","by":"albani","text":"صحيح الإسناد مقطوع","isnad":"sahih","flaws":["maqtu"],"source":"external-db"}
 {"id":"nasai:3861","by":"albani","text":"صحيح الإسناد مقطوع","isnad":"sahih","flaws":["maqtu"],"source":"external-db"}
@@ -6505,7 +6505,7 @@
 {"id":"nasai:5040","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (5432).","source":"external-db"}
 {"id":"nasai:5041","by":"albani","text":"صحيح الإسناد مقطوع","isnad":"sahih","flaws":["maqtu"],"source":"external-db"}
 {"id":"nasai:5042","by":"albani","text":"صحيح الإسناد مقطوع","isnad":"sahih","flaws":["maqtu"],"source":"external-db"}
-{"id":"nasai:5043","by":"albani","text":"ضعيف","hadith":"daif","qualified":true,"ref":"صحيح ، مضى ( 1 / 13 - 14 ) // صحيح الجامع ( 3250 ) ، الإرواء ( 73 ) //","source":"external-db"}
+{"id":"nasai:5043","by":"albani","text":"ضعيف","hadith":"daif","qualified":true,"final":{"basis":"later-work","verdict":"شاذ بلفظ «الضبع»، والمحفوظ «الإبط»","evidence":"السلسلة الضعيفة 6350: «شاذ بلفظ: \"الضبع\"»"},"ref":"صحيح ، مضى ( 1 / 13 - 14 ) // صحيح الجامع ( 3250 ) ، الإرواء ( 73 ) //","source":"external-db"}
 {"id":"nasai:5044","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، انظر ما قبله ( 5043 )","source":"external-db"}
 {"id":"nasai:5045","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، مضى ( 1 / 16 ) // ( 15 ) //","source":"external-db"}
 {"id":"nasai:5046","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، انظر ما قبله ( 5045 )","source":"external-db"}
@@ -7006,12 +7006,13 @@
 {"id":"nasai:5441","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","ref":"حسن صحيح ، التعليق الرغيب ( 2 / 226 )","source":"external-db"}
 {"id":"nasai:5442","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح الترمذي ( 3429 ) // صحيح الجامع ( 1308 ، 1286 ، 1295 ، 1297 ) ، العلم لابن أبي خيثمة ( 165 ) عن جمع من الصحابة //","source":"external-db"}
 {"id":"nasai:5442","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (1468).","source":"external-db"}
-{"id":"nasai:5443","by":"albani","text":"صحيح لغيره","hadith":"sahih","qualified":true,"ref":"ضعيف ، ابن ماجة ( 3844 ) // ضعيف سنن ابن ماجه رقم ( 838 ) ، المشكاة ( 2466 ) //","source":"external-db"}
+{"id":"nasai:5443","by":"albani","text":"صحيح لغيره","hadith":"sahih","qualified":true,"final":{"basis":"stated","verdict":"صحيح لغيره","evidence":"صحيح موارد الظمآن 2071: «ثم وجدت لهذه الزيادة شاهدا من حديث ابن عباس»؛ صحيح موارد الظمآن 2071: «ولذا قررت نقله الى \"صحيح أبي داود\"»"},"ref":"ضعيف ، ابن ماجة ( 3844 ) // ضعيف سنن ابن ماجه رقم ( 838 ) ، المشكاة ( 2466 ) //","source":"external-db"}
 {"id":"nasai:5443","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (6972).","source":"external-db"}
 {"id":"nasai:5444","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح الترمذي ( 3738 )","source":"external-db"}
 {"id":"nasai:5444","by":"iraqi","text":"أخرجه أبو داود، والنسائي، والترمذي، وحسنه والحاكم وصحح إسناده من حديث شكل بن حميد العبسي.","ref":"المغني (1092).","source":"external-db"}
 {"id":"nasai:5445","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح الترمذي ( 3820 )","source":"external-db"}
 {"id":"nasai:5446","by":"albani","text":"ضعيف","hadith":"daif","ref":"ضعيف ، مضى ( 255 ) // انظر ما قبله ( 5445 ) // // ضعيف الجامع الصغير ( 4533 ) //","source":"external-db"}
+{"id":"nasai:5446","by":"albani","text":"صحيح لغيره","hadith":"sahih","differs":true,"final":{"basis":"stated","verdict":"صحيح لغيره","evidence":"مثل nasai:5443. صحيح موارد الظمآن 2071: «ثم وجدت لهذه الزيادة شاهدا من حديث ابن عباس»؛ صحيح موارد الظمآن 2071: «ولذا قررت نقله الى \"صحيح أبي داود\"»"},"scope":"matn","ref":"صحيح موارد الظمآن (2071)","source":"albani-works"}
 {"id":"nasai:5447","by":"albani","text":"صحيح","hadith":"sahih","source":"external-db"}
 {"id":"nasai:5448","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، صحيح أبي داود ( 1377 ) // صحيح الجامع الصغير ( 1284 ) - نحوه - //","source":"external-db"}
 {"id":"nasai:5449","by":"albani","text":"صحيح بما قبله، وما بعده","hadith":"sahih","ref":"صحيح بما قبله ( 5448 ) ، و ما بعده ( 5450 )","source":"external-db"}
@@ -7068,10 +7069,10 @@
 {"id":"nasai:5477","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (1496).","source":"external-db"}
 {"id":"nasai:5478","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، مضى ( 256 ) // ( 5032 ) ، و هناك شطب مصعب //","source":"external-db"}
 {"id":"nasai:5479","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، انظر ما قبله ( 5478 )","source":"external-db"}
-{"id":"nasai:5480","by":"albani","text":"صحيح لغيره","hadith":"sahih","qualified":true,"ref":"ضعيف ، مضى ( 255 ) // ( 411 / 5443 ) ، ضعيف أبي داود ( 331 / 1539 ) //","source":"external-db"}
+{"id":"nasai:5480","by":"albani","text":"صحيح لغيره","hadith":"sahih","qualified":true,"final":{"basis":"stated","verdict":"صحيح لغيره","evidence":"صحيح موارد الظمآن 2071: «ثم وجدت لهذه الزيادة شاهدا من حديث ابن عباس»؛ صحيح موارد الظمآن 2071: «ولذا قررت نقله الى \"صحيح أبي داود\"»"},"ref":"ضعيف ، مضى ( 255 ) // ( 411 / 5443 ) ، ضعيف أبي داود ( 331 / 1539 ) //","source":"external-db"}
 {"id":"nasai:5480","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (6972).","source":"external-db"}
-{"id":"nasai:5481","by":"albani","text":"صحيح لغيره","hadith":"sahih","qualified":true,"ref":"ضعيف ، انظر ما قبله ( 5480 )","source":"external-db"}
-{"id":"nasai:5482","by":"albani","text":"صحيح لغيره","hadith":"sahih","qualified":true,"ref":"ضعيف ، انظر ما قبله ( 5481 )","source":"external-db"}
+{"id":"nasai:5481","by":"albani","text":"صحيح لغيره","hadith":"sahih","qualified":true,"final":{"basis":"stated","verdict":"صحيح لغيره","evidence":"صحيح موارد الظمآن 2071: «ثم وجدت لهذه الزيادة شاهدا من حديث ابن عباس»؛ صحيح موارد الظمآن 2071: «ولذا قررت نقله الى \"صحيح أبي داود\"»"},"ref":"ضعيف ، انظر ما قبله ( 5480 )","source":"external-db"}
+{"id":"nasai:5482","by":"albani","text":"صحيح لغيره","hadith":"sahih","qualified":true,"final":{"basis":"stated","verdict":"صحيح لغيره","evidence":"صحيح موارد الظمآن 2071: «ثم وجدت لهذه الزيادة شاهدا من حديث ابن عباس»؛ صحيح موارد الظمآن 2071: «ولذا قررت نقله الى \"صحيح أبي داود\"»"},"ref":"ضعيف ، انظر ما قبله ( 5481 )","source":"external-db"}
 {"id":"nasai:5483","by":"albani","text":"صحيح","hadith":"sahih","source":"external-db"}
 {"id":"nasai:5484","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، مضى ( 255 ) // ( 5031 ) //","source":"external-db"}
 {"id":"nasai:5484","by":"iraqi","text":"أخرجه أبو داود، والنسائي، والترمذي، وحسنه والحاكم وصحح إسناده من حديث شكل بن حميد العبسي.","ref":"المغني (1092).","source":"external-db"}
@@ -7097,7 +7098,7 @@
 {"id":"nasai:5494","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (6973).","source":"external-db"}
 {"id":"nasai:5495","by":"albani","text":"صحيح الإسناد","isnad":"sahih","source":"external-db"}
 {"id":"nasai:5496","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، مضى ( 256 ) // ( 5032 ) //","source":"external-db"}
-{"id":"nasai:5497","by":"albani","text":"صحيح لغيره","hadith":"sahih","qualified":true,"ref":"ضعيف ، مضى ( 255 )","source":"external-db"}
+{"id":"nasai:5497","by":"albani","text":"صحيح لغيره","hadith":"sahih","qualified":true,"final":{"basis":"stated","verdict":"صحيح لغيره","evidence":"صحيح موارد الظمآن 2071: «ثم وجدت لهذه الزيادة شاهدا من حديث ابن عباس»؛ صحيح موارد الظمآن 2071: «ولذا قررت نقله الى \"صحيح أبي داود\"»"},"ref":"ضعيف ، مضى ( 255 )","source":"external-db"}
 {"id":"nasai:5498","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، ابن ماجة ( 3888 )","source":"external-db"}
 {"id":"nasai:5499","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، انظر ما قبله ( 5498 )","source":"external-db"}
 {"id":"nasai:5500","by":"albani","text":"صحيح","hadith":"sahih","ref":"صحيح ، انظر ما قبله ( 5499 )","source":"external-db"}

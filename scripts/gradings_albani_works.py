@@ -1,5 +1,5 @@
 """يستخرج أحكام الألباني من كتبه على أحاديث كتبنا التي ليس له فيها حكم، إلى decisions/gradings-albani/works.jsonl.gz.
-ومعها أحكام خالف بها حكمه الموجود عندنا، سمّاها المالك في decisions/albani-final.json (`add`).
+ومعها أحكام خالف بها حكمه الموجود عندنا، سمّاها المالك في decisions/albani-final.json (`add` لما استخرجه السكربت، و`read` لما قُرئ في الكتاب).
 
     python -X utf8 -I scripts/gradings_albani_works.py             # البناء
     python -X utf8 -I scripts/gradings_albani_works.py --report    # ومعه ملفات المراجعة في work/albani/agent/
@@ -54,6 +54,8 @@ WORKS = {
     "sahih_jami": (10757, "صحيح الجامع"), "daif_jami": (1663, "ضعيف الجامع"),
 }
 ORDER = list(WORKS)
+# كتب لا يستخرج منها السكربت، ويؤخذ منها ما في `read` من decisions/albani-final.json وحده
+READ = {"mawarid_s": (14440, "صحيح موارد الظمآن")}
 
 
 # ————— قراءة الكتب —————
@@ -1014,6 +1016,25 @@ def disagreeing(old):
     return out
 
 
+def read_rulings():
+    """{المعرّف: أسطر} أحكام أخيرة أضافها المالك من كتاب ذكر فيه الحديث ولم يستخرجه السكربت (`read`)، بعد التحقق من أن لفظها في الكتاب عند رقمها."""
+    out, books = collections.defaultdict(list), {}
+    for f in json.loads(FINAL.read_text(encoding="utf-8"))["rulings"]:
+        for r in f.get("read", []):
+            num, title = {**WORKS, **READ}[r["work"]]
+            t = books[num] = books.get(num) or flat(clean("\n".join(p["text"] for p in raw(num))))
+            at = [m.start() for m in re.finditer(rf"(?<!\d){r['n']} - ", t)]
+            if not any(r["text"] in t[a:a + 2500] for a in at):
+                sys.exit(f"خطأ: حكم لم يوجد في كتابه: {f['id']}: {title} ({r['n']})")
+            o = put({"id": f["id"], "by": "albani", "text": r["text"]}, r["hadith"], None, None, [], False)
+            o.update(ref=f"{title} ({r['n']})", source="albani-works")
+            if "scope" in r:
+                o["scope"] = r["scope"]
+            o["match"] = "read"
+            out[f["id"]].append(o)
+    return out
+
+
 def order(i):
     b, n = i.split(":")
     return BOOKS.index(b), [int(x) if x.isdigit() else 0 for x in re.findall(r"\d+|\D+", n)], n
@@ -1027,7 +1048,8 @@ def main():
     if set(more) & set(new):
         sys.exit(f"خطأ: ليس له حكم آخر عندنا: {sorted(set(more) & set(new))}")
     new.update(more)
-    rows = [o for i in sorted(new, key=order) for o in merge(new[i])]
+    read = read_rulings()
+    rows = [o for i in sorted({*new, *read}, key=order) for o in [*(merge(new[i]) if i in new else []), *read.get(i, [])]]
     OUT.parent.mkdir(parents=True, exist_ok=True)
     data = "".join(json.dumps(o, ensure_ascii=False, separators=(",", ":")) + "\n" for o in rows).encode("utf-8")
     with open(OUT, "wb") as f, gzip.GzipFile(filename="", fileobj=f, mode="wb", mtime=0) as z:
