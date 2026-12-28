@@ -1,7 +1,7 @@
 # open-hadith-data — دليل البيانات / Data guide
 
-الإصدار 0.11.1 · 27 كتابًا · 256,051 حديثًا
-Release 0.11.1 · 27 collections · 256,051 hadith records
+الإصدار 0.11.2 · 27 كتابًا · 256,051 حديثًا
+Release 0.11.2 · 27 collections · 256,051 hadith records
 
 يُبنى الإصدار بالأمر `make release` (أو `python -I scripts/export_release.py`) في `build/release/`.
 The release is built with `make release` into `build/release/`.
@@ -22,7 +22,7 @@ The release is built with `make release` into `build/release/`.
 | `manifest.json` | الإصدار، والتاريخ، والأعداد، والطبعات، وsha256 كل ملف وحجمه / version, date, counts, editions, sha256 + size of every file |
 | `README_DATA.md` | هذا الملف / this file |
 | `LICENSE-DATA.md` | الرخصة / license |
-| `open-hadith-data-0.11.1.zip` | الحزمة كاملة / the whole bundle |
+| `open-hadith-data-0.11.2.zip` | الحزمة كاملة / the whole bundle |
 | `external.zip` | حزمة منفصلة، ليست داخل الحزمة الكاملة: شروح وتخريج وأحكام وأقوال من قاعدة خارجية، ومعها من 0.8.0 نص الكتب التسعة بتشكيله وعناوين أبوابه كما في تلك القاعدة، وهو غير نصنا المعتمد. ومن 0.9.0 بطاقة لكل راوٍ (`narrator-cards`): ترجمته وأقوال العلماء فيه وشيوخه وتلاميذه. **لا تشملها رخصة المشروع.** دليلها `external/README.md` / separate download, not in the bundle: commentaries, takhrij, rulings and sayings from an external database and, since 0.8.0, its own vowelled text and chapter titles of the Nine Books, which is not our reference text, and, since 0.9.0, one card per narrator (`narrator-cards`) with biography, scholars' sayings, teachers and students. **Not covered by the project licence** |
 
 الترميز UTF-8 في كل الملفات. ترتيب السجلات ترتيب الطبعة.
