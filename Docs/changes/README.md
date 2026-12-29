@@ -132,7 +132,10 @@
 | 2026-12-29 | [2026-12-29-vowels-tirmidhi-differences-applied.md](2026-12-29-vowels-tirmidhi-differences-applied.md) | تطبيقه بموافقة المالك: 7 كلمات في الحركات و8 أحاديث في الهمزات والحروف، مع بيان ما هو ترجيح |
 | 2026-12-29 | [2026-12-29-vowels-tirmidhi-second-readings.md](2026-12-29-vowels-tirmidhi-second-readings.md) | تسجيل الوجه الثاني في 265 كلمة من الترمذي يصح فيها وجهان، بلا تغيير في التشكيل |
 | 2026-12-29 | [2026-12-29-vowels-tirmidhi-sample.md](2026-12-29-vowels-tirmidhi-sample.md) | قياس خطأ تشكيل الترمذي على 100 حديث عشوائية: لا خطأ في 7,810 كلمة، مع حدود القياس |
-| 2026-12-29 | [2026-12-29-vowels-nasai-differences.md](2026-12-29-vowels-nasai-differences.md) | مراجعة خلاف التشكيل في النسائي مع أسبابه: يُقترح تصحيح 11 كلمة في الحركات، و10 أحاديث في الهمزات والحروف. مقترح لم يُطبَّق، و[قائمته](2026-12-29-vowels-nasai-differences-list.md) |
+| 2026-12-29 | [2026-12-29-vowels-nasai-differences.md](2026-12-29-vowels-nasai-differences.md) | مراجعة خلاف التشكيل في النسائي مع أسبابه: يُقترح تصحيح 11 كلمة في الحركات، و10 أحاديث في الهمزات والحروف. طُبّق بعده، و[قائمته](2026-12-29-vowels-nasai-differences-list.md) |
+| 2026-12-29 | [2026-12-29-vowels-nasai-differences-applied.md](2026-12-29-vowels-nasai-differences-applied.md) | تطبيقه بموافقة المالك: 11 كلمة في الحركات و10 أحاديث في الهمزات والحروف، مع إلغاء تصحيح سابق في 2458 |
+| 2026-12-29 | [2026-12-29-vowels-nasai-second-readings.md](2026-12-29-vowels-nasai-second-readings.md) | تسجيل الوجه الثاني في 269 كلمة من النسائي يصح فيها وجهان، بلا تغيير في التشكيل |
+| 2026-12-29 | [2026-12-29-vowels-nasai-sample.md](2026-12-29-vowels-nasai-sample.md) | قياس خطأ تشكيل النسائي على 100 حديث عشوائية: لا خطأ في 5,451 كلمة، مع حدود القياس |
 
 **ما قبل هذا السجل:** التصحيحات السابقة (نوفمبر 2026) موثقة في `decisions/source-fixes.json`، وشرحها في `Docs/hadith-pilot-spec.md` و`reports/`.
 
