@@ -106,7 +106,7 @@
 
 **صحيح البخاري (2026-12-22):** تم تشكيله كاملًا مسودةً، انظر [`changes/2026-12-22-vowels-bukhari.md`](changes/2026-12-22-vowels-bukhari.md). ثم رُوجع بكتب الشروح، انظر [`changes/2026-12-22-vowels-bukhari-shuruh.md`](changes/2026-12-22-vowels-bukhari-shuruh.md). وفي 2026-12-29 رُوجع خلافه مع القاعدة الخارجية، ثم قيس خطؤه على عينة عشوائية جديدة: خطأ واحد في 5,939 كلمة، والمراجع هو الوكيل نفسه لا إنسان، انظر [`changes/2026-12-29-vowels-bukhari-sample.md`](changes/2026-12-29-vowels-bukhari-sample.md).
 
-**صحيح مسلم (2026-12-22):** تم تشكيله كاملًا مسودةً ورُوجع بالشروح، انظر [`changes/2026-12-22-vowels-muslim.md`](changes/2026-12-22-vowels-muslim.md).
+**صحيح مسلم (2026-12-22):** تم تشكيله كاملًا مسودةً ورُوجع بالشروح، انظر [`changes/2026-12-22-vowels-muslim.md`](changes/2026-12-22-vowels-muslim.md). وفي 2026-12-29 رُوجع خلافه مع القاعدة الخارجية وصُحّحت 27 كلمة، ثم قيس خطؤه على عينة عشوائية جديدة: لا خطأ في 5,269 كلمة، والمراجع هو الوكيل نفسه لا إنسان، انظر [`changes/2026-12-29-vowels-muslim-sample.md`](changes/2026-12-29-vowels-muslim-sample.md).
 
 **سنن أبي داود (2026-12-22):** تم تشكيله كاملًا مسودةً ورُوجع بالشروح، انظر [`changes/2026-12-22-vowels-abudawud.md`](changes/2026-12-22-vowels-abudawud.md).
 
