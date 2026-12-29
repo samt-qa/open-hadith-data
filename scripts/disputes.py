@@ -151,15 +151,18 @@ def build_editions(root=ROOT):
 
 
 def build_vowels(root=ROOT):
-    """الأوجه الأخرى التي سُجّلت أثناء التشكيل، إن بقيت الكلمة في النص المشكول وكانت الحروف واحدة."""
+    """الأوجه الأخرى التي سُجّلت أثناء التشكيل، إن بقيت الكلمة في النص المشكول وكانت الحروف واحدة.
+    والشدة تُقدَّم على الحركة كما في النص، وإلا لم تتطابق الكلمتان."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from vowels_check import canonical   # هنا لا في أول الملف: export_release يستورد هذا الملف
     out, seen = [], set()
     src = {"book": "مراجعة التشكيل في هذا المشروع", "author": None, "ref": None}
     for p in sorted((root / "vowels").glob("*-doubts.jsonl")):
         rows = [json.loads(x) for x in p.read_text(encoding="utf-8").split("\n") if x]
         text = vowelled({r["id"] for r in rows}, root)
         for r in rows:
-            t, w = text.get(r["id"]), (r.get("word") or "").strip()
-            alts = [a.strip(" .«»") for a in re.split("[،/]| أو ", r.get("alternative") or "")]
+            t, w = text.get(r["id"]), canonical((r.get("word") or "").strip())
+            alts = [canonical(a.strip(" .«»")) for a in re.split("[،/]| أو ", r.get("alternative") or "")]
             alts = [a for a in alts if a and a != w and MARKS.sub("", a) == MARKS.sub("", w)]
             if not t or not w or not alts:
                 continue
