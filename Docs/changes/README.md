@@ -123,6 +123,7 @@
 | 2026-12-29 | [2026-12-29-vowels-muslim-second-readings.md](2026-12-29-vowels-muslim-second-readings.md) | تسجيل الوجه الثاني في 153 كلمة من مسلم يصح فيها وجهان، بلا تغيير في التشكيل |
 | 2026-12-29 | [2026-12-29-vowels-muslim-sample.md](2026-12-29-vowels-muslim-sample.md) | قياس خطأ تشكيل مسلم على 100 حديث عشوائية: لا خطأ في 5,269 كلمة، مع حدود القياس |
 | 2026-12-29 | [2026-12-29-letter-muslim-dastuwai.md](2026-12-29-letter-muslim-dastuwai.md) | تصحيح «الدستوائى» إلى «الدستوائي» في سبعة مواضع من مسلم بموافقة المالك |
+| 2026-12-29 | [2026-12-29-vowels-abudawud-differences.md](2026-12-29-vowels-abudawud-differences.md) | مراجعة خلاف التشكيل في أبي داود مع أسبابه: يُقترح تصحيح 46 كلمة في الحركات و9 مواضع في الحروف والهمزات. مقترح لم يُطبَّق، و[قائمته](2026-12-29-vowels-abudawud-differences-list.md) |
 
 **ما قبل هذا السجل:** التصحيحات السابقة (نوفمبر 2026) موثقة في `decisions/source-fixes.json`، وشرحها في `Docs/hadith-pilot-spec.md` و`reports/`.
 
