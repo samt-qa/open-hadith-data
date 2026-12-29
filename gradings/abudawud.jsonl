@@ -43,7 +43,7 @@
 {"id":"abudawud:18","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:18","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (7026).","source":"external-db"}
 {"id":"abudawud:19","by":"albani","text":"منكر","hadith":"munkar"}
-{"id":"abudawud:19","by":"albani","text":"شاذ","hadith":"shadh","qualified":true,"differs":true,"ref":"منكر - 4 // ضعيف الجامع الصغير ( 4390 ) ، المشكاة ( 343 ) ، ضعيف سنن ابن ماجة ( 61 / 303 ) ، ضعيف سنن الترمذي ( 292 / 1817 ) ، ضعيف سنن النسائي ( 400 / 5213 ) //","source":"external-db"}
+{"id":"abudawud:19","by":"albani","text":"شاذ","hadith":"shadh","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"شاذ","evidence":"ضعيف أبي داود (الأم) 4: «فحديثه شاذ لا منكر». ولا يُعلم أيهما المتأخر"},"ref":"منكر - 4 // ضعيف الجامع الصغير ( 4390 ) ، المشكاة ( 343 ) ، ضعيف سنن ابن ماجة ( 61 / 303 ) ، ضعيف سنن الترمذي ( 292 / 1817 ) ، ضعيف سنن النسائي ( 400 / 5213 ) //","source":"external-db"}
 {"id":"abudawud:19","by":"nawawi","text":"حديث ضعيف، ضعفه أبو داود، والنسائي، والبيهقي، والجمهور، وقول الترمذي: \"إنه حسن\"، مردود عليه.","hadith":"daif","ref":"الخلاصة (1/ 151).","source":"external-db"}
 {"id":"abudawud:19","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (6662).","source":"external-db"}
 {"id":"abudawud:20","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -128,7 +128,7 @@
 {"id":"abudawud:52","by":"albani","text":"حسن","hadith":"hasan"}
 {"id":"abudawud:52","by":"nawawi","text":"حديث حسن، رواه أبو داود بإسناد جيد.","hadith":"hasan","isnad":"jayyid","ref":"المجموع (1/ 283). | الخلاصة (1/ 86، 87).","source":"external-db"}
 {"id":"abudawud:53","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"abudawud:53","by":"albani","text":"حسن","hadith":"hasan","differs":true,"source":"external-db"}
+{"id":"abudawud:53","by":"albani","text":"حسن","hadith":"hasan","differs":true,"final":{"basis":"likely","verdict":"حسن","evidence":"صحيح أبي داود (الأم) 43: «قلت: حديث حسن، وكذا قال الترمذي»؛ صحيح الجامع 4009: «(حسن) [حم م 4] عن عائشة». ولا يُعلم أيهما المتأخر"},"source":"external-db"}
 {"id":"abudawud:53","by":"nawawi","text":"رواه أحمد بن حنبل، وأبو داود، وابن ماجه بإسناد ضعيف منقطع، من رواية علي بن زيد بن جدعان، عن سلمة بن محمد بن عمار، عن عمار، قال الحفاظ: لم يسمع سلمة عمارا، ولكن يحصل الاحتجاج بالمتن؛ لأنه رواه مسلم في صحيحه من رواية عائشة رضي الله عنها، قالت: قال رسول الله صلى الله عليه وسلم: \"عشر من الفطرة: قص الشارب، وإعفاء اللحية، والسواك، واستنشاق الماء، وقص الأظفار، وغسل البراجم، ونتف الإبط، وحلق العانة، وانتقاص الماء\". قال مصعب بن شيبة أحد رواته: \"ونسيت العاشرة، إلا أن تكون المضمضة\".","isnad":"daif","flaws":["munqati"],"ref":"المجموع (1/ 283، 284).","source":"external-db"}
 {"id":"abudawud:53","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (5432).","source":"external-db"}
 {"id":"abudawud:54","by":"albani","text":"صحيح موقوف","hadith":"sahih","flaws":["mawquf"]}
@@ -459,7 +459,7 @@
 {"id":"abudawud:234","by":"nawawi","text":"رواه أبو داود بهذا اللفظ بإسناد صحيح.","isnad":"sahih","ref":"الخلاصة (2/ 696).","source":"external-db"}
 {"id":"abudawud:235","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:236","by":"albani","text":"حسن إلا قول أم سليم المرأة ترى الخ","hadith":"hasan","qualified":true}
-{"id":"abudawud:236","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"source":"external-db"}
+{"id":"abudawud:236","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"final":{"basis":"likely","verdict":"صحيح","evidence":"السلسلة الصحيحة 2863: «وثبتت بذلك صحة الحديث». ولا يُعلم أيهما المتأخر"},"source":"external-db"}
 {"id":"abudawud:236","by":"nawawi","text":"حديث مشهور. رواه الدارمي، وأبو داود، والترمذي، وغيرهم؛ لكنه من رواية عبد الله بن عمر العمري وهو ضعيف عند أهل العلم لا يحتج بروايته.","ref":"المجموع (2/ 142).","source":"external-db"}
 {"id":"abudawud:236","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (2560).","source":"external-db"}
 {"id":"abudawud:237","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -858,7 +858,7 @@
 {"id":"abudawud:496","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الصغير (8174).","source":"external-db"}
 {"id":"abudawud:497","by":"albani","text":"ضعيف","hadith":"daif"}
 {"id":"abudawud:497","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (754).","source":"external-db"}
-{"id":"abudawud:498","by":"albani","text":"صحيح","hadith":"sahih"}
+{"id":"abudawud:498","by":"albani","text":"صحيح","hadith":"sahih","final":{"basis":"likely","verdict":"صحيح","evidence":"صحيح أبي داود (الأم) 511: «إسناده صحيح». ولا يُعلم أيهما المتأخر"}}
 {"id":"abudawud:498","by":"albani","text":"حسن","hadith":"hasan","differs":true,"source":"external-db"}
 {"id":"abudawud:498","by":"ibnhajar","text":"أخرجه أبو داود، بسند صحيح، إلى أبي عمير بن أنس، عن عمومته من الأنصار.","isnad":"sahih","ref":"الفتح (81/2).","source":"external-db"}
 {"id":"abudawud:499","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih"}
@@ -1177,7 +1177,6 @@
 {"id":"abudawud:670","by":"albani","text":"ضعيف","hadith":"daif","also":["ضعيف ، ولا يصح منه الأمر بتسوية الصفوف"],"ref":"ضعيف // ضعيف الجامع الصغير ( 836 ) //"}
 {"id":"abudawud:670","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (4728).","source":"external-db"}
 {"id":"abudawud:671","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"abudawud:671","by":"albani","text":"ضعيف ، ولا يصح منه الأمر بتسوية الصفوف","hadith":"daif","differs":true,"source":"external-db"}
 {"id":"abudawud:671","by":"nawawi","text":"رواه أبو داود بإسناد حسن.","isnad":"hasan","ref":"المجموع (4/ 227، 301)، والخلاصة (2/ 709)، ورياض الصالحين (ص 317).","source":"external-db"}
 {"id":"abudawud:672","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:672","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (3988).","source":"external-db"}
@@ -1337,9 +1336,7 @@
 {"id":"abudawud:765","by":"albani","text":"ضعيف","hadith":"daif"}
 {"id":"abudawud:766","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"abudawud:767","by":"albani","text":"حسن","hadith":"hasan"}
-{"id":"abudawud:767","by":"albani","text":"صحيح مقطوع","hadith":"sahih","flaws":["maqtu"],"differs":true,"source":"external-db"}
 {"id":"abudawud:768","by":"albani","text":"حسن","hadith":"hasan"}
-{"id":"abudawud:768","by":"albani","text":"صحيح مقطوع","hadith":"sahih","flaws":["maqtu"],"differs":true,"source":"external-db"}
 {"id":"abudawud:769","by":"albani","text":"صحيح مقطوع","hadith":"sahih","flaws":["maqtu"]}
 {"id":"abudawud:770","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:771","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -1720,28 +1717,23 @@
 {"id":"abudawud:1007","by":"albani","text":"ضعيف","hadith":"daif"}
 {"id":"abudawud:1008","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:1008","by":"albani","text":"( حديث أبو بكر ابن سليمان ) صحيح ، أما ( حديث أبي هريرة ) شاذ","qualified":true,"ref":"( حديث أبو بكر ابن سليمان ) صحيح ، ( حديث أبي هريرة ) شاذ ( حديث أبي هريرة ) // ضعيف سنن النسائي ( 61 / 1232 ) //","source":"external-db"}
-{"id":"abudawud:1008","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"source":"external-db"}
 {"id":"abudawud:1008","by":"nawawi","text":"هذه رواية لأبي داود بإسناد صحيح.","isnad":"sahih","ref":"الخلاصة (2/ 633).","source":"external-db"}
 {"id":"abudawud:1008","by":"nawawi","text":"رواه البخاري، ومسلم، وفي رواية لأبي داود: فرجع رسول الله صلى الله عليه وسلم إلى مقامه، فصلى الركعتين الباقيتين، ثم سلم. وإسنادها صحيح.","isnad":"sahih","ref":"المجموع (4/ 94).","source":"external-db"}
 {"id":"abudawud:1009","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:1009","by":"albani","text":"( حديث أبو بكر ابن سليمان ) صحيح ، أما ( حديث أبي هريرة ) شاذ","qualified":true,"ref":"( حديث أبو بكر ابن سليمان ) صحيح ، ( حديث أبي هريرة ) شاذ ( حديث أبي هريرة ) // ضعيف سنن النسائي ( 61 / 1232 ) //","source":"external-db"}
-{"id":"abudawud:1009","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"source":"external-db"}
 {"id":"abudawud:1009","by":"nawawi","text":"هذه رواية لأبي داود بإسناد صحيح.","isnad":"sahih","ref":"الخلاصة (2/ 633).","source":"external-db"}
 {"id":"abudawud:1009","by":"nawawi","text":"رواه البخاري، ومسلم، وفي رواية لأبي داود: فرجع رسول الله صلى الله عليه وسلم إلى مقامه، فصلى الركعتين الباقيتين، ثم سلم. وإسنادها صحيح.","isnad":"sahih","ref":"المجموع (4/ 94).","source":"external-db"}
 {"id":"abudawud:1010","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:1010","by":"albani","text":"( حديث أبو بكر ابن سليمان ) صحيح ، أما ( حديث أبي هريرة ) شاذ","qualified":true,"ref":"( حديث أبو بكر ابن سليمان ) صحيح ، ( حديث أبي هريرة ) شاذ ( حديث أبي هريرة ) // ضعيف سنن النسائي ( 61 / 1232 ) //","source":"external-db"}
-{"id":"abudawud:1010","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"source":"external-db"}
 {"id":"abudawud:1010","by":"nawawi","text":"هذه رواية لأبي داود بإسناد صحيح.","isnad":"sahih","ref":"الخلاصة (2/ 633).","source":"external-db"}
 {"id":"abudawud:1010","by":"nawawi","text":"رواه البخاري، ومسلم، وفي رواية لأبي داود: فرجع رسول الله صلى الله عليه وسلم إلى مقامه، فصلى الركعتين الباقيتين، ثم سلم. وإسنادها صحيح.","isnad":"sahih","ref":"المجموع (4/ 94).","source":"external-db"}
 {"id":"abudawud:1011","by":"albani","text":"شاذ","hadith":"shadh"}
 {"id":"abudawud:1011","by":"albani","text":"( حديث أبو بكر ابن سليمان ) صحيح ، أما ( حديث أبي هريرة ) شاذ","qualified":true,"ref":"( حديث أبو بكر ابن سليمان ) صحيح ، ( حديث أبي هريرة ) شاذ ( حديث أبي هريرة ) // ضعيف سنن النسائي ( 61 / 1232 ) //","source":"external-db"}
-{"id":"abudawud:1011","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"source":"external-db"}
 {"id":"abudawud:1011","by":"nawawi","text":"هذه رواية لأبي داود بإسناد صحيح.","isnad":"sahih","ref":"الخلاصة (2/ 633).","source":"external-db"}
 {"id":"abudawud:1011","by":"nawawi","text":"رواه البخاري، ومسلم، وفي رواية لأبي داود: فرجع رسول الله صلى الله عليه وسلم إلى مقامه، فصلى الركعتين الباقيتين، ثم سلم. وإسنادها صحيح.","isnad":"sahih","ref":"المجموع (4/ 94).","source":"external-db"}
 {"id":"abudawud:1012","by":"albani","text":"ضعيف","hadith":"daif"}
 {"id":"abudawud:1013","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:1013","by":"albani","text":"( حديث أبو بكر ابن سليمان ) صحيح ، أما ( حديث أبي هريرة ) شاذ","qualified":true,"ref":"( حديث أبو بكر ابن سليمان ) صحيح ، ( حديث أبي هريرة ) شاذ ( حديث أبي هريرة ) // ضعيف سنن النسائي ( 61 / 1232 ) //","source":"external-db"}
-{"id":"abudawud:1013","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"source":"external-db"}
 {"id":"abudawud:1013","by":"nawawi","text":"هذه رواية لأبي داود بإسناد صحيح.","isnad":"sahih","ref":"الخلاصة (2/ 633).","source":"external-db"}
 {"id":"abudawud:1013","by":"nawawi","text":"رواه البخاري، ومسلم، وفي رواية لأبي داود: فرجع رسول الله صلى الله عليه وسلم إلى مقامه، فصلى الركعتين الباقيتين، ثم سلم. وإسنادها صحيح.","isnad":"sahih","ref":"المجموع (4/ 94).","source":"external-db"}
 {"id":"abudawud:1014","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -2123,7 +2115,7 @@
 {"id":"abudawud:1248","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:1248","by":"nawawi","text":"رواه أبو داود، والترمذي بإسناد حسن.","isnad":"hasan","ref":"الخلاصة (2/ 699).","source":"external-db"}
 {"id":"abudawud:1249","by":"albani","text":"ضعيف","hadith":"daif"}
-{"id":"abudawud:1249","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"source":"external-db"}
+{"id":"abudawud:1249","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"final":{"basis":"stated","verdict":"صحيح","evidence":"صحيح أبي داود (الأم) 1135: «ينقل إلى \"الصحيح\"، وانظر \"الصحيحة\" (3293)»"},"source":"external-db"}
 {"id":"abudawud:1249","by":"ibnhajar","text":"أخرجه أبو داود، وإسناده حسن.","isnad":"hasan","ref":"الفتح (437/2).","source":"external-db"}
 {"id":"abudawud:1249","by":"nawawi","text":"رواه أبو داود بإسناد حسن، وفيه محمد بن إسحاق بن يسار، وهو مدلس، وقد قال في رواية أبي داود: \"عن\". لكن قال في رواية البيهقي: \"حدثني\". فانتفت مفسدة تدليسه فهو حديث حسن، ولم يضعفه أبو داود.","hadith":"hasan","isnad":"hasan","qualified":true,"ref":"الخلاصة (2/ 750).","source":"external-db"}
 {"id":"abudawud:1250","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -2382,9 +2374,8 @@
 {"id":"abudawud:1403","by":"nawawi","text":"رواه أبو داود، والبيهقي بإسناد ضعيف.","isnad":"daif","ref":"المجموع (4/ 60).","source":"external-db"}
 {"id":"abudawud:1403","by":"nawawi","text":"حديث ضعيف الإسناد.","isnad":"daif","ref":"شرح مسلم (5/ 77).","source":"external-db"}
 {"id":"abudawud:1403","by":"nawawi","text":"رواه أبو داود، والبيهقي بإسناد ضعيف، وضعفه البيهقي وغيره.","isnad":"daif","ref":"الخلاصة (2/ 624، 625).","source":"external-db"}
-{"id":"abudawud:1404","by":"albani","text":"ضعيف","hadith":"daif","source":"external-db"}
+{"id":"abudawud:1404","by":"albani","text":"إسناده صحيح على شرط مسلم","isnad":"sahih","ref":"صحيح أبي داود (الأم) (1266)","source":"albani-works"}
 {"id":"abudawud:1405","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"abudawud:1405","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"source":"external-db"}
 {"id":"abudawud:1406","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:1407","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:1408","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -2510,7 +2501,6 @@
 {"id":"abudawud:1470","by":"nawawi","text":"رواهما أبو داود بإسنادين جيدين، وفي إسناد سعد اختلاف لا يضر.","source":"external-db"}
 {"id":"abudawud:1470","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (7690).","source":"external-db"}
 {"id":"abudawud:1471","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"abudawud:1471","by":"albani","text":"صحيح مقطوع","hadith":"sahih","flaws":["maqtu"],"differs":true,"source":"external-db"}
 {"id":"abudawud:1471","by":"nawawi","text":"رواهما أبو داود بإسنادين جيدين، وفي إسناد سعد اختلاف لا يضر.","source":"external-db"}
 {"id":"abudawud:1471","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (7690).","source":"external-db"}
 {"id":"abudawud:1472","by":"albani","text":"صحيح مقطوع","hadith":"sahih","flaws":["maqtu"]}
@@ -2652,7 +2642,7 @@
 {"id":"abudawud:1548","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:1548","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (1468).","source":"external-db"}
 {"id":"abudawud:1549","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"abudawud:1549","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"source":"external-db"}
+{"id":"abudawud:1549","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"final":{"basis":"stated","verdict":"ضعيف","evidence":"ضعيف أبي داود (الأم) 272: «فلا تصح. فينقل الى \"الضعيف \"»"},"source":"external-db"}
 {"id":"abudawud:1550","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:1550","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (1465).","source":"external-db"}
 {"id":"abudawud:1551","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -3362,7 +3352,7 @@
 {"id":"abudawud:2035","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:2035","by":"nawawi","text":"رواه أبو داود بإسناد صحيح.","isnad":"sahih","ref":"المجموع (7/ 478).","source":"external-db"}
 {"id":"abudawud:2036","by":"albani","text":"ضعيف","hadith":"daif"}
-{"id":"abudawud:2036","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"source":"external-db"}
+{"id":"abudawud:2036","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"final":{"basis":"stated","verdict":"صحيح","evidence":"صحيح أبي داود (الأم) 1774: «فخرجت الحديث مع شواهده في \"الصحيحة\" (3234)، ولذلك قررت نقله إلى \"الصحيح\"»"},"source":"external-db"}
 {"id":"abudawud:2036","by":"nawawi","text":"رواه أبو داود بإسناد غير قوي، لكنه لم يضعفه.","ref":"المجموع (7/ 485).","source":"external-db"}
 {"id":"abudawud:2037","by":"albani","text":"صحيح لكن قوله يصيد منكر والمحفوظ ما في الحديث التالي يقطعون","hadith":"sahih","qualified":true,"also":["صحيح ، لكن قوله : \" يصيد \" منكر ، و المحفوظ ما في الحديث التالي : \" يقطع \""],"ref":"صحيح ، لكن قوله : \" يصيد \" منكر ، و المحفوظ ما في الحديث التالي : \" يقطعون \" ( 2038 ) // ، المشكاة ( 2747 ) //"}
 {"id":"abudawud:2037","by":"nawawi","text":"رواه أبو داود بإسناد كلهم ثقات حفاظ إلا سليمان بن أبي داود عبد الله. فقال أبو حاتم: \"ليس هو بالمشهور، ولكن يعتبر بحديثه\". ولم يضعفه أبو داود، وهذا الذي رواه بمعنى ما رواه مسلم فيقتضي مجموع هذا أن هذه الرواية صحيحة، أو حسنة.","qualified":true,"ref":"المجموع (7/ 479).","source":"external-db"}
@@ -3658,7 +3648,6 @@
 {"id":"abudawud:2243","by":"albani","text":"حسن","hadith":"hasan"}
 {"id":"abudawud:2244","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:2245","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"abudawud:2245","by":"albani","text":"حسن","hadith":"hasan","differs":true,"source":"external-db"}
 {"id":"abudawud:2246","by":"albani","text":"حسن","hadith":"hasan"}
 {"id":"abudawud:2247","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:2248","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -6221,11 +6210,11 @@
 {"id":"abudawud:4010","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:4011","by":"albani","text":"ضعيف","hadith":"daif"}
 {"id":"abudawud:4011","by":"nawawi","text":"رواه أبو داود، وابن ماجه؛ وفي إسناده من يضعف.","ref":"المجموع (2/ 204).","source":"external-db"}
-{"id":"abudawud:4012","by":"albani","text":"صحيح","hadith":"sahih"}
+{"id":"abudawud:4012","by":"albani","text":"صحيح","hadith":"sahih","final":{"basis":"likely","verdict":"صحيح","evidence":"صحيح سنن النسائي 393: «(صحيح) - المشكاة 447، الإرواء 2335»؛ إرواء الغليل 2335: «صحيح. أخرجه أبو داود (4012)». ولا يُعلم أيهما المتأخر"}}
 {"id":"abudawud:4012","by":"albani","text":"حسن","hadith":"hasan","differs":true,"ref":"حسن صحيح النسائي ( 407 ) // ( 394 ) //","source":"external-db"}
 {"id":"abudawud:4012","by":"nawawi","text":"صحيح، رواه أبو داود، والنسائي بإسناد صحيح.","isnad":"sahih","general":"sahih","ref":"الخلاصة (1/ 204).","source":"external-db"}
 {"id":"abudawud:4012","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (١٧٢٩)٠","source":"external-db"}
-{"id":"abudawud:4013","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih"}
+{"id":"abudawud:4013","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","final":{"basis":"likely","verdict":"حسن صحيح","evidence":"صحيح سنن النسائي 394: «(حسن صحيح) - انظر ما قبله». ولا يُعلم أيهما المتأخر"}}
 {"id":"abudawud:4013","by":"albani","text":"حسن","hadith":"hasan","differs":true,"ref":"حسن صحيح النسائي ( 407 ) // ( 394 ) //","source":"external-db"}
 {"id":"abudawud:4013","by":"nawawi","text":"صحيح، رواه أبو داود، والنسائي بإسناد صحيح.","isnad":"sahih","general":"sahih","ref":"الخلاصة (1/ 204).","source":"external-db"}
 {"id":"abudawud:4013","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (١٧٢٩)٠","source":"external-db"}
@@ -6791,7 +6780,6 @@
 {"id":"abudawud:4386","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"abudawud:4387","by":"albani","text":"شاذ","hadith":"shadh"}
 {"id":"abudawud:4388","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"abudawud:4388","by":"albani","text":"شاذ","hadith":"shadh","differs":true,"source":"external-db"}
 {"id":"abudawud:4389","by":"albani","text":"شاذ","hadith":"shadh"}
 {"id":"abudawud:4390","by":"albani","text":"حسن","hadith":"hasan"}
 {"id":"abudawud:4391","by":"albani","text":"صحيح","hadith":"sahih"}

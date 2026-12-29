@@ -31,7 +31,7 @@
 {"id":"ibnmajah:20","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:20","by":"busiri","text":"هذا إسناد صحيح، رجاله محتج بهم في الصحيحين. رواه أبو داود الطيالسي في مسنده، عن شعبة بإسناده ومتنه. ورواه مسدد في مسنده، عن يحيى، عن مسعر، عن عمرو بن مرة، فذكره بإسناده ومتنه. ورواه أحمد بن منيع في مسنده: حدثنا أبو قطن، ثنا شعبة، فذكره وزاد: \"وخرج إلينا حين [ثوب] المؤذن، فقال: أين السائل عن الوتر؟ هذا حين وتر حسن\".","isnad":"sahih","ref":"مصباح الزجاجة (8).","source":"external-db"}
 {"id":"ibnmajah:21","by":"albani","text":"منكر","hadith":"munkar"}
-{"id":"ibnmajah:21","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","qualified":true,"differs":true,"ref":"منكر سلسلة الأحاديث الضعيفة و الموضوعة ( 1086 ) // ضعيف الجامع ( 6175 ) //","source":"external-db"}
+{"id":"ibnmajah:21","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"ضعيف جدا","evidence":"السلسلة الضعيفة 1084: «ضعيف جدا. أخرجه ابن ماجه (21)». ولا يُعلم أيهما المتأخر"},"ref":"منكر سلسلة الأحاديث الضعيفة و الموضوعة ( 1086 ) // ضعيف الجامع ( 6175 ) //","source":"external-db"}
 {"id":"ibnmajah:22","by":"albani","text":"حسن، ويأتي بأتم ٤٨٥","hadith":"hasan","ref":"حسن و يأتي بأتم رقم ( 485 ) ( 485 )"}
 {"id":"ibnmajah:23","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:23","by":"busiri","text":"هذا إسناد صحيح احتج الشيخان بجميع رواته. رواه الحاكم من طريق ابن عون آخره: \"أو كما قال رسول الله صلى الله عليه وسلم\". وقد اختلف فيه على مسلم بن عمران البطين اختلافا كثيرا؛ فقيل: عنه، عن أبي عمرو الشيباني. وقيل: عنه، عن أبي عبيدة بن عبد الله بن مسعود. وقيل: عنه، عن أبي عبد الرحمن السلمي. وقيل: عنه، عن إبراهيم التيمي، عن عمرو بن ميمون. وقيل: عنه، عن عمرو بن ميمون، كلهم عن ابن مسعود. قال البيهقي في المدخل: ورواية ابن عون أكملها إسنادا ومتنا وأحفظها والله أعلم. ورواه أبو داود الطيالسي في مسنده، عن المسعودي، ثنا مسلم البطين، عن عمرو بن ميمون، قال: اختلفت إلى عبد الله سنة لا أسمعه يقول فيها: قال رسول الله صلى الله عليه وسلم إلا أنه جرى ذات يوم حديث، فقال: قال رسول الله صلى الله عليه وسلم.. فعلاه كرب وجعل العرق ينحدر من جنبيه، ثم قال: إما فوق ذلك أو دون ذلك أو قريب من ذلك.","isnad":"sahih","ref":"مصباح الزجاجة (9).","source":"external-db"}
@@ -142,7 +142,7 @@
 {"id":"ibnmajah:77","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:78","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:79","by":"albani","text":"حسن","hadith":"hasan"}
-{"id":"ibnmajah:79","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"ref":"حسن الظلال ( 356 )","source":"external-db"}
+{"id":"ibnmajah:79","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"حسن صحيح","evidence":"قرينة الطبعة: ref القاعدة الخارجية يبدأ بحكم الطبعة، وحكمها غيره، فالظاهر أنه من تحقيقه الثاني لابن ماجه. استنتاج لا نص"},"ref":"حسن الظلال ( 356 )","source":"external-db"}
 {"id":"ibnmajah:80","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:81","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:82","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -297,7 +297,7 @@
 {"id":"ibnmajah:166","by":"ibnhajar","text":"وقع في بعض نسخ ابن ماجه، من طريق عبد الوهاب الثقفي، عن خالد الحذاء، بلفظ: «اللهم علمه الحكمة، وتأويل الكتاب»، وهذه الزيادة مستغربة من هذا الوجه، فقد رواه الترمذي، والإسماعيلي، وغيرهما، من طريق عبد الوهاب بدونها.","qualified":true,"ref":"الفتح (170/1).","source":"external-db"}
 {"id":"ibnmajah:167","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:168","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"ibnmajah:168","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"ref":"صحيح الظلال ( 914 ) ، الروض النضير ( 684 )","source":"external-db"}
+{"id":"ibnmajah:168","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"حسن صحيح","evidence":"قرينة الطبعة: ref القاعدة الخارجية يبدأ بحكم الطبعة، وحكمها غيره، فالظاهر أنه من تحقيقه الثاني لابن ماجه. استنتاج لا نص"},"ref":"صحيح الظلال ( 914 ) ، الروض النضير ( 684 )","source":"external-db"}
 {"id":"ibnmajah:169","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:170","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:171","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -312,7 +312,7 @@
 {"id":"ibnmajah:174","by":"busiri","text":"هذا إسناد صحيح؛ احتج البخاري بجميع رواته.","isnad":"sahih","ref":"مصباح الزجاجة (66).","source":"external-db"}
 {"id":"ibnmajah:175","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:176","by":"albani","text":"حسن","hadith":"hasan"}
-{"id":"ibnmajah:176","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"ref":"حسن ، المشكاة ( 3554 )","source":"external-db"}
+{"id":"ibnmajah:176","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"حسن صحيح","evidence":"قرينة الطبعة: ref القاعدة الخارجية يبدأ بحكم الطبعة، وحكمها غيره، فالظاهر أنه من تحقيقه الثاني لابن ماجه. استنتاج لا نص. ووافق حكمَ الطبعة كتابٌ آخر له"},"ref":"حسن ، المشكاة ( 3554 )","source":"external-db"}
 {"id":"ibnmajah:177","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:177","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (2537).","source":"external-db"}
 {"id":"ibnmajah:178","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -406,7 +406,7 @@
 {"id":"ibnmajah:224","by":"suyuti","text":"رمز له بالضعف.","hadith":"daif","ref":"الجامع الصغير (5265).","source":"external-db"}
 {"id":"ibnmajah:225","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:226","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"ibnmajah:226","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"ref":"صحيح ، التعليق الرغيب ( 1 / 62 ) ، تخريج العلم ( 5 )","source":"external-db"}
+{"id":"ibnmajah:226","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"حسن صحيح","evidence":"صحيح موارد الظمآن 67: «حسن صحيح». ولا يُعلم أيهما المتأخر"},"ref":"صحيح ، التعليق الرغيب ( 1 / 62 ) ، تخريج العلم ( 5 )","source":"external-db"}
 {"id":"ibnmajah:226","by":"busiri","text":"رواه الترمذي من حديث سفيان بن عيينة، عن عاصم، ولم يرفعه، ومن حديث حماد بن زيد، عن عاصم، عن زر، عن صفوان، قال: بلغني .. فذكره. ورواه النسائي من طريق شعبة، عن عاصم، مثل رواية سفيان بن عيينة. ورواه أبو داود الطيالسي في مسنده، عن همام وحماد بن سلمة وشعبة، عن عاصم به. ورواه الإمام أحمد في مسنده مرفوعا من حديث صفوان. ورواه أبو داود من حديث أبي الدرداء، مرفوعا.","ref":"مصباح الزجاجة (83).","source":"external-db"}
 {"id":"ibnmajah:226","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (8024).","source":"external-db"}
 {"id":"ibnmajah:227","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -489,7 +489,7 @@
 {"id":"ibnmajah:260","by":"albani","text":"حسن","hadith":"hasan"}
 {"id":"ibnmajah:260","by":"busiri","text":"هذا إسناد ضعيف؛ لاتفاقهم على ضعف عبد الله بن سعيد. رواه أبو داود وابن ماجه، عن أبي بكر بن أبي شيبة، عن سريج بن النعمان، عن فليح بن سليمان، عن عبد الله بن عبد الرحمن بن معمر، عن سعيد بن يسار، عن أبي هريرة، مرفوعا بلفظ: \"من علم علما يبتغي به وجه الله لا يتعلمه إلا ليصيب به عرضا من الدنيا لم يجد عرف الجنة\" -يعني: ريحها. رواه ابن حبان في صحيحه والحاكم في المستدرك من طريق فليح، وقال: هذا حديث صحيح، سنده ثقات، رواته على شرط الشيخين ولم يخرجاه. قال الدارقطني في العلل: رواه عبد الله بن عبد الرحمن أبو طوالة، عن رجل من بني سالم مرسلا، عن النبي صلى الله عليه وسلم، قال: والمرسل أشبه بالصواب. قال الحاكم: وقد روي هذا الحديث بإسنادين صحيحين من حديث جابر بن عبد الله وكعب بن مالك.","isnad":"daif","qualified":true,"ref":"مصباح الزجاجة (106).","source":"external-db"}
 {"id":"ibnmajah:261","by":"albani","text":"حسن","hadith":"hasan"}
-{"id":"ibnmajah:261","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"ref":"حسن ، التعليق الرغيب ( 1 / 73 ) ، تخريج العلم ( 142 )","source":"external-db"}
+{"id":"ibnmajah:261","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"حسن صحيح","evidence":"صحيح الترغيب والترهيب 120: «[صحيح لغيره] وفي رواية لابن ماجه قال: \"ما من رجل يحفظ علما فيكتمه». ولا يُعلم أيهما المتأخر"},"ref":"حسن ، التعليق الرغيب ( 1 / 73 ) ، تخريج العلم ( 142 )","source":"external-db"}
 {"id":"ibnmajah:261","by":"iraqi","text":"أخرجه ابن ماجه من حديث أبي سعيد بإسناد ضعيف، وتقدم حديث أبي هريرة بنحوه.","isnad":"daif","ref":"المغني (134).","source":"external-db"}
 {"id":"ibnmajah:262","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:263","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan"}
@@ -681,7 +681,7 @@
 {"id":"ibnmajah:343","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:343","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (9512).","source":"external-db"}
 {"id":"ibnmajah:344","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"ibnmajah:344","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"ref":"صحيح ، صحيح أبي داود ( 62 - 63 )","source":"external-db"}
+{"id":"ibnmajah:344","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"حسن صحيح","evidence":"صحيح أبي داود (الأم) 63: «إسناده حسن صحيح». ولا يُعلم أيهما المتأخر"},"ref":"صحيح ، صحيح أبي داود ( 62 - 63 )","source":"external-db"}
 {"id":"ibnmajah:345","by":"albani","text":"صحيح بلفظ الماء الدائم","hadith":"sahih","qualified":true}
 {"id":"ibnmajah:345","by":"busiri","text":"هذا إسناد ضعيف ابن أبي فروة، اسمه: إسحاق، متفق على تركه. رواه أبو بكر بن أبي شيبة في مسنده، عن الفضل بن دكين، حدثنا عبد السلام، عن إسحاق بن عبد الله بن أبي فروة به. وأصله في الصحيحين من حديث أبي هريرة، وفي مسلم من حديث جابر بن عبد الله، وكلهم قالوا: \"الماء الدائم\".","isnad":"daif","ref":"مصباح الزجاجة (140).","source":"external-db"}
 {"id":"ibnmajah:346","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -858,14 +858,14 @@
 {"id":"ibnmajah:440","by":"albani","text":"حسن","hadith":"hasan"}
 {"id":"ibnmajah:441","by":"albani","text":"حسن","hadith":"hasan"}
 {"id":"ibnmajah:442","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"ibnmajah:443","by":"albani","text":"صحيح","hadith":"sahih"}
+{"id":"ibnmajah:443","by":"albani","text":"صحيح","hadith":"sahih","final":{"basis":"likely","verdict":"صحيح","evidence":"السلسلة الصحيحة 36: «حديث صحيح له طرق كثيرة عن جماعة من الصحابة»؛ هداية الرواة 396: «فالحديث صحيح؛ فقد روي عن جماعة من الصحابة مرفوعا». ولا يُعلم أيهما المتأخر"}}
 {"id":"ibnmajah:443","by":"albani","text":"حسن","hadith":"hasan","qualified":true,"differs":true,"ref":"صحيح ، الإرواء ( 84 ) ، الصحيحة ( 36 ) ، صحيح أبي داود ( 123 )","source":"external-db"}
 {"id":"ibnmajah:443","by":"busiri","text":"هذا إسناد حسن، إن كان سويد بن سعيد حفظه.","isnad":"hasan","ref":"مصباح الزجاجة (180).","source":"external-db"}
 {"id":"ibnmajah:443","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (3046).","source":"external-db"}
-{"id":"ibnmajah:444","by":"albani","text":"صحيح دون مسح المأقين","hadith":"sahih","qualified":true}
+{"id":"ibnmajah:444","by":"albani","text":"صحيح دون مسح المأقين","hadith":"sahih","qualified":true,"final":{"basis":"likely","verdict":"صحيح دون مسح المأقين","evidence":"صحيح أبي داود (الأم) 123: «حديث صحيح دون (مسح المأقين)». ولا يُعلم أيهما المتأخر"}}
 {"id":"ibnmajah:444","by":"albani","text":"حسن - دون مسح المأقين","hadith":"hasan","qualified":true,"differs":true,"ref":"صحيح - دون مسح المأقين - ، صحيح أبي داود ( 123 ) ، المشكاة ( 416 ) ، الصحيحة ( 36 )","source":"external-db"}
 {"id":"ibnmajah:444","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (3046).","source":"external-db"}
-{"id":"ibnmajah:445","by":"albani","text":"صحيح","hadith":"sahih"}
+{"id":"ibnmajah:445","by":"albani","text":"صحيح","hadith":"sahih","final":{"basis":"likely","verdict":"صحيح","evidence":"السلسلة الصحيحة 36: «حديث صحيح له طرق كثيرة عن جماعة من الصحابة». ولا يُعلم أيهما المتأخر"}}
 {"id":"ibnmajah:445","by":"albani","text":"حسن","hadith":"hasan","qualified":true,"differs":true,"ref":"صحيح ، صحيح أبي داود ( 123 ) ، المشكاة ( 416 ) ، الصحيحة ( 36 )","source":"external-db"}
 {"id":"ibnmajah:445","by":"busiri","text":"هذا إسناد ضعيف؛ لضعف محمد بن عبد الله بن علاثة، وعمرو بن الحصين. وله شاهد من حديث أبي أمامة، رواه الترمذي، وقال: إسناده ليس بالقائم. ورواه الدارقطني في سننه من طريق ابن أبي مريم، عن راشد بن سعد، مرسلا.","isnad":"daif","ref":"مصباح الزجاجة (181).","source":"external-db"}
 {"id":"ibnmajah:445","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (3046).","source":"external-db"}
@@ -1291,7 +1291,7 @@
 {"id":"ibnmajah:700","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:701","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:702","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"ibnmajah:702","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","differs":true,"source":"external-db"}
+{"id":"ibnmajah:702","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","differs":true,"final":{"basis":"likely","verdict":"حسن صحيح","evidence":"قرينة الطبعة: الظاهر أن أحكام القاعدة الخارجية على ابن ماجه من تحقيقه الثاني. ولا ref هنا، فالقرينة أضعف. استنتاج لا نص"},"source":"external-db"}
 {"id":"ibnmajah:702","by":"busiri","text":"هذا إسناد صحيح رجاله ثقات؛ رواه أبو داود الطيالسي في مسنده عن عبيد الله بن عبد الرحمن الطائفي به، رواه البزار في مسنده: ثنا أحمد بن الوليد البزار، ثنا عبد العزيز بن عبد الله المدني، ثنا محمد بن عبد الله بن عبيد بن عمير، عن ابن أبي مليكة، عن عروة عن عائشة بإسناده ومتنه، وفيه محمد بن عبد الله وهو متروك، ورواه الحاكم في المستدرك من طريق أبي حمزة، عن عائشة، ومن طريقه رواه البيهقي في سننه الكبرى، وأصله في الصحيحين والترمذي والنسائي من حديث أبي برزة بلفظ: \"كان يكره النوم قبلها والحديث بعدها\".","isnad":"sahih","qualified":true,"ref":"مصباح الزجاجة (258).","source":"external-db"}
 {"id":"ibnmajah:703","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:703","by":"busiri","text":"هذا إسناد رجاله ثقات، ولا أعلم له علة، إلا أن عطاء بن السائب اختلط بآخره، ومحمد بن فضيل روى عنه بعد الاختلاط، ورواه البيهقي في سننه الكبرى من طريق خيثمة عمن سمع ابن مسعود بلفظ: \"لا سمر بعد العشاء إلا لمصل أو مسافر\"، ورواه أبو داود الطيالسي في مسنده عن همام، عن عطاء بن السائب به، وقال: \"جدب\" يعني: ذم وكره وعاب السمر بعد صلاة العتمة، ورواه أبو بكر بن أبي شيبة في مسنده، عن محمد بن فضيل به، ومتنه كلفظ الطيالسي، وكذا رواه أبو يعلى الموصلي: حدثنا هدبة بن خالد، ثنا همام، فذكره من حديث ابن عمر.","qualified":true,"ref":"مصباح الزجاجة (259).","source":"external-db"}
@@ -1354,7 +1354,7 @@
 {"id":"ibnmajah:732","by":"albani","text":"صحيح لغيره","hadith":"sahih","ref":"صحيح بما قبله ( 731 )"}
 {"id":"ibnmajah:732","by":"busiri","text":"هذا إسناد ضعيف؛ لاتفاقهم على ضعف معمر بن محمد بن عبيد الله وأبيه محمد، رواه الدارقطني عن أحمد بن عبد الله النحاس، عن عمر بن شبة، عن معمر به. وله شاهد من حديث ابن عمر، رواه أبو داود والنسائي وابن خزيمة في صحيحه والحاكم.","isnad":"daif","ref":"مصباح الزجاجة (272).","source":"external-db"}
 {"id":"ibnmajah:733","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"ibnmajah:733","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"ref":"صحيح ، الإرواء ( 245 ) ، الروض النضير ( 1064 ) ، صحيح أبي داود ( 547 )","source":"external-db"}
+{"id":"ibnmajah:733","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"حسن صحيح","evidence":"صحيح أبي داود (الأم) 547: «إسناده حسن صحيح على شرط مسلم». ولا يُعلم أيهما المتأخر"},"ref":"صحيح ، الإرواء ( 245 ) ، الروض النضير ( 1064 ) ، صحيح أبي داود ( 547 )","source":"external-db"}
 {"id":"ibnmajah:734","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:734","by":"busiri","text":"هذا إسناد فيه ابن أبي فروة، واسمه إسحاق بن عبد الله بن أبي فروة ضعيف، وكذلك عبد الجبار بن عمر، وهو في صحيح مسلم، وغيره ((د ت س)) من حديث أبي هريرة بلفظ: \"فقد عصى أبا القاسم صلى الله عليه وسلم\".","qualified":true,"ref":"مصباح الزجاجة (273).","source":"external-db"}
 {"id":"ibnmajah:734","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (8369).","source":"external-db"}
@@ -1461,7 +1461,7 @@
 {"id":"ibnmajah:788","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (5075).","source":"external-db"}
 {"id":"ibnmajah:789","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:789","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (5074).","source":"external-db"}
-{"id":"ibnmajah:790","by":"albani","text":"صحيح دون قوله أربعا وعشرين","hadith":"sahih","qualified":true}
+{"id":"ibnmajah:790","by":"albani","text":"صحيح دون قوله أربعا وعشرين","hadith":"sahih","qualified":true,"final":{"basis":"likely","verdict":"صحيح دون قوله «أربعا وعشرين»","evidence":"صحيح أبي داود (الأم) 563: «وقوله: \"أربعا وعشرين\"! منكر؛ لم أره إلا في هذه الرواية». ولا يُعلم أيهما المتأخر"}}
 {"id":"ibnmajah:790","by":"albani","text":"حسن - دون قوله : \" أو خمسا... \"","hadith":"hasan","qualified":true,"differs":true,"ref":"صحيح - دون قوله : \" أربعا و عشرين أو \" - ، صحيح أبي داود ( 563 ) ، التعليق الرغيب ( 1 / 152 )","source":"external-db"}
 {"id":"ibnmajah:790","by":"nawawi","text":"رواه أبو داود، والنسائي، وابن ماجه بإسناد صحيح، إلا عبد الله بن أبي بصير الراوي عن أبي، فسكتوا عنه، ولم يضعفه أبو داود، وأشار علي بن المديني، والبيهقي، وغيرهما إلى صحته.","isnad":"sahih","qualified":true,"ref":"الخلاصة (2/ 650).","source":"external-db"}
 {"id":"ibnmajah:791","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -1529,7 +1529,7 @@
 {"id":"ibnmajah:831","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:832","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:833","by":"albani","text":"شاذ والمحفوظ أنه كان يقرأ بهما في سنة المغرب","hadith":"shadh"}
-{"id":"ibnmajah:833","by":"albani","text":"منكر - و المحفوظ : أنه كان يقرأ بهما فى سنة المغرب","hadith":"munkar","qualified":true,"differs":true,"ref":"شاذ - و المحفوظ : أنه كان يقرأ بهما فى سنة المغرب - ، المشكاة ( 850 ) ، صفة الصلاة","source":"external-db"}
+{"id":"ibnmajah:833","by":"albani","text":"منكر - و المحفوظ : أنه كان يقرأ بهما فى سنة المغرب","hadith":"munkar","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"منكر، والمحفوظ أنه كان يقرأ بهما في سنة المغرب","evidence":"قرينة الطبعة: ref القاعدة الخارجية يبدأ بحكم الطبعة، وحكمها غيره، فالظاهر أنه من تحقيقه الثاني لابن ماجه. استنتاج لا نص"},"ref":"شاذ - و المحفوظ : أنه كان يقرأ بهما فى سنة المغرب - ، المشكاة ( 850 ) ، صفة الصلاة","source":"external-db"}
 {"id":"ibnmajah:834","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:835","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:836","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -1602,7 +1602,7 @@
 {"id":"ibnmajah:875","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:876","by":"albani","text":"صحيح لغيره","hadith":"sahih","also":["صحيح بما بعده"],"ref":"صحيح بما قبله ( 875 )"}
 {"id":"ibnmajah:877","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"ibnmajah:877","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"differs":true,"ref":"حسن صحيح ، صحيح أبي داود ( 793 و 794 )","source":"external-db"}
+{"id":"ibnmajah:877","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"صحيح","evidence":"قرينة الطبعة: ref القاعدة الخارجية يبدأ بحكم الطبعة، وحكمها غيره، فالظاهر أنه من تحقيقه الثاني لابن ماجه. استنتاج لا نص"},"ref":"حسن صحيح ، صحيح أبي داود ( 793 و 794 )","source":"external-db"}
 {"id":"ibnmajah:877","by":"busiri","text":"تقدم الكلام على هذا الإسناد في باب المشي إلى الصلاة [292]، رواه الحاكم في المستدرك، من طريق عبد الله بن أبي بكر، عن سعيد بن المسيب، ومن طريقه رواه البيهقي في الكبرى.","ref":"مصباح الزجاجة (326).","source":"external-db"}
 {"id":"ibnmajah:878","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:879","by":"albani","text":"ضعيف","hadith":"daif","also":["ضعيف عدا الدعاء فهو صحيح"]}
@@ -2273,7 +2273,7 @@
 {"id":"ibnmajah:1261","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:1261","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (2016)٠","source":"external-db"}
 {"id":"ibnmajah:1262","by":"albani","text":"ضعيف","hadith":"daif"}
-{"id":"ibnmajah:1262","by":"albani","text":"منكر بزيادة : \"فإذا تجلى...\" إلخ.","hadith":"munkar","qualified":true,"differs":true,"ref":"ضعيف - جزء الكسوف - ، المشكاة ( 1493 ) ، الإرواء ( 3 / 131 ) ، التعليق على ابن خزيمة ( 1402 - 1404 ) ، تمام المنة ، التعليق على التنكيل ( 2 / 390 )","source":"external-db"}
+{"id":"ibnmajah:1262","by":"albani","text":"منكر بزيادة : \"فإذا تجلى...\" إلخ.","hadith":"munkar","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"منكر بزيادة «فإذا تجلى...» إلخ","evidence":"قرينة الطبعة: ref القاعدة الخارجية يبدأ بحكم الطبعة، وحكمها غيره، فالظاهر أنه من تحقيقه الثاني لابن ماجه. استنتاج لا نص"},"ref":"ضعيف - جزء الكسوف - ، المشكاة ( 1493 ) ، الإرواء ( 3 / 131 ) ، التعليق على ابن خزيمة ( 1402 - 1404 ) ، تمام المنة ، التعليق على التنكيل ( 2 / 390 )","source":"external-db"}
 {"id":"ibnmajah:1262","by":"ibnhajar","text":"رواه أحمد، والنسائي، وابن ماجه، وصححه ابن خزيمة وابن حبان.","ref":"الفتح (528/2).","source":"external-db"}
 {"id":"ibnmajah:1263","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:1264","by":"albani","text":"ضعيف","hadith":"daif"}
@@ -2781,9 +2781,9 @@
 {"id":"ibnmajah:1550","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:1550","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (6819).","source":"external-db"}
 {"id":"ibnmajah:1551","by":"albani","text":"ضعيف","hadith":"daif"}
-{"id":"ibnmajah:1551","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","differs":true,"source":"external-db"}
+{"id":"ibnmajah:1551","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","differs":true,"final":{"basis":"likely","verdict":"ضعيف جدا","evidence":"قرينة الطبعة: الظاهر أن أحكام القاعدة الخارجية على ابن ماجه من تحقيقه الثاني. ولا ref هنا، فالقرينة أضعف. استنتاج لا نص"},"source":"external-db"}
 {"id":"ibnmajah:1552","by":"albani","text":"ضعيف","hadith":"daif"}
-{"id":"ibnmajah:1552","by":"albani","text":"منكر","hadith":"munkar","qualified":true,"differs":true,"ref":"ضعيف الأحكام ( 150 )","source":"external-db"}
+{"id":"ibnmajah:1552","by":"albani","text":"منكر","hadith":"munkar","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"منكر","evidence":"قرينة الطبعة: ref القاعدة الخارجية يبدأ بحكم الطبعة، وحكمها غيره، فالظاهر أنه من تحقيقه الثاني لابن ماجه. استنتاج لا نص"},"ref":"ضعيف الأحكام ( 150 )","source":"external-db"}
 {"id":"ibnmajah:1553","by":"albani","text":"ضعيف","hadith":"daif"}
 {"id":"ibnmajah:1554","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:1554","by":"nawawi","text":"رواه أبو داود، والترمذي، والنسائي، وابن ماجه، والبيهقي، وغيرهم من رواية ابن عباس، وإسناده ضعيف؛ لأن مداره على عبد الأعلى بن عامر وهو ضعيف عند أهل الحديث، ورواه الإمام أحمد بن حنبل، وابن ماجه أيضا من رواية جرير بن عبد الله البجلي، وإسناده أيضا ضعيف.","isnad":"daif","ref":"المجموع (5/ 286). | الخلاصة (2/ 1012، 1013).","source":"external-db"}
@@ -3022,7 +3022,7 @@
 {"id":"ibnmajah:1693","by":"iraqi","text":"أخرجه ابن ماجه من حديث ابن عباس وقد تقدم.","ref":"المغني (1287).","source":"external-db"}
 {"id":"ibnmajah:1693","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (986).","source":"external-db"}
 {"id":"ibnmajah:1694","by":"albani","text":"حسن","hadith":"hasan"}
-{"id":"ibnmajah:1694","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"source":"external-db"}
+{"id":"ibnmajah:1694","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"final":{"basis":"likely","verdict":"صحيح","evidence":"صحيح سنن النسائي 2035: «(صحيح): ق». ولا يُعلم أيهما المتأخر"},"source":"external-db"}
 {"id":"ibnmajah:1695","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:1695","by":"albani","text":"حسن الإسناد","isnad":"hasan","ref":"صحيح ، صحيح أبي داود ( 2032 ) ، الإرواء ( 4 / 31 )","source":"external-db"}
 {"id":"ibnmajah:1696","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -3033,7 +3033,7 @@
 {"id":"ibnmajah:1700","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:1700","by":"nawawi","text":"رواه أبو داود، والترمذي، والنسائي، وابن ماجه، والبيهقي، وغيرهم بأسانيد كثيرة الاختلاف، وروي مرفوعا وموقوفا من رواية الزهري، عن سالم بن عبد الله بن عمر، عن أبيه، عن أخته حفصة، وإسناده صحيح في كثير من الطرق فيعتمد عليه، ولا يضر كون بعض طرقه ضعيفا، أو موقوفا، فإن الثقة الواصل له مرفوعا معه زيادة علم، فيجب قبولها.","isnad":"sahih","qualified":true,"ref":"المجموع (6/ 289).","source":"external-db"}
 {"id":"ibnmajah:1701","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"ibnmajah:1701","by":"albani","text":"حسن","hadith":"hasan","qualified":true,"differs":true,"ref":"حسن صحيح الصحيح أيضا ( 2119 )","source":"external-db"}
+{"id":"ibnmajah:1701","by":"albani","text":"حسن","hadith":"hasan","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"حسن","evidence":"قرينة الطبعة: ref القاعدة الخارجية يبدأ بحكم الطبعة، وحكمها غيره، فالظاهر أنه من تحقيقه الثاني لابن ماجه. استنتاج لا نص. ووافق حكمَ الطبعة كتابٌ آخر له"},"ref":"حسن صحيح الصحيح أيضا ( 2119 )","source":"external-db"}
 {"id":"ibnmajah:1701","by":"suyuti","text":"رمز له بالضعف.","hadith":"daif","ref":"الجامع الصغير (2602).","source":"external-db"}
 {"id":"ibnmajah:1702","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:1703","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -3166,7 +3166,7 @@
 {"id":"ibnmajah:1789","by":"nawawi","text":"ضعيف جدا، لا يعرف، قال البيهقي في السنن الكبير: والذي يرويه أصحابنا في التعاليق: ليس في المال حق سوى الزكاة، لا أحفظ فيه إسنادا، رواه ابن ماجه لكن بسند ضعيف.","general":"daif_jiddan","ref":"المجموع (5/ 332).","source":"external-db"}
 {"id":"ibnmajah:1789","by":"suyuti","text":"رمز له بالضعف.","hadith":"daif","ref":"الجامع الصغير (7641).","source":"external-db"}
 {"id":"ibnmajah:1790","by":"albani","text":"حسن","hadith":"hasan"}
-{"id":"ibnmajah:1790","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"differs":true,"ref":"حسن ، صحيح أبي داود ( 1404 )","source":"external-db"}
+{"id":"ibnmajah:1790","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"صحيح","evidence":"صحيح أبي داود (الأم) 1406: «حديث صحيح. رواه عبد الرزاق بسند صحيح». ولا يُعلم أيهما المتأخر"},"ref":"حسن ، صحيح أبي داود ( 1404 )","source":"external-db"}
 {"id":"ibnmajah:1791","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:1792","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:1792","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (9886).","source":"external-db"}
@@ -3182,7 +3182,7 @@
 {"id":"ibnmajah:1799","by":"albani","text":"حسن","hadith":"hasan"}
 {"id":"ibnmajah:1800","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:1801","by":"albani","text":"حسن","hadith":"hasan"}
-{"id":"ibnmajah:1801","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"differs":true,"ref":"حسن ، صحيح أبي داود ( 1409 )","source":"external-db"}
+{"id":"ibnmajah:1801","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"صحيح","evidence":"قرينة الطبعة: ref القاعدة الخارجية يبدأ بحكم الطبعة، وحكمها غيره، فالظاهر أنه من تحقيقه الثاني لابن ماجه. استنتاج لا نص. ووافق حكمَ الطبعة كتابٌ آخر له"},"ref":"حسن ، صحيح أبي داود ( 1409 )","source":"external-db"}
 {"id":"ibnmajah:1802","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:1803","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:1803","by":"ibnhajar","text":"صححه ابن حبان، والحاكم.","ref":"الفتح (324/3).","source":"external-db"}
@@ -4126,7 +4126,7 @@
 {"id":"ibnmajah:2473","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:2473","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (3485).","source":"external-db"}
 {"id":"ibnmajah:2474","by":"albani","text":"ضعيف","hadith":"daif"}
-{"id":"ibnmajah:2474","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","qualified":true,"differs":true,"ref":"ضعيف ، المشكاة ( 3007 ) ، الضعيفة ( 120 )","source":"external-db"}
+{"id":"ibnmajah:2474","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"ضعيف جدا","evidence":"قرينة الطبعة: ref القاعدة الخارجية يبدأ بحكم الطبعة، وحكمها غيره، فالظاهر أنه من تحقيقه الثاني لابن ماجه. استنتاج لا نص. ووافق حكمَ الطبعة كتابٌ آخر له"},"ref":"ضعيف ، المشكاة ( 3007 ) ، الضعيفة ( 120 )","source":"external-db"}
 {"id":"ibnmajah:2475","by":"albani","text":"حسن","hadith":"hasan"}
 {"id":"ibnmajah:2476","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:2477","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -4300,7 +4300,7 @@
 {"id":"ibnmajah:2606","by":"suyuti","text":"رمز له بالضعف.","hadith":"daif","ref":"الجامع الصغير (6235).","source":"external-db"}
 {"id":"ibnmajah:2607","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:2608","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"ibnmajah:2608","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"differs":true,"ref":"حسن صحيح ، الإرواء ( 8 / 21 - 22 )","source":"external-db"}
+{"id":"ibnmajah:2608","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"صحيح","evidence":"قرينة الطبعة: ref القاعدة الخارجية يبدأ بحكم الطبعة، وحكمها غيره، فالظاهر أنه من تحقيقه الثاني لابن ماجه. استنتاج لا نص"},"ref":"حسن صحيح ، الإرواء ( 8 / 21 - 22 )","source":"external-db"}
 {"id":"ibnmajah:2609","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:2610","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:2610","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (8370).","source":"external-db"}
@@ -4531,7 +4531,7 @@
 {"id":"ibnmajah:2779","by":"albani","text":"ضعيف","hadith":"daif"}
 {"id":"ibnmajah:2780","by":"albani","text":"موضوع","hadith":"mawdu"}
 {"id":"ibnmajah:2781","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"ibnmajah:2781","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"ref":"صحيح ، الإرواء ( 5 / 20 - 21 )","source":"external-db"}
+{"id":"ibnmajah:2781","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"حسن صحيح","evidence":"قرينة الطبعة: ref القاعدة الخارجية يبدأ بحكم الطبعة، وحكمها غيره، فالظاهر أنه من تحقيقه الثاني لابن ماجه. استنتاج لا نص"},"ref":"صحيح ، الإرواء ( 5 / 20 - 21 )","source":"external-db"}
 {"id":"ibnmajah:2781","by":"iraqi","text":"أخرجه النسائي، وابن ماجه، والحاكم من حديث معاوية بن جاهمة: أن جاهمة أتى النبي، قال الحاكم: صحيح الإسناد.","ref":"المغني (2066).","source":"external-db"}
 {"id":"ibnmajah:2782","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:2782","by":"iraqi","text":"أخرجه أبو داود، والنسائي، وابن ماجه، والحاكم من حديث عبد الله بن عمرو، وقال: صحيح الإسناد.","ref":"المغني (2067).","source":"external-db"}
@@ -4736,7 +4736,7 @@
 {"id":"ibnmajah:2926","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:2927","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:2928","by":"albani","text":"ضعيف","hadith":"daif"}
-{"id":"ibnmajah:2928","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"source":"external-db"}
+{"id":"ibnmajah:2928","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"final":{"basis":"likely","verdict":"صحيح","evidence":"صحيح سنن النسائي 2533: «(صحيح بما قبله)». ولا يُعلم أيهما المتأخر"},"source":"external-db"}
 {"id":"ibnmajah:2929","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:2930","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:2931","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -4800,7 +4800,7 @@
 {"id":"ibnmajah:2982","by":"albani","text":"ضعيف","hadith":"daif"}
 {"id":"ibnmajah:2983","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:2984","by":"albani","text":"ضعيف","hadith":"daif"}
-{"id":"ibnmajah:2984","by":"albani","text":"منكر","hadith":"munkar","qualified":true,"differs":true,"ref":"ضعيف ، ضعيف أبي داود ( 315 )","source":"external-db"}
+{"id":"ibnmajah:2984","by":"albani","text":"منكر","hadith":"munkar","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"منكر","evidence":"قرينة الطبعة: ref القاعدة الخارجية يبدأ بحكم الطبعة، وحكمها غيره، فالظاهر أنه من تحقيقه الثاني لابن ماجه. استنتاج لا نص. ووافق حكمَ الطبعة كتابٌ آخر له"},"ref":"ضعيف ، ضعيف أبي داود ( 315 )","source":"external-db"}
 {"id":"ibnmajah:2984","by":"nawawi","text":"رواه أبو داود، والنسائي، وابن ماجه، وغيرهم، وإسناده صحيح، إلا الحارث بن بلال، ولم أر في الحرث جرحا ولا تعديلا، وقد رواه أبو داود، ولم يضعفه، وقد ذكرنا مرات أن ما لم يضعفه أبو داود فهو حديث حسن عنده، إلا أن يوجد فيه ما يقتضي ضعفه، وقال الإمام أحمد بن حنبل: هذا الحديث لا يثبت عندي، ولا أقول به، قال: وقد روى الفسخ أحد عشر صحابيا، فأين يقع الحارث بن بلال منهم.","isnad":"sahih","qualified":true,"ref":"المجموع (7/ 168).","source":"external-db"}
 {"id":"ibnmajah:2985","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:2986","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -4975,7 +4975,7 @@
 {"id":"ibnmajah:3112","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (8404).","source":"external-db"}
 {"id":"ibnmajah:3113","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:3114","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"ibnmajah:3114","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","differs":true,"source":"external-db"}
+{"id":"ibnmajah:3114","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","differs":true,"final":{"basis":"likely","verdict":"حسن صحيح","evidence":"قرينة الطبعة: الظاهر أن أحكام القاعدة الخارجية على ابن ماجه من تحقيقه الثاني. ولا ref هنا، فالقرينة أضعف. استنتاج لا نص"},"source":"external-db"}
 {"id":"ibnmajah:3114","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (8389).","source":"external-db"}
 {"id":"ibnmajah:3115","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan"}
 {"id":"ibnmajah:3116","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -5584,17 +5584,17 @@
 {"id":"ibnmajah:3533","by":"suyuti","text":"رمز له بالضعف.","hadith":"daif","ref":"الجامع الصغير (4007).","source":"external-db"}
 {"id":"ibnmajah:3534","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:3535","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"ibnmajah:3535","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"ref":"( التحقيق الأول ) حسن صحيح ، ( التحقيق الثانى ) صحيح ( التحقيق الأول ) الكلم الطيب ( 248 )","source":"external-db"}
+{"id":"ibnmajah:3535","by":"albani","text":"صحيح","hadith":"sahih","differs":true,"final":{"basis":"likely","verdict":"صحيح","evidence":"القاعدة الخارجية تذكر في ref التحقيقين معًا، وحكمها هو الثاني. استنتاج لا نص"},"ref":"( التحقيق الأول ) حسن صحيح ، ( التحقيق الثانى ) صحيح ( التحقيق الأول ) الكلم الطيب ( 248 )","source":"external-db"}
 {"id":"ibnmajah:3535","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (1325).","source":"external-db"}
 {"id":"ibnmajah:3536","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"ibnmajah:3536","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"ref":"صحيح الظلال ( 269 ) ، الصحيحة ( 786 )","source":"external-db"}
+{"id":"ibnmajah:3536","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"حسن صحيح","evidence":"قرينة الطبعة: ref القاعدة الخارجية يبدأ بحكم الطبعة، وحكمها غيره، فالظاهر أنه من تحقيقه الثاني لابن ماجه. استنتاج لا نص"},"ref":"صحيح الظلال ( 269 ) ، الصحيحة ( 786 )","source":"external-db"}
 {"id":"ibnmajah:3536","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (7101).","source":"external-db"}
 {"id":"ibnmajah:3537","by":"albani","text":"صحيح","hadith":"sahih","source":"external-db"}
 {"id":"ibnmajah:3538","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:3539","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:3540","by":"albani","text":"صحيح دون قوله ذلك القدر","hadith":"sahih","qualified":true}
 {"id":"ibnmajah:3541","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"ibnmajah:3541","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"ref":"صحيح ، الصحيحة ( 971 )","source":"external-db"}
+{"id":"ibnmajah:3541","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"حسن صحيح","evidence":"قرينة الطبعة: ref القاعدة الخارجية يبدأ بحكم الطبعة، وحكمها غيره، فالظاهر أنه من تحقيقه الثاني لابن ماجه. استنتاج لا نص"},"ref":"صحيح ، الصحيحة ( 971 )","source":"external-db"}
 {"id":"ibnmajah:3542","by":"albani","text":"ضعيف","hadith":"daif"}
 {"id":"ibnmajah:3542","by":"iraqi","text":"لم أجده هكذا، والمعروف أكله مع مجذوم، رواه أبو داود، والترمذي، وقال: غريب، وابن ماجه من حديث جابر كما تقدم.","ref":"المغني (3484).","source":"external-db"}
 {"id":"ibnmajah:3542","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (6383).","source":"external-db"}
@@ -5608,7 +5608,7 @@
 {"id":"ibnmajah:3547","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (7403).","source":"external-db"}
 {"id":"ibnmajah:3548","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:3549","by":"albani","text":"ضعيف","hadith":"daif"}
-{"id":"ibnmajah:3549","by":"albani","text":"منكر","hadith":"munkar","differs":true,"source":"external-db"}
+{"id":"ibnmajah:3549","by":"albani","text":"منكر","hadith":"munkar","differs":true,"final":{"basis":"likely","verdict":"منكر","evidence":"قرينة الطبعة: الظاهر أن أحكام القاعدة الخارجية على ابن ماجه من تحقيقه الثاني. ولا ref هنا، فالقرينة أضعف. استنتاج لا نص"},"source":"external-db"}
 {"id":"ibnmajah:3550","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:3551","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:3552","by":"albani","text":"ضعيف الإسناد","isnad":"daif"}
@@ -5723,10 +5723,10 @@
 {"id":"ibnmajah:3631","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:3632","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:3633","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"ibnmajah:3633","by":"albani","text":"حسن","hadith":"hasan","qualified":true,"differs":true,"ref":"صحيح مختصر الشمائل ( 25 )","source":"external-db"}
+{"id":"ibnmajah:3633","by":"albani","text":"حسن","hadith":"hasan","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"حسن","evidence":"قرينة الطبعة: ref القاعدة الخارجية يبدأ بحكم الطبعة، وحكمها غيره، فالظاهر أنه من تحقيقه الثاني لابن ماجه. استنتاج لا نص"},"ref":"صحيح مختصر الشمائل ( 25 )","source":"external-db"}
 {"id":"ibnmajah:3634","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:3635","by":"albani","text":"حسن","hadith":"hasan"}
-{"id":"ibnmajah:3635","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"ref":"حسن ، المشكاة ( 4460 ) ، مختصر الشمائل ( 22 )","source":"external-db"}
+{"id":"ibnmajah:3635","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"حسن صحيح","evidence":"قرينة الطبعة: ref القاعدة الخارجية يبدأ بحكم الطبعة، وحكمها غيره، فالظاهر أنه من تحقيقه الثاني لابن ماجه. استنتاج لا نص"},"ref":"حسن ، المشكاة ( 4460 ) ، مختصر الشمائل ( 22 )","source":"external-db"}
 {"id":"ibnmajah:3635","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (6488).","source":"external-db"}
 {"id":"ibnmajah:3636","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:3636","by":"albani","text":"صحيح الإسناد","isnad":"sahih","source":"external-db"}
@@ -5745,13 +5745,13 @@
 {"id":"ibnmajah:3647","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:3647","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (6966).","source":"external-db"}
 {"id":"ibnmajah:3648","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"ibnmajah:3648","by":"albani","text":"شاذ","hadith":"shadh","differs":true,"source":"external-db"}
+{"id":"ibnmajah:3648","by":"albani","text":"شاذ","hadith":"shadh","differs":true,"final":{"basis":"likely","verdict":"شاذ بلفظ «الخنصر والإبهام»، والصحيح بلفظ السبابة أو الوسطى","evidence":"السلسلة الضعيفة 5499: «شاذ بهذا اللفظ أخرجه ابن ماجه (3648)». ولا يُعلم أيهما المتأخر"},"source":"external-db"}
 {"id":"ibnmajah:3649","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:3649","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (9758).","source":"external-db"}
 {"id":"ibnmajah:3650","by":"albani","text":"صحيح لغيره","hadith":"sahih","ref":"صحيح بما قبله ( 3649 ) ، و ما بعده ( 3651 ) ، ضعيف أبي داود ( 29 )"}
 {"id":"ibnmajah:3650","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (2127).","source":"external-db"}
 {"id":"ibnmajah:3651","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"ibnmajah:3651","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"ref":"صحيح - حسن صحيح آداب الزفاف ( 102 - 108 )","source":"external-db"}
+{"id":"ibnmajah:3651","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"حسن صحيح","evidence":"قرينة الطبعة: ref القاعدة الخارجية يبدأ بحكم الطبعة، وحكمها غيره، فالظاهر أنه من تحقيقه الثاني لابن ماجه. استنتاج لا نص"},"ref":"صحيح - حسن صحيح آداب الزفاف ( 102 - 108 )","source":"external-db"}
 {"id":"ibnmajah:3652","by":"albani","text":"ضعيف","hadith":"daif"}
 {"id":"ibnmajah:3653","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih"}
 {"id":"ibnmajah:3654","by":"albani","text":"صحيح","hadith":"sahih"}
@@ -5782,7 +5782,7 @@
 {"id":"ibnmajah:3670","by":"albani","text":"حسن","hadith":"hasan"}
 {"id":"ibnmajah:3670","by":"iraqi","text":"أخرجه ابن ماجه، والحاكم وقال: صحيح الإسناد.","ref":"المغني (1535).","source":"external-db"}
 {"id":"ibnmajah:3671","by":"albani","text":"ضعيف","hadith":"daif"}
-{"id":"ibnmajah:3671","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","qualified":true,"differs":true,"ref":"ضعيف ، التعليق الرغيب ( 3 / 87 ) ، الضعيفة ( 1649 ) // ضعيف الجامع ( 1133 ) //","source":"external-db"}
+{"id":"ibnmajah:3671","by":"albani","text":"ضعيف جدا","hadith":"daif_jiddan","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"ضعيف جدا","evidence":"السلسلة الضعيفة 1649: «ضعيف جدا. رواه ابن ماجة (3671)». ولا يُعلم أيهما المتأخر"},"ref":"ضعيف ، التعليق الرغيب ( 3 / 87 ) ، الضعيفة ( 1649 ) // ضعيف الجامع ( 1133 ) //","source":"external-db"}
 {"id":"ibnmajah:3671","by":"suyuti","text":"رمز له بالضعف.","hadith":"daif","ref":"الجامع الصغير (1419).","source":"external-db"}
 {"id":"ibnmajah:3672","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:3672","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (8979).","source":"external-db"}
@@ -5931,13 +5931,13 @@
 {"id":"ibnmajah:3762","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (9007).","source":"external-db"}
 {"id":"ibnmajah:3763","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:3764","by":"albani","text":"حسن","hadith":"hasan"}
-{"id":"ibnmajah:3764","by":"albani","text":"صحيح بما بعده","hadith":"sahih","qualified":true,"differs":true,"ref":"حسن ، المشكاة ( 4506 )","source":"external-db"}
+{"id":"ibnmajah:3764","by":"albani","text":"صحيح بما بعده","hadith":"sahih","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"صحيح بما بعده","evidence":"صحيح الجامع 3724: «(صحيح) ... [د ه] عن أبي هريرة [ه] عن أنس وعثمان وعائشة». ولا يُعلم أيهما المتأخر"},"ref":"حسن ، المشكاة ( 4506 )","source":"external-db"}
 {"id":"ibnmajah:3764","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (4919).","source":"external-db"}
 {"id":"ibnmajah:3765","by":"albani","text":"حسن","hadith":"hasan"}
-{"id":"ibnmajah:3765","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"ref":"حسن ، المشكاة ( 4506 )","source":"external-db"}
+{"id":"ibnmajah:3765","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"حسن صحيح","evidence":"صحيح موارد الظمآن 1683: «حسن صحيح - \"المشكاة\" (4506)». ولا يُعلم أيهما المتأخر"},"ref":"حسن ، المشكاة ( 4506 )","source":"external-db"}
 {"id":"ibnmajah:3765","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (4919).","source":"external-db"}
 {"id":"ibnmajah:3766","by":"albani","text":"حسن لغيره","hadith":"hasan"}
-{"id":"ibnmajah:3766","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"differs":true,"ref":"حسن بما قبله ( 3765 )","source":"external-db"}
+{"id":"ibnmajah:3766","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"صحيح","evidence":"صحيح الجامع 3724: «(صحيح) ... [د ه] عن أبي هريرة [ه] عن أنس وعثمان وعائشة». ولا يُعلم أيهما المتأخر"},"ref":"حسن بما قبله ( 3765 )","source":"external-db"}
 {"id":"ibnmajah:3766","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (4919).","source":"external-db"}
 {"id":"ibnmajah:3767","by":"albani","text":"حسن لغيره","hadith":"hasan","ref":"حسن بما قبله ( 3766 )"}
 {"id":"ibnmajah:3767","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (4919).","source":"external-db"}
@@ -6099,7 +6099,7 @@
 {"id":"ibnmajah:3859","by":"albani","text":"ضعيف","hadith":"daif"}
 {"id":"ibnmajah:3859","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (1498).","source":"external-db"}
 {"id":"ibnmajah:3860","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih"}
-{"id":"ibnmajah:3860","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"differs":true,"ref":"حسن صحيح ، المشكاة ( 2288 / التحقيق الثاني )","source":"external-db"}
+{"id":"ibnmajah:3860","by":"albani","text":"صحيح","hadith":"sahih","qualified":true,"differs":true,"final":{"basis":"likely","verdict":"صحيح","evidence":"قرينة الطبعة: ref القاعدة الخارجية يبدأ بحكم الطبعة، وحكمها غيره، فالظاهر أنه من تحقيقه الثاني لابن ماجه. استنتاج لا نص"},"ref":"حسن صحيح ، المشكاة ( 2288 / التحقيق الثاني )","source":"external-db"}
 {"id":"ibnmajah:3860","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (2353).","source":"external-db"}
 {"id":"ibnmajah:3861","by":"albani","text":"صحيح دون عد الأسماء","hadith":"sahih","qualified":true}
 {"id":"ibnmajah:3861","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (2369).","source":"external-db"}
@@ -6854,7 +6854,7 @@
 {"id":"ibnmajah:4322","by":"albani","text":"صحيح دون قوله : \" و فضيلة ... \"","hadith":"sahih","qualified":true,"differs":true,"ref":"ضعيف - بهذا التمام ، و صحيح دون قوله : \" و فضيلة ... \" - ، الصحيحة ( 1601 )","source":"external-db"}
 {"id":"ibnmajah:4322","by":"suyuti","text":"رمز له بالحسن.","hadith":"hasan","ref":"الجامع الصغير (2088)٠","source":"external-db"}
 {"id":"ibnmajah:4323","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"ibnmajah:4323","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"source":"external-db"}
+{"id":"ibnmajah:4323","by":"albani","text":"ضعيف","hadith":"daif","differs":true,"final":{"basis":"likely","verdict":"ضعيف، إلا جملته الأولى «أكثر من مضر» فصحيحة لغيرها","evidence":"ضعيف الترغيب والترهيب 2168: «[ضعيف]». وجملته الأولى في صحيح الترغيب والترهيب 2005: [صحيح لغيره]. ولا يُعلم أيهما المتأخر"},"source":"external-db"}
 {"id":"ibnmajah:4324","by":"albani","text":"ضعيف وصح مختصرا دون ذكر قوله ثم يبكون الدم إلى كهيئة الأخدود","hadith":"daif","qualified":true,"also":["ضعيف - و ، الصحيح مختصرا دون ذكر قوله : \" ثم يبكون الدم ... \" إلى \" كهيئة الأخدود \""],"ref":"ضعيف - و ، الصحيحة مختصرا دون ذكر قوله : \" ثم يبكون الدم ... \" إلى \" كهيئة الأخدود \" - ، الصحيحة ( 1679 )"}
 {"id":"ibnmajah:4324","by":"iraqi","text":"أخرجه ابن ماجه من رواية يزيد الرقاشي عن أنس، والرقاشي ضعيف.","ref":"المغني (4549).","source":"external-db"}
 {"id":"ibnmajah:4325","by":"albani","text":"ضعيف","hadith":"daif"}
@@ -6875,7 +6875,7 @@
 {"id":"ibnmajah:4334","by":"albani","text":"صحيح","hadith":"sahih"}
 {"id":"ibnmajah:4334","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (6466).","source":"external-db"}
 {"id":"ibnmajah:4335","by":"albani","text":"صحيح","hadith":"sahih"}
-{"id":"ibnmajah:4335","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","differs":true,"source":"external-db"}
+{"id":"ibnmajah:4335","by":"albani","text":"حسن صحيح","hadith":"hasan_sahih","differs":true,"final":{"basis":"likely","verdict":"حسن صحيح","evidence":"قرينة الطبعة: الظاهر أن أحكام القاعدة الخارجية على ابن ماجه من تحقيقه الثاني. ولا ref هنا، فالقرينة أضعف. استنتاج لا نص"},"source":"external-db"}
 {"id":"ibnmajah:4335","by":"suyuti","text":"رمز له بالصحة.","hadith":"sahih","ref":"الجامع الصغير (2318).","source":"external-db"}
 {"id":"ibnmajah:4336","by":"albani","text":"ضعيف","hadith":"daif"}
 {"id":"ibnmajah:4336","by":"iraqi","text":"أخرجه الترمذي، وابن ماجه من حديث أبي هريرة، وفيه عبد الحميد بن حبيب بن أبي العشرين مختلف فيه، وقال الترمذي: لا نعرفه إلا من هذا الوجه، قال: وقد روى سويد بن عمرو عن الأوزاعي شيئا من هذا.","ref":"المغني (2210).","source":"external-db"}

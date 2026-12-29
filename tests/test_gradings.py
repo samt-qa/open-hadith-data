@@ -198,8 +198,8 @@ class Files(unittest.TestCase):
         want = {i: {k: f["final"][k] for k in ("basis", "verdict", "evidence")} for i, f in load_finals().items() if "final" in f}
         got = [r for r in rows() if "final" in r]
         self.assertEqual({r["id"]: r["final"] for r in got}, want)
-        self.assertEqual((len(got), {r["by"] for r in got}), (149, {"albani"}))
-        self.assertEqual(Counter(f["basis"] for f in want.values()), {"stated": 48, "later-work": 74, "likely": 27})
+        self.assertEqual((len(got), {r["by"] for r in got}), (201, {"albani"}))
+        self.assertEqual(Counter(f["basis"] for f in want.values()), {"stated": 51, "later-work": 74, "likely": 76})
         his = defaultdict(list)
         for r in rows():
             if r["by"] == "albani" and r["id"] in load_finals():
@@ -225,6 +225,11 @@ class Files(unittest.TestCase):
         L = [{"id": "x:1", "by": "albani", "hadith": "daif"}, {"id": "x:1", "by": "albani", "hadith": "sahih", "source": "external-db"}]
         mark_final({**f, "final": {**f["final"], "row": "external"}}, L)
         self.assertEqual(["final" in o for o in L], [False, True])
+        L[1].pop("final")
+        mark_final({**f, "final": {**f["final"], "row": "edition"}}, L)
+        self.assertEqual(["final" in o for o in L], [True, False])
+        with self.assertRaises(SystemExit):
+            mark_final({**f, "final": {**f["final"], "row": "own"}}, L)
 
     def test_rulings_put_on_the_neighbour_are_moved_back(self):
         """وضعت القاعدة حكم الحديث على جاره. ولا يبقى بعد التصحيح حكم يخالفه."""
@@ -235,7 +240,19 @@ class Files(unittest.TestCase):
                 self.assertNotIn("differs", r, r["id"])
         self.assertEqual(got, {"nasai:1251": {"daif"}, "nasai:1252": {"sahih"}, "nasai:5462": {"sahih"}, "nasai:5463": {"daif"}, "nasai:3857": {"daif"}, "nasai:3858": {"sahih"},
                                "abudawud:3808": {"sahih"}, "abudawud:3809": {"daif"}, "abudawud:3810": {"daif"},
+                               "abudawud:671": {"sahih"}, "abudawud:767": {"hasan"}, "abudawud:768": {"hasan"}, "abudawud:1404": {"sahih"}, "abudawud:1405": {"sahih"},
+                               "abudawud:1008": {"sahih", None}, "abudawud:1009": {"sahih", None}, "abudawud:1010": {"sahih", None}, "abudawud:1011": {"shadh", None}, "abudawud:1013": {"sahih", None},
+                               "abudawud:1471": {"hasan_sahih"}, "abudawud:2245": {"sahih"}, "abudawud:4388": {"sahih"},
                                "tirmidhi:1144": {"daif"}, "tirmidhi:1322": {"daif"}, "tirmidhi:2392": {"sahih"}})
+
+    def test_ruling_moved_to_its_hadith_is_the_one_our_edition_has_there(self):
+        his = defaultdict(set)
+        for r in rows():
+            if r["by"] == "albani":
+                his[r["id"]] |= {key(x) for x in [r["text"], *r.get("also", [])]}
+        moves = [f for f in load_misplaced().values() if "move" in f]
+        self.assertEqual((len(moves), [f["ext"] for f in moves if key(f["from"]) not in his[f["move"]] or f["move"] in f.get("ids", [f["id"]])]), (7, []))
+        self.assertEqual([f["ext"] for f in moves if any(key(f["from"]) in his[i] for i in f.get("ids", [f["id"]]))], [])
 
     def test_reference_of_another_hadith_is_replaced(self):
         want = {f["id"]: f["to"] for f in load_references().values()}

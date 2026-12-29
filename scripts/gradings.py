@@ -179,9 +179,9 @@ def load_attribution():
 
 
 def load_misplaced():
-    """أحكام وضعتها القاعدة الخارجية على حديث وهي لجاره: {(رقم الحديث في القاعدة، والعالم): القيد}."""
+    """أحكام وضعتها القاعدة الخارجية على حديث وهي لجاره: {("misplaced"، رقم الحديث في القاعدة، والعالم، والعبارة): القيد}."""
     data = json.loads((ROOT / "decisions" / "grading-fixes.json").read_text(encoding="utf-8"))
-    return {(f["ext"], f["by"]): f for f in data["misplaced"]["fixes"]}
+    return {("misplaced", f["ext"], f["by"], f["from"]): f for f in data["misplaced"]["fixes"]}
 
 
 def load_references():
@@ -194,12 +194,15 @@ def read_external(path, moved, seen=None):
     """أحكام ملف من external/ بعد تصحيح النسبة والموضع. ولا يُمس الملف نفسه، فهو على ما في القاعدة. و`seen` يجمع ما طُبّق من القيود."""
     out, misplaced, references = read_gz(path), load_misplaced(), load_references()
     for r in out:
-        k = r["ext"], r["by"]
+        k = "misplaced", r["ext"], r["by"], r["text"]
         if k in misplaced:
             f = misplaced[k]
-            if r["ids"] != f.get("ids", [f["id"]]) or r["text"] != f["from"]:
+            if r["ids"] != f.get("ids", [f["id"]]):
                 sys.exit(f"خطأ: قيد الموضع لا يطابق الحكم: {k}")
-            r["text"] = f["to"]
+            if "move" in f:   # حكم حديث آخر: يُنقل إليه
+                r["ids"] = [f["move"]]
+            else:
+                r["text"] = f["to"]
             if seen is not None:
                 seen.add(k)
         k = "ref", r["ext"], r["by"]
@@ -478,7 +481,7 @@ def mark_final(f, rows):
             o["differs"] = True
     if "final" in f:
         want = f["final"]["row"]
-        hit = [o for o in his if (o.get("source") != "albani-works" if want == "own" else o.get("source") == "external-db" if want == "external" else want in o.get("ref", "").split(" | "))]
+        hit = [o for o in his if (o.get("source") != "albani-works" if want == "own" else o.get("source") == "external-db" if want == "external" else "source" not in o if want == "edition" else want in o.get("ref", "").split(" | "))]
         if len(hit) != 1:
             sys.exit(f"خطأ: الحكم الأخير لا يعيّن سطرًا واحدًا: {f['id']}: {want}")
         hit[0]["final"] = {k: f["final"][k] for k in ("basis", "verdict", "evidence")}
