@@ -139,7 +139,8 @@
 | 2026-12-29 | [2026-12-29-vowels-ibnmajah-differences.md](2026-12-29-vowels-ibnmajah-differences.md) | مراجعة خلاف التشكيل في ابن ماجه مع أسبابه: يُقترح تصحيح 13 كلمة في الحركات، وحديثين في الهمزات. طُبّق بعده، و[قائمته](2026-12-29-vowels-ibnmajah-differences-list.md) |
 | 2026-12-29 | [2026-12-29-vowels-ibnmajah-differences-applied.md](2026-12-29-vowels-ibnmajah-differences-applied.md) | تطبيقه بموافقة المالك: 13 كلمة في الحركات، وحديثان في الهمزات |
 | 2026-12-29 | [2026-12-29-vowels-ibnmajah-second-readings.md](2026-12-29-vowels-ibnmajah-second-readings.md) | تسجيل الوجه الثاني في 187 كلمة من ابن ماجه يصح فيها وجهان، بلا تغيير في التشكيل |
-| 2026-12-29 | [2026-12-29-vowels-ibnmajah-sample.md](2026-12-29-vowels-ibnmajah-sample.md) | قياس خطأ تشكيل ابن ماجه على 100 حديث عشوائية: لا خطأ في 5,482 كلمة، مع حدود القياس، وموضعان في الأسماء يحتاجان موافقة المالك |
+| 2026-12-29 | [2026-12-29-vowels-ibnmajah-sample.md](2026-12-29-vowels-ibnmajah-sample.md) | قياس خطأ تشكيل ابن ماجه على 100 حديث عشوائية: لا خطأ في 5,482 كلمة، مع حدود القياس |
+| 2026-12-29 | [2026-12-29-vowels-names-hamuyah-jumahir.md](2026-12-29-vowels-names-hamuyah-jumahir.md) | ضبط اسمين بموافقة المالك: «حَمُّوَيْهِ» في ابن ماجه 1782، و«الْجُمَاهِرِ» بالضم في ابن ماجه وأبي داود (5 مواضع) |
 
 **ما قبل هذا السجل:** التصحيحات السابقة (نوفمبر 2026) موثقة في `decisions/source-fixes.json`، وشرحها في `Docs/hadith-pilot-spec.md` و`reports/`.
 
