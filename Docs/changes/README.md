@@ -122,6 +122,7 @@
 | 2026-12-29 | [2026-12-29-vowels-muslim-differences-applied.md](2026-12-29-vowels-muslim-differences-applied.md) | تطبيقه بموافقة المالك: 26 كلمة في الحركات، والهمزة في 110.32، مع أدلة ظهرت فيها بعد الموافقة |
 | 2026-12-29 | [2026-12-29-vowels-muslim-second-readings.md](2026-12-29-vowels-muslim-second-readings.md) | تسجيل الوجه الثاني في 153 كلمة من مسلم يصح فيها وجهان، بلا تغيير في التشكيل |
 | 2026-12-29 | [2026-12-29-vowels-muslim-sample.md](2026-12-29-vowels-muslim-sample.md) | قياس خطأ تشكيل مسلم على 100 حديث عشوائية: لا خطأ في 5,269 كلمة، مع حدود القياس |
+| 2026-12-29 | [2026-12-29-letter-muslim-dastuwai.md](2026-12-29-letter-muslim-dastuwai.md) | تصحيح «الدستوائى» إلى «الدستوائي» في سبعة مواضع من مسلم بموافقة المالك |
 
 **ما قبل هذا السجل:** التصحيحات السابقة (نوفمبر 2026) موثقة في `decisions/source-fixes.json`، وشرحها في `Docs/hadith-pilot-spec.md` و`reports/`.
 
