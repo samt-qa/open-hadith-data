@@ -35,7 +35,7 @@ from disputes import load as load_disputes  # noqa: E402
 from hadith_ids import COLLECTIONS, load, load_extras  # noqa: E402
 import sharh  # noqa: E402
 
-VERSION = "0.12.0"
+VERSION = "0.12.1"
 # معاجم الرواة المكتملة، وملفات ربط الكتب التي لا وسم في نصها
 NAME_BOOKS = ["bukhari", "muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah", "malik", "darimi", "ahmad"]
 LINK_BOOKS = ["abudawud", "ibnmajah", "malik", "darimi", "ahmad"]
