@@ -10,6 +10,7 @@ https://creativecommons.org/licenses/by/4.0/legalcode
 - `decisions/` — documented source fixes and editorial decisions / التصحيحات والقرارات الموثَّقة
 - `reports/`, `Docs/`, `PROVENANCE.md`, `README.md` — reports and documentation / التقارير والتوثيق
 - `links/`, `vowels/` — cross-book links, narrator dictionary and vocalisation made by this project / الروابط بين الكتب، ومعجم الرواة، وتشكيل المشروع
+- `text_vowelled` in the release — the same vocalisation, made by this project for the Nine Books; the hadith text itself stays in the public domain / `text_vowelled` في الإصدار: تشكيل المشروع نفسه للكتب التسعة، وأما نص الحديث فملك عام
 - the record structure, collation results and corrections this project produces / بنية السجلات ونتائج المقابلة والتصحيحات التي ينتجها المشروع
 
 The code (`scripts/`, `tests/`, `Makefile`) is under the MIT license in `LICENSE`.

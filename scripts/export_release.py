@@ -13,6 +13,7 @@
 قواعد الحقوق: السجل يُبنى بقائمة بيضاء من الحقول، ثم يُفحص آليًّا فلا يدخله حقل محظور
 (notes، grades، sharh، meter، colophon، text_source، editor_omitted، from_margin)؛ ويفشل البناء إن وُجد.
 التشكيل من عمل محققي الطبعات، فالافتراضي إزالته من كل نص (text، isnad، matn، العناوين، أسماء الرواة).
+أما text_vowelled في الكتب التسعة فمن تشكيل المشروع في vowels/، لا من الطبعات. ويفشل البناء إن خالفت حروفه text.
 """
 import argparse
 import csv
@@ -35,7 +36,7 @@ from disputes import load as load_disputes  # noqa: E402
 from hadith_ids import COLLECTIONS, load, load_extras  # noqa: E402
 import sharh  # noqa: E402
 
-VERSION = "0.12.2"
+VERSION = "0.13.0"
 # معاجم الرواة المكتملة، وملفات ربط الكتب التي لا وسم في نصها
 NAME_BOOKS = ["bukhari", "muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah", "malik", "darimi", "ahmad"]
 LINK_BOOKS = ["abudawud", "ibnmajah", "malik", "darimi", "ahmad"]
@@ -140,6 +141,23 @@ def load_gradings(v):
     return out
 
 
+def load_vowelled(col):
+    """تشكيل المشروع لأحد الكتب التسعة من vowels/<col>.jsonl، أو None لغيرها."""
+    if col not in NAME_BOOKS:
+        return None
+    with open(ROOT / "vowels" / f"{col}.jsonl", encoding="utf-8") as f:
+        return {d["id"]: d["text_vowelled"] for d in map(json.loads, f)}
+
+
+def vowelled(hid, text, vowels):
+    """النص المشكول للحديث. يفشل البناء إن غاب أو خالفت حروفه text، إلا نصًّا فارغًا في المصدر."""
+    if vowels is None or (not text and hid not in vowels):
+        return None
+    if strip_vowels(vowels.get(hid)) != text:
+        sys.exit(f"خطأ: تشكيل {hid} غائب أو لا يطابق حروف النص")
+    return vowels[hid]
+
+
 def load_companions():
     """صحابي الحديث من links/companions.jsonl (scripts/companions.py)."""
     p = ROOT / "links" / "companions.jsonl"
@@ -192,7 +210,7 @@ def fix_narrators(r):
     return ns
 
 
-def build_record(r, col, editions, split, conc, links, gradings, disputes, companions, keep_vowels, stats):
+def build_record(r, col, editions, split, conc, links, gradings, disputes, companions, vowels, keep_vowels, stats):
     v = (lambda s: s) if keep_vowels else strip_vowels
     printed = (r.get("numbers") or {}).get("printed") or []
     sid = r["source"].get("shamela")   # الفارغ: نص لم نجده إلا في القاعدة الخارجية
@@ -223,6 +241,9 @@ def build_record(r, col, editions, split, conc, links, gradings, disputes, compa
     out["loc"] = r.get("loc") or []
     out["edition"] = {"shamela_id": sid, "name": editions.get(sid) if sid else r["source"]["external"]}
     out["text"] = v(r["text"])
+    tv = vowelled(r["id"], strip_vowels(r["text"]), vowels)
+    if tv is not None:
+        out["text_vowelled"] = tv
     out["text_plain"] = normalize(r["text"])
     out["isnad"] = v(isnad)
     out["matn"] = v(matn)
@@ -294,6 +315,8 @@ CREATE TABLE hadiths (
   isnad TEXT, matn TEXT, matn_plain TEXT, matn_confidence TEXT, matn_method TEXT,
   narrators TEXT, refs TEXT NOT NULL, verse_refs TEXT NOT NULL, extra TEXT,
   corrected INTEGER NOT NULL, corrections TEXT NOT NULL, taraf TEXT, companion_id, companion TEXT);
+CREATE TABLE hadiths_vowelled (  -- تشكيل المشروع (vowels/) للكتب التسعة، لا تشكيل الطبعات؛ وبنزع حركاته يعود hadiths.text حرفًا بحرف
+  hadith_id TEXT PRIMARY KEY REFERENCES hadiths(id), text_vowelled TEXT NOT NULL);
 CREATE INDEX hadiths_col_num ON hadiths(collection, number);
 CREATE INDEX hadiths_col_kitab ON hadiths(collection, kitab_n, bab_n);
 CREATE TABLE kutub (
@@ -405,11 +428,12 @@ def main():
     db.executescript("PRAGMA journal_mode=OFF; PRAGMA synchronous=OFF;" + SCHEMA_SQL)
 
     stats = {"split_errors": 0, "matn_confidence": Counter(), "matn_method": Counter()}
-    counts, eds, ids_seen = OrderedDict(), OrderedDict(), set()
+    counts, eds, ids_seen, vowelled_counts = OrderedDict(), OrderedDict(), set(), OrderedDict()
     rowid = 0
     for ci, col in enumerate(cols):
         kutub, abwab, narr_rows, ref_rows, rows = OrderedDict(), OrderedDict(), [], [], []
         ed_ids = Counter()
+        vowels, vowel_rows = load_vowelled(col), []
         jpath = out / "jsonl" / f"{col}.jsonl.gz"
         cpath = out / "csv" / f"{col}.csv.gz"
         with open(jpath, "wb") as jraw, gzip.GzipFile(fileobj=jraw, mode="wb", mtime=0) as jgz, \
@@ -422,7 +446,7 @@ def main():
             for r in load(col):
                 if r.get("type") != "hadith":
                     continue
-                rec = build_record(r, col, editions, split, conc, links, gradings, disputes, companions, args.keep_vowels, stats)
+                rec = build_record(r, col, editions, split, conc, links, gradings, disputes, companions, vowels, args.keep_vowels, stats)
                 if rec["id"] in ids_seen:
                     sys.exit(f"خطأ: معرّف مكرر {rec['id']}")
                 ids_seen.add(rec["id"])
@@ -442,6 +466,8 @@ def main():
                     j(rec["narrators"]) if "narrators" in rec else None, j(rec["refs"]), j(rec["verse_refs"]),
                     j(extra) if extra else None, int(rec["corrected"]), j(rec["corrections"]),
                     rec.get("taraf"), *((rec["companion"]["id"], rec["companion"]["name"]) if "companion" in rec else (None, None))))
+                if "text_vowelled" in rec:
+                    vowel_rows.append((rec["id"], rec["text_vowelled"]))
                 kn, bn = rec["kitab"]["n"], rec["bab"]["n"]
                 k = kutub.setdefault(kn, [rec["kitab"]["title"], 0, rec["id"]])
                 k[1] += 1
@@ -454,10 +480,14 @@ def main():
                         ref_rows.append((rec["id"], system, str(x)))
             jw.flush(); jw.detach()
             cw_t.flush(); cw_t.detach()
+        if vowels and len(vowels) != len(vowel_rows):
+            sys.exit(f"خطأ: في vowels/{col}.jsonl {len(vowels):,} سجلًّا، ووُضع منها {len(vowel_rows):,}")
+        vowelled_counts.update({col: len(vowel_rows)} if vowel_rows else {})
         sid = ed_ids.most_common(1)[0][0] if ed_ids else None
         counts[col] = n
         eds[col] = {"shamela_id": sid, "name": editions.get(sid)}
         db.executemany(f"INSERT INTO hadiths VALUES ({','.join('?' * 30)})", rows)
+        db.executemany("INSERT INTO hadiths_vowelled VALUES (?,?)", vowel_rows)
         db.executemany("INSERT INTO kutub VALUES (?,?,?,?,?)",
                        [(col, kn, t, c, f) for kn, (t, c, f) in kutub.items()])
         db.executemany("INSERT INTO abwab VALUES (?,?,?,?,?,?)",
@@ -623,7 +653,7 @@ def main():
         ("name", "open-hadith-data"), ("version", VERSION), ("date", date),
         ("source", "https://github.com/samt-qa/open-hadith-data"),
         ("vowels", "kept" if args.keep_vowels else "stripped"),
-        ("total", total), ("counts", counts), ("extras", extras),
+        ("total", total), ("counts", counts), ("text_vowelled", vowelled_counts), ("extras", extras),
         ("gradings", {"rulings": sum(map(len, gradings.values())),
                       "hadiths": Counter(k.split(":")[0] for k in sorted(set(gradings) & ids_seen))}),
         ("sharh", sharh_counts), ("editions", eds),

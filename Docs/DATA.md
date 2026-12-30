@@ -1,7 +1,7 @@
 # open-hadith-data — دليل البيانات / Data guide
 
-الإصدار 0.12.2 · 27 كتابًا · 256,051 حديثًا
-Release 0.12.2 · 27 collections · 256,051 hadith records
+الإصدار 0.13.0 · 27 كتابًا · 256,051 حديثًا
+Release 0.13.0 · 27 collections · 256,051 hadith records
 
 يُبنى الإصدار بالأمر `make release` (أو `python -I scripts/export_release.py`) في `build/release/`.
 The release is built with `make release` into `build/release/`.
@@ -13,7 +13,7 @@ The release is built with `make release` into `build/release/`.
 | الملف / File | المحتوى / Content |
 |---|---|
 | `jsonl/<collection>.jsonl.gz` | سجل JSON لكل حديث، كامل الحقول / one JSON record per hadith, all fields |
-| `csv/<collection>.csv.gz` | الأعمدة البسيطة فقط / flat columns only |
+| `csv/<collection>.csv.gz` | الأعمدة البسيطة فقط، بلا النص المشكول / flat columns only, without the vowelled text |
 | `open-hadith-data.sqlite` | كل الكتب في قاعدة واحدة مع بحث FTS5 / everything in one SQLite DB with FTS5 search |
 | `narrators/<collection>.jsonl.gz` | رواة الكتب التسعة: البخاري ومسلم وأبي داود والترمذي والنسائي وابن ماجه والموطأ والدارمي ومسند أحمد. أسماؤهم مشكولة، وتراجمهم (القسم 7) / narrators of the nine books, vowelled names and biographies (section 7) |
 | `narrators/links/<collection>.jsonl.gz` | ربط أسماء السند برواتها في أبي داود وابن ماجه والموطأ والدارمي ومسند أحمد (القسم 7) / name-to-narrator links for Abu Dawud, Ibn Majah, the Muwatta, al-Darimi and Musnad Ahmad (section 7) |
@@ -22,7 +22,7 @@ The release is built with `make release` into `build/release/`.
 | `manifest.json` | الإصدار، والتاريخ، والأعداد، والطبعات، وsha256 كل ملف وحجمه / version, date, counts, editions, sha256 + size of every file |
 | `README_DATA.md` | هذا الملف / this file |
 | `LICENSE-DATA.md` | الرخصة / license |
-| `open-hadith-data-0.12.2.zip` | الحزمة كاملة / the whole bundle |
+| `open-hadith-data-0.13.0.zip` | الحزمة كاملة / the whole bundle |
 | `external.zip` | حزمة منفصلة، ليست داخل الحزمة الكاملة: شروح وتخريج وأحكام وأقوال من قاعدة خارجية، ومعها من 0.8.0 نص الكتب التسعة بتشكيله وعناوين أبوابه كما في تلك القاعدة، وهو غير نصنا المعتمد. ومن 0.9.0 بطاقة لكل راوٍ (`narrator-cards`): ترجمته وأقوال العلماء فيه وشيوخه وتلاميذه. **لا تشملها رخصة المشروع.** دليلها `external/README.md` / separate download, not in the bundle: commentaries, takhrij, rulings and sayings from an external database and, since 0.8.0, its own vowelled text and chapter titles of the Nine Books, which is not our reference text, and, since 0.9.0, one card per narrator (`narrator-cards`) with biography, scholars' sayings, teachers and students. **Not covered by the project licence** |
 
 الترميز UTF-8 في كل الملفات. ترتيب السجلات ترتيب الطبعة.
@@ -43,6 +43,7 @@ All files are UTF-8. Records follow the order of the printed edition.
 | `loc` | [{juz, page}] | الجزء والصفحة في الطبعة (أكثر من عنصر إن امتد الحديث على صفحات) | volume and page(s) in the edition |
 | `edition` | {shamela_id, name} | الطبعة المعتمدة: معرّفها في الشاملة واسمها | base edition: Shamela id and name |
 | `text` | string | نص الحديث كاملًا: سنده ومتنه | full text, isnad + matn |
+| `text_vowelled` | string | من 0.13.0، الكتب التسعة وحدها: `text` نفسه مشكولًا بتشكيل المشروع، لا بتشكيل طبعة مطبوعة (القسم 4). ولا يظهر إن كان `text` فارغًا | since 0.13.0, Nine Books only: the same `text` with vowels added by this project, not taken from a printed edition (section 4). Absent when `text` is empty |
 | `text_plain` | string | النص مطبَّعًا للبحث (القسم 4) | normalised text for search (section 4) |
 | `isnad` | string \| null | السند | chain of transmission |
 | `matn` | string \| null | المتن | body text |
@@ -64,8 +65,8 @@ All files are UTF-8. Records follow the order of the printed edition.
 | `corrected` | bool | هل صُحّح النص عن ملف الشاملة | whether the text was corrected |
 | `corrections` | [{item, witnesses}] | البند المصحَّح والشهود عليه. «خطأ نسخ»: اللفظ القديم من النسخة الإلكترونية. و«خطأ في المطبوع (ج/ص)»: اللفظ القديم هو لفظ الطبعة نفسها، والشهود من غيرها | the correction and its witnesses. «خطأ نسخ» = an error of the digital copy; «خطأ في المطبوع (vol/page)» = the old wording is what the printed edition itself has |
 
-الحقول `taqasim` و`abdullah_mark` و`duplicate_fragment` و`narrators` و`links` و`gradings` و`disputes` و`spelling` و`added` و`taraf` و`companion` لا تظهر إلا حيث وُجدت.
-The fields `taqasim`, `abdullah_mark`, `duplicate_fragment`, `narrators`, `links`, `gradings`, `disputes`, `spelling`, `added`, `taraf` and `companion` appear only where present.
+الحقول `text_vowelled` و`taqasim` و`abdullah_mark` و`duplicate_fragment` و`narrators` و`links` و`gradings` و`disputes` و`spelling` و`added` و`taraf` و`companion` لا تظهر إلا حيث وُجدت.
+The fields `text_vowelled`, `taqasim`, `abdullah_mark`, `duplicate_fragment`, `narrators`, `links`, `gradings`, `disputes`, `spelling`, `added`, `taraf` and `companion` appear only where present.
 
 **`extras/`:** ولخمسة نصوص منها `gradings`. وحقولها: `id` و`collection` و`kind` (`bab` نص تحت الباب، و`other` غيره) و`after` (الحديث الذي قبله) و`kitab` و`bab` و`loc` و`edition` و`counted_as` (رقمه عند من عدّه حديثًا) و`text` و`text_plain`. وهي خارج عدد الأحاديث.
 **`extras/`** records are outside the hadith count; `after` is the preceding hadith id and `counted_as` its number in collections that count it.
@@ -119,6 +120,26 @@ Full schema: `Docs/record.schema.json`.
 
 **Vocalisation:** the default release is **unvocalised**, because the harakat are the editors' work. This applies to `text`, `isnad`, `matn`, titles and narrator names. The isnad/matn split is made on the vocalised text, then the harakat are removed. A vocalised build can be made locally with `--keep-vowels`, and its vocalisation remains the editors' property.
 
+**النص المشكول `text_vowelled` (من 0.13.0):** في الكتب التسعة وحدها، وهو في حقل مستقل، فبقي `text` وسائر الحقول بلا حركات كما كانت.
+
+- إذا نُزعت منه الحركات (`U+064B` إلى `U+0652`) عاد `text` حرفًا بحرف، والبناء يفشل إن خالفه. فيمكنك أن تأخذ منه السند والمتن المشكولين بمواضعهما في `text`.
+- هو من تشكيل المشروع: شُكّل آليًّا، ثم قوبل داخليًّا بتشكيل الطبعات وبقاعدة خارجية لكشف مواضع الاختلاف وحدها، وحُسم المختلف فيه بالنحو وكتب الشروح والضبط. ثم اعتمده مالك المشروع في 2026-12-30. ولا يُنسب إلى طبعة مطبوعة.
+- قيس خطؤه على عينات عشوائية من الكتب التسعة: خطأ واحد في 51,853 كلمة. والقياس أجراه الذي شكّل، لا مراجع مستقل، فقد يكون الخطأ أكثر من ذلك.
+- تشكيل الآيات من المصحف (تنزيل). والرموز مثل «ﷺ» بلا حركات.
+- ما له ضبط آخر مذكور في `disputes` بنوع `vowel`.
+- الشدة فيه قبل الحركة. وتطبيع يونيكود (NFC وNFD) يعكس ترتيبهما، فطبّع الطرفين قبل المقارنة.
+- هو غير النص المشكول الذي في `external.zip`، فذاك نص القاعدة الخارجية.
+
+**Vowelled text, `text_vowelled` (since 0.13.0):** Nine Books only, in its own field, so `text` and every other field stay unvocalised as before.
+
+- Removing the marks (`U+064B` to `U+0652`) gives back `text` letter for letter; the build fails otherwise. You can therefore cut a vowelled isnad or matn using their offsets in `text`.
+- It is this project's work: vowelled automatically, then compared internally with the editions' vowels and an external database only to find places that differ. Those places were settled by grammar, the commentaries and the reference works on vocalisation. The project owner approved it on 2026-12-30. Do not attribute it to a printed edition.
+- Measured on random samples from the nine books: one error in 51,853 words. The measurement was made by the same agent that did the vowelling, not by an independent reviewer, so the true rate may be higher.
+- Quran verses take their vowels from the mushaf (Tanzil). Signs such as «ﷺ» carry none.
+- Other accepted vocalisations are listed in `disputes` under `vowel`.
+- Shadda comes before the vowel mark. Unicode normalisation (NFC and NFD) reverses them, so normalise both sides before comparing.
+- It is not the vowelled text found in `external.zip`, which belongs to the external database.
+
 **`text_plain`:** حذف الحركات والتطويل، و`أ إ آ ٱ` ← `ا`، و`ى` ← `ي`، و`ة` ← `ه`، وتوحيد المسافات. طبِّع استعلامك بالقواعد نفسها قبل البحث.
 **`text_plain`:** no harakat or tatweel; `أ إ آ ٱ → ا`, `ى → ي`, `ة → ه`; whitespace collapsed. Normalise queries the same way.
 
@@ -171,6 +192,7 @@ Records are built from a whitelist and every record is checked automatically; th
 |---|---|
 | `collections` | key, name_ar, edition_id, edition_name, hadith_count, ord |
 | `hadiths` | rowid, id, collection, ord, number, numbers (JSON), kitab_n, kitab_title, bab_n, bab_title, juz, page, loc (JSON), edition_id, text, text_plain, isnad, matn, matn_plain, matn_confidence, matn_method, narrators (JSON), refs (JSON), verse_refs (JSON), extra (JSON: taqasim / abdullah_mark / duplicate_fragment / spelling / added), corrected, corrections (JSON), taraf, companion_id, companion |
+| `hadiths_vowelled` | hadith_id, text_vowelled (الكتب التسعة، من 0.13.0 / Nine Books, since 0.13.0) |
 | `kutub` | collection, n, title, hadith_count, first_id |
 | `abwab` | collection, kitab_n, n, title, hadith_count, first_id |
 | `hadith_narrators` | hadith_id, narrator_id, name, position |
