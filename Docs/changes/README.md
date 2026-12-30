@@ -148,7 +148,10 @@
 | 2026-12-29 | [2026-12-29-disputes-shadda-order.md](2026-12-29-disputes-shadda-order.md) | إصلاح سقوط 4,804 أوجه تشكيل من ملف الخلاف بسبب ترتيب الشدة، وتصحيح موضع 11 حاشية، بموافقة المالك |
 | 2026-12-30 | [2026-12-30-disputes-from-review.md](2026-12-30-disputes-from-review.md) | تحديث ملف الخلاف من مراجعة الشروح: حذف 357 وجهًا هي ضبطنا القديم المصحَّح، وإضافة 6,701 وجه، و6,952 صفًّا صار لها مرجع مسمّى، بموافقة المالك |
 | 2026-12-30 | [2026-12-30-vowels-malik-differences.md](2026-12-30-vowels-malik-differences.md) | مراجعة خلاف التشكيل في الموطأ مع أسبابه: يُقترح تصحيح 10 كلمات في الحركات، وهمزة واحدة. طُبّق بعده، و[قائمته](2026-12-30-vowels-malik-differences-list.md) |
-| 2026-12-30 | [2026-12-30-vowels-darimi-differences.md](2026-12-30-vowels-darimi-differences.md) | مراجعة خلاف التشكيل في الدارمي مع أسبابه: يُقترح تصحيح 11 كلمة في الحركات. مقترح لم يُطبَّق، و[قائمته](2026-12-30-vowels-darimi-differences-list.md) |
+| 2026-12-30 | [2026-12-30-vowels-darimi-differences.md](2026-12-30-vowels-darimi-differences.md) | مراجعة خلاف التشكيل في الدارمي مع أسبابه: يُقترح تصحيح 11 كلمة في الحركات. طُبّق بعده، و[قائمته](2026-12-30-vowels-darimi-differences-list.md) |
+| 2026-12-30 | [2026-12-30-vowels-darimi-differences-applied.md](2026-12-30-vowels-darimi-differences-applied.md) | تطبيقه بموافقة المالك: 11 كلمة في الحركات، ولا تغيير في الحروف |
+| 2026-12-30 | [2026-12-30-vowels-darimi-second-readings.md](2026-12-30-vowels-darimi-second-readings.md) | تسجيل الوجه الثاني في 185 كلمة من الدارمي يصح فيها وجهان، بلا تغيير في التشكيل |
+| 2026-12-30 | [2026-12-30-vowels-darimi-sample.md](2026-12-30-vowels-darimi-sample.md) | قياس خطأ تشكيل الدارمي على 100 حديث عشوائية: لا خطأ في 4,673 كلمة، مع حدود القياس |
 | 2026-12-30 | [2026-12-30-vowels-malik-differences-applied.md](2026-12-30-vowels-malik-differences-applied.md) | تطبيقه بموافقة المالك: 10 كلمات في الحركات، وهمزة في 43.5 |
 | 2026-12-30 | [2026-12-30-vowels-malik-second-readings.md](2026-12-30-vowels-malik-second-readings.md) | تسجيل الوجه الثاني في 82 كلمة من الموطأ يصح فيها وجهان، بلا تغيير في التشكيل |
 | 2026-12-30 | [2026-12-30-vowels-malik-sample.md](2026-12-30-vowels-malik-sample.md) | قياس خطأ تشكيل الموطأ على 100 حديث عشوائية: لا خطأ في 5,998 كلمة، مع حدود القياس |
