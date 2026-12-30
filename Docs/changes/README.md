@@ -155,6 +155,7 @@
 | 2026-12-30 | [2026-12-30-vowels-malik-differences-applied.md](2026-12-30-vowels-malik-differences-applied.md) | تطبيقه بموافقة المالك: 10 كلمات في الحركات، وهمزة في 43.5 |
 | 2026-12-30 | [2026-12-30-vowels-malik-second-readings.md](2026-12-30-vowels-malik-second-readings.md) | تسجيل الوجه الثاني في 82 كلمة من الموطأ يصح فيها وجهان، بلا تغيير في التشكيل |
 | 2026-12-30 | [2026-12-30-vowels-malik-sample.md](2026-12-30-vowels-malik-sample.md) | قياس خطأ تشكيل الموطأ على 100 حديث عشوائية: لا خطأ في 5,998 كلمة، مع حدود القياس |
+| 2026-12-30 | [2026-12-30-vowels-ahmad-differences.md](2026-12-30-vowels-ahmad-differences.md) | مراجعة خلاف التشكيل في المسند مع أسبابه: يُقترح تصحيح 119 كلمة في الحركات، وتُعرض حروف وهمزات على المالك. مقترح لم يُطبَّق، وقائمته في 4 أجزاء: [1](2026-12-30-vowels-ahmad-differences-list-1.md)، [2](2026-12-30-vowels-ahmad-differences-list-2.md)، [3](2026-12-30-vowels-ahmad-differences-list-3.md)، [4](2026-12-30-vowels-ahmad-differences-list-4.md) |
 
 **ما قبل هذا السجل:** التصحيحات السابقة (نوفمبر 2026) موثقة في `decisions/source-fixes.json`، وشرحها في `Docs/hadith-pilot-spec.md` و`reports/`.
 
