@@ -8,7 +8,7 @@
     compared.jsonl  مقارنة الرواة بقاعدة خارجية، لم يُحكَّم
     editions.jsonl  لفظ طبعة أخرى، يُبنى من جداول المقابلة vowels/<كتاب>-text-suspects.md
     wording.jsonl   فروق الكلمات مع قاعدة خارجية، لم يُحكَّم فيها
-    vowels.jsonl    وجه آخر في الضبط، يُبنى من vowels/<كتاب>-doubts.jsonl
+    vowels.jsonl    وجه آخر في الضبط، يُبنى من `reviewed` في vowels/<كتاب>.jsonl ومن vowels/<كتاب>-doubts.jsonl
 معنى الحقول في disputes/README.md. ولا يغيّر هذا الحقل نصًا ولا تعيينًا.
 """
 import collections
@@ -34,6 +34,22 @@ EDITIONS = {   # الطبعة التي قوبل بها نص كل كتاب
 MARKS = re.compile("[\u064b-\u0652\u0670\u0653-\u0655\u0640]")
 AR = "\u0621-\u064a\u0671"
 WHOLE = f"(?<![{AR}\u064b-\u0655\u0670]){{}}(?![{AR}\u064b-\u0655\u0670])"   # كلمة مشكولة كاملة
+
+
+EDGE = " .،؛:؟!\"«»()[]{}-–﴿﴾*…'"   # ترقيم ملتصق بالكلمة
+PROJECT = {"book": "مراجعة التشكيل في هذا المشروع", "author": None, "ref": None}
+INTERNAL = re.compile(r"للمالك|إذن المالك|كلمة \d|موضع \(?\d|الموضعان \d|قرار|ملف|قاعدة|(?<![ء-ي])[ء-ي] \d+/\d+")   # كلام عن العمل لا يفيد القارئ
+BOOKS = {   # الكتب التي رُوجع بها التشكيل
+    "إرشاد الساري": "القسطلاني", "فتح الباري": "ابن حجر العسقلاني", "شرح النووي على مسلم": "النووي",
+    "إكمال المعلم": "القاضي عياض", "مشارق الأنوار الوهاجة": "محمد بن علي الإثيوبي", "مشارق الأنوار": "القاضي عياض",
+    "المفهم": "أبو العباس القرطبي", "البحر المحيط الثجاج": "محمد بن علي الإثيوبي", "ذخيرة العقبى": "محمد بن علي الإثيوبي",
+    "شرح ابن رسلان": "ابن رسلان", "عون المعبود": "العظيم آبادي", "معالم السنن": "الخطابي", "تحفة الأحوذي": "المباركفوري",
+    "قوت المغتذي": "السيوطي", "النفح الشذي": "ابن سيد الناس", "حاشية السندي": "السندي", "حاشية السيوطي": "السيوطي",
+    "مرشد ذوي الحجا": "محمد الأمين الهرري", "شرح الزرقاني": "الزرقاني", "تنوير الحوالك": "السيوطي",
+    "التعليق على الموطأ": "الوقشي", "الاقتضاب": "اليفرني", "المنتقى": "الباجي", "الاستذكار": "ابن عبد البر",
+    "النهاية": "ابن الأثير", "عقود الزبرجد": "السيوطي", "الفتح الرباني": "الساعاتي", "توضيح المشتبه": "ابن ناصر الدين",
+    "تقريب التهذيب": "ابن حجر العسقلاني", "الإكمال": "ابن ماكولا", "المغني": "محمد طاهر الفتني",
+}
 
 
 def load(root=ROOT):
@@ -83,7 +99,8 @@ def problems(data, text):
             at = f"{i} «{r.get('quote')}»"
             if r.get("kind") not in KINDS or r.get("verdict") not in VERDICTS:
                 bad.append(f"{at}: نوع أو حكم غير معروف")
-            if r.get("reviewed") is not (r.get("verdict") not in ("compared", "alternative")):
+            cited = all(s.get("book") != PROJECT["book"] for o in r.get("others") or () for s in o.get("sources") or ())
+            if r.get("reviewed") is not (cited if r.get("verdict") == "alternative" else r.get("verdict") != "compared"):
                 bad.append(f"{at}: reviewed لا يوافق verdict")
             if not r.get("note") or not r.get("others"):
                 bad.append(f"{at}: بلا حاشية أو بلا قول آخر")
@@ -150,43 +167,162 @@ def build_editions(root=ROOT):
     return out
 
 
-def build_vowels(root=ROOT):
-    """الأوجه الأخرى التي سُجّلت أثناء التشكيل، إن بقيت الكلمة في النص المشكول وكانت الحروف واحدة.
-    والشدة تُقدَّم على الحركة كما في النص، وإلا لم تتطابق الكلمتان."""
+def cite(entry):
+    """مصادر قيد المراجعة: الكتاب والجزء والصفحة. والرقم الذي ليس جزءًا وصفحة (اسم ملف مثلًا) لا يُنشر."""
+    out = []
+    for part in re.split("[؛]", entry.get("source") or entry.get("source_unverified") or ""):
+        part = part.strip()
+        if not part or part.startswith("http") or re.fullmatch(r"[a-z]+:?[\w.]*", part):   # رابط أو حديث عندنا
+            continue
+        m = re.fullmatch(r"(.+?) (\d+/\d+(?:-\d+)?(?: و\d+/\d+)?)", part)
+        book = m[1] if m else re.split(r"\s*(?:\||،|\(epub| -?\.epub|\.epub|page_)", part)[0].strip()
+        book = next((k for k in BOOKS if book.startswith(k) or k in book.split(" = ")[-1]), book)
+        src = {"book": book, "author": BOOKS.get(book), "ref": m[2] if m else None}
+        if src not in out:
+            out.append(src)
+    if not out and entry.get("evidence") == "book":   # المصدر مذكور في السبب وحده
+        out = [{"book": k, "author": BOOKS[k], "ref": None} for w, k in (("القسطلاني", "إرشاد الساري"), ("الفتح", "فتح الباري"))
+               if re.search(f"(?<![{AR}]){w}(?= ?[)،؛0-9]| و)", entry["reason"])]
+    return out
+
+
+def place(text, entry):
+    """موضع كلمة القيد في النص المشكول: (البداية، رتبة اللفظ بلا حركات)، أو None إن غابت أو تكررت بلا `occurrence`."""
+    word = entry["word"]
+    found = []
+    for m in re.finditer(WHOLE.format(re.escape(word)), text):
+        quote = re.escape(MARKS.sub("", word))
+        found.append((m.start(), len(re.findall(f"(?<![{AR}]){quote}(?![{AR}])", MARKS.sub("", text[:m.start()]) + " ")) + 1))
+    if entry.get("occurrence"):
+        found = [f for f in found if f[1] == entry["occurrence"]]
+    return found[0] if len(found) == 1 else None
+
+
+def same_letters(a, b):
+    """هل الحروف واحدة، ولو نقل الوجه الهمزة («إِنْ» و«أَنْ») أو أسقط ألف تنوين النصب («خيرًا» و«خيرٌ»)؟"""
+    def shapes(word):
+        for w in (word, re.sub("\u064bا$|ا\u064b$", "", word)):
+            w = MARKS.sub("", w)
+            yield re.sub("ء", "", w.translate(str.maketrans("أإآٱىؤئة", "اااايويه")))
+            yield w.translate(str.maketrans("أإؤئ", "ءءءء"))
+    return bool({*shapes(a)} & {*shapes(b)})
+
+
+def reviewed_vowels(rec, canonical):
+    """الأوجه التي سجلتها مراجعة الشروح في `reviewed` بقرار `both`: [(موضعها، صفها)]، والقيود التي لم يُعرف موضعها."""
+    text, out, lost, seen = canonical(rec["text_vowelled"]), [], [], set()
+    for e in rec.get("reviewed") or []:
+        if e["decision"] != "both" or e.get("superseded"):
+            continue
+        word = canonical(e["word"].strip()).strip(EDGE)
+        at = place(text, {**e, "word": word})
+        alts = [canonical(a).strip(EDGE) for a in re.split("[،/]| أو ", re.sub(r"\s+\(.*", "", e["alternative"].strip()))]
+        alts = [a for a in dict.fromkeys(alts) if a and a != word]
+        size = len(alts[0].split()) if alts else 0
+        ours = [w.strip(EDGE) for w in text[at[0]:].split()[:size]] if at else []
+        if not at or not alts or any(
+                len(a.split()) != len(ours) or not all(map(same_letters, a.split(), ours)) for a in alts):
+            lost.append((rec["id"], e["word"], e["alternative"]))
+            continue
+        ours = " ".join(ours)
+        if not span(MARKS.sub("", text), MARKS.sub("", ours)):   # بين كلمتي العبارة ترقيم، فتُقصر على الكلمة
+            lost.append((rec["id"], e["word"], e["alternative"]))
+            continue
+        occ = at[1] if ours == word else len(re.findall(f"(?<![{AR}]){re.escape(MARKS.sub('', ours))}(?![{AR}])",
+                                                        MARKS.sub("", text[:at[0]]) + " ")) + 1
+        alts = [a for a in alts if (at[0], a) not in seen and a != ours]
+        seen |= {(at[0], a) for a in alts}
+        if not alts:
+            continue
+        cited = cite(e)
+        why = re.sub(r"\s*\([^()]*(?<![ء-ي])[ء-ي]{1,2} \d+/\d+[^()]*\)", "", e["reason"]).strip().rstrip(".")   # رمز كتاب مختصر
+        if INTERNAL.search(why):
+            why = ""
+        refs = "؛ ".join(f"{c['book']} {c['ref']}" if c["ref"] else c["book"] for c in cited)
+        note = (f"«{ours}»: وفيه وجه آخر: " + "، ".join(f"«{a}»" for a in alts) + (f". {why}" if why else "")
+                + (f" ({refs})." if refs else "."))
+        r = row(rec["id"], "vowel", MARKS.sub("", ours), occ, "alternative", ours, alts, None, note)
+        r["reviewed"] = bool(cited)
+        for o in r["others"]:
+            o["sources"] = cited or [PROJECT]
+        out.append((at[0], word, r))
+    return out, lost
+
+
+def build_vowels(root=ROOT, lost=None):
+    """أوجه الضبط: ما سجلته مراجعة الشروح في `reviewed`، ثم ما سُجّل أثناء التشكيل في `doubts` ولم تتناوله المراجعة.
+
+    من `doubts` لا يُؤخذ إلا ما بقيت كلمته في النص المشكول والحروف واحدة، ويُترك الوجه إن كان ضبطنا القديم الذي غيّرته
+    المراجعة، أو كان في صفوف المراجعة. والشدة تُقدَّم على الحركة كما في النص، وإلا لم تتطابق الكلمتان."""
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     from vowels_check import canonical   # هنا لا في أول الملف: export_release يستورد هذا الملف
-    out, seen = [], set()
-    src = {"book": "مراجعة التشكيل في هذا المشروع", "author": None, "ref": None}
+    out = []
     for p in sorted((root / "vowels").glob("*-doubts.jsonl")):
-        rows = [json.loads(x) for x in p.read_text(encoding="utf-8").split("\n") if x]
-        text = vowelled({r["id"] for r in rows}, root)
-        for r in rows:
-            t, w = text.get(r["id"]), canonical((r.get("word") or "").strip())
-            alts = [canonical(a.strip(" .«»")) for a in re.split("[،/]| أو ", r.get("alternative") or "")]
-            alts = [a for a in alts if a and a != w and MARKS.sub("", a) == MARKS.sub("", w)]
-            if not t or not w or not alts:
-                continue
-            forms = [w, *alts]
-            cur = next((f for f in forms if re.search(WHOLE.format(re.escape(f)), t)), None)
-            if not cur or (r["id"], cur) in seen:
-                continue
-            seen.add((r["id"], cur))
-            q = MARKS.sub("", cur)
-            at = re.search(WHOLE.format(re.escape(cur)), t).start()
-            occ = len(re.findall(f"(?<![{AR}]){re.escape(q)}(?![{AR}])", MARKS.sub("", t[:at]) + " ")) + 1
-            others = [f for f in dict.fromkeys(forms) if f != cur]
-            why = (r.get("reason") or "").strip().rstrip(".")
-            note = f"«{cur}»: وفيه وجه آخر: " + "، ".join(f"«{o}»" for o in others) + (f". {why}." if why else ".")
-            out.append(row(r["id"], "vowel", q, occ, "alternative", cur, others, src, note))
+        doubts = collections.defaultdict(list)
+        for x in p.read_text(encoding="utf-8").split("\n"):
+            if x:
+                r = json.loads(x)
+                doubts[r["id"]].append(r)
+        with (root / "vowels" / p.name.replace("-doubts", "")).open(encoding="utf-8") as f:
+            recs = [r for r in map(json.loads, f) if r.get("reviewed") or r["id"] in doubts]
+        for rec in recs:
+            rows, missing = reviewed_vowels(rec, canonical)
+            if lost is not None:
+                lost += missing
+            out += [r for _, _, r in sorted(rows, key=lambda x: x[0])]
+            out += doubted_vowels(rec, doubts[rec["id"]], rows, canonical)
+    return out
+
+
+def doubted_vowels(rec, doubts, rows, canonical):
+    """صفوف `doubts` لحديث واحد بعد حذف ما فصلت فيه المراجعة."""
+    t, out, seen = canonical(rec["text_vowelled"]), [], set()
+    known = {(w, o["text"]) for _, w, r in rows for o in r["others"]}   # أوجه راجعناها
+    shown = {(r["quote"], r["occurrence"], o["text"]) for _, _, r in rows for o in r["others"]}
+    old = collections.defaultdict(set)   # الكلمة ← ضبطها الذي تُرك
+    for e in rec.get("reviewed") or []:
+        if e["decision"] == "changed" and e.get("alternative"):
+            old[canonical(e["word"].strip()).strip(EDGE)].add(canonical(e["alternative"].strip()).strip(EDGE))
+    for r in doubts:
+        w = canonical((r.get("word") or "").strip())
+        alts = [canonical(a.strip(" .«»")) for a in re.split("[،/]| أو ", r.get("alternative") or "")]
+        alts = [a for a in alts if a and a != w and MARKS.sub("", a) == MARKS.sub("", w)]
+        if not w or not alts:
+            continue
+        forms = [w, *alts]
+        cur = next((f for f in forms if re.search(WHOLE.format(re.escape(f)), t)), None)
+        if not cur or cur in seen:
+            continue
+        seen.add(cur)
+        left, queue = set(), [cur]   # وقد يتغير الضبط أكثر من مرة
+        while queue:
+            for o in old[queue.pop()] - left:
+                left.add(o)
+                queue.append(o)
+        others = [f for f in dict.fromkeys(forms) if f != cur and f not in left and (cur, f) not in known]
+        if not others:
+            continue
+        q = MARKS.sub("", cur)
+        at = re.search(WHOLE.format(re.escape(cur)), t).start()
+        occ = len(re.findall(f"(?<![{AR}]){re.escape(q)}(?![{AR}])", MARKS.sub("", t[:at]) + " ")) + 1
+        others = [o for o in others if (q, occ, o) not in shown]   # العبارة نفسها في صف سابق
+        if not others:
+            continue
+        shown |= {(q, occ, o) for o in others}
+        why = re.sub(r"، (وكذا|ومثله)[^،]* [mu]\d+\b.*", "", (r.get("reason") or "").strip()).rstrip(".")   # رمز دفعة العمل
+        note = f"«{cur}»: وفيه وجه آخر: " + "، ".join(f"«{o}»" for o in others) + (f". {why}." if why else ".")
+        out.append(row(rec["id"], "vowel", q, occ, "alternative", cur, others, PROJECT, note))
     return out
 
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     if "--build" in sys.argv:
-        for name, rows in (("editions", build_editions()), ("vowels", build_vowels())):
+        lost = []
+        for name, rows in (("editions", build_editions()), ("vowels", build_vowels(lost=lost))):
             (ROOT / f"disputes/{name}.jsonl").write_text(
                 "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8", newline="\n")
+        print(f"أوجه في reviewed لم تدخل، لغياب الكلمة أو تكررها أو اختلاف الحروف: {len(lost)}", *lost, sep="\n  ")
     data = load()
     bad = problems(data, texts(set(data)))
     print("\n".join(bad))
