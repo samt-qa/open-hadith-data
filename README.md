@@ -68,7 +68,7 @@ for line in urllib.request.urlopen(url):
 
 1. **المصدر:** أُخذت الكتب من [المكتبة الشاملة](https://shamela.ws)، من ملفات epub ومن ملفات [تراث](https://app.turath.io).
 2. **التحويل:** حُوّلت إلى JSON منظَّم: كتاب، وباب، وحديث، ورقم، وجزء وصفحة.
-3. **المراجعة:** راجعها فريق سمت ودقّقها على طبعات الكتب. ومعها مقابلة آلية بطبعة ثانية مستقلة في 18 كتابًا ([أيّها؟](Docs/FAQ.md#review)).
+3. **المراجعة:** راجع فريق سمت الكتب الـ27 كلها ودقّقها على طبعاتها. ومعها مقابلة آلية بطبعة ثانية مستقلة في 18 كتابًا ([جدول الطبعات](Docs/FAQ.md#editions)).
 4. **التصحيح:** صحّح الفريق مواضع من نصوص الأحاديث، وهي موثَّقة في [`decisions/source-fixes.json`](decisions/source-fixes.json)، وفي حقل `corrections` مع الحديث.
 5. **الشروح والأحكام:** راجعها فريق سمت.
 
@@ -140,7 +140,7 @@ make test                               # الفحوص، بعد بناء الك�
 
 1. **Source:** the books were taken from [al-Maktaba al-Shamela](https://shamela.ws), as epub files and through [turath](https://app.turath.io).
 2. **Conversion:** they were converted to structured JSON: book, chapter, hadith, number, volume and page.
-3. **Review:** the Samt team reviewed them and checked them against the editions of each book. 18 collections were also compared by script with a second, independent edition ([which ones?](Docs/FAQ.md#review)).
+3. **Review:** the Samt team reviewed all 27 collections and checked them against their editions. 18 of them were also compared by script with a second, independent edition ([table of editions](Docs/FAQ.md#editions)).
 4. **Correction:** the team corrected some hadith texts. Each correction is documented in [`decisions/source-fixes.json`](decisions/source-fixes.json) and in the record's `corrections` field.
 5. **Commentaries and rulings** were reviewed by the Samt team.
 

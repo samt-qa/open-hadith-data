@@ -34,12 +34,42 @@
 <a id="review"></a>
 ### من أين النصوص؟ ومن راجعها؟
 
-أُخذت الكتب من المكتبة الشاملة، من ملفات epub ومن ملفات تراث، وحُوّلت إلى JSON. ثم راجعها فريق سمت ودقّقها على طبعات الكتب، وصحّح مواضع منها. وراجع الفريق الشروح والأحكام كذلك.
+**راجع فريق سمت الكتب الـ27 كلها ودقّقها على طبعاتها**، وراجع الشروح والأحكام كذلك.
 
-ومع ذلك مقابلة آلية بطبعة ثانية مستقلة في 18 كتابًا، وتقاريرها في [`reports/`](../reports/):
+أُخذت الكتب من المكتبة الشاملة، من ملفات epub ومن ملفات تراث، وحُوّلت إلى JSON. ثم راجعها الفريق وصحّح مواضع منها. ومع مراجعة الفريق قوبل النص الرقمي آليًّا بنص طبعة ثانية مستقلة في 18 كتابًا، وتقاريرها في [`reports/`](../reports/).
 
-- **فيها مقابلة:** الكتب التسعة (ومسند أحمد في جزء منه، لأن طبعة شاكر لم تكتمل)، والأدب المفرد، وشرح معاني الآثار، ومصنف ابن أبي شيبة، والمستدرك، وصحيح ابن خزيمة، وصحيح ابن حبان، ومصنف عبد الرزاق، والسنن الكبرى للبيهقي، ومسند أبي يعلى.
-- **ليس فيها مقابلة آلية بطبعة ثانية مستقلة:** معاجم الطبراني الثلاثة، ومسند الطيالسي، ومسند الحميدي، والمنتقى، والسنن الكبرى للنسائي، وسنن الدارقطني، ومسند البزار.
+<a id="editions"></a>
+| الكتاب | Collection | الطبعة المعتمدة / Base edition | الطبعة الثانية / Second edition |
+|---|---|---|---|
+| صحيح البخاري | Sahih al-Bukhari | السلطانية، بولاق 1311هـ، مصوّرة دار طوق النجاة | مصطفى ديب البغا، دار ابن كثير، ط5، 1414هـ |
+| صحيح مسلم | Sahih Muslim | التركية، دار الطباعة العامرة 1334هـ | محمد فؤاد عبد الباقي، عيسى البابي الحلبي 1374هـ |
+| سنن أبي داود | Sunan Abi Dawud | محمد محيي الدين عبد الحميد، المكتبة العصرية | شعيب الأرنؤوط ومحمد كامل قره بللي، الرسالة العالمية 1430هـ |
+| سنن الترمذي | Sunan al-Tirmidhi | بشار عواد معروف، دار الغرب الإسلامي 1996م | أحمد شاكر ومحمد فؤاد عبد الباقي وإبراهيم عطوة، مصطفى البابي الحلبي 1395هـ |
+| سنن النسائي | Sunan al-Nasa'i | المصرية، المكتبة التجارية الكبرى 1348هـ | محمد رضوان عرقسوسي ومحمد أنس الخن وآخرون، الرسالة العالمية 1439هـ |
+| سنن ابن ماجه | Sunan Ibn Majah | محمد فؤاد عبد الباقي، دار إحياء الكتب العربية | شعيب الأرنؤوط وآخرون، الرسالة العالمية 1430هـ |
+| موطأ مالك | Muwatta Malik | محمد فؤاد عبد الباقي، دار إحياء التراث العربي | محمد مصطفى الأعظمي، مؤسسة زايد 1425هـ |
+| مسند الدارمي | Musnad al-Darimi | حسين سليم أسد، دار المغني | مرزوق بن هياس الزهراني، 1436هـ |
+| مسند أحمد | Musnad Ahmad | شعيب الأرنؤوط وآخرون، مؤسسة الرسالة 1421هـ | أحمد شاكر، دار الحديث 1416هـ، في الأحاديث 1–8795 (hadiths 1–8795) |
+| الأدب المفرد | al-Adab al-Mufrad | محمد فؤاد عبد الباقي، المطبعة السلفية 1379هـ | سمير الزهيري، مكتبة المعارف 1419هـ |
+| شرح معاني الآثار | Sharh Ma'ani al-Athar | محمد سيد جاد الحق ومحمد زهري النجار، عالم الكتب 1414هـ | لطيف الرحمن البهرائجي، دار ابن حزم 1442هـ |
+| مصنف ابن أبي شيبة | Musannaf Ibn Abi Shaybah | سعد الشثري، كنوز إشبيليا 1436هـ | كمال الحوت، 1409هـ |
+| المستدرك | al-Mustadrak | عادل مرشد وآخرون، الرسالة العالمية 1439هـ | مصطفى عبد القادر عطا، دار الكتب العلمية 1411هـ |
+| صحيح ابن خزيمة | Sahih Ibn Khuzaymah | محمد مصطفى الأعظمي، المكتب الإسلامي 1412هـ | الطبعة الثالثة للمحقق نفسه، 1424هـ (third edition, same editor) |
+| صحيح ابن حبان | Sahih Ibn Hibban | شعيب الأرنؤوط، مؤسسة الرسالة | محمد علي سونمز وخالص آي دمير، دار ابن حزم 1433هـ |
+| مصنف عبد الرزاق | Musannaf Abd al-Razzaq | حبيب الرحمن الأعظمي، المجلس العلمي 1403هـ | دار التأصيل، ط2، 1437هـ |
+| السنن الكبرى للبيهقي | al-Sunan al-Kubra, al-Bayhaqi | عبد الله التركي، مركز هجر 1432هـ | محمد عبد القادر عطا، دار الكتب العلمية 1424هـ |
+| مسند أبي يعلى | Musnad Abi Ya'la | حسين سليم أسد، دار المأمون 1404هـ | سعيد السناري، دار الحديث 1434هـ |
+| المعجم الكبير للطبراني | al-Mu'jam al-Kabir | حمدي السلفي، مكتبة ابن تيمية | — |
+| المعجم الأوسط للطبراني | al-Mu'jam al-Awsat | طارق بن عوض الله وعبد المحسن الحسيني، دار الحرمين 1415هـ | — |
+| المعجم الصغير للطبراني | al-Mu'jam al-Saghir | محمد شكور، المكتب الإسلامي 1405هـ | — |
+| مسند الطيالسي | Musnad al-Tayalisi | محمد بن عبد المحسن التركي، دار هجر 1419هـ | — |
+| مسند الحميدي | Musnad al-Humaydi | حسن سليم أسد، دار السقا 1996م | — |
+| المنتقى لابن الجارود | al-Muntaqa | أبو إسحاق الحويني، دار التقوى 1428هـ | — |
+| السنن الكبرى للنسائي | al-Sunan al-Kubra, al-Nasa'i | حسن عبد المنعم شلبي، مؤسسة الرسالة 1421هـ | — |
+| سنن الدارقطني | Sunan al-Daraqutni | شعيب الأرنؤوط وآخرون، مؤسسة الرسالة 1424هـ | — |
+| مسند البزار | Musnad al-Bazzar | محفوظ الرحمن زين الله وعادل بن سعد وصبري الشافعي، مكتبة العلوم والحكم | — |
+
+«—»: راجعه فريق سمت على طبعته المعتمدة، وليست فيه مقابلة آلية بطبعة ثانية مستقلة. وبيانات النشر كاملة في [`PROVENANCE.md`](../PROVENANCE.md).
 
 ### هل التشكيل موثوق؟
 
@@ -199,12 +229,11 @@ One line on an About or Sources page is enough. Naming the edition (`edition.nam
 
 ### Where do the texts come from, and who reviewed them?
 
-The books were taken from al-Maktaba al-Shamela, as epub files and through turath, and converted to JSON. The Samt team then reviewed them, checked them against the editions of each book, and corrected some texts. The team also reviewed the commentaries and rulings.
+**The Samt team reviewed all 27 collections and checked them against their editions**, and reviewed the commentaries and rulings as well.
 
-In addition, 18 collections were compared by script with a second, independent edition; the reports are in [`reports/`](../reports/):
+The books were taken from al-Maktaba al-Shamela, as epub files and through turath, and converted to JSON. The team then reviewed them and corrected some texts. Alongside the team's review, the digital text of 18 collections was compared by script with that of a second, independent edition; the reports are in [`reports/`](../reports/).
 
-- **Compared:** the Nine Books (Musnad Ahmad in part, because Shakir's edition is incomplete), al-Adab al-Mufrad, Sharh Ma'ani al-Athar, Musannaf Ibn Abi Shaybah, al-Mustadrak, Sahih Ibn Khuzaymah, Sahih Ibn Hibban, Musannaf Abd al-Razzaq, al-Bayhaqi's Sunan and Musnad Abi Ya'la.
-- **No scripted comparison with an independent second edition:** al-Tabarani's three Mu'jams, the Musnads of al-Tayalisi, al-Humaydi and al-Bazzar, al-Muntaqa, al-Nasa'i's al-Sunan al-Kubra and Sunan al-Daraqutni.
+The base and second edition of each collection are in the [table above](#editions). "—" means the Samt team reviewed it against its base edition, and there was no scripted comparison with an independent second edition. Full publication data: [`PROVENANCE.md`](../PROVENANCE.md).
 
 ### How reliable is the vowelling?
 
