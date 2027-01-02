@@ -38,7 +38,7 @@
     "loc": {"type": "array", "items": {"type": "object", "required": ["juz", "page"],
             "properties": {"juz": {"type": ["integer", "string"]}, "page": {"type": "integer"}}}},
     "edition": {"type": "object", "required": ["shamela_id", "name"],
-                "properties": {"shamela_id": {"type": ["integer", "null"], "description": "null when the text of an added hadith was found only in the external database."}, "name": {"type": ["string", "null"]}}},
+                "properties": {"shamela_id": {"type": ["integer", "null"], "description": "null when the text of an added hadith was found only in a database supplied by the project owner."}, "name": {"type": ["string", "null"]}}},
     "text": {"type": "string", "description": "Full hadith text (unvocalised by default; vocalised in the --keep-vowels build)."},
     "text_vowelled": {"type": "string", "minLength": 1, "description": "Nine Books only, since 0.13.0: `text` with vowels added by this project, not from a printed edition. Removing U+064B..U+0652 gives `text` back. Absent when `text` is empty. See Docs/DATA.md, section 4."},
     "text_plain": {"type": "string", "description": "Normalised text for search: no harakat/tatweel, alef forms -> ا, ى -> ي, ة -> ه, single spaces."},

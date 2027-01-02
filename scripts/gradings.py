@@ -6,13 +6,13 @@
 1. أحكام طبعاتنا (حقل grades في text/، وكلام الترمذي في سننه). وصفوفها بلا حقل source.
 2. أحكام المتقدمين المستخرجة من كتبهم: decisions/gradings-classical/ (scripts/gradings_classical.py).
 3. أحكام الألباني المستخرجة من كتبه: decisions/gradings-albani/ (scripts/gradings_albani.py وscripts/gradings_albani_works.py).
-4. القاعدة الخارجية: external/rulings وrulings-modern وrulings-unattributed. وصفوفها source=external-db.
+4. قاعدة المالك (private/). وصفوفها source=external-db.
 ولا يُحذف من المصدر الرابع حكم: إما صف، وإما عبارة في also، وإما مرجع في ref، وإما تكرار لعبارة موجودة. والعدّ في account().
 
 لا يُصدر المشروع حكمًا من عنده. `text` عبارة العالم كما هي، والحقول `hadith` و`isnad` و`general`
 تصنيف آلي لها يسهّل البحث. وقولهم «إسناده ضعيف» ليس حكمًا على الحديث كله، ولذلك فُصل الحقلان.
 وما أخطأ فيه التصنيف الآلي، كأن يأخذه من كلام عالم آخر منقول في العبارة، يُصحَّح بقيد في
-decisions/grading-fixes.json. وفيه أيضًا (attribution) ما نسبته القاعدة الخارجية إلى غير صاحبه، و(misplaced) ما وضعته على حديث
+decisions/grading-fixes.json. وفيه أيضًا (attribution) ما نسبته قاعدة المالك إلى غير صاحبه، و(misplaced) ما وضعته على حديث
 وهو لجاره، و(references) ما وضعت معه مرجع حديث آخر. وما اختلف فيه حكم الألباني وعُرف آخره يعلَّم بحقل `final` من decisions/albani-final.json، ولا يُحذف الحكم الآخر.
 """
 import gzip
@@ -173,13 +173,13 @@ def load_fixes():
 
 
 def load_attribution():
-    """أحكام نسبتها القاعدة الخارجية إلى غير صاحبها: {(رقم الحديث في القاعدة، والعالم، والمرجع): القيد}."""
+    """أحكام نسبتها قاعدة المالك إلى غير صاحبها: {(رقم الحديث في القاعدة، والعالم، والمرجع): القيد}."""
     data = json.loads((ROOT / "decisions" / "grading-fixes.json").read_text(encoding="utf-8"))
     return {(f["ext"], f["from"], f["ref"]): f for f in data["attribution"]["fixes"]}
 
 
 def load_misplaced():
-    """أحكام وضعتها القاعدة الخارجية على حديث وهي لجاره: {("misplaced"، رقم الحديث في القاعدة، والعالم، والعبارة): القيد}."""
+    """أحكام وضعتها قاعدة المالك على حديث وهي لجاره: {("misplaced"، رقم الحديث في القاعدة، والعالم، والعبارة): القيد}."""
     data = json.loads((ROOT / "decisions" / "grading-fixes.json").read_text(encoding="utf-8"))
     return {("misplaced", f["ext"], f["by"], f["from"]): f for f in data["misplaced"]["fixes"]}
 
@@ -190,8 +190,8 @@ def load_references():
     return {("ref", f["ext"], f["by"]): f for f in data["references"]["fixes"]}
 
 
-def read_external(path, moved, seen=None):
-    """أحكام ملف من external/ بعد تصحيح النسبة والموضع. ولا يُمس الملف نفسه، فهو على ما في القاعدة. و`seen` يجمع ما طُبّق من القيود."""
+def read_db(path, moved, seen=None):
+    """أحكام ملف من private/ بعد تصحيح النسبة والموضع. ولا يُمس الملف نفسه، فهو على ما في القاعدة. و`seen` يجمع ما طُبّق من القيود."""
     out, misplaced, references = read_gz(path), load_misplaced(), load_references()
     for r in out:
         k = "misplaced", r["ext"], r["by"], r["text"]
@@ -316,10 +316,10 @@ def classify_quote(text, names):
     return out.get("hadith"), out.get("isnad"), out.get("general"), sorted(flaws), bool(blurred or QUALIFIED.search(own))
 
 
-# ————— ضم القاعدة الخارجية وكتب المتقدمين —————
+# ————— ضم قاعدة المالك وكتب المتقدمين —————
 FOLD = str.maketrans("أإآٱىةئؤ٠١٢٣٤٥٦٧٨٩", "اااايهيو0123456789")
 CLASSES = ("hadith", "isnad", "general")
-EXTERNAL = ("rulings-modern", "rulings", "rulings-unattributed")
+DB_KINDS = ("rulings-modern", "rulings", "rulings-unattributed")
 ONLY = re.compile(r"\[[^\]]*حديث رقم \((\d+)\)[^\]]*\]")   # «[الحكم خاص بالحديث رقم (26882)]»
 ALBANI_BOOKS = r"أبي داود|أبو داود|سنن|الجامع|الترمذي|النسائي|ابن ماج|الترغيب"
 
@@ -361,7 +361,7 @@ def read_gz(path):
         return [json.loads(x) for x in f]
 
 
-def external_class(by, text, ref, book, kind):
+def db_class(by, text, ref, book, kind):
     if kind == "rulings":
         return classify_quote(text, OURS[book])
     text = re.sub(r"(إسناد) هذا الحديث", r"\1ه", text)
@@ -383,18 +383,18 @@ def external_class(by, text, ref, book, kind):
     return had, isn, gen, flaws, q
 
 
-def merge_external(book, rows, full, tally, moved):
-    """يضم أحكام القاعدة الخارجية إلى صفوف الكتاب. ويعدّ في `tally` مصير كل حكم مع كل معرّف، فلا يسقط شيء بصمت.
+def merge_db(book, rows, full, tally, moved):
+    """يضم أحكام قاعدة المالك إلى صفوف الكتاب. ويعدّ في `tally` مصير كل حكم مع كل معرّف، فلا يسقط شيء بصمت.
 
     `full` عبارات طبعتنا كاملة قبل الاقتطاع: {(المعرّف، العالم): العبارة}.
     """
     mine = {(o["id"], o["by"]): o for o in rows if "source" not in o}
     added = defaultdict(list)
-    for kind in EXTERNAL:
-        for r in read_external(ROOT / "external" / kind / f"{book}.jsonl.gz", moved):
+    for kind in DB_KINDS:
+        for r in read_db(ROOT / "private" / kind / f"{book}.jsonl.gz", moved):
             by, ref = r["by"] or "unattributed", " ".join((r.get("ref") or "").split())
             text = plain(r["text"])
-            k, c = key(text), external_class(by, text, ref, book, kind)
+            k, c = key(text), db_class(by, text, ref, book, kind)
             new = put({}, *c)
             ids = r["ids"]
             m = ONLY.search(text) or ONLY.search(ref)
@@ -488,24 +488,24 @@ def mark_final(f, rows):
 
 
 def account(tally, moved):
-    """كل حكم في external/ مضروبًا في معرّفاته يساوي مجموع مصائره. وكل قيد نسبة طُبّق."""
+    """كل حكم في private/ مضروبًا في معرّفاته يساوي مجموع مصائره. وكل قيد نسبة طُبّق."""
     want, seen = Counter(), set()
-    for kind in EXTERNAL:
-        for p in (ROOT / "external" / kind).glob("*.jsonl.gz"):
-            for r in read_external(p, moved, seen):
+    for kind in DB_KINDS:
+        for p in (ROOT / "private" / kind).glob("*.jsonl.gz"):
+            for r in read_db(p, moved, seen):
                 want[kind, r["by"] or "unattributed"] += len(r["ids"])
                 if not r["ids"]:
                     sys.exit(f"خطأ: حكم بلا معرّف: {r['ext']}")
     left = (set(moved) | set(load_misplaced()) | set(load_references())) - seen
     if left:
-        sys.exit(f"خطأ: قيود على القاعدة الخارجية لم تُطبَّق: {sorted(left, key=str)}")
+        sys.exit(f"خطأ: قيود على قاعدة المالك لم تُطبَّق: {sorted(left, key=str)}")
     got = Counter()
     for (kind, by, fate), n in tally.items():
         got[kind, by] += n
     if want != got:
-        sys.exit(f"خطأ: أحكام خارجية لم تُحسب: {want - got} {got - want}")
+        sys.exit(f"خطأ: أحكام من قاعدة المالك لم تُحسب: {want - got} {got - want}")
     for (kind, by) in sorted(want):
-        print("external", kind, by, want[kind, by], {f: n for (k, b, f), n in sorted(tally.items()) if (k, b) == (kind, by)})
+        print("db", kind, by, want[kind, by], {f: n for (k, b, f), n in sorted(tally.items()) if (k, b) == (kind, by)})
 
 
 def main():
@@ -559,7 +559,7 @@ def main():
                 c["بلا تصنيف"] += not (had or isn or gen or flaws)
                 c["مقتطع"] += "truncated" in o
         said_by, albani = extracted(book, "gradings-classical"), extracted(book, "gradings-albani")
-        added = merge_external(book, rows, full, tally, moved)
+        added = merge_db(book, rows, full, tally, moved)
         own = defaultdict(list)
         for o in rows:
             own[o["id"]].append(o)

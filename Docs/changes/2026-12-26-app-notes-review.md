@@ -90,7 +90,7 @@
 
 ## 7. ما بقي
 
-- **`external/`:** قرار للمالك، ولم يُمسّ. وقد ذكر من قبل أن مشروع hadith9th له. أما أحكام المعاصرين فإذنها شفهي، بلا اسم ولا تاريخ.
+- **الملفات الخاصة:** قرار للمالك، ولم تُمسّ. وقد ذكر من قبل أن مشروع hadith9th له. أما أحكام المعاصرين فإذنها شفهي، بلا اسم ولا تاريخ.
 - **أربعة أحكام ابتلعت نصًا:** `darimi`: 1632، 1658، و`abuyala`: 2492، 4638. التصق بالحكم في ملف المصدر نص من الحديث. ردّه إلى مكانه يزيد كلمات، فينتظر موافقة المالك.
 - **124 راويًا مختلفًا في صحبتهم أو لهم رؤية:** يحتاجون إلى مختص.
 - **269 معرّفًا بلا ترجمة** في الطيالسي والمنتقى: المعاجم للكتب التسعة وحدها. وأكثرها للمعرّف 13865، وهو يونس بن حبيب راوي مسند الطيالسي.
@@ -110,7 +110,7 @@
 
 ## الملفات
 
-`decisions/`: ‏`source-fixes.json`، `matn-fixes.json`، `grading-fixes.json`، `names-fixes.json`، `added-hadiths.json`. و`scripts/`: ‏`extract_shamela.py`، `hadith_ids.py`، `matn.py`، `gradings.py`، `parallels.py`، `names_tarjama.py`، `names_link.py`، `narrator_cards.py`. ثم ما يُبنى منها: `gradings/`، `links/`، `vowels/names/`، `external/narrator-cards.jsonl.gz`. وحُدّثت بصمات التشكيل ومواضعه في خمسة كتب بلا تغيير حركة.
+`decisions/`: ‏`source-fixes.json`، `matn-fixes.json`، `grading-fixes.json`، `names-fixes.json`، `added-hadiths.json`. و`scripts/`: ‏`extract_shamela.py`، `hadith_ids.py`، `matn.py`، `gradings.py`، `parallels.py`، `names_tarjama.py`، `names_link.py`، `narrator_cards.py`. ثم ما يُبنى منها: `gradings/`، `links/`، `vowels/names/`، الملفات الخاصة. وحُدّثت بصمات التشكيل ومواضعه في خمسة كتب بلا تغيير حركة.
 
 النص المصحح يظهر في الإصدار التالي. الإصدار 0.9.0 كما هو.
 

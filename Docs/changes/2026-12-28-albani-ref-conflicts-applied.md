@@ -73,15 +73,15 @@
 
 ## 6. الملفات
 
-- `decisions/albani-final.json`: 53 قيدًا، وحقل `read`، وقيمة `external` في `row`.
+- `decisions/albani-final.json`: 53 قيدًا، وحقل `read`، وقيمة جديدة في `row`.
 - `decisions/grading-fixes.json`: سبعة قيود في `misplaced`، وقسم جديد `references` فيه ثلاثة.
 - `scripts/gradings.py` و`scripts/gradings_albani_works.py`: قراءة هذه القيود. وكل قيد لا يطابق موضعه يوقف البناء.
-- `gradings/` و`decisions/gradings-albani/works.jsonl.gz`: أُعيد بناؤهما بالسكربتين. ولم تُمس `external/`.
+- `gradings/` و`decisions/gradings-albani/works.jsonl.gz`: أُعيد بناؤهما بالسكربتين. ولم تُمس الملفات الخاصة.
 - `gradings/README.md` و`Docs/record.schema.json` و`tests/`.
 
 ## 7. التحقق
 
-- 210 اختبارات نجحت، ومعها فحوص التشكيل والبطاقات والقاعدة الخارجية.
+- 210 اختبارات نجحت، ومعها فحوص التشكيل والبطاقات وقاعدة المالك.
 - بُني الإصدار كاملًا وقوبل بالإصدار 0.11.2: السجلات 256,051 في كليهما بالترتيب نفسه، والتغيير في حقل `gradings` وحده في 64 حديثًا: أبو داود 20، والترمذي 16، وابن ماجه 15، والنسائي 11، وأحمد 2.
 - في قاعدة SQLite 149 سطرًا فيها `final`: 48 و74 و27.
 - لم يُفحص الناتج بمخطط `Docs/record.schema.json` آليًا، لأن مكتبة jsonschema غير مثبتة.

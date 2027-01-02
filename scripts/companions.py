@@ -4,8 +4,8 @@
     python -X utf8 -I scripts/companions.py --check    # يفحصه على النص
 
 القاعدة: آخر من في السند ممن ثبتت صحبته، من روابط رواتنا (وسم المصدر أو vowels/names/links/). والصحبة من
-«تقريب التهذيب» في معاجمنا (sahabi)، أو من الطبقة الأولى في external/narrators إن لم يكن في صحبته خلاف في التقريب.
-ولا يُكتب الصحابي إلا إن وافق آخرَ راوٍ في سلسلة القاعدة الخارجية للحديث نفسه. وما خالف أو لم يُقابَل يُترك بلا حقل.
+«تقريب التهذيب» في معاجمنا (sahabi)، أو من الطبقة الأولى في قاعدة المالك إن لم يكن في صحبته خلاف في التقريب.
+ولا يُكتب الصحابي إلا إن وافق آخرَ راوٍ في سلسلة قاعدة المالك للحديث نفسه. وما خالف أو لم يُقابَل يُترك بلا حقل.
 """
 import collections
 import json
@@ -16,8 +16,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from export_release import LINK_BOOKS, NAME_BOOKS, fix_narrators  # noqa: E402
-from external_import import EXT, read  # noqa: E402
 from hadith_ids import load  # noqa: E402
+from private_data import PRIVATE, read  # noqa: E402
 
 OUT = ROOT / "links/companions.jsonl"
 DOUBT = re.compile("مختلف في صحبت|له رؤية|لها رؤية|معدود في|مذكور في الصحابة|ذكر في الصحابة|لا تصح له صحبة|لا صحبة|تابعي|مخضرم")
@@ -40,16 +40,16 @@ def chain(r, links):
 
 def build():
     people = names()
-    first = {r["id"] for r in read(EXT / "narrators.jsonl.gz") if r["id"] is not None and r.get("tabaqa") == "1"}
+    first = {r["id"] for r in read(PRIVATE / "narrators.jsonl.gz") if r["id"] is not None and r.get("tabaqa") == "1"}
     ok = {i for i, r in people.items() if r.get("sahabi") or i in first and not DOUBT.search(r.get("taqrib_text") or "")}
-    ours = {r["ext"]: r["id"] for r in read(EXT / "links/narrators.jsonl.gz")}
+    ours = {r["ext"]: r["id"] for r in read(PRIVATE / "links/narrators.jsonl.gz")}
     one = lambda i: (people.get(i) or {}).get("same_as") or i  # noqa: E731
     out = []
     for b in NAME_BOOKS:
         links = {r["id"]: r["narrators"] for r in map(json.loads, (ROOT / f"vowels/names/links/{b}.jsonl").open(encoding="utf-8"))} \
             if b in LINK_BOOKS else None
         last = {}
-        for r in read(EXT / f"hadiths/{b}.jsonl.gz"):
+        for r in read(PRIVATE / f"hadiths/{b}.jsonl.gz"):
             if r["type"] == "hadith" and len(r["ids"]) == 1 and r["narrators"]:
                 last.setdefault(r["ids"][0], set()).add(one(ours.get(r["narrators"][-1])))
         c = collections.Counter()

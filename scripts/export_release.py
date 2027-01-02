@@ -213,7 +213,7 @@ def fix_narrators(r):
 def build_record(r, col, editions, split, conc, links, gradings, disputes, companions, vowels, keep_vowels, stats):
     v = (lambda s: s) if keep_vowels else strip_vowels
     printed = (r.get("numbers") or {}).get("printed") or []
-    sid = r["source"].get("shamela")   # الفارغ: نص لم نجده إلا في القاعدة الخارجية
+    sid = r["source"].get("shamela")   # الفارغ: نص لم نجده إلا في قاعدة المالك
     isnad = matn = conf = method = None
     if split is not None:
         try:

@@ -1,4 +1,4 @@
-"""ملفات Excel ليراجع المالك تشكيل الكتب التسعة: مواضع خلاف تشكيلنا لتشكيل القاعدة الخارجية، وخانة للقرار.
+"""ملفات Excel ليراجع المالك تشكيل الكتب التسعة: مواضع خلاف تشكيلنا لتشكيل قاعدة المالك، وخانة للقرار.
 
     python -X utf8 -I scripts/vowels_review.py --build     # ينشئ «مراجعة التشكيل»/ ولا يمسها إن كان فيها قرار
     python -X utf8 -I scripts/vowels_review.py --read      # يعرض القرارات المكتوبة، ويكتبها في work/vowels-review.jsonl
@@ -82,7 +82,7 @@ def compare(ours, theirs):
 def job(args):
     book, part, parts = args
     ext = collections.defaultdict(list)
-    with gzip.open(ROOT / f"external/text/{book}.jsonl.gz", "rt", encoding="utf-8") as f:
+    with gzip.open(ROOT / f"private/text/{book}.jsonl.gz", "rt", encoding="utf-8") as f:
         for r in map(json.loads, f):
             if r["type"] == "hadith":
                 for i in r["ids"]:

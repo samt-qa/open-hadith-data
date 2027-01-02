@@ -31,9 +31,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 import hadith_ids  # noqa: E402
-from external_import import EXT, read, write  # noqa: E402
+from private_data import PRIVATE, read, write  # noqa: E402
 from matn import split  # noqa: E402
-from sharh import BOOKS, DIR, EXTERNAL, MARKS, tokens  # noqa: E402
+from sharh import BOOKS, DIR, DB_WORKS, MARKS, tokens  # noqa: E402
 
 DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
 LEMMA = re.compile(r'\(([^()]{2,1500})\)|"([^"]{2,600})"|«([^»]{2,600})»')
@@ -57,8 +57,8 @@ class Book:
     def __init__(self, book):
         self.book = book
         self.H = [r for r in hadith_ids.load(book) if r["type"] == "hadith"]
-        self.S = list(read(EXT / "sharh" / f"{book}.jsonl.gz")) if book in EXTERNAL else []
-        X = list(read(EXT / "hadiths" / f"{book}.jsonl.gz")) if book in EXTERNAL else []
+        self.S = list(read(PRIVATE / "sharh" / f"{book}.jsonl.gz")) if book in DB_WORKS else []
+        X = list(read(PRIVATE / "hadiths" / f"{book}.jsonl.gz")) if book in DB_WORKS else []
         self.N = len(self.H)
         self.pos = {r["id"]: n for n, r in enumerate(self.H)}
         self.full = [tokens(r["text"]) for r in self.H]
@@ -535,14 +535,14 @@ EDITIONS = {
     "ahmad": [("uqud_alzabarjad", 14299, by_quotes, {})],
     "tahawi": [("nukhab_alafkar", NUKHAB, by_sections, {})],
 }
-IN_EXTERNAL = {"minhaj", "awn_almabud", "tuhfat_alahwadhi", "sindi_nasai"}   # في القاعدة: يُربط الموجود ولا يُكرر
+IN_DB = {"minhaj", "awn_almabud", "tuhfat_alahwadhi", "sindi_nasai"}   # في القاعدة: يُربط الموجود ولا يُكرر
 
 
 def editions(B):
     """(الصفوف، روابط ما كان نصه في القاعدة)"""
     rows, found = [], {}
     grams = collections.defaultdict(set)
-    if any(k in IN_EXTERNAL for k, *_ in EDITIONS[B.book]):
+    if any(k in IN_DB for k, *_ in EDITIONS[B.book]):
         for k, r in enumerate(B.S):
             t = tokens(r["text"])
             for g in zip(t, t[1:], t[2:], t[3:], t[4:]):
@@ -553,7 +553,7 @@ def editions(B):
         got = collections.defaultdict(list)
         for n, a, z, run in method(B, E, **opts):
             text = tidy(re.split(r"\n\[[\d٠-٩]{1,5}\]", E.text[a:z])[0])      # رقم الحديث التالي
-            if work in IN_EXTERNAL:
+            if work in IN_DB:
                 t = tokens(text)[:80]
                 g = list(zip(t, t[1:], t[2:], t[3:], t[4:]))
                 c = collections.Counter(k for x in g for k in grams.get(x, ()))

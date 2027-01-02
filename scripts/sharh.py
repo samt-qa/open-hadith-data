@@ -5,7 +5,7 @@
     works()          # مفاتيح الكتب: العنوان والمؤلف وسنة الوفاة
 
 المصادر:
-- external/sharh/<كتاب>.jsonl.gz: القاعدة الخارجية، كل صفوفها بنصها وترتيبها. لا تُنسخ هنا.
+- قاعدة المالك (private/): كل صفوفها بنصها وترتيبها. لا تُنسخ هنا.
 - sharh/links-<كتاب>.jsonl: أحاديث أُلحقت بشرح موجود، ودليل كل إلحاق (scripts/sharh_extract.py).
 - sharh/<كتاب>.jsonl.gz: شروح من طبعات محلية لما لا شرح له في القاعدة (scripts/sharh_extract.py).
 
@@ -18,13 +18,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from external_import import EXT, SOURCE, read  # noqa: E402
+from private_data import PRIVATE, SOURCE, read  # noqa: E402
 
 DIR = ROOT / "sharh"
 BOOKS = ["bukhari", "muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah", "malik", "ahmad", "tahawi"]
 
-# كتاب القاعدة لكل كتاب عندنا (العنوان والمؤلف في external/sources.json)
-EXTERNAL = {"bukhari": "fath_albari", "muslim": "minhaj", "abudawud": "awn_almabud", "tirmidhi": "tuhfat_alahwadhi",
+# كتاب القاعدة لكل كتاب عندنا (العنوان والمؤلف في sources.json)
+DB_WORKS = {"bukhari": "fath_albari", "muslim": "minhaj", "abudawud": "awn_almabud", "tirmidhi": "tuhfat_alahwadhi",
             "nasai": "sindi_nasai", "ibnmajah": "sindi_ibnmajah", "malik": "muntaqa", "ahmad": "sindi_ahmad"}
 
 # كتب أُخذت من طبعاتها المحلية وليست في القاعدة. مصدر سنة الوفاة في sharh/README.md
@@ -68,9 +68,9 @@ def tokens(s):
 # ---------------------------------------------------------------- القراءة
 def works():
     """{المفتاح: {title, author, death, book, source}}"""
-    src = json.loads((EXT / "sources.json").read_text(encoding="utf-8"))["sharh"]
+    src = json.loads((PRIVATE / "sources.json").read_text(encoding="utf-8"))["sharh"]
     out = {}
-    for book, key in EXTERNAL.items():
+    for book, key in DB_WORKS.items():
         s = src[book]
         out[key] = {"title": s["book"], "author": s["author"], "death": s["death_hijri"], "book": book, "source": SOURCE}
     for key, (book, title, author, death) in EDITIONS.items():
@@ -93,20 +93,20 @@ def load(book):
     if book not in BOOKS:
         return []
     kind, first, title, out = {}, {}, {}, []
-    if book not in EXTERNAL:
+    if book not in DB_WORKS:
         return _editions(book, out)
-    for r in read(EXT / "hadiths" / f"{book}.jsonl.gz"):
+    for r in read(PRIVATE / "hadiths" / f"{book}.jsonl.gz"):
         kind[r["ext"]] = "bab" if r["type"] == "chapter" else "hadith"
         if r["type"] == "hadith" and r["ids"] and r["parent"]:
             first.setdefault(r["parent"], r["ids"][0])
-    for r in read(EXT / "text" / f"{book}.jsonl.gz"):
+    for r in read(PRIVATE / "text" / f"{book}.jsonl.gz"):
         if r["type"] == "chapter":
             title[r["ext"]] = MARKS.sub("", r["text"]).strip()
     more = {}
     for x in links(book):
         more.setdefault(x["ext"], []).append(x)
-    for r in read(EXT / "sharh" / f"{book}.jsonl.gz"):
-        row = {"n": len(out) + 1, "work": EXTERNAL[book], "ids": list(r["ids"]), "kind": kind[r["ext"]],
+    for r in read(PRIVATE / "sharh" / f"{book}.jsonl.gz"):
+        row = {"n": len(out) + 1, "work": DB_WORKS[book], "ids": list(r["ids"]), "kind": kind[r["ext"]],
                "attribution": r["attribution"], "source": SOURCE, "ext": r["ext"]}
         if row["kind"] == "bab":
             row["title"] = title[r["ext"]]
@@ -131,7 +131,7 @@ def coverage(book):
     """(عدد الأحاديث، ما كان له شرح في القاعدة، بعد الإلحاق، بعد الطبعات)"""
     import hadith_ids
     ours = {r["id"] for r in hadith_ids.load(book) if r["type"] == "hadith"}
-    a = {i for r in read(EXT / "sharh" / f"{book}.jsonl.gz") for i in r["ids"]} & ours if book in EXTERNAL else set()
+    a = {i for r in read(PRIVATE / "sharh" / f"{book}.jsonl.gz") for i in r["ids"]} & ours if book in DB_WORKS else set()
     b = a | ({x["id"] for x in links(book)} & ours)
     return len(ours), len(a), len(b), len(b | ({i for r in editions(book) for i in r["ids"]} & ours))
 

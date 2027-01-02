@@ -1,4 +1,4 @@
-"""الشروح: كل صف في القاعدة الخارجية خارج بنصه، والمعرّفات موجودة، ولكل إلحاق دليل، ولا حركات في نص الطبعات."""
+"""الشروح: كل صف في قاعدة المالك خارج بنصه، والمعرّفات موجودة، ولكل إلحاق دليل، ولا حركات في نص الطبعات."""
 import json
 import sys
 import unittest
@@ -7,8 +7,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 import hadith_ids  # noqa: E402
-from external_import import EXT, LIMIT, SOURCE, read  # noqa: E402
-from sharh import BOOKS, DIR, EDITIONS, EXTERNAL, MARKS, coverage, editions, links, load, tokens, works  # noqa: E402
+from private_data import LIMIT, PRIVATE, SOURCE, read  # noqa: E402
+from sharh import BOOKS, DIR, EDITIONS, DB_WORKS, MARKS, coverage, editions, links, load, tokens, works  # noqa: E402
 
 KINDS = {"lemma", "bab", "repeat", "edition"}
 
@@ -17,16 +17,17 @@ def has(run, words):
     return f" {run} " in " " + " ".join(words) + " "
 
 
+@unittest.skipUnless(PRIVATE.exists(), "الملفات الخاصة ليست هنا")
 class Sharh(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.rows = {b: load(b) for b in BOOKS}
-        cls.ext = {b: list(read(EXT / "sharh" / f"{b}.jsonl.gz")) for b in EXTERNAL}
+        cls.ext = {b: list(read(PRIVATE / "sharh" / f"{b}.jsonl.gz")) for b in DB_WORKS}
         cls.hadith = {b: {r["id"]: r for r in hadith_ids.load(b) if r["type"] == "hadith"} for b in BOOKS}
         cls.ids = {b: set(cls.hadith[b]) | {r["id"] for r in hadith_ids.load_extras(b)} for b in BOOKS}
 
-    def test_every_external_row_comes_through_verbatim(self):
-        self.assertEqual({p.name.split(".")[0] for p in (EXT / "sharh").glob("*.jsonl.gz")}, set(EXTERNAL))
+    def test_every_database_row_comes_through_verbatim(self):
+        self.assertEqual({p.name.split(".")[0] for p in (PRIVATE / "sharh").glob("*.jsonl.gz")}, set(DB_WORKS))
         for b, src in self.ext.items():
             out = [r for r in self.rows[b] if r["source"] == SOURCE]
             self.assertEqual([(r["ext"], r["text"], r["attribution"]) for r in src],
@@ -76,7 +77,7 @@ class Sharh(unittest.TestCase):
                         self.assertTrue(has(run, tokens(self.hadith[b][i]["text"])), (i, run))
 
     def test_extended_links_have_evidence(self):
-        for b in EXTERNAL:
+        for b in DB_WORKS:
             text = {r["ext"]: r["text"] for r in self.ext[b]}
             covered = {i for r in self.ext[b] for i in r["ids"]}
             seen, words = set(), {}

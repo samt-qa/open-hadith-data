@@ -5,9 +5,9 @@
 
 الملفات في disputes/:
     reviewed.jsonl  روجع بمرجعه، ويُكتب باليد
-    compared.jsonl  مقارنة الرواة بقاعدة خارجية، لم يُحكَّم
+    compared.jsonl  مقارنة الرواة بقاعدة المالك، لم يُحكَّم
     editions.jsonl  لفظ طبعة أخرى، يُبنى من جداول المقابلة vowels/<كتاب>-text-suspects.md
-    wording.jsonl   فروق الكلمات مع قاعدة خارجية، لم يُحكَّم فيها
+    wording.jsonl   فروق الكلمات مع قاعدة المالك، لم يُحكَّم فيها
     vowels.jsonl    وجه آخر في الضبط، يُبنى من `reviewed` في vowels/<كتاب>.jsonl ومن vowels/<كتاب>-doubts.jsonl
 معنى الحقول في disputes/README.md. ولا يغيّر هذا الحقل نصًا ولا تعيينًا.
 """

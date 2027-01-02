@@ -27,7 +27,7 @@ __pycache__/
 /Books/
 *.pyc
 /build/
-# محتوى القاعدة الخارجية وبطاقات الرواة: في مستودع خاص منذ 2027-01-02 (Docs/changes/2027-01-02-external-private.md)
-/external/
+# ملفات المالك الخاصة
+/private/
 # ملفات مراجعة التشكيل المحلية وقرارات المالك (scripts/vowels_review.py)
 /مراجعة التشكيل/

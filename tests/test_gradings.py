@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from gradings import BY, G, GRADES, MARKS, OURS, classify, classify_quote, classify_tirmidhi, key, load_attribution, load_finals, load_fixes, load_misplaced, load_references, mark_final, read_external, tirmidhi  # noqa: E402
+from gradings import BY, G, GRADES, MARKS, OURS, classify, classify_quote, classify_tirmidhi, key, load_attribution, load_finals, load_fixes, load_misplaced, load_references, mark_final, read_db, tirmidhi  # noqa: E402
 from hadith_ids import COLLECTIONS, load, load_extras  # noqa: E402
 
 ISNAD = re.compile(rf"^(?:{G}) الإسناد(?!\w)")
@@ -117,7 +117,7 @@ class Files(unittest.TestCase):
             bad += [(r["id"], k) for k in {r.get("hadith"), r.get("isnad"), r.get("general")} - {None} if not word[k].search(t)]
         self.assertEqual(bad, [])
 
-    # صفوف الطبعات كما كانت قبل ضم القاعدة الخارجية وكتب المتقدمين: عددها وبصمتها.
+    # صفوف الطبعات كما كانت قبل ضم قاعدة المالك وكتب المتقدمين: عددها وبصمتها.
     # إن تغيرت عمدًا (قيد جديد في grading-fixes.json، أو تصحيح في التصنيف) فراجع الفرق ثم حدّث البصمة.
     EDITION = {
         "abudawud": (5172, "5f9ecf312b7db3ff"),
@@ -140,9 +140,9 @@ class Files(unittest.TestCase):
                 got[r["id"].split(":")[0]].append(json.dumps({k: v for k, v in r.items() if k not in NEW}, ensure_ascii=False, separators=(",", ":")))
         self.assertEqual({b: (len(x), hashlib.sha256("\n".join(x).encode()).hexdigest()[:16]) for b, x in got.items()}, self.EDITION)
 
-    @unittest.skipUnless((ROOT / "external").exists(), "external/ في مستودع خاص")
-    def test_every_external_ruling_is_here(self):
-        """كل حكم في external/ موجود على أحد معرّفاته بلفظه: صفًّا، أو في `also`، أو جزءًا من عبارة طبعتنا."""
+    @unittest.skipUnless((ROOT / "private").exists(), "الملفات الخاصة ليست هنا")
+    def test_every_database_ruling_is_here(self):
+        """كل حكم في private/ موجود على أحد معرّفاته بلفظه: صفًّا، أو في `also`، أو جزءًا من عبارة طبعتنا."""
         said = defaultdict(list)
         cut = set()
         for r in rows():
@@ -151,8 +151,8 @@ class Files(unittest.TestCase):
                 cut.add((r["id"], r["by"]))
         missing, n, moved = [], 0, load_attribution()
         for kind in ("rulings", "rulings-modern", "rulings-unattributed"):
-            for p in (ROOT / "external" / kind).glob("*.jsonl.gz"):
-                for r in read_external(p, moved):
+            for p in (ROOT / "private" / kind).glob("*.jsonl.gz"):
+                for r in read_db(p, moved):
                     n += 1
                     by, t = r["by"] or "unattributed", key(r["text"]).replace(" ", "")
                     if not any((i, by) in cut or any(t in x for x in said[i, by]) for i in r["ids"]):
@@ -169,9 +169,9 @@ class Files(unittest.TestCase):
         for f in load_attribution().values():
             self.assertIn((f["id"], f["to"], " ".join(f["ref"].split())), by)
 
-    @unittest.skipUnless((ROOT / "external").exists(), "external/ في مستودع خاص")
+    @unittest.skipUnless((ROOT / "private").exists(), "الملفات الخاصة ليست هنا")
     def test_unattributed_stays_unattributed(self):
-        n = sum(len(r["ids"]) for p in (ROOT / "external" / "rulings-unattributed").glob("*.jsonl.gz") for r in read_gz(p))
+        n = sum(len(r["ids"]) for p in (ROOT / "private" / "rulings-unattributed").glob("*.jsonl.gz") for r in read_gz(p))
         got = [r for r in rows() if r["by"] == "unattributed"]
         self.assertTrue(all(r["source"] == "external-db" for r in got))
         self.assertLessEqual(len(got), n)
