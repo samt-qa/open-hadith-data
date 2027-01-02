@@ -2,130 +2,234 @@
 
 # open-hadith-data
 
-**Verified Arabic hadith texts — the Nine Books and 18 further collections — extracted to structured JSON and cross-checked against independent editions.**
+**Arabic hadith texts from 27 collections, the Nine Books among them, as structured JSON and SQLite, reviewed by the Samt team, with every correction documented.**
 
-<p dir="rtl">نصوص كتب الحديث بالعربية في صيغة JSON منظَّمة، كلٌّ منها مقابَل بطبعة أخرى مستقلة، وكل تصحيح موثَّق بشهوده.</p>
+<p dir="rtl">نصوص 27 كتابًا من كتب الحديث، منها الكتب التسعة، في صيغة JSON وSQLite، بمراجعة فريق سمت، وكل تصحيح موثَّق.</p>
 
-[![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA.md)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 ![Collections](https://img.shields.io/badge/collections-27-green.svg)
 ![Hadith](https://img.shields.io/badge/hadith-256%2C000-green.svg)
 ![Documented fixes](https://img.shields.io/badge/source%20fixes-2820-orange.svg)
 
-[الكتب](#الكتب--collections) · [بنية السجل](#بنية-السجل--record-format) · [البناء](#البناء--build) · [المساهمة](CONTRIBUTING.md) · [الرخصة](#الرخصة--license)
+[العربية](#العربية) · [English](#english) · [جرّبه / Try it](#try) · [أسئلة المطورين / FAQ](Docs/FAQ.md) · [دليل الحقول / Data guide](Docs/DATA.md) · [التنزيل / Download](https://github.com/samt-qa/open-hadith-data/releases/latest)
 
 </div>
 
 ---
 
-## ما الذي يميّزه / What makes it different
+<a id="try"></a>
+## جرّبه الآن / Try it
 
-- **مقابلة بالشواهد / Witness collation:** كل كتاب يُستخرج من طبعة أساس، ثم يُقابَل حرفًا بحرف بطبعة ثانية مستقلة. وللكتب الستة شاهد ثالث هو [fawazahmed0/hadith-api](https://github.com/fawazahmed0/hadith-api). كل فرق يدخل طابور مراجعة، ولا يُصحَّح شيء آليًّا.
-- **تصحيحات موثَّقة / Documented corrections:** عيوب المصدر الثابتة تُصلَح من ملف واحد هو [`decisions/source-fixes.json`](decisions/source-fixes.json). لكل إصلاح النص قبله وبعده، والشهود، والقرار. والسجل المصحَّح يحمل حقل `corrections`.
-- **قابل لإعادة البناء / Reproducible:** المخرجات كلها تُولَّد بالسكربتات (`make <book>`)، وفحص الانحدار يطابق بصمات 57 ملفًا من المخرجات (`make test`).
-- **الفصل بين النص وما حوله / Text kept separate:** حواشي المحققين في `notes`، وأحكامهم في `grades.<المحقق>`، ولا يدخل شيء منها في `text`.
+ثلاثون سجلًا بلا تنزيل الحزمة / thirty records, without downloading the bundle ([`samples/`](samples/README.md)):
 
-- **الحديث في الكتب الأخرى / Cross-book links:** في [`links/`](links/README.md) ربط الحديث الواحد بين الكتب التسعة، ومنه المتفق عليه. الربط آلي، ومقاييسه منشورة.
-- **أحكام العلماء / Attributed gradings:** في [`gradings/`](gradings/README.md) نحو 161 ألف حكم على نحو 115 ألف حديث، من المتقدمين والمعاصرين. كل حكم منسوب إلى صاحبه إن ذُكر، وحكم الإسناد مفصول عن حكم الحديث.
-- **الشروح / Commentaries:** في [`sharh/`](sharh/README.md) شروح تسعة كتب، مربوطة بالأحاديث، لنحو 50 ألف حديث. منها «فتح الباري» و«المنهاج» للنووي و«عون المعبود» و«تحفة الأحوذي». **لا تشملها رخصة المشروع.**
-- **معجم الرواة / Narrators:** في [`vowels/names/`](vowels/names/README.md) رواة البخاري ومسلم والترمذي والنسائي والموطأ وأبي داود وابن ماجه والدارمي ومسند أحمد بأسماء مشكولة وتراجم منظَّمة.
-- **الخلاف / Disputes:** في [`disputes/`](disputes/README.md) مواضع فيها قول آخر في اللفظ أو الضبط أو تعيين الراوي، ولكل منها حاشية جاهزة للعرض. وأكثرها لم يُراجع. وعلامة المراجَع `reviewed`، ومنه نحو 7 آلاف وجه في الضبط من كتب الشروح بمصادرها.
-- **التشكيل / Vowelling:** في [`vowels/bukhari.jsonl`](vowels/bukhari.jsonl) و[`vowels/muslim.jsonl`](vowels/muslim.jsonl) و[`vowels/abudawud.jsonl`](vowels/abudawud.jsonl) و[`vowels/tirmidhi.jsonl`](vowels/tirmidhi.jsonl) و[`vowels/nasai.jsonl`](vowels/nasai.jsonl) و[`vowels/ibnmajah.jsonl`](vowels/ibnmajah.jsonl) الكتب الستة مشكولة كاملة: صحيحا البخاري ومسلم وسنن أبي داود وجامع الترمذي وسنن النسائي وسنن ابن ماجه، ومعها موطأ مالك في [`vowels/malik.jsonl`](vowels/malik.jsonl) وسنن الدارمي في [`vowels/darimi.jsonl`](vowels/darimi.jsonl) ومسند أحمد في [`vowels/ahmad.jsonl`](vowels/ahmad.jsonl)، وبه تمت الكتب التسعة. تشكيل آلي قوبل بكتب الشروح والضبط، ثم [اعتمده مالك المشروع](Docs/changes/2026-12-30-vowels-approved.md) في 2026-12-30، ولا يُنسب إلى طبعة مطبوعة. وتشكيل الآيات من المصحف (تنزيل). التفصيل: [البخاري](Docs/changes/2026-12-22-vowels-bukhari.md) و[مسلم](Docs/changes/2026-12-22-vowels-muslim.md) و[أبو داود](Docs/changes/2026-12-22-vowels-abudawud.md) و[الترمذي](Docs/changes/2026-12-22-vowels-tirmidhi.md) و[النسائي](Docs/changes/2026-12-22-vowels-nasai.md) و[ابن ماجه](Docs/changes/2026-12-24-vowels-ibnmajah.md) و[الموطأ](Docs/changes/2026-12-24-vowels-malik.md) و[الدارمي](Docs/changes/2026-12-24-vowels-darimi.md) و[المسند](Docs/changes/2026-12-24-vowels-ahmad.md).
+```python
+import json, urllib.request
 
-## الكتب / Collections
+url = "https://raw.githubusercontent.com/samt-qa/open-hadith-data/main/samples/sample.jsonl"
+for line in urllib.request.urlopen(url):
+    h = json.loads(line)
+    print(h["id"], h["text"][:60])
+```
 
-| المفتاح | الكتاب | الأحاديث |
-|---|---|---:|
-| `bukhari` | صحيح البخاري | 7,484 |
-| `muslim` | صحيح مسلم | 7,734 |
-| `abudawud` | سنن أبي داود | 5,274 |
-| `tirmidhi` | سنن الترمذي | 4,345 |
-| `nasai` | سنن النسائي (المجتبى) | 5,769 |
-| `ibnmajah` | سنن ابن ماجه | 4,341 |
-| `malik` | موطأ مالك | 1,903 |
-| `darimi` | مسند الدارمي | 3,545 |
-| `ahmad` | مسند أحمد | 27,817 |
-| `tabaranikabir` / `tabaraniawsat` / `tabaranisaghir` | معاجم الطبراني | 23,189 / 9,532 / 1,198 |
-| `tayalisi` | مسند الطيالسي | 2,891 |
-| `humaydi` | مسند الحميدي | 1,334 |
-| `ibnjarud` | المنتقى لابن الجارود | 1,199 |
-| `adabmufrad` | الأدب المفرد | 1,324 |
-| `tahawi` | شرح معاني الآثار | 7,434 |
-| `nasaikubra` | السنن الكبرى للنسائي | 11,972 |
-| `ibnabishaybah` | مصنف ابن أبي شيبة | 40,758 |
-| `hakim` | المستدرك على الصحيحين | 9,150 |
-| `daraqutni` | سنن الدارقطني | 4,855 |
-| `ibnkhuzaymah` | صحيح ابن خزيمة | 3,071 |
-| `ibnhibban` | صحيح ابن حبان | 7,491 |
-| `abdurrazzaq` | مصنف عبد الرزاق | 21,670 |
-| `bayhaqi` | السنن الكبرى للبيهقي | 21,846 |
-| `abuyala` | مسند أبي يعلى | 7,568 |
-| `bazzar` | مسند البزار | 11,357 |
-
-الطبعة المعتمدة لكل كتاب وشاهده في [`Docs/hadith-pilot-spec.md`](Docs/hadith-pilot-spec.md) (القسم 13.3)، وتقرير كل كتاب في [`reports/`](reports/).
-
-## التنزيل / Download
-
-حمّل آخر إصدار من صفحة [Releases](../../releases). فيه:
-
-- `jsonl/<book>.jsonl.gz`: سجل لكل حديث، ومعه السند والمتن مفصولين، وأرقامه في الترقيمات الأخرى.
-- `open-hadith-data.sqlite`: قاعدة جاهزة للتطبيقات، فيها بحث نصي عربي (FTS5).
-- `csv/<book>.csv.gz`: للتحليل في الجداول.
-- `extras/<book>.jsonl.gz`: المعلقات والأقوال التي لا تُعدّ أحاديث مستقلة.
-- `sharh/<book>.jsonl.gz`: شروح تسعة كتب، من الإصدار 0.10.0. ولا تشملها رخصة المشروع.
-
-دليل الحقول والأمثلة في [`Docs/DATA.md`](Docs/DATA.md). نص الإصدار (`text`) بلا تشكيل، وبلا حواشي المحققين. ومن الإصدار 0.13.0 للكتب التسعة نص مشكول من عمل المشروع في حقل مستقل، `text_vowelled`. وفيه من الإصدار 0.2.0 الروابط بين الكتب، والأحكام منسوبة إلى أصحابها، ومعجم رواة البخاري. وزاد الإصدار 0.4.0 معاجم رواة مسلم وأبي داود والترمذي والنسائي والموطأ، وربط أسانيد أبي داود والموطأ برواتها. وزاد الإصدار 0.5.0 معجمي ابن ماجه والدارمي وربط أسانيدهما، وأكمل أسماء كانت ناقصة في ربط أبي داود والموطأ. وزاد الإصدار 0.6.0 معجم مسند أحمد وربط أسانيده، وصحّح رواة التبسوا بأسمائهم في سنن أبي داود وابن ماجه. وصحّح الإصدار 0.6.1 أخطاء أخرى في تعيين الرواة وستة نصوص في مسند أحمد وسنن الدارمي. وزاد الإصدار 0.7.0 ثلاثين حديثًا، وحقل الخلاف، والمعلقات والأقوال في `extras/`، ووحّد رسم المئات و«الزنا»، وصحّح 60 موضعًا. ووحّد الإصدار 0.8.0 الرسم في بقية الكتب. وقابل الإصدار 0.9.0 معرّفات الرواة بصفحاتهم في الشاملة وصحّح ما ثبت. ووحّد الإصدار 0.9.1 رسم «بن» و«ابن»، وفصل 17 حديثًا كانت داخل غيرها، وصحّح حدود المتن وأحكامًا وأسماء رواة. وأدخل الإصدار 0.10.0 الشروح في الحزمة الأساسية، وزاد الأحكام من 88 ألفًا إلى 139 ألفًا. وزاد الإصدار 0.11.0 نحو 4,600 حديث كانت ناقصة، أكثرها من طبعات أخرى مبيَّنة في كل سجل، وأحكام الألباني من كتبه، فصارت الأحكام 161 ألفًا. وصحّح الإصدار 0.11.1 ما ظهر خطؤه في 137 موضعًا من الأحاديث المأخوذة من طبعات أخرى. وقابل الإصدار 0.11.2 أكثر تلك المواضع بالمطبوع المصوّر وصحّح 14 موضعًا أخرى، وعلّم الحكم الأخير للألباني في 96 حديثًا اختلفت فيها كتبه. وأكملها الإصدار 0.11.3 إلى 149 حديثًا، وصحّح سبعة أحكام كانت على غير حديثها. ثم الإصدار 0.11.4 إلى 201 حديث، ونقل أحكام 13 حديثًا في سنن أبي داود إلى أحاديثها. وصحّح الإصدار 0.12.0 همزات وحروفًا في 102 حديث من الكتب التسعة، وزاد أوجه الضبط في حقل الخلاف إلى 25,786 وجهًا، منها 7,207 منسوبة إلى كتاب. وزادها الإصدار 0.12.1 إلى 25,853 وجهًا، والإصدار 0.12.2 إلى 26,840، ولم يغيّرا نصًّا. وزاد الإصدار 0.13.0 النص المشكول للكتب التسعة: 68,201 حديث.
-
-## بنية السجل / Record format
-
-سطر JSON لكل سجل (`text/<key>/<key>.jsonl`):
+سجل حديث، مختصرًا / one record, shortened:
 
 ```json
 {
-  "seq": 9,
-  "type": "hadith",
-  "collection": "bayhaqi",
-  "source": {"shamela": 148486, "entry": 184},
+  "id": "bukhari:1",
+  "collection": "bukhari",
+  "number": 1,
   "numbers": {"printed": [1]},
-  "kitab": {"n": 1, "title": "كتاب الطهارة"},
-  "bab": {"n": 1, "title": "باب التطهر بماء البحر"},
-  "loc": [{"juz": 1, "page": 9}],
-  "text": "…",
-  "notes": ["…"],
-  "grades": {"…": "…"},
-  "corrections": []
+  "kitab": {"n": 1, "title": "بدء الوحي"},
+  "bab": {"n": 0, "title": null},
+  "loc": [{"juz": 1, "page": 6}],
+  "edition": {"shamela_id": 1681, "name": "صحيح البخاري - ط السلطانية (مصوّرة طوق النجاة)"},
+  "text": "حدثنا الحميدي عبد الله بن الزبير ، قال: حدثنا …",
+  "text_vowelled": "حَدَّثَنَا الْحُمَيْدِيُّ عَبْدُ اللَّهِ بْنُ الزُّبَيْرِ ، قَالَ: حَدَّثَنَا …",
+  "isnad": "حدثنا الحميدي عبد الله بن الزبير ، قال: حدثنا …",
+  "matn": "«إنما الأعمال بالنيات، وإنما لكل امرئ ما …",
+  "matn_confidence": "high",
+  "companion": {"id": 4677, "name": "عمر بن الخطاب"},
+  "narrators": [{"id": 3654, "name": "الحميدي عبد الله بن الزبير"}],
+  "refs": {"fawazahmed0": 1, "shamela-735": 1},
+  "links": {"books": ["bukhari", "muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah", "ahmad"], "agreed_upon": true}
 }
 ```
 
-قيم `type`: `hadith` و`kitab` و`bab` و`other`. وحقول إضافية بحسب الكتاب، مثل `numbers.printed_as` للرقم المطبوع خطأً، و`sharh` و`meter` و`colophon`.
+الحقول كلها / all fields: [`Docs/DATA.md`](Docs/DATA.md).
 
-## البناء / Build
+---
+
+## العربية
+
+<div dir="rtl">
+
+### كيف أُعدّ
+
+1. **المصدر:** أُخذت الكتب من [المكتبة الشاملة](https://shamela.ws)، من ملفات epub ومن ملفات [تراث](https://app.turath.io).
+2. **التحويل:** حُوّلت إلى JSON منظَّم: كتاب، وباب، وحديث، ورقم، وجزء وصفحة.
+3. **المراجعة:** راجعها فريق سمت ودقّقها على طبعات الكتب. ومعها مقابلة آلية بطبعة ثانية مستقلة في 18 كتابًا ([أيّها؟](Docs/FAQ.md#review)).
+4. **التصحيح:** صحّح الفريق مواضع من نصوص الأحاديث، وهي موثَّقة في [`decisions/source-fixes.json`](decisions/source-fixes.json)، وفي حقل `corrections` مع الحديث.
+5. **الشروح والأحكام:** راجعها فريق سمت.
+
+### ما فيه
+
+- **النص:** من طبعة معتمدة لكل كتاب.
+- **التشكيل:** الكتب التسعة مشكولة في حقل مستقل، `text_vowelled`. والحقل `text` بلا تشكيل.
+- **السند والمتن:** مفصولان، ومع كل فصل درجة الثقة فيه.
+- **الأحكام:** نحو 161 ألف حكم، [كل حكم منسوب إلى صاحبه](gradings/README.md) إن ذُكر.
+- **الشروح:** [شروح تسعة كتب](sharh/README.md) مربوطة بنحو 50 ألف حديث، منها «فتح الباري» وشرح النووي.
+- **الرواة:** [معاجم رواة الكتب التسعة](vowels/names/README.md) بتراجمهم.
+- **الروابط:** [الحديث الواحد في الكتب التسعة](links/README.md)، ومنه المتفق عليه. والربط آلي.
+- **الخلاف:** [مواضع فيها قول آخر](disputes/README.md) في اللفظ أو الضبط أو الراوي. وأكثرها لم يُراجع.
+
+### التنزيل
+
+من [آخر إصدار](https://github.com/samt-qa/open-hadith-data/releases/latest)، في ملف واحد حجمه نحو 330 ميجابايت:
+
+| في الحزمة | لماذا |
+|---|---|
+| `open-hadith-data.sqlite` | للتطبيقات. فيها كل شيء ومعه البحث النصي. حجمها بعد الفك نحو 1.1 جيجابايت |
+| `jsonl/<book>.jsonl.gz` | ملف لكل كتاب، بكل الحقول |
+| `csv/<book>.csv.gz` | للجداول، بلا النص المشكول |
+| `sharh/` و`narrators/` و`extras/` | الشروح، والرواة، والمعلقات والأقوال |
+
+### قبل أن تبدأ
+
+1. **المفتاح هو `id`، لا رقم الحديث.** الرقم المطبوع يتكرر في صحيح مسلم وغيره.
+2. **طبّع عبارة البحث.** البحث بـ«إنما الأعمال» لا يجد شيئًا، وبـ«انما الاعمال» يجد. [الطريقة هنا](Docs/FAQ.md#search).
+3. **اعرض `text`.** الفصل بين السند والمتن أكثره آلي، فانظر `matn_confidence` قبل الاعتماد عليه.
+4. **غياب الحكم ليس تضعيفًا.** أكثر أحاديث البخاري ومسلم بلا حكم في البيانات. [السبب هنا](Docs/FAQ.md#no-grading).
+
+بقية الأسئلة، ومنها الاستعمال التجاري وأرقام الأحاديث: [أسئلة المطورين](Docs/FAQ.md). وما تغيّر في كل إصدار: [سجل الإصدارات](Docs/CHANGELOG.md).
+
+### الرخصة
+
+| ماذا | الرخصة |
+|---|---|
+| متون الأحاديث وأسانيدها | ملك عام |
+| عمل المشروع: البنية، والتصحيحات، والتشكيل، والروابط، ومعجم الرواة | [CC BY 4.0](LICENSE-DATA.md): استعمله ولو تجاريًّا، واذكر المشروع |
+| الكود | [MIT](LICENSE) |
+| الأحكام، والشروح، وترقيم الطبعات | **لا تشملها رخصة المشروع.** اقرأ [`LICENSE-DATA.md`](LICENSE-DATA.md) |
+
+صيغة النسبة: `open-hadith-data by samt-qa — https://github.com/samt-qa/open-hadith-data — CC BY 4.0`
+
+### المصادر
+
+طبعة كل كتاب وشاهده في [`Docs/hadith-pilot-spec.md`](Docs/hadith-pilot-spec.md) (القسم 13.3)، وبيانات الطبعات وحقوقها في [`PROVENANCE.md`](PROVENANCE.md)، وتقرير كل كتاب في [`reports/`](reports/). وحواشي المحققين وتشكيل الطبعات لا تُنشر في الإصدارات.
+
+### المشاركة والبناء
+
+- **وجدت خطأ في نص؟** افتح بلاغًا من [القالب](../../issues/new/choose) ومعه الدليل. والتفصيل في [`CONTRIBUTING.md`](CONTRIBUTING.md).
+- **لا تحتاج إلى البناء لتستعمل البيانات.** ومن أراد إعادة بنائها احتاج إلى Python 3 و`make` وbash، وإلى تنزيل ملفات المصدر أولًا:
 
 ```bash
 python scripts/fetch_turath.py core     # تنزيل طبعات الكتب
 make bukhari                            # استخراج كتاب ومقابلته
 make additions                          # كتب الزيادات
-make test                               # فحص الانحدار
+make test                               # الفحوص، بعد بناء الكتب
 ```
 
-يحتاج Python 3 و`make` وbash. ملفات المصدر الخام لا تُحفظ في المستودع؛ تُنزَّل بالسكربتات، وبصماتها في [`PROVENANCE.md`](PROVENANCE.md).
+</div>
 
-## المصادر والحقوق / Sources & rights
+---
 
-- النصوص مأخوذة من [المكتبة الشاملة](https://shamela.ws) عبر [تراث](https://app.turath.io). المصادر كلها مسجّلة في [`PROVENANCE.md`](PROVENANCE.md).
-- **متون الأحاديث** ملك عام.
-- **أحكام العلماء** منسوبة إليهم في `gradings/`.
-- **حواشي المحققين** (`notes`) **وتشكيل الطبعات وترقيمها** من عمل أصحابها، ولهم حقوقهم. لذلك لا يُنشر ملف بيانات قبل فصل نسخة نشر خالية منها.
+## English
 
-## الرخصة / License
+### How it was made
 
-- **الكود** (`scripts/`، `tests/`، `Makefile`): رخصة [MIT](LICENSE).
-- **البيانات والقرارات والتوثيق:** رخصة [CC BY 4.0](LICENSE-DATA.md). استعملها كما شئت بشرط ذكر المشروع.
-- **الشروح والأحكام في الحزمة الأساسية** (`sharh/` و`gradings/`): لا تشملها الرخصة.
-- **متون الأحاديث:** ملك عام. **وعمل المحققين المعاصرين:** حقٌّ لأصحابه. التفصيل في [`LICENSE-DATA.md`](LICENSE-DATA.md).
+1. **Source:** the books were taken from [al-Maktaba al-Shamela](https://shamela.ws), as epub files and through [turath](https://app.turath.io).
+2. **Conversion:** they were converted to structured JSON: book, chapter, hadith, number, volume and page.
+3. **Review:** the Samt team reviewed them and checked them against the editions of each book. 18 collections were also compared by script with a second, independent edition ([which ones?](Docs/FAQ.md#review)).
+4. **Correction:** the team corrected some hadith texts. Each correction is documented in [`decisions/source-fixes.json`](decisions/source-fixes.json) and in the record's `corrections` field.
+5. **Commentaries and rulings** were reviewed by the Samt team.
 
-للاستشهاد بالمشروع انظر [`CITATION.cff`](CITATION.cff). وللإبلاغ عن خطأ في نص استعمل [قالب البلاغ](../../issues/new/choose).
+### What is inside
 
+- **Text:** one base edition per collection.
+- **Vowelling:** the Nine Books are fully vowelled in a separate field, `text_vowelled`. `text` itself is unvowelled.
+- **Isnad and matn** are split, each with a confidence level.
+- **Rulings:** about 161,000, [each attributed to its scholar](gradings/README.md) where the source names one.
+- **Commentaries:** [works on nine books](sharh/README.md), linked to about 50,000 hadiths, including Fath al-Bari and al-Nawawi on Muslim.
+- **Narrators:** [dictionaries for the Nine Books](vowels/names/README.md), with biographies.
+- **Cross-book links:** [the same hadith across the Nine Books](links/README.md), including those agreed upon by al-Bukhari and Muslim. These links are automatic.
+- **Disputes:** [places where another reading, vowelling or narrator has been proposed](disputes/README.md). Most have not been reviewed.
+
+Everything is in Arabic. There is no translation.
+
+### Download
+
+One file of about 330 MB from the [latest release](https://github.com/samt-qa/open-hadith-data/releases/latest):
+
+| In the bundle | Use it for |
+|---|---|
+| `open-hadith-data.sqlite` | apps: everything, with full-text search. About 1.1 GB unpacked |
+| `jsonl/<book>.jsonl.gz` | one file per collection, all fields |
+| `csv/<book>.csv.gz` | spreadsheets, without the vowelled text |
+| `sharh/`, `narrators/`, `extras/` | commentaries, narrators, and reports that are not counted hadiths |
+
+### Before you start
+
+1. **Use `id` as the key, not the hadith number.** Printed numbers repeat in Sahih Muslim and some other books.
+2. **Normalise search queries.** «إنما الأعمال» finds nothing; «انما الاعمال» does. [How to](Docs/FAQ.md#search).
+3. **Display `text`.** The isnad/matn split is mostly automatic, so check `matn_confidence` before relying on it.
+4. **No ruling does not mean weak.** Most hadiths of al-Bukhari and Muslim carry no ruling in the data. [Why](Docs/FAQ.md#no-grading).
+
+More answers, including commercial use and hadith numbers: [developer FAQ](Docs/FAQ.md). Changes in each release: [changelog](Docs/CHANGELOG.md).
+
+### License
+
+| What | License |
+|---|---|
+| Hadith texts and chains | public domain |
+| This project's work: structure, corrections, vowelling, links, narrator dictionaries | [CC BY 4.0](LICENSE-DATA.md): use it, commercially too, and credit the project |
+| Code | [MIT](LICENSE) |
+| Rulings, commentaries, editions' numbering | **not covered by the project licence**; see [`LICENSE-DATA.md`](LICENSE-DATA.md) |
+
+Credit line: `open-hadith-data by samt-qa — https://github.com/samt-qa/open-hadith-data — CC BY 4.0`
+
+### Sources, errors and building
+
+- Editions and their rights are in [`PROVENANCE.md`](PROVENANCE.md). Modern editors' footnotes and vowelling are not published in the releases.
+- Found a text error? [Open an issue](../../issues/new/choose) with your evidence. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
+- You do not need to build anything to use the data. To rebuild it, follow the commands in the Arabic section above.
+- To cite the dataset, see [`CITATION.cff`](CITATION.cff).
+
+---
+
+## الكتب / Collections
+
+| المفتاح / Key | الكتاب | Collection | الأحاديث / Hadiths |
+|---|---|---|---:|
+| `bukhari` | صحيح البخاري | Sahih al-Bukhari | 7,484 |
+| `muslim` | صحيح مسلم | Sahih Muslim | 7,734 |
+| `abudawud` | سنن أبي داود | Sunan Abi Dawud | 5,274 |
+| `tirmidhi` | سنن الترمذي | Sunan al-Tirmidhi | 4,345 |
+| `nasai` | سنن النسائي (المجتبى) | Sunan al-Nasa'i (al-Mujtaba) | 5,769 |
+| `ibnmajah` | سنن ابن ماجه | Sunan Ibn Majah | 4,341 |
+| `malik` | موطأ مالك | Muwatta Malik | 1,903 |
+| `darimi` | مسند الدارمي | Musnad al-Darimi | 3,545 |
+| `ahmad` | مسند أحمد | Musnad Ahmad | 27,817 |
+| `tabaranikabir` | المعجم الكبير للطبراني | al-Mu'jam al-Kabir, al-Tabarani | 23,189 |
+| `tabaraniawsat` | المعجم الأوسط للطبراني | al-Mu'jam al-Awsat, al-Tabarani | 9,532 |
+| `tabaranisaghir` | المعجم الصغير للطبراني | al-Mu'jam al-Saghir, al-Tabarani | 1,198 |
+| `tayalisi` | مسند الطيالسي | Musnad al-Tayalisi | 2,891 |
+| `humaydi` | مسند الحميدي | Musnad al-Humaydi | 1,334 |
+| `ibnjarud` | المنتقى لابن الجارود | al-Muntaqa, Ibn al-Jarud | 1,199 |
+| `adabmufrad` | الأدب المفرد | al-Adab al-Mufrad | 1,324 |
+| `tahawi` | شرح معاني الآثار | Sharh Ma'ani al-Athar, al-Tahawi | 7,434 |
+| `nasaikubra` | السنن الكبرى للنسائي | al-Sunan al-Kubra, al-Nasa'i | 11,972 |
+| `ibnabishaybah` | مصنف ابن أبي شيبة | Musannaf Ibn Abi Shaybah | 40,758 |
+| `hakim` | المستدرك على الصحيحين | al-Mustadrak, al-Hakim | 9,150 |
+| `daraqutni` | سنن الدارقطني | Sunan al-Daraqutni | 4,855 |
+| `ibnkhuzaymah` | صحيح ابن خزيمة | Sahih Ibn Khuzaymah | 3,071 |
+| `ibnhibban` | صحيح ابن حبان | Sahih Ibn Hibban | 7,491 |
+| `abdurrazzaq` | مصنف عبد الرزاق | Musannaf Abd al-Razzaq | 21,670 |
+| `bayhaqi` | السنن الكبرى للبيهقي | al-Sunan al-Kubra, al-Bayhaqi | 21,846 |
+| `abuyala` | مسند أبي يعلى | Musnad Abi Ya'la | 7,568 |
+| `bazzar` | مسند البزار | Musnad al-Bazzar | 11,357 |
+
+---
 
 ## ☕ ادعم المشروع / Support the project
 

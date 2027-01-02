@@ -179,3 +179,4 @@
 - [text-suspects.md](../../vowels/gold/text-suspects.md): كل المواضع التي يُشك في حروفها، وحالة كل منها.
 - [text-fixes-proposed.md](../../vowels/gold/text-fixes-proposed.md): قائمة الـ25 كما عُرضت على المالك.
 - [dev-review.md](../../vowels/gold/dev-review.md) و[test-review.md](../../vowels/gold/test-review.md): العينة المشكولة وقرارات المراجعة.
+| 2027-01-02 | [2027-01-02-developer-docs.md](2027-01-02-developer-docs.md) | الصفحة الأولى بالعربية والإنجليزية، وأسئلة المطورين، وسجل الإصدارات، وعيّنة من 30 سجلًا. لم يتغير نص ولا حكم ولا شرح |

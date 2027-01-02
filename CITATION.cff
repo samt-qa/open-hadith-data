@@ -1,10 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this dataset or its methodology, please cite it as below."
-title: "open-hadith-data: verified Arabic hadith texts cross-checked against independent editions"
+type: dataset
+title: "open-hadith-data: Arabic hadith texts from 27 collections, reviewed and documented"
 authors:
   - name: "samt-qa"
 repository-code: "https://github.com/samt-qa/open-hadith-data"
-license: MIT
+license: CC-BY-4.0
 keywords:
   - hadith
   - sunnah
@@ -14,6 +15,8 @@ keywords:
   - textual criticism
 abstract: >-
   Structured JSON texts of the Nine Books of hadith and 18 further
-  collections, extracted from al-Maktaba al-Shamela, collated word by word
-  against an independent second edition, with every source correction
-  documented alongside its witnesses.
+  collections, extracted from al-Maktaba al-Shamela, reviewed by the Samt
+  team, and compared word by word with an independent second edition in 18 of
+  them, with every source correction documented. The code is under the MIT
+  license; rulings, commentaries and editions' numbering are not covered by
+  the data license (see LICENSE-DATA.md).
