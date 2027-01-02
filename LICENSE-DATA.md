@@ -31,8 +31,8 @@ The code (`scripts/`, `tests/`, `Makefile`) is under the MIT license in `LICENSE
   **تقريب التهذيب** لابن حجر (`taqrib_text`) تراث ملك عام.
 - **Modern editors' work** — footnotes (`notes`), the raw `grades` field, and an edition's own vocalisation and numbering — belongs to those editors and publishers. This license grants no rights over it.
   **عمل المحققين المعاصرين**: حواشيهم وتشكيل طبعاتهم وترقيمها، حقٌّ لأصحابه، ولا تمنح هذه الرخصة فيه شيئًا.
-- **`external/`** holds commentaries, takhrij, rulings and biographical sayings from an external database supplied by the project owner. The owner states that no rights attach to it; this has not been independently verified. This license does not cover it. If you hold rights and object, open an issue and they will be removed.
-  **`external/`** شروح وتخريج وأحكام وأقوال من قاعدة بيانات خارجية قدّمها المالك. أفاد المالك بأنه لا حقوق فيها، ولم يُتحقق من ذلك استقلالًا. ولا تشملها هذه الرخصة. ومن له حق ويعترض فليفتح بلاغًا، وتُزال.
+- **The external database** was supplied by the project owner. Commentaries and rulings taken from it are in the main package, marked `external-db`. The rest of it (takhrij, subjects, biographical sayings, narrator cards) left this repository on 2027-01-02. It was published in releases 0.7.0 to 0.13.0 as `external.zip`. The owner states that no rights attach to it; this has not been independently verified. This license does not cover anything taken from it. If you hold rights and object, open an issue and they will be removed.
+  **القاعدة الخارجية** قدّمها المالك. وما أُخذ منها من الشروح والأحكام في الحزمة الأساسية، وعلامته `external-db`. وبقيتها (التخريج والموضوعات وأقوال العلماء في الرواة وبطاقات الرواة) أُخرجت من هذا المستودع في 2027-01-02، وكانت تُنشر في الإصدارات من 0.7.0 إلى 0.13.0 باسم `external.zip`. أفاد المالك بأنه لا حقوق فيها، ولم يُتحقق من ذلك استقلالًا. ولا تشمل هذه الرخصة شيئًا مما أُخذ منها. ومن له حق ويعترض فليفتح بلاغًا، وتُزال.
 - **Source files** from al-Maktaba al-Shamela / turath are not redistributed here; see `PROVENANCE.md`.
   **ملفات الشاملة/تراث** الأصلية لا تُوزَّع هنا.
 

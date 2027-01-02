@@ -140,6 +140,7 @@ class Files(unittest.TestCase):
                 got[r["id"].split(":")[0]].append(json.dumps({k: v for k, v in r.items() if k not in NEW}, ensure_ascii=False, separators=(",", ":")))
         self.assertEqual({b: (len(x), hashlib.sha256("\n".join(x).encode()).hexdigest()[:16]) for b, x in got.items()}, self.EDITION)
 
+    @unittest.skipUnless((ROOT / "external").exists(), "external/ في مستودع خاص")
     def test_every_external_ruling_is_here(self):
         """كل حكم في external/ موجود على أحد معرّفاته بلفظه: صفًّا، أو في `also`، أو جزءًا من عبارة طبعتنا."""
         said = defaultdict(list)
@@ -168,6 +169,7 @@ class Files(unittest.TestCase):
         for f in load_attribution().values():
             self.assertIn((f["id"], f["to"], " ".join(f["ref"].split())), by)
 
+    @unittest.skipUnless((ROOT / "external").exists(), "external/ في مستودع خاص")
     def test_unattributed_stays_unattributed(self):
         n = sum(len(r["ids"]) for p in (ROOT / "external" / "rulings-unattributed").glob("*.jsonl.gz") for r in read_gz(p))
         got = [r for r in rows() if r["by"] == "unattributed"]

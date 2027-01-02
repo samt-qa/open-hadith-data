@@ -23,7 +23,6 @@ The release is built with `make release` into `build/release/`.
 | `README_DATA.md` | هذا الملف / this file |
 | `LICENSE-DATA.md` | الرخصة / license |
 | `open-hadith-data-0.13.0.zip` | الحزمة كاملة / the whole bundle |
-| `external.zip` | حزمة منفصلة، ليست داخل الحزمة الكاملة: شروح وتخريج وأحكام وأقوال من قاعدة خارجية، ومعها من 0.8.0 نص الكتب التسعة بتشكيله وعناوين أبوابه كما في تلك القاعدة، وهو غير نصنا المعتمد. ومن 0.9.0 بطاقة لكل راوٍ (`narrator-cards`): ترجمته وأقوال العلماء فيه وشيوخه وتلاميذه. **لا تشملها رخصة المشروع.** دليلها `external/README.md` / separate download, not in the bundle: commentaries, takhrij, rulings and sayings from an external database and, since 0.8.0, its own vowelled text and chapter titles of the Nine Books, which is not our reference text, and, since 0.9.0, one card per narrator (`narrator-cards`) with biography, scholars' sayings, teachers and students. **Not covered by the project licence** |
 
 الترميز UTF-8 في كل الملفات. ترتيب السجلات ترتيب الطبعة.
 All files are UTF-8. Records follow the order of the printed edition.
@@ -128,7 +127,7 @@ Full schema: `Docs/record.schema.json`.
 - تشكيل الآيات من المصحف (تنزيل). والرموز مثل «ﷺ» بلا حركات.
 - ما له ضبط آخر مذكور في `disputes` بنوع `vowel`.
 - الشدة فيه قبل الحركة. وتطبيع يونيكود (NFC وNFD) يعكس ترتيبهما، فطبّع الطرفين قبل المقارنة.
-- هو غير النص المشكول الذي في `external.zip`، فذاك نص القاعدة الخارجية.
+- هو غير النص المشكول الذي كان في `external.zip` مع الإصدارات من 0.8.0 إلى 0.13.0، فذاك نص القاعدة الخارجية.
 
 **Vowelled text, `text_vowelled` (since 0.13.0):** Nine Books only, in its own field, so `text` and every other field stay unvocalised as before.
 
@@ -138,7 +137,7 @@ Full schema: `Docs/record.schema.json`.
 - Quran verses take their vowels from the mushaf (Tanzil). Signs such as «ﷺ» carry none.
 - Other accepted vocalisations are listed in `disputes` under `vowel`.
 - Shadda comes before the vowel mark. Unicode normalisation (NFC and NFD) reverses them, so normalise both sides before comparing.
-- It is not the vowelled text found in `external.zip`, which belongs to the external database.
+- It is not the vowelled text that was in `external.zip` (releases 0.8.0 to 0.13.0), which belongs to the external database.
 
 **`text_plain`:** حذف الحركات والتطويل، و`أ إ آ ٱ` ← `ا`، و`ى` ← `ي`، و`ة` ← `ه`، وتوحيد المسافات. طبِّع استعلامك بالقواعد نفسها قبل البحث.
 **`text_plain`:** no harakat or tatweel; `أ إ آ ٱ → ا`, `ى → ي`, `ة → ه`; whitespace collapsed. Normalise queries the same way.
@@ -221,7 +220,7 @@ Records are built from a whitelist and every record is checked automatically; th
 - **زاد في 0.9.1:** علامة `sahabi` لـ26 صحابيًا، ودرجة 357 راويًا كانت ناقصة، وصُحّحت درجة عشرة. ولم يتغير معرّف راوٍ.
 - **المعاجم للكتب التسعة وحدها:** في مسند الطيالسي والمنتقى 269 معرّفًا بلا ترجمة. وأكثرها ورودًا 13865، وهو يونس بن حبيب راوي مسند الطيالسي.
 - **`sahabi`:** لمن نص التقريب على صحبته. ومن اختُلف فيه أو له رؤية فلا تُوضع له، وعبارته في `taqrib_text`.
-- **`id`:** عدد من الشاملة، أو نص `taqrib-<رقم>` لمن لم يُعرف معرّفه فيها حين رُبط، والرقم رقم ترجمته في تقريب التهذيب (فإن عُرف بعدُ ذُكر في `same_as`)، أو نص `ext-<رقم>` لمن لا ترجمة له فيه (الرقم في `external/narrators`). و`0` و`1` و`2` للمبهمين.
+- **`id`:** عدد من الشاملة، أو نص `taqrib-<رقم>` لمن لم يُعرف معرّفه فيها حين رُبط، والرقم رقم ترجمته في تقريب التهذيب (فإن عُرف بعدُ ذُكر في `same_as`)، أو نص `ext-<رقم>` لمن لا ترجمة له فيه (الرقم ثابت، وهو رقمه في القاعدة الخارجية، وليست منشورة هنا). و`0` و`1` و`2` للمبهمين.
 - **`same_as`:** معرّف آخر للراوي نفسه. وقد يكون في معجم كتاب آخر، فابحث عنه في كل الكتب لا في كتاب الصف وحده. فإن كان في الصفين رقما ترجمة (`taqrib_no`) مختلفان فليسا شخصًا واحدًا.
 - **أبو داود وابن ماجه والموطأ والدارمي ومسند أحمد:** لا وسم لرواتها في النص، فلا يوجد الحقل `narrators` في سجلاتها. وربطها من عمل المشروع في `narrators/links/` وجدول `narrator_links`.
 - **`method` (وفي الملف `by`):** `شاهد` من نسخة أخرى أو حاشيتها، و`اسم` بالاسم وحده، و`شيخ` بشيخه، و`تلميذ` بمن يروي عنه، و`مراجعة` بعد القراءة.
@@ -237,7 +236,7 @@ Records are built from a whitelist and every record is checked automatically; th
 - **Added in 0.9.1:** the `sahabi` flag for 26 Companions and the missing grade of 357 narrators; 10 grades were corrected. No narrator id changed.
 - **The dictionaries cover the Nine Books only:** 269 narrator ids in al-Tayalisi and Ibn al-Jarud have no biography. The most frequent, 13865, is Yunus b. Habib, who transmits Musnad al-Tayalisi.
 - **`sahabi`** is set when the Taqrib states that the person was a Companion. Disputed cases are left unset; see `taqrib_text`.
-- **`id`** is an integer from Shamela, or the string `taqrib-<n>` (entry number in Taqrib al-Tahdhib) when the Shamela id was not known at linking time (`same_as` gives it if it was found later), or `ext-<n>` (`ext` in `external/narrators`) for those not in the Taqrib either. `0`, `1` and `2` are unnamed persons.
+- **`id`** is an integer from Shamela, or the string `taqrib-<n>` (entry number in Taqrib al-Tahdhib) when the Shamela id was not known at linking time (`same_as` gives it if it was found later), or `ext-<n>` (a stable number, his row in the external database, which is not published here) for those not in the Taqrib either. `0`, `1` and `2` are unnamed persons.
 - **`same_as`** is another id of the same narrator. It may belong to another book's dictionary, so look it up across all collections, not only the row's own. If both rows have a `taqrib_no` and the numbers differ, they are not the same person.
 - **Abu Dawud, Ibn Majah, the Muwatta, al-Darimi and Musnad Ahmad** carry no narrator tags in the source, so their records have no `narrators` field. This project's own links are in `narrators/links/` and the `narrator_links` table; `method` (`by` in the file) gives the reason: `شاهد` another edition, `اسم` name alone, `شيخ` teacher, `تلميذ` student, `مراجعة` reviewed.
 - **Accuracy:** most links in Abu Dawud, Ibn Majah, al-Darimi and Musnad Ahmad are automatic and not all were read. The method scored 99.2% to 99.8% precision on tagged books with their tags hidden. Al-Darimi may be lower, because many of its reports have chains not found in those books. Musnad Ahmad has narrators outside the six books, so its rare names are less certain: 1 error in a sample of 100, and the true rate may reach about 5%. Unresolved names have a null id: 220 in Abu Dawud, 72 in Ibn Majah, 4 in the Muwatta, 334 in al-Darimi and 2,643 in Musnad Ahmad.
