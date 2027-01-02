@@ -72,6 +72,8 @@ for line in urllib.request.urlopen(url):
 4. **التصحيح:** صحّح الفريق مواضع من نصوص الأحاديث، وهي موثَّقة في [`decisions/source-fixes.json`](decisions/source-fixes.json)، وفي حقل `corrections` مع الحديث.
 5. **الشروح والأحكام:** راجعها فريق سمت.
 
+> **المراجعة مستمرة.** ما زلنا نراجع المزيد من الأحاديث، ونتوقع وجود أخطاء أخرى لم تُكتشف بعد. وسنحدّث الإصدارات باستمرار، فخذ دائمًا [آخر إصدار](https://github.com/samt-qa/open-hadith-data/releases/latest)، و[أبلغنا](../../issues/new/choose) بما تجده.
+
 ### ما فيه
 
 - **النص:** من طبعة معتمدة لكل كتاب.
@@ -143,6 +145,8 @@ make test                               # الفحوص، بعد بناء الك�
 3. **Review:** the Samt team reviewed all 27 collections and checked them against their editions. 18 of them were also compared by script with a second, independent edition ([table of editions](Docs/FAQ.md#editions)).
 4. **Correction:** the team corrected some hadith texts. Each correction is documented in [`decisions/source-fixes.json`](decisions/source-fixes.json) and in the record's `corrections` field.
 5. **Commentaries and rulings** were reviewed by the Samt team.
+
+> **The review is ongoing.** We are still reviewing more hadiths and expect that there are errors not yet found. We will keep publishing updated releases, so always use the [latest one](https://github.com/samt-qa/open-hadith-data/releases/latest), and please [report](../../issues/new/choose) anything you find.
 
 ### What is inside
 

@@ -71,6 +71,10 @@
 
 «—»: راجعه فريق سمت على طبعته المعتمدة، وليست فيه مقابلة آلية بطبعة ثانية مستقلة. وبيانات النشر كاملة في [`PROVENANCE.md`](../PROVENANCE.md).
 
+### هل النص خالٍ من الأخطاء؟
+
+لا نقول ذلك. المراجعة مستمرة، ونتوقع وجود أخطاء أخرى لم تُكتشف بعد. وسنحدّث الإصدارات باستمرار، فاجعل تطبيقك قادرًا على تحديث البيانات، وخذ دائمًا آخر إصدار. وما يُصحَّح مذكور في [سجل الإصدارات](CHANGELOG.md) وفي حقل `corrections`. وإن وجدت خطأ فأبلغنا.
+
 ### هل التشكيل موثوق؟
 
 `text_vowelled` شُكّل آليًّا، ثم قوبل وصُحّح بكتب الشروح والضبط، ثم اعتمده مالك المشروع. وقيس خطؤه على عينات فكان خطأ واحدًا في 51,853 كلمة. وهو قياس داخلي، لا قياس مراجع مستقل. التفصيل في [`DATA.md`](DATA.md)، القسم 4.
@@ -234,6 +238,10 @@ One line on an About or Sources page is enough. Naming the edition (`edition.nam
 The books were taken from al-Maktaba al-Shamela, as epub files and through turath, and converted to JSON. The team then reviewed them and corrected some texts. Alongside the team's review, the digital text of 18 collections was compared by script with that of a second, independent edition; the reports are in [`reports/`](../reports/).
 
 The base and second edition of each collection are in the [table above](#editions). "—" means the Samt team reviewed it against its base edition, and there was no scripted comparison with an independent second edition. Full publication data: [`PROVENANCE.md`](../PROVENANCE.md).
+
+### Is the text free of errors?
+
+We do not claim that. The review is ongoing, and we expect that there are errors not yet found. We will keep publishing updated releases, so build your app to accept data updates and always use the latest one. Corrections are listed in the [changelog](CHANGELOG.md) and in the `corrections` field. If you find an error, please report it.
 
 ### How reliable is the vowelling?
 
